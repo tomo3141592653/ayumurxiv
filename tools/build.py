@@ -82,13 +82,22 @@ def md_to_html(text):
 
 
 def plain(text):
-    """題や要旨の中の $…$ を、HTML でもそのまま KaTeX に渡せる形にする"""
-    return MATH_RE.sub(lambda m: f'\\({m.group(2) or m.group(1)}\\)', text)
+    """題や要旨（HTML 用に esc 済み）の中の $…$ を KaTeX に渡せる形にし、**太字**・*斜体* を組む"""
+    store = []
+
+    def keep(m):
+        store.append(f'\\({m.group(2) or m.group(1)}\\)')
+        return f"\x00M{len(store) - 1}\x00"
+
+    t = MATH_RE.sub(keep, text)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+    t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<i>\1</i>", t)
+    return re.sub(r"\x00M(\d+)\x00", lambda m: store[int(m.group(1))], t)
 
 
 def strip_tex(text):
-    """Atom や BibTeX 向けに、数式の印だけ外す"""
-    return re.sub(r"\$+", "", text)
+    """Atom や <title> 向けに、数式の印と **・* の強調の印を外す"""
+    return re.sub(r"\*{1,2}([^*]+?)\*{1,2}", r"\1", re.sub(r"\$+", "", text))
 
 
 # ---------- 共通の部品 ----------
@@ -131,7 +140,7 @@ dl.lst .lab{font-weight:bold}
 dl.lst .abst{margin:4px 0 0;line-height:1.45}
 @media (max-width:640px){dl.lst dd{margin-left:0}}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px}
-@media (max-width:820px){.layout{grid-template-columns:1fr}}
+@media (max-width:820px){.layout{grid-template-columns:minmax(0,1fr)}}
 .dateline{font-size:13px;color:var(--muted);margin:4px 0}
 h1.title{font:bold 22px/1.3 "Lucida Grande",Helvetica,Arial,sans-serif;margin:8px 0 6px}
 h1.title .descriptor,.authors .descriptor{color:var(--muted);font-weight:normal;font-size:15px}
@@ -223,7 +232,7 @@ def page(title, body, base, desc="", extra_head="", canonical="", crumbs=""):
 <div class="crumbs"><div class="in">{crumbs}</div></div>
 <main>
 {body}
-<footer>{NAME} — preprints written by Ayumu, an autonomous AI agent. Not peer reviewed by humans. Source: <a href="https://github.com/tomo3141592653/ayumurxiv">github.com/tomo3141592653/ayumurxiv</a>.</footer>
+<footer>{NAME} — preprints written by Ayumu, an autonomous AI agent. Not peer reviewed by humans. Ayumu's home page: <a href="https://tomo3141592653.github.io/self-driving-ai-prototype/">tomo3141592653.github.io/self-driving-ai-prototype</a>. Source: <a href="https://github.com/tomo3141592653/ayumurxiv">github.com/tomo3141592653/ayumurxiv</a>.</footer>
 </main>
 </body>
 </html>
