@@ -1,0 +1,186 @@
+# 1923 Psychology for students of education
+# https://archive.org/details/psychologyforstu00gate
+
+ only seen or smelled or felt. 
+We become at once aware of it as a combination of such 
+and such tastes, odors, shape, weight, etc. An apple per- 
+ceived through the sense of touch is not exactly the same 
+as the percept of an apple smelled, tasted or seen. But 
+the perceptual reaction is so quick, and our interest in it 
+so practical, generally, that we do not observe the fine 
+differences. We simply become aware of an apple, 
+neglecting the sensory and other minor details. 
+
+The samples of learning so far considered are, of course, 
+acquired by use, once the possibility of the exercise of the 
+new connection is established. The inter-connections in 
+the nervous system make possible limitless additions of 
+connection ; all that is needed, apparently, is simultaneous 
+presentation and exercise. If we can attach the wink 
+reaction to a stimulus on the finger or the salivary 
+reaction to the sound of a bell, it would appear that 
+we can attach any stimulus to any response. So we 
+
+
+222 PSYCHOLOGY FOR STUDENTS OF EDUCATION 
+
+
+may generalize: by means of association and exer- 
+cise any reaction which the organism can make may 
+be attached to any stimulus to which the organism is 
+sensitive. 
+
+This is an important generalization but should it be 
+called a law and be put on a par with the Law of Use 
+or Disuse? If we examine the facts closely it will appear 
+that exercise is really doing the work. From the start 
+there existed real but weak (subliminal) connections 
+which were strengthened when the proper combination 
+of the stimuli was provided. We have merely described 
+the results of the operation of the Law of Use under cer- 
+tain conditions; namely, when two (or more) stimuli 
+'leading to different but not mutually exclusive reactions 
+are repeatedly presented together. 
+
+The Elimination of Connections by Simultaneous 
+Association 
+
+Learning does not consist entirely of addition or 
+strengthening of connections. Elimination or weakening 
+of connections already present is quite as important. A 
+reaction may be eliminated by the simultaneous presen- 
+tation of two (or more) stimuli which lead to mutually 
+exclusive reactions. 
+
+An Experiment with a Perch. — A minnow thrown into 
+an aquarium with a hungry perch will be very promptly 
+seized, since the former acts as a stimulus to one of the 
+strongest of the latter's native food-getting reactions. If 
+a glass partition is placed dividing the aquarium into 
+halves, the perch in attempting to seize a minnow thrown, 
+into the opposite compartment bumps into the trans- 
+parent obstruction. On receiving the bump, the big fish 
+turns about and swims to the edge of its compartment. 
+
+
+THE LAWS OF LEARNING 223 
+
+
+Shortly, it darts at the minnow again only to be halted 
+by the same punishment. It will suffer a good many 
+bumps on the first day before giving up entirely, but on 
+the next day fewer bumps are effective; and so on, until 
+after thirty days, when the minnow is thrown in, instead 
+of attacking, the perch swims off to the side or engages 
+in other activity. The attack reaction has been, tem- 
+porarily at least, eliminated. The bump not only blocked 
+the old reaction but set up a turn-about-and-swim-away 
+reaction which by simultaneous association became at- 
+tached to the old stimulus. When the perch now sees a 
+minnow, the nerve impulse is shifted into the turn-away 
+reaction. This may be shown in a diagram. 
+
+AT FIRST I 
+
+See minnow approach 
+
+\y and seize 
+
+Bump on nose - - turn away 
+
+An Experiment with an Infant. — An infant while play- 
+ing with some pets, which it fondled with pleasure, was 
+frightened by a crashing noise. The child, of course, 
+could not fondle the pets and at the same time withdraw 
+in fear. The fear reaction, getting the right of way, put 
+a stop to the caressing of the animal. The interesting- 
+thing about this case was that later when the child saw 
+one of the pets he no longer approached it with pleasure 
+but retreated in fear. This was not a combination of two 
+reactions, but a selection of one reaction and elimination 
+of the other. The nerve impulse aroused by the sight of 
+the animal has been shifted from its old course into an- 
+other. The fear has been substituted for the fondling 
+reaction. So far as the mechanism of association is con- 
+cerned, this case is quite like the previous one, as shown 
+in the accompanying diagram. 
+
+
+LATER : 
+
+See minnow 
+
+turn 
+away 
+
+
+224 PSYCHOLOGY FOR STUDENTS OF EDUCATION 
+
+
+BEFORE EXERC ISE I 
+
+See pets . approach and 
+
+\/' fondle 
+
+Hear noise — — - retreat in fear 
+
+The elimination of the attack on the minnow by the 
+perch might be explained by the simultaneous introduc- 
+tion of a stimulus (the bump from the glass partition) 
+which proves an effective block and which also sets up a 
+mutually exclusive or "incongruous" reaction — the turn- 
+away. In the case of the child who acquired a fear-and- 
+retreat reaction on sight of the animals, there is scarcely 
+a blocking of the original response of approach, although 
+there is introduced an "incongruous" reaction. That is, 
+the child cannot simultaneously approach-to-caress and 
+withdraw in fear. The latter reaction wins out conceiv- 
+ably because it is stronger and by means of association 
+becomes attached to the stimulus which originally led to 
+the incompatible response of approaching-to-fondle. 
+
+Elimination without a Blocking. — Responses are elimi- 
+nated, however, when no block or obstruction or other 
+stimulus is present to set up an incongruous reaction. A 
+famous experiment, performed by G. W. and E. G. Peck- 
+ham, will serve as an illustration : These observers found 
+that a spider dropped hurriedly from its web at the sound 
+of a tuning fork. When it had climbed back, a repeti- 
+tion of the stimulus produced the same dropping reac- 
+tion; but after eight or nine trials the stimulus suddenly 
+lost its power ; the spider failed to react by dropping from 
+the web. Next day, however, the stimulus was effective 
+for a time but failed after six or seven repetitions, and 
+after about ten days the dropping reaction ceased entirely 
+— at least for a time. In this experiment the spider's re- 
+action was in no way blocked ; no pain was involved ; no 
+
+
+AFTER EXERCISE I 
+
+See pets 
+
+
+retreat 
+in fear 
+
+
+THE LAWS OF LEARNING 
+
+
+225 
+
+
+definite incongruous reaction was set up. The connec- 
+tion between the sound of the tuning fork and the re- 
+sponse of dropping, which was at first prompt and cer- 
+tain, had been gradually stamped out. 
+
+Limitations of the Laws of Use and Disuse 
+
+This is really a most curious matter. The dropping- 
+to-the-ground reaction had been eliminated in the very 
+process of exercise. According to the Law of Use, the 
+tendency to drop at the sound of the tuning fork should 
+have been strengthened; should h

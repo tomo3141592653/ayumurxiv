@@ -1,0 +1,345 @@
+# 1925 Elementary Psychology
+# https://archive.org/details/dli.ernet.2129
+
+ple is thus perceived when only seen or smelled or felt. 
+We become at once aware of it as a combination of such 
+and such tastes, odors, shape, weight, uses, cost, etc. An 
+apple perceived through the sense of touch is not exactly 
+the same as the percept of an apple smelled, tasted or 
+seen. But the perceptual reaction is so quick, and our 
+interest in it so practical, generally, that, aside from the 
+differences in the component sensory qualities—color in 
+one case, odor in another, etc.—we do not realize the 
+distinctions. Each perceptual reaction is, as the ex¬ 
+ponents of Gestalt psychology say, a unified or integrated 
+configuration, but it is, as we see it, an integration which 
+develops and changes with alterations, additions and 
+subtractions, of parts. 
+
+The samples of learning so far considered are, of course, 
+acquired by use, once the possibility of the exercise of the 
+new connection is established. The interconnections in 
+the nervous system make possible limitless additions of 
+connections; all that is needed, apparently, is simultane¬ 
+ous presentation and exercise. If we can attach the wink 
+reaction to a stimulus on the finger or the salivary reac¬ 
+tion to the sound of a bell, it would appear that we can 
+attach any stimulus to any response. So we may gen¬ 
+eralize: By means of association and exercise any reaction 
+which the organism can make may he attached to any situa~ 
+tion to which the organism is sensitive. 
+
+This is an important generalization; but should it be 
+called a law and be put on a par with the Law of Use or 
+
+
+
+290 
+
+
+ELEMENTARY PSYCHOLOGY 
+
+
+Disuse? If we examine the facts closely it will appear 
+that exercise is really doing the work. From the start 
+there existed real but weak (subliminal) connections 
+which were strengthened when the proper combination 
+of the stimuli was provided. We have merely described 
+the results of the operation of the Law of Use under cer¬ 
+tain conditions; namely, when two (or more) stimuli 
+leading to different but not mutually exclusive reactions 
+are repeatedly presented together. 
+
+The Elimination of Connections by Simultaneous 
+Association 
+
+Learning does not consist entirely of the strengthening 
+and consequent addition of effective connections. Weak¬ 
+ening and elimination of connections already present are 
+quite as important. A reaction may be eliminated by the 
+simultaneous presentation of two (or more) stimuli which 
+lead to mutually exclusive reactions. 
+
+An Experiment with a Perch.—A minnow thrown into 
+an aquarium with a hungry perch will be very promptly 
+seized, since the former acts as a stimulus to one of the 
+strongest of the latter’s native food-getting reactions. If 
+a glass partition is placed so as to divide the aquarium into 
+halves, the perch in attempting to seize a minnow thrown 
+into the opposite compartment bumps into the trans¬ 
+parent obstruction. On receiving the bump, the big fish 
+turns about and swims to the edge of its compartment. 
+Shortly, it darts at the minnow again only to be halted 
+by the same punishment. It will suffer a good many 
+bumps on the first day before giving up entirely, but on 
+the next day fewer bumps are effective; and so on, until 
+after about thirty days, instead of attacking, the perch 
+swims off to the side or engages in other activity. The 
+attack reaction has been, temporarily at least, eliminated. 
+
+
+
+LAWS OF LEARNING 
+
+
+291 
+
+
+The bump not only blocked the old reaction but set up 
+a turn-about-and-swim-away reaction which by simul¬ 
+taneous association became attached to the old stimulus. 
+When the perch now sees a minnow, the nerve impulse 
+
+Before Exercise After Exercise 
+
+
+See minnow 
+
+
+Approach 
+^7 and seize 
+
+
+Bump on nose 
+
+
+
+turn away 
+
+
+See minnow 
+
+
+
+turn away 
+
+
+is shifted into the turn-away reaction. These facts 
+are illustrated in the accompanying diagram. 
+
+An Experiment with an Infant.—An infant while 
+playing with some pets, which it fondled with pleasure, 
+was frightened by a crashing noise. The child, of course, 
+could not fondle the pets and at the same time withdraw 
+in fear. The fear reaction, getting the right of way, put 
+a stop to the caressing of the animal. The interesting 
+thing about this case was that later when the child saw 
+one of the pets he no longer approached it with pleasure 
+
+Before Exercise After Exercise 
+
+
+See pets 
+
+
+Approach 
+S and fondle 
+
+
+x 
+
+
+Hear noise 
+
+
+—^ retreat in fear 
+
+
+See pets 
+
+
+
+retreat in fear 
+
+
+but retreated in fear. This was not a combination of 
+two reactions, but a selection of one reaction and elimina¬ 
+tion of the other. The nerve impulse aroused by the 
+sight of the animal has been shifted from its old course 
+into another. The fear has been substituted for the 
+fondling reaction. So far as the mechanism of association 
+is concerned, this case is quite like the previous one, as 
+shown in the accompanying diagram. 
+
+The elimination of the attack on the minnow by the 
+perch might be explained by the simultaneous introduc¬ 
+tion of a stimulus (the bump from the glass partition) 
+
+
+
+292 
+
+
+ELEMENTARY PSYCHOLOGY 
+
+
+which proves an effective block and which also sets up a 
+mutually exclusive or “incongruous” reaction—the tum- 
+away. In the case of the child who acquired a fear-and- 
+retreat reaction on sight of the animals, there is scarcely 
+a blocking of the original response of approach, although 
+there is introduced an “incongruous” reaction. That is, 
+the child cannot simultaneously approach-to-caress and 
+withdraw in fear. The latter reaction wins out con¬ 
+ceivably because it is stronger and by means of association 
+becomes attached to the stimulus which originally led to 
+the incompatible response of approaching-to-fondle. 
+
+Elimination Without a Blocking.—Responses are 
+eliminated, however, when no block or obstruction or 
+other stimulus is present to set up an incongruous re¬ 
+action. A famous experiment, performed by G. W. and 
+E. G. Peckham, will serve as an illustration. These ob¬ 
+servers found that a spider dropped hurriedly from its 
+web at the sound of a tuning fork. When it had climbed 
+back, a repetition of the stimulus produced the same 
+dropping reaction; but after eight or nine trials the stim¬ 
+ulus suddenly lost its power; the spider failed to react by 
+dropping from the web. Next day, however, the stimulus 
+was effective for a time but failed after six or seven repeti¬ 
+tions, and after about ten days the dropping reaction 
+ceased entirely—at least for a time. In this experiment 
+the spider’s reaction was in no way blocked; no pain was 
+involved; no definite incongruous reaction was set up. 
+The connection between the sound of the tuning fork and 
+the response of dropping, which was at first prompt and 
+certain, had been gradually stamped out. 
+
+Limitations of the Laws of Use and Disuse 
+
+This is really a most curious matter. The dropping-to- 
+the-ground reaction had been eliminated in the very 
+
+
+
+LAWS OF LEARNING 293 
+
+process of exercise. According to the Law of Use, the 
+tendency to drop at the sound of the tuning fork should 
+have been strengthened; should have become more 
+prompt and certain. Instead of that, it gradually be¬ 
+came less prompt and certain, finally being eliminated 
+entirely. 
+
+This phenomenon might well bring the Law of Use 
+under serious suspicion. This experiment, however, does 
+not really discredit the Law of Use but portrays one of 
+its limitations. Exercise is a true and faith
+
+=====
+
+ to essentials, of 
+avoiding disturbing or irrelevant details. When actually 
+driving the car, for example, obstructions in the road, 
+the need of steering, disturbing bumps and fears inter¬ 
+fere with concentration on shifting gears. Lying abed in 
+the morning, one may get right down exclusively to the 
+matter of shifting the gears, repeating the operation time 
+after time. Such practice really carries over to some 
+extent but rarely fully. Mentally shifting gears clarifies 
+the mode of procedure but does not increase specifically 
+skill in the muscular operations. A fine move in cards, 
+or “idea” about the position of the staircase in the house 
+may be put into effect easily, but often we find that some 
+
+
+
+318 
+
+
+ELEMENTARY PSYCHOLOGY 
+
+
+essential has been overlooked, we forget the possibility oi 
+someone’s being out of suit and “trumping” or the fact 
+that the staircase position interferes with the light inlet. 
+Even so, mental trial-and-error learning is of tremendous 
+value in point of economy and efficiency, much more in 
+some functions than in others. By virtue of these capaci¬ 
+ties, man has a great advantage over the animals that do 
+not utilize ideas much if any. 
+
+Learning by Observing Others Perform. —The human 
+learner is often able to acquire methods of procedure and 
+detect erroneous and successful moves by observing others 
+perform. Take a knife, cut a piece of elm, strip the bark, 
+make a few notches in the wood, replace the bark with a 
+slit in it and a gust of air properly applied produces a 
+whistle. A group of small boys having observed these 
+operations could go and do likewise, although they often 
+observe incompletely and wrongly or forget what they 
+perceived. 
+
+Animals seem rarely to be able to learn by observation 
+the tricks they can readily learn by trial and error. In 
+performing experiments on animals, one must be sure 
+that the animal observes another’s performances, that it 
+then attempts to learn, that it has not already learned 
+and that it does not learn by pure trial and accidental 
+success, that is, quite by itself without profiting by 
+what is observed. Sometimes in these experiments the 
+performance of the act is done by the experimenter, some¬ 
+times by another animal that has mastered the act. The 
+acts utilized are such as jumping up or down a series of 
+steps, standing upright, clawing, pushing, pulling or peck¬ 
+ing at a certain latch or button, using a T-shaped stick to 
+rake in a piece of food, climbing to a perch from which 
+food may be reached, using a stick to push food out of a 
+glass tube, reaching into a bottle to pull food out, etc. 
+
+
+
+CHARACTERISTICS OF LEARNING 
+
+
+319 
+
+
+Nearly all animals show what, compared to the behavior 
+of a bright child, appears to be astounding stupidity under 
+such conditions. While there are a very few cases of 
+learning, mainly among monkeys, chimpanzees and other 
+primates, which may have been due to observation, 
+usually the animal profits nothing by observing a 
+performance even ten or fifty times. Learning a perform¬ 
+ance by observing is rare even among the most intelli¬ 
+gent beasts. They must learn through the try-and-try- 
+again process with little abridgment. While they may 
+appear to be as observant as human beings, we may be 
+certain that their observations are markedly less effective. 
+At the most they seem to learn merely that such and such 
+is the place to work, without learning perceptibly how to 
+work. In the anecdotes of animal learning that most of 
+us hear from time to time, what is alleged to be the learn¬ 
+ing of an act by observation is really learning merely a 
+place to work. 
+
+Children and adults learn much by observing perform¬ 
+ances by others and thus abridge the trial-and-error proc¬ 
+ess considerably but rarely fully. If the act observed is 
+very simple and within our motor, emotional or mental 
+equipment at the time, we may be able to do it. If I 
+clap my hands 1, 2, 3 stop, 1, 2, 3 stop, etc., you may be 
+able to observe and immediately to repeat these acts 
+which you are already able to perform. But if I pat the 
+top of my head rapidly with my left hand while rubbing 
+my abdomen slowly with a circular motion with the right, 
+you may observe the act and yet be unable to do it. Now, 
+reverse the hands. Patting the head with the right hand, 
+while rubbing the abdomen with the left, while no harder 
+to observe, is much harder to do. Observing the skilled 
+pianists is of some value to the novice but by no means a 
+substitute for trial-and-error learning. Furthermore, a 
+
+
+
+320 ELEMENTARY PSYCHOLOGY: 
+
+person may observe how well another controls his anger 
+at interference, his fear of thunder,, his grief at mis¬ 
+fortune and while often helpful in some measure, such 
+observations are not enough to enable one to do the same. 
+Similarly, observing skilled acts in tennis, boxing or 
+drawing hundreds of times, while often helpful, is not 
+alone sufficient. Learning by observation of a perform¬ 
+ance is ra

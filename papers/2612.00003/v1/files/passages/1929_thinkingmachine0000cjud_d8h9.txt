@@ -1,0 +1,172 @@
+# 1929 The thinking machine
+# https://archive.org/details/thinkingmachine0000cjud_d8h9
+
+its may do—not always, as we saw in the case of 
+the knee-jerk, but sometimes when interconnected in 
+appropriate ways. They may learn by repetition and 
+they may be modified by practice. Now, of course, 
+this modification by use is not an exclusive privilege 
+of living things. Any complicated machine is better 
+after it has worn off the stiffness of new bearings and 
+gears. The motor car is likely to run more smoothly 
+the five-hundredth mile than it did the first mile, and 
+Kipling’s “Ship That Found Itself’? was a better ship 
+after its first transatlantic run. 
+
+But machines can modify their behavior by use in 
+more interesting ways than this. An engineer, Mr. S. 
+Bent Russell, has designed an engine which performs 
+some tricks that in a living body we would call ‘‘asso- 
+clative memory.” In this engine, as in a nervous sys- 
+tem, changes are effected in the operation of the in- 
+terior mechanism as a result of experience, or rather 
+of the operation of the mechanism, 
+
+
+so that with the same signals as before the responses have 
+changed and vice versa we find the same responses when the 
+signals have changed. We have a mechanism that can be 
+trained, that can acquire habits, that will move either for- 
+ward or back at a given signal according to experience, that 
+will make one, two or three responses to a given signal 
+according to experience. 
+
+
+CONDITIONED REFLEXES 103 
+
+
+Mr. Russell’s engine starts and works in the way 
+determined by its own structure, the same as our 
+reflexes do. It also changes its way of working so that 
+after a while it is doing something very different, just 
+as a dog’s reflexes may be changed, quite uninten- 
+tionally on his part, by his own experience. This en- 
+gine possesses associative memory according to Loeb’s 
+definition: “If an animal can be trained, it can learn, 
+it possesses associative memory.” We have a much 
+more striking illustration of this automatic modifi- 
+ability of inorganic things in the phenomena of auto- 
+catalysis (see G. N. Lewis, The Anatomy of Science, 
+p- 181, and A. P. Mathews, Physiological Chemistry, 
+pp- 67-69)... 
+
+ASSOCIATIVE MEMORY 
+
+The practice that makes perfect in a living body 
+does this, or something like it, and it goes much 
+further than this. 
+
+The simpler forms of learning by experience were 
+called by the earlier students of animal behavior 
+“associative memory.” A classical example is the ex- 
+periment of Mobius made in 1873 and since repeated 
+by Triplett and others. He put a pike in one end of a 
+tank which was divided in the middle by a trans- 
+parent glass partition. In the other end of the tank 
+he put some minnows which are the natural food of 
+the pike. The big fish, being hungry and seeing the 
+minnows, reflexly darted after them and then bumped 
+his nose on the glass partition. After many bumps he 
+learned that this did not pay; at any rate, he stopped 
+doing it. Then the glass partition was removed and 
+the pike swam freely among the minnows. He was as 
+hungry as ever, but having learned that every attack 
+
+
+104 THE THINKING MACHINE 
+
+
+on those minnows meant a bump, he remembered it 
+and let them play all around him without disturbing 
+them in the least. : 
+
+This simple kind of learning with its ridiculously 
+impractical outcome is, so far as we can tell, not fun- 
+damentally different from the learning feat performed 
+by Bent Russell’s engine. Loeb, as just mentioned, 
+used this kind of associative memory as a test of con- 
+sciousness in animals. “Consciousness is only a meta- , 
+physical term for phenomena which are determined 
+by associative memory.” But if this proves that M6- 
+bius’ pike was conscious, it also proves that Bent 
+Russell’s engine was conscious. It seems to prove too 
+much. Really it proves nothing. I see no way to find 
+out whether the engine or the fish was conscious by 
+this sort of experimentation. Both are certainly ma- 
+chines—whether conscious machines or not, who 
+knows? It is safer to follow the ancient rule of parsi- 
+mony and not invoke the higher law of consciousness 
+when the lower law of the unconscious will serve. 
+
+
+PAVLOV’S DOGS 
+
+
+This kind of associative memory is called a “‘con- 
+ditioned reflex.”” Other cases of conditioning work in 
+a great variety of ways. The classical example is Pav- 
+lov’s dogs. A dog naturally salivates when fed, just 
+as we do. He does not naturally secrete saliva in re- 
+sponse to ringing a bell because under natural condi- 
+tions dogs are not called to their meals by dinner bells. 
+But if the bell is rung every time he is fed, he will 
+salivate after a while at the ringing of the bell even 
+if no food is given or is anywhere about. He has “‘con- 
+ditioned”’ his natural reflex so that the flow of saliva 
+comes under the new or learned conditions. A com- 
+
+
+CONDITIONED REFLEXES 105 
+
+
+prehensive account of Pavlov’s experiments has re- 
+cently been translated into English. 
+MECHANISMS OF CONDITIONING 
+
+
+_Our knowledge of the mechanisms employed in 
+this sort of learning by conditioning of reflexes is 
+
+
+correlation center 
+
+
+q 
+final common path 
+Ny 
+aw eae salivary gland 
+
+
+submaxillary 
+
+
+primary 
+ganglion 
+
+
+gustatory 
+center 
+
+
+yoo 
+| \ eal . C '4+—salivatory nucleus 
+\ o- 
+S n < cochlea 
+PR wor 
+| 
+s3| primary auditory center 
+! 
+| 
+| 
+\ 
+| 
+\ 
+
+
+K . = —_> 
+spinal SA cia 
+] Cord ie 
+
+
+Fic. 4.—Diagram of the mechanism of a conditioned reflex. (From 
+Herrick’s Brains of Rats and Men, University of 

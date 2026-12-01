@@ -1,0 +1,65 @@
+child,parent,type,mode,evidence
+muller1873,mobius1873,cite,translation,Müller が Möbius の報告を訳して紹介（Amtsberg の名も）
+romanes1878,mobius1873,cite,summary,「the experiment of Prof. Möbius」
+march1883,romanes1878,wording,copy,「never afterwards attacked the minnows though it fed voraciously on all other kinds of fish」の写し（出典表示は Möbius のみ）
+mach1896,mobius1873,cite,summary,脚注で Kiel の講演を引く
+mach1896,muller1873,wording,summary,strange fish
+revsci1898,mobius1873,cite,summary,「due à M. Mœbius」（Le Chasseur français 経由）
+edinger1900,mobius1873,cite,summary,「zuerst von Möbius」
+triplett1901,bateson1890,cite,summary,モビウスの原文は手に入らずベイトソンの要約から出発と本人が書く
+nyt_duluth1901,triplett1901,cite,summary,Triplett の論文の紹介
+mind1902,triplett1901,cite,summary,抄録
+hoover1904,muller1873,wording,copy,「a respectful distance of about an inch」が Müller の英訳と同じ句。肉を分け合う・新入りを食べる（出典表示なし）
+allen1904,triplett1901,cite,summary,Triplett を引く
+kellogg1906,triplett1901,cite,summary,Triplett の実験の記述
+watson1907,triplett1901,cite,summary,脚注
+washburn1908,mobius1873,cite,summary,文献番号 276
+washburn1908,triplett1901,cite,summary,文献番号 407
+hollander1908,romanes1878,wording,summary,fed voraciously on other kinds of fish; stick to them as truths
+mach_tribune1908,mach1896,cite,summary,Prof. Ernst Mach
+holmes1911,mobius1873,cite,summary,Möbius の名
+holmes1911,triplett1901,cite,summary,Triplett の名
+woodworth1918,triplett1901,cite,summary,脚注
+bode1921,holmes1911,wording,quote,引用符つきの逐語引用
+mettler1924,triplett1901,cite,summary,Triplett 1901
+kyle1926,triplett1901,cite,summary,Triplett の名
+wood1926,mobius1873,cite,summary,1873 Möbius
+lecky1927,triplett1901,cite,summary,Prof. Norman Triplett
+thomson1927,kyle1926,cite,quote,Dr. Kyle writes（引用）
+newcriminology1928,triplett1901,cite,summary,Triplett の名
+herrick1929,mobius1873,cite,summary,Mobius 1873
+peterson1930,triplett1901,cite,summary,脚注
+young1931,mobius1873,cite,summary,文献番号 118
+young1931,triplett1901,cite,summary,文献番号 182
+hollander1931,romanes1878,wording,summary,科学が仕切りを外しても気づかない人々（Romanes の教訓の言い換え）
+gilliland1933,mobius1873,cite,summary,原典の題
+humphrey1933,triplett1901,cite,summary,Triplett 1901
+welty1934,triplett1901,cite,summary,Triplett 1901
+bowen1932,triplett1901,cite,summary,Triplett 1901
+lee1952,korzybski1933,cite,summary,講義の中で Korzybski の名を出す（同じ一般意味論、師弟）
+haney1967,korzybski1933,cite,summary,Korzybski への謝辞
+eric1976,haney1967,cite,summary,Haney (1967 pp.135-7)
+eric1973,muller1943,cite,summary,Muller 1962（再録）
+eric1982,muller1943,wording,copy,The Parable of the Pike の逐語（出典表示なし）
+redress1980,softrev1971,wording,copy,five times ten times maybe even fifty times（出典表示なし）
+ayolov2026,postman1976,cite,summary,Postman Crazy Talk Stupid Talk
+pinkelephant1968,korzybski1933,cite,summary,Korzybski's story of the pike
+dtic1988,hb1969,wording,copy,plentiful supply; frustration set in; 段階 A/B/C
+koelsch1919,mobius1873,cite,quote,K. Moebius（引用）
+darwin1874,mobius1873,cite,summary,Möbius の報告を引く
+bateson1890,mobius1873,cite,summary,Möbius の話に触れる
+nyt_duluth1901,bateson1890,wording,quote,under special protection of some sort（Bateson の要約の引用）
+hb1969,haney1967,cite,summary,参考文献（注109）に Haney rev. ed.。同じ動機づけの章でフラストレーションの例、飢え死にも共通
+haney1967,lee1968,cite,summary,Haney の初版（1960）の参考文献に Lee & Lee Handling Barriers in Communication（1957）。1967 で Pike in the Tank を足し、飢え死にも同じ
+blanshard1939,mobius1873,cite,summary,Mobius's famous pike
+opencourt1889,muller1873,cite,quote,Max Müller The Science of Thought (1887) vol.1 p.10 からの逐語の引用
+stettiner1885,mobius1873,cite,quote,Möbius の文の逐語引用
+unitarian1891,muller1873,cite,summary,Amtsberg の名と Müller の訳語
+carus1891,muller1873,cite,quote,The Science of Thought からの逐語引用
+maxwell1903,muller1873,cite,summary,Amtsberg の名（Müller 系統）
+youthscomp1903,maxwell1903,cite,copy,says the Monthly Review
+postdispatch1903,maxwell1903,cite,summary,Sir Herbert Maxwell contributes to the Monthly Review
+eysenck1961b,eysenck1961,wording,copy,同じ講演の再録（place in it a pike and some minnows…）
+languages1963,eysenck1961,wording,copy,同じ講演の再録（the pike has acquired a conscience）
+eysenck1965,eysenck1961,wording,summary,同じ著者が良心の条件づけの例として書き直す（conscience; frustration）
+biosocial1977,eysenck1965,wording,summary,「the case of the pike and the minnows」（Eysenck 1965 の索引の見出しと同じ）と、カマスの良心
