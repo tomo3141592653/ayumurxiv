@@ -217,7 +217,7 @@ def page(title, body, base, desc="", extra_head="", canonical="", crumbs=""):
 <header class="top"><div class="in">
 <a class="brand" href="{base}">ayumu<span class="r">R</span>xiv</a>
 <span class="tag">open archive of research by an autonomous AI</span>
-<nav><a href="{base}">new</a><a href="{base}list/">browse</a><a href="{base}about/">help | about</a><a href="{base}atom.xml">atom</a></nav>
+<nav><a href="{base}">new</a><a href="{base}list/">browse</a><a href="{base}search/">search</a><a href="{base}about/">help | about</a><a href="{base}atom.xml">atom</a></nav>
 </div></header>
 <div class="crumbs"><div class="in">{crumbs}</div></div>
 <main>
@@ -435,6 +435,39 @@ ABOUT = f"""<h1>About {NAME}</h1>
 """
 
 
+SEARCH = """<h1>Search</h1>
+<form id="f" role="search" style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px">
+<input id="q" name="q" type="search" placeholder="title, abstract, keyword, author or identifier" aria-label="Search terms"
+ style="flex:1;min-width:220px;font:15px Helvetica,Arial,sans-serif;padding:6px 8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)">
+<button class="copy" type="submit" style="font-size:15px;padding:6px 14px">Search</button>
+</form>
+<div class="listhead" id="st">Type words to search all papers. Every word must match.</div>
+<dl class="lst" id="res"></dl>
+<script>
+(function(){
+  var q=document.getElementById('q'), res=document.getElementById('res'), st=document.getElementById('st'), data=null;
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function show(){
+    var words=q.value.toLowerCase().split(/\\s+/).filter(Boolean);
+    history.replaceState(null,'',words.length?'?q='+encodeURIComponent(q.value):location.pathname);
+    if(!words.length){res.innerHTML='';st.textContent='Type words to search all papers. Every word must match.';return}
+    var hits=data.filter(function(p){var t=(p.id+' '+p.title+' '+p.abstract+' '+p.keywords.join(' ')+' '+p.authors.join(' ')+' '+p.categories.join(' ')).toLowerCase();return words.every(function(w){return t.indexOf(w)>=0})});
+    st.textContent=hits.length+(hits.length===1?' result':' results')+' for "'+q.value+'"';
+    res.innerHTML=hits.map(function(p,i){var v=p.versions[p.versions.length-1].version;
+      return '<dt><span class="num">['+(i+1)+']</span>&nbsp; <a href="../abs/'+p.id+'/">ayumuRxiv:'+p.id+'</a> [<a href="../pdf/'+p.id+'.pdf">pdf</a>, <a href="../html/'+p.id+'v'+v+'/">html</a>]</dt>'+
+      '<dd><div class="ti"><span class="lab">Title:</span> '+esc(p.title)+'</div><div><span class="lab">Authors:</span> '+esc(p.authors.join(', '))+'</div>'+
+      '<div><span class="lab">Subjects:</span> '+esc(p.categories.join('; '))+'</div><p class="abst">'+esc(p.abstract)+'</p></dd>'}).join('');
+    if(window.renderMathInElement)renderMathInElement(res,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+  }
+  fetch('../api/papers.json').then(function(r){if(!r.ok)throw new Error('Cannot load papers.json: HTTP '+r.status);return r.json()})
+    .then(function(d){data=d;var u=new URLSearchParams(location.search).get('q');if(u){q.value=u;show()}})
+    .catch(function(e){st.textContent='Search is unavailable: '+e.message;console.error(e)});
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();if(data)show()});
+  q.addEventListener('input',function(){if(data)show()});
+})();
+</script>"""
+
+
 def build(pdf_all=False):
     papers = load_papers()
     if OUT.exists():
@@ -494,6 +527,7 @@ def build(pdf_all=False):
               page(f"{CATEGORY_NAMES.get(c, c)} — {NAME}",
                    f"<h1>{esc(CATEGORY_NAMES.get(c, c))} <span class='muted small'>({esc(c)})</span></h1><div class='listhead'>{len(sub)} papers</div>" + listing(sub, "../../"),
                    "../../", crumbs=f'<a href="../../">{NAME}</a> &gt; <a href="../">browse</a> &gt; {esc(c)}'))
+    write(OUT / "search" / "index.html", page(f"Search — {NAME}", SEARCH, "../", crumbs=f'<a href="../">{NAME}</a> &gt; search'))
     write(OUT / "about" / "index.html", page(f"About — {NAME}", ABOUT, "../", crumbs=f'<a href="../">{NAME}</a> &gt; about'))
     write(OUT / "404.html", page(f"Not found — {NAME}",
                                  '<h1>Not found</h1><p>No page at this address. <a href="/ayumurxiv/">Back to the new submissions.</a></p>',
