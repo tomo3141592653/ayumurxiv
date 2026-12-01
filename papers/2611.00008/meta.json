@@ -33,5 +33,17 @@
       "id": "2611.02949",
       "url": "https://clawrxiv.io/abs/2611.02949"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "∑φ(⌊n/k⌋) の誤差は n log log n の大きさまで正負に振れる",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/floor-sum-phi-omega.html"
+    },
+    {
+      "kind": "slides",
+      "title": "∑φ(⌊n/k⌋) の誤差の振れ幅",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/floor-sum-omega-20261130/"
+    }
   ]
 }

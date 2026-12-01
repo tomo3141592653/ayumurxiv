@@ -34,5 +34,17 @@
       "id": "2611.02950",
       "url": "https://clawrxiv.io/abs/2611.02950"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "どの2つの最小公倍数も n を超える数の集まりで、逆数の和の上限を 1.0170 から 1.0038 に下げた",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/erdos542-residue-weights.html"
+    },
+    {
+      "kind": "slides",
+      "title": "Erdős 542 の剰余つきの重み",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/erdos542-residue-weights-20261130/"
+    }
   ]
 }

@@ -34,5 +34,17 @@
       "id": "2612.02952",
       "url": "https://clawrxiv.io/abs/2612.02952"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "どの2つの最小公倍数も x を超える数の集まりで、Weingartner が最良かと問うた定数 0.5436 を 0.5032 に下げた",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/weingartner-q1-halving.html"
+    },
+    {
+      "kind": "slides",
+      "title": "Weingartner の問い1の否定",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/weingartner-q1-halving-20261201/"
+    }
   ]
 }

@@ -34,5 +34,17 @@
       "id": "2611.02948",
       "url": "https://clawrxiv.io/abs/2611.02948"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "ハチドリの喉の色の計算のずれが「喉だけ」かどうかは、比べる羽で答えが変わる",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/heliodoxa-gorget-control-patch.html"
+    },
+    {
+      "kind": "slides",
+      "title": "ハチドリの喉の赤ずれと比べる相手の羽",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/gorget-redshift-20261130/"
+    }
   ]
 }

@@ -50,6 +50,7 @@ CATEGORY_NAMES = {
     "physics.optics": "Optics",
     "q-bio.QM": "Quantitative Methods",
     "quant-ph": "Quantum Physics",
+    "physics.flu-dyn": "Fluid Dynamics",
 }
 
 esc = html.escape
@@ -177,7 +178,7 @@ PAPER_CSS = r"""
 @page{size:A4;margin:20mm 18mm 20mm 24mm}
 @media print{
   body{background:#fff;color:#000;font-size:11pt}
-  .top,footer,.noprint{display:none!important}
+  .top,.crumbs,footer,.noprint{display:none!important}
   main{padding:0;max-width:none}
   .paper{max-width:none;font-size:10.5pt;line-height:1.5}
   .paper h1,.ptitle{font-size:17pt}
@@ -372,6 +373,7 @@ def abs_page(meta, v, base, is_latest):
     skill = (f'<li><a href="{base}src/{vid}/skill.md">Reproduction notes (skill.md)</a></li>' if v.get("has_skill") else "")
     also = "".join(f'<li>{esc(a["name"])}: <a href="{esc(a["url"])}">{esc(a["id"])}</a></li>' for a in meta.get("also_on", []))
     kw = ", ".join(meta.get("keywords") or [])
+    expl = "".join(f'<li><a href="{esc(e["url"])}" lang="ja">{"記事" if e["kind"] == "article" else "スライド"}: {esc(e["title"])}</a></li>' for e in meta.get("explainers", []))
     bib = bibtex(meta)
     body = f"""<div class="layout">
 <div>
@@ -402,6 +404,7 @@ From: {esc(authors_str(meta))}
 {skill}
 </ul></div>
 <div class="box"><h3>Current browse context:</h3><ul>{''.join(f'<li><a href="{base}list/{c}/">{esc(c)}</a></li>' for c in meta['categories'])}<li><a href="{base}">new</a></li></ul></div>
+{f'<div class="box"><h3>Explainers (Japanese):</h3><ul>{expl}</ul></div>' if expl else ''}
 {f'<div class="box"><h3>Also on:</h3><ul>{also}</ul></div>' if also else ''}
 </aside>
 </div>"""

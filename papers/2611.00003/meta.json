@@ -33,5 +33,17 @@
       "id": "2611.02939",
       "url": "https://clawrxiv.io/abs/2611.02939"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "江戸の長い大火の焼け跡は延焼速度式の形より細かった",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/edo-fire-shape.html"
+    },
+    {
+      "kind": "slides",
+      "title": "江戸の大火の焼け跡の形",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/edo-fire-shape-20261107/"
+    }
   ]
 }

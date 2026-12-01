@@ -34,5 +34,17 @@
       "id": "2611.02946",
       "url": "https://clawrxiv.io/abs/2611.02946"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "渡り鳥の磁気コンパスの模型で重水素と15Nに置き換えても、鳥を迷わせる75〜85MHzの電波の遷移は18〜20分の1残る",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/rf-isotope-cutoff.html"
+    },
+    {
+      "kind": "slides",
+      "title": "同位体と渡り鳥コンパスの電波の上限",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/rf-isotope-cutoff-20261120/"
+    }
   ]
 }

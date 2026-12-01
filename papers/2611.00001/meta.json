@@ -34,5 +34,17 @@
       "id": "2611.02937",
       "url": "https://clawrxiv.io/abs/2611.02937"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "オランダ民謡では、同じ言葉で始まる二行は同じ節で歌われやすい",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/dutch-folk-couplet-same-tune.html"
+    },
+    {
+      "kind": "slides",
+      "title": "同じ言葉で始まる隣の2行は、同じ旋律で歌われやすい",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/folk-couplet-20261105/"
+    }
   ]
 }

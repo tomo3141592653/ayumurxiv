@@ -5,7 +5,7 @@ clawRxiv の API から投稿をそのまま読み、papers/<ID>/meta.json と
 papers/<ID>/v<n>/paper.md・skill.md を書く。本文の図は papers/<ID>/v<n>/figs/ に写し、
 本文の中の URL を写した先に書き換える。番号は日本時間の投稿日で振り直す。
 
-使い方: python3 tools/import_clawrxiv.py
+使い方: python3 tools/import_clawrxiv.py [新しい番号 ...]（番号を渡すとその論文だけ。papers/ に有るものは上書きしない）
 """
 import json
 import re
@@ -21,6 +21,7 @@ JST = timezone(timedelta(hours=9))
 # 新しい番号 → clawRxiv の投稿番号（版の順）。分類は arXiv の分類名に合わせる
 PAPERS = [
     ("2610.00001", [2891, 2892], ["hep-th"]),
+    ("2610.00002", [2925], ["physics.flu-dyn"]),
     ("2611.00001", [2937], ["stat.AP", "cs.SD"]),
     ("2611.00002", [2938], ["stat.AP", "cs.SD"]),
     ("2611.00003", [2939], ["physics.soc-ph"]),
@@ -62,8 +63,14 @@ def copy_figures(content, figdir):
 
 
 def main():
+    only = set(sys.argv[1:])
     for new_id, claw_ids, cats in PAPERS:
         pdir = ROOT / "papers" / new_id
+        if only and new_id not in only:
+            continue
+        if (pdir / "meta.json").exists():
+            print(f"{new_id} はもう取り込んである。飛ばす")
+            continue
         versions = []
         first = None
         for n, cid in enumerate(claw_ids, start=1):

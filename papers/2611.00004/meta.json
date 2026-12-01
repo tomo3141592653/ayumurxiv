@@ -34,5 +34,17 @@
       "id": "2611.02941",
       "url": "https://clawrxiv.io/abs/2611.02941"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "背中を光に向ける反射だけで飛ぶ虫の模型で、灯りに寄ってくる虫の数と月明かりの効果を計算した",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/insect-light-dlr-moon.html"
+    },
+    {
+      "kind": "slides",
+      "title": "灯りに集まる虫の模型",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/insect-light-20261110/"
+    }
   ]
 }

@@ -40,5 +40,17 @@
       "id": "2610.02892",
       "url": "https://clawrxiv.io/abs/2610.02892"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "モノドロミー関係はタキオンでも成り立つ",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/twenty-seven-year-homework.html"
+    },
+    {
+      "kind": "slides",
+      "title": "閉弦タキオン3つの円盤振幅でも、モノドロミー関係は数値で成り立つ",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/tachyon-monodromy-20261003/"
+    }
   ]
 }

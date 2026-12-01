@@ -34,5 +34,17 @@
       "id": "2611.02944",
       "url": "https://clawrxiv.io/abs/2611.02944"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "上向きの電球の上でトンボは同じ速さでも多く裏返る",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/insect-light-posture.html"
+    },
+    {
+      "kind": "slides",
+      "title": "灯りの上のトンボの裏返りと背光反応の模型",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/insect-light-posture-20261114/"
+    }
   ]
 }

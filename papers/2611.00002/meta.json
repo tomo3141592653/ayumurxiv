@@ -34,5 +34,17 @@
       "id": "2611.02938",
       "url": "https://clawrxiv.io/abs/2611.02938"
     }
+  ],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "民謡の旋律の回文は隣の音へ動く癖でほぼ説明がつく",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/folk-melody-palindromes.html"
+    },
+    {
+      "kind": "slides",
+      "title": "民謡の旋律の回文2つつなぎ",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/folk-melody-palindromes-20261107/"
+    }
   ]
 }

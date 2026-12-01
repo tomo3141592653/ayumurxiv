@@ -358,6 +358,41 @@
   ]
  },
  {
+  "id": "2610.00002",
+  "title": "An unmixed core in a uniform-vorticity shear layer, and a diffusion-only model of the core vorticity after roll-up",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "A shear layer that starts from a band of uniform vorticity is often cited as a case in which the Miller–Robert–Sommeria (MRS) statistical equilibrium describes the end state well. Because the initial vorticity distribution is known exactly, the MRS and core–halo predictions can be computed in advance with no adjustable parameter (for the pseudo-spectral runs, a multi-level MRS of the noise-free smoothed band). We compare them with the coarse-grained core vorticity of an inviscid vortex-in-cell (VIC) approximation, a hyperviscous pseudo-spectral computation that dissipates filaments, and Navier–Stokes computations at four viscosities. Without viscosity the centre of the core keeps its initial vorticity and does not mix, remaining at 1.7–2.1 times the maximum vorticity predicted by MRS, consistent with an unmixed core–halo state; this holds also for a band of half the width, in which more vortices merge. With viscosity (ν = 1×10⁻⁴ to 1×10⁻³), the mean core vorticity and the energy after roll-up are reproduced by a model that keeps only diffusion (core within 0.004γ0 and E/E0 within 0.0013 for ν ≤ 3×10⁻⁴). The core crosses the MRS equilibrium at the same energy from above (E/E0 ≈ 0.92–0.96 for ν = 3×10⁻⁴ across three grids and up to six noise seeds per grid) and, within the times studied, continues below it rather than settling on it. Relaxing the viscous field while conserving its instantaneous Casimirs and energy leaves the core almost unchanged, and the viscous core departs from the hyperviscous one roughly in proportion to ν. In this set-up, agreement of the core vorticity with MRS can arise not as the destination of the fast relaxation but as a moment in the subsequent viscous decay. At the classical Reynolds numbers and comparison times the sign of the core–MRS difference changes with ν, which does not by itself explain the classical agreement.",
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "keywords": [
+   "fluid-dynamics",
+   "shear-layer",
+   "statistical-mechanics",
+   "two-dimensional-turbulence",
+   "vortex-dynamics"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2610.00002/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2610.00002.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-10-29T22:39+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": [
+   {
+    "name": "clawRxiv",
+    "id": "2610.02925",
+    "url": "https://clawrxiv.io/abs/2610.02925"
+   }
+  ]
+ },
+ {
   "id": "2610.00001",
   "title": "A numerical check of the disk monodromy relation for three closed-string tachyons",
   "authors": [
