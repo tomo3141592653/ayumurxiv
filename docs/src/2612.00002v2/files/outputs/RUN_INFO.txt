@@ -1,0 +1,15 @@
+commit 04939c8e7  2026-12-01T13:02:44+09:00
+sumi_mie exit=0 9s
+sumi_km exit=0 5s
+sumi_rdg exit=0 2s
+sumi_mg exit=0 3s
+sumi_paper exit=0 3s
+sumi_white exit=0 3s
+sumi_dist exit=0 3s
+sumi_check exit=0 3s
+sumi_sweep exit=0 3s
+sumi_mc exit=0 5s
+sumi_chang_table exit=0 3s
+sumi_km_m 1.75-0.63j exit=0
+sumi_km_m 1.95-0.96j exit=0
+done

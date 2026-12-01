@@ -1,0 +1,6 @@
+./sumi_paper.py:30: RuntimeWarning: overflow encountered in sinh
+  sh, ch = np.sinh(b * S * X), np.cosh(b * S * X)
+./sumi_paper.py:30: RuntimeWarning: overflow encountered in cosh
+  sh, ch = np.sinh(b * S * X), np.cosh(b * S * X)
+./sumi_paper.py:31: RuntimeWarning: invalid value encountered in divide
+  return (1 - Rg * (aa - b * ch / sh)) / (aa - Rg + b * ch / sh)

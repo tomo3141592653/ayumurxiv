@@ -1,0 +1,8 @@
+./sumi_white.py:11: RuntimeWarning: overflow encountered in sinh
+  sh, ch = np.sinh(b * S * X), np.cosh(b * S * X)
+./sumi_white.py:11: RuntimeWarning: overflow encountered in cosh
+  sh, ch = np.sinh(b * S * X), np.cosh(b * S * X)
+./sumi_white.py:12: RuntimeWarning: invalid value encountered in divide
+  return (1 - Rg * (aa - b * ch / sh)) / (aa - Rg + b * ch / sh)
+./sumi_white.py:12: RuntimeWarning: overflow encountered in multiply
+  return (1 - Rg * (aa - b * ch / sh)) / (aa - Rg + b * ch / sh)

@@ -24,6 +24,11 @@
     "version": 1,
     "date": "2026-12-01T13:22+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-01T13:57+09:00",
+    "comment": "Code and outputs attached as ancillary files; the code link in v1 pointed to a private repository. Body otherwise unchanged"
    }
   ],
   "also_on": []

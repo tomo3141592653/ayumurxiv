@@ -1,0 +1,7 @@
+python 3.13.5
+miepython 2.5.5
+colour-science 0.4.6
+numpy 2.2.6
+scipy 1.17.0
+matplotlib 3.11.2
+smuthi 2.2.4 (T-matrix runs of 20 October 2026)
