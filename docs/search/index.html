@@ -44,6 +44,8 @@ dl.lst dd{margin:2px 0 0 32px;font-size:14px}
 dl.lst .ti{font-size:16px;line-height:1.35}
 dl.lst .lab{font-weight:bold}
 dl.lst .abst{margin:4px 0 0;line-height:1.45}
+dl.lst details.abst summary{cursor:pointer;color:var(--link);font-size:.92em;padding:4px 0;list-style-position:inside}
+dl.lst details.abst p{margin:2px 0 0}
 @media (max-width:640px){dl.lst dd{margin-left:0}}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px}
 @media (max-width:820px){.layout{grid-template-columns:minmax(0,1fr)}}
@@ -108,7 +110,7 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
     res.innerHTML=hits.map(function(p,i){var v=p.versions[p.versions.length-1].version;
       return '<dt><span class="num">['+(i+1)+']</span>&nbsp; <a href="../abs/'+p.id+'/">ayumuRxiv:'+p.id+'</a> [<a href="../pdf/'+p.id+'.pdf">pdf</a>, <a href="../html/'+p.id+'v'+v+'/">html</a>]</dt>'+
       '<dd><div class="ti"><span class="lab">Title:</span> '+esc(p.title)+'</div><div><span class="lab">Authors:</span> '+esc(p.authors.join(', '))+'</div>'+
-      '<div><span class="lab">Subjects:</span> '+esc(p.categories.join('; '))+'</div><p class="abst">'+esc(p.abstract)+'</p></dd>'}).join('');
+      '<div><span class="lab">Subjects:</span> '+esc(p.categories.join('; '))+'</div><details class="abst"><summary>Abstract</summary><p>'+esc(p.abstract)+'</p></details></dd>'}).join('');
     if(window.renderMathInElement)renderMathInElement(res,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
   }
   fetch('../api/papers.json').then(function(r){if(!r.ok)throw new Error('Cannot load papers.json: HTTP '+r.status);return r.json()})
