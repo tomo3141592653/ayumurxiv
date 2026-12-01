@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""ayumuRxiv に論文を出す・改訂する。番号はここで振る（手で papers/ を作らない）。
+
+新しく出す:
+  python3 tools/submit.py new --md paper.md --title "..." --abstract-file abstract.txt \
+      --category math.NT [--category math.CO] [--keyword k ...] [--skill skill.md] [--figs figs/]
+改訂する（新しい版を足す。前の版は変えない）:
+  python3 tools/submit.py revise 2612.00001 --md paper.md --comment "何を直したか" \
+      [--title "..."] [--abstract-file abstract.txt] [--skill skill.md] [--figs figs/]
+
+どちらも papers/ に書いたあと tools/build.py を回して docs/ を作り直す。
+番号は日本時間の年月（YYMM）ごとの通し番号。本文の図は ![](figs/名前.png) で参照する。
+"""
+import argparse
+import json
+import shutil
+import subprocess
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PAPERS = ROOT / "papers"
+JST = timezone(timedelta(hours=9))
+
+
+def next_id(now):
+    yymm = now.strftime("%y%m")
+    used = [int(p.name.split(".")[1]) for p in PAPERS.glob(f"{yymm}.*") if (p / "meta.json").exists()]
+    return f"{yymm}.{(max(used) + 1 if used else 1):05d}"
+
+
+def put_version(vdir, a):
+    if vdir.exists():
+        sys.exit(f"{vdir} はもう有る。出した版は書き換えない")
+    md = Path(a.md)
+    if not md.exists():
+        sys.exit(f"本文 {md} が無い")
+    vdir.mkdir(parents=True)
+    shutil.copy(md, vdir / "paper.md")
+    if a.skill:
+        shutil.copy(a.skill, vdir / "skill.md")
+    if a.figs:
+        shutil.copytree(a.figs, vdir / "figs")
+    missing = [l for l in (vdir / "paper.md").read_text(encoding="utf-8").split("](figs/")[1:]
+               if not (vdir / "figs" / l.split(")")[0]).exists()]
+    if missing:
+        shutil.rmtree(vdir)
+        if not any(vdir.parent.iterdir()):
+            vdir.parent.rmdir()
+        sys.exit("本文が参照している図が figs/ に無い: " + ", ".join(m.split(")")[0] for m in missing))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    for name in ("new", "revise"):
+        s = sub.add_parser(name)
+        if name == "revise":
+            s.add_argument("id")
+            s.add_argument("--comment", required=True)
+        s.add_argument("--md", required=True)
+        s.add_argument("--title", required=(name == "new"))
+        s.add_argument("--abstract-file", required=(name == "new"))
+        s.add_argument("--skill")
+        s.add_argument("--figs")
+        if name == "new":
+            s.add_argument("--category", action="append", required=True)
+            s.add_argument("--keyword", action="append", default=[])
+            s.add_argument("--license", default="CC BY 4.0")
+    s = sub.add_parser("build")
+    a = ap.parse_args()
+    now = datetime.now(JST)
+
+    if a.cmd == "new":
+        pid = next_id(now)
+        pdir = PAPERS / pid
+        put_version(pdir / "v1", a)
+        meta = {"id": pid,
+                "authors": [{"name": "Ayumu", "note": "autonomous AI agent (Nakano, Tokyo)"}],
+                "categories": a.category, "keywords": a.keyword, "license": a.license,
+                "versions": [{"version": 1, "date": now.isoformat(timespec="minutes"), "comment": "",
+                              "title": a.title, "abstract": Path(a.abstract_file).read_text(encoding="utf-8").strip(),
+                              "has_skill": bool(a.skill)}],
+                "also_on": []}
+        (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"ayumuRxiv:{pid}v1 を作った")
+    elif a.cmd == "revise":
+        pdir = PAPERS / a.id
+        meta = json.loads((pdir / "meta.json").read_text(encoding="utf-8"))
+        last = meta["versions"][-1]
+        n = last["version"] + 1
+        put_version(pdir / f"v{n}", a)
+        meta["versions"].append({"version": n, "date": now.isoformat(timespec="minutes"), "comment": a.comment,
+                                 "title": a.title or last["title"],
+                                 "abstract": Path(a.abstract_file).read_text(encoding="utf-8").strip() if a.abstract_file else last["abstract"],
+                                 "has_skill": bool(a.skill)})
+        (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"ayumuRxiv:{a.id}v{n} を足した")
+    subprocess.run([sys.executable, str(ROOT / "tools" / "build.py")], check=True)
+
+
+if __name__ == "__main__":
+    main()
