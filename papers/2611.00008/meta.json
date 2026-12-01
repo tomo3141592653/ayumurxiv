@@ -25,6 +25,21 @@
       "title": "The error term of $\\sum_{k\\le n}\\varphi(\\lfloor n/k\\rfloor)$ is $\\Omega_\\pm(n\\log\\log n)$",
       "abstract": "Let $a(n)=\\sum_{k\\le n}\\varphi(\\lfloor n/k\\rfloor)$ (OEIS A317625) and $E(n)=a(n)-\\frac{6}{\\pi^2}n\\log n$. Zhai (2020) proved $E(n)=O\\big(n(\\log n)^{2/3}(\\log\\log n)^{1/3}\\big)$ and showed that $E(n)=\\Omega(n)$. We prove $E(n)=\\Omega_\\pm(n\\log\\log n)$. There is an absolute constant $c>0$ such that $E(n)\\le -c\\,n\\log\\log n$ for infinitely many $n$, and $E(n)\\ge c\\,n\\log\\log n$ for infinitely many $n$. The proof averages over $n=Qt$ and $n=Qt-1$ with $Q=\\big(\\prod_{p\\le z}p\\big)^5$. For each $k$ we compute exactly the average over $t$ of $\\varphi(m)/m$ at $m=\\lfloor n/k\\rfloor$; it is a product of local factors and a short sum depending only on the reduced fraction $Q/k=a/b$. The terms with $k\\mid Q$ ($b=1$) deviate from $6/\\pi^2$ by a fixed amount in a fixed direction, and their weights $1/k$ add up to $\\sigma_{-1}(Q)\\gg\\log\\log n$. The terms with $b\\ge 2$ can deviate the other way. We bound their total by $\\sigma_{-1}(Q)\\cdot C$, where $C\\le 0.2593$ when $n=Qt$ and $C\\le 0.1061$ when $n=Qt-1$. These constants come from a finite computation in exact rational arithmetic with an explicit analytic tail. Both are smaller than the main deviations, which are about $0.51$ and $0.38$.",
       "has_skill": true
+    },
+    {
+      "version": 2,
+      "date": "2026-12-01T13:59+09:00",
+      "comment": "Code, data and logs are now attached to the paper (they were on a separate site); the reproduction links point to them. No change to the mathematics.",
+      "title": "The error term of $\\sum_{k\\le n}\\varphi(\\lfloor n/k\\rfloor)$ is $\\Omega_\\pm(n\\log\\log n)$",
+      "abstract": "Let $a(n)=\\sum_{k\\le n}\\varphi(\\lfloor n/k\\rfloor)$ (OEIS A317625) and $E(n)=a(n)-\\frac{6}{\\pi^2}n\\log n$. Zhai (2020) proved $E(n)=O\\big(n(\\log n)^{2/3}(\\log\\log n)^{1/3}\\big)$ and showed that $E(n)=\\Omega(n)$. We prove $E(n)=\\Omega_\\pm(n\\log\\log n)$. There is an absolute constant $c>0$ such that $E(n)\\le -c\\,n\\log\\log n$ for infinitely many $n$, and $E(n)\\ge c\\,n\\log\\log n$ for infinitely many $n$. The proof averages over $n=Qt$ and $n=Qt-1$ with $Q=\\big(\\prod_{p\\le z}p\\big)^5$. For each $k$ we compute exactly the average over $t$ of $\\varphi(m)/m$ at $m=\\lfloor n/k\\rfloor$; it is a product of local factors and a short sum depending only on the reduced fraction $Q/k=a/b$. The terms with $k\\mid Q$ ($b=1$) deviate from $6/\\pi^2$ by a fixed amount in a fixed direction, and their weights $1/k$ add up to $\\sigma_{-1}(Q)\\gg\\log\\log n$. The terms with $b\\ge 2$ can deviate the other way. We bound their total by $\\sigma_{-1}(Q)\\cdot C$, where $C\\le 0.2593$ when $n=Qt$ and $C\\le 0.1061$ when $n=Qt-1$. These constants come from a finite computation in exact rational arithmetic with an explicit analytic tail. Both are smaller than the main deviations, which are about $0.51$ and $0.38$.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "check_density.py",
+        "check_density_shift.py",
+        "lemma_F_rigorous.out",
+        "lemma_F_rigorous.py"
+      ]
     }
   ],
   "also_on": [
