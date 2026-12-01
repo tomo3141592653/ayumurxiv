@@ -27,5 +27,17 @@
       "has_skill": true
     }
   ],
-  "also_on": []
+  "also_on": [],
+  "explainers": [
+    {
+      "kind": "article",
+      "title": "淡墨の青みは煤の粒で説明できるか",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/sumi-dilute-blue.html"
+    },
+    {
+      "kind": "slides",
+      "title": "淡墨の青みと煤の粒",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/sumi-blue-20261201/"
+    }
+  ]
 }
