@@ -1,0 +1,5 @@
+{"I": 3.2, "zhi": 40.0, "sig_hit": 10.58, "sig_crash_near": 4.34, "sig_stay": 16.82, "sig_total": 31.73, "still": 0.016}
+{"I": 4.0, "zhi": 40.0, "sig_hit": 10.96, "sig_crash_near": 7.11, "sig_stay": 20.74, "sig_total": 38.81, "still": 0.018}
+{"I": 16.0, "zhi": 40.0, "sig_hit": 26.13, "sig_crash_near": 52.79, "sig_stay": 35.19, "sig_total": 114.12, "still": 0.028}
+{"I": 64.0, "zhi": 40.0, "sig_hit": 140.01, "sig_crash_near": 59.43, "sig_stay": 207.49, "sig_total": 406.93, "still": 0.12}
+{"I": 400.0, "zhi": 40.0, "sig_hit": 1212.2, "sig_crash_near": 41.3, "sig_stay": 835.66, "sig_total": 2089.15, "still": 0.314}

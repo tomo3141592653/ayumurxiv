@@ -1,0 +1,2 @@
+{"hold": true, "level": true, "I": 400.0, "X0": 96, "Tx": 2.0, "W": 123.0, "sig_hit": 135.6844, "sig_crash_near": 33.2869, "sig_crash_far": 119.925, "crash_rq": [2.4, 4.27, 6.13], "sig_stay": 6.3806, "sig_total": 175.3519, "zhi": 3.0, "still": 0.4864, "edge": 0.0}
+{"hold": true, "level": true, "I": 400.0, "X0": 96, "Tx": 2.0, "W": 123.0, "sig_hit": 419.4915, "sig_crash_near": 33.0101, "sig_crash_far": 118.6028, "crash_rq": [2.45, 4.23, 6.29], "sig_stay": 550.3635, "sig_total": 1002.8651, "zhi": 10.0, "still": 0.7115, "edge": 0.0}

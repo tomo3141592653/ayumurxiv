@@ -1,0 +1,14 @@
+{"IB": 64.0, "W": 2.0, "W_over_rs": 0.25, "sig_ever": 4.0, "n_ever": 2000}
+{"IB": 64.0, "W": 4.0, "W_over_rs": 0.5, "sig_ever": 8.0, "n_ever": 2000}
+{"IB": 64.0, "W": 8.0, "W_over_rs": 1.0, "sig_ever": 16.0, "n_ever": 2000}
+{"IB": 64.0, "W": 16.0, "W_over_rs": 2.0, "sig_ever": 31.95, "n_ever": 1997}
+{"IB": 64.0, "W": 24.0, "W_over_rs": 3.0, "sig_ever": 44.5, "n_ever": 1854}
+{"IB": 64.0, "W": 32.0, "W_over_rs": 4.0, "sig_ever": 47.81, "n_ever": 1494}
+{"IB": 64.0, "W": 48.0, "W_over_rs": 6.0, "sig_ever": 47.28, "n_ever": 985}
+{"IB": 400.0, "W": 5.0, "W_over_rs": 0.25, "sig_ever": 5.0, "n_ever": 1001}
+{"IB": 400.0, "W": 10.0, "W_over_rs": 0.5, "sig_ever": 9.8, "n_ever": 980}
+{"IB": 400.0, "W": 20.0, "W_over_rs": 1.0, "sig_ever": 18.44, "n_ever": 922}
+{"IB": 400.0, "W": 40.0, "W_over_rs": 2.0, "sig_ever": 32.72, "n_ever": 818}
+{"IB": 400.0, "W": 60.0, "W_over_rs": 3.0, "sig_ever": 40.44, "n_ever": 674}
+{"IB": 400.0, "W": 80.0, "W_over_rs": 4.0, "sig_ever": 42.32, "n_ever": 529}
+{"IB": 400.0, "W": 120.0, "W_over_rs": 6.0, "sig_ever": 40.56, "n_ever": 338}

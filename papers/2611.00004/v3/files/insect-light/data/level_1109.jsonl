@@ -1,0 +1,10 @@
+{"hold": true, "level": true, "I": 0.25, "X0": 16, "Tx": 2.0, "W": 6.0, "sig_hit": 0.6, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "crash_rq": [], "still": 0.0, "edge": 0.0016}
+{"hold": true, "level": true, "I": 0.25, "X0": 32, "Tx": 2.0, "W": 6.0, "sig_hit": 0.47, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "crash_rq": [], "still": 0.0, "edge": 0.0099}
+{"hold": true, "level": true, "I": 1, "X0": 16, "Tx": 2.0, "W": 9.0, "sig_hit": 4.29, "sig_crash_near": 0.6, "sig_crash_far": 0.0, "crash_rq": [0.51, 0.77, 1.1], "still": 0.0413, "edge": 0.0066}
+{"hold": true, "level": true, "I": 1, "X0": 32, "Tx": 2.0, "W": 9.0, "sig_hit": 3.705, "sig_crash_near": 1.02, "sig_crash_far": 0.0, "crash_rq": [0.5, 0.69, 1.27], "still": 0.0427, "edge": 0.0132}
+{"hold": true, "level": true, "I": 4, "X0": 16, "Tx": 2.0, "W": 15.0, "sig_hit": 7.7, "sig_crash_near": 4.65, "sig_crash_far": 0.0, "crash_rq": [0.41, 0.68, 1.04], "still": 0.2023, "edge": 0.0}
+{"hold": true, "level": true, "I": 4, "X0": 32, "Tx": 2.0, "W": 15.0, "sig_hit": 7.85, "sig_crash_near": 5.5, "sig_crash_far": 0.0, "crash_rq": [0.41, 0.71, 1.08], "still": 0.1957, "edge": 0.0}
+{"hold": true, "level": true, "I": 16, "X0": 16, "Tx": 2.0, "W": 27.0, "sig_hit": 22.86, "sig_crash_near": 6.39, "sig_crash_far": 0.0, "crash_rq": [0.81, 1.11, 1.37], "still": 0.2027, "edge": 0.0}
+{"hold": true, "level": true, "I": 16, "X0": 32, "Tx": 2.0, "W": 27.0, "sig_hit": 25.875, "sig_crash_near": 7.065, "sig_crash_far": 0.0, "crash_rq": [0.8, 1.14, 1.42], "still": 0.2007, "edge": 0.0}
+{"hold": true, "level": true, "I": 64, "X0": 16, "Tx": 2.0, "W": 51.0, "sig_hit": 61.455, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "crash_rq": [], "still": 0.1883, "edge": 0.0}
+{"hold": true, "level": true, "I": 64, "X0": 32, "Tx": 2.0, "W": 51.0, "sig_hit": 68.34, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "crash_rq": [], "still": 0.208, "edge": 0.0}

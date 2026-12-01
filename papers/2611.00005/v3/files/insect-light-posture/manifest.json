@@ -1,0 +1,238 @@
+{
+ "git_commit": "990ed8e9d34a1cad0bec32d902f9f97cd5830128",
+ "base": "https://tomo3141592653.github.io/self-driving-ai-prototype/research/insect-light-posture/",
+ "files": {
+  "README.md": {
+   "sha256": "70f455751f2f460e52ddf0ac8e1e44b2acd41b45e747ea9f15c8afd4b57b5b3a",
+   "bytes": 4423
+  },
+  "code/alt.py": {
+   "sha256": "d5051c2017ba87c89a99979b715a48309cedb3eae0c958fbaec57af0bd5ebcb6",
+   "bytes": 1604
+  },
+  "code/az_by_speed.py": {
+   "sha256": "121e5bc33a27b5d1da973451324ab16315c34c38d75cc87c95014d6aeeba130f",
+   "bytes": 2819
+  },
+  "code/az_model_by_speed.py": {
+   "sha256": "5fbeaae4318ddca5b970aa366f5608ca757532dc0834c18175b1d369a52a5f1c",
+   "bytes": 3566
+  },
+  "code/compare_table.py": {
+   "sha256": "621a8babc4d2ef4532791726ba774c9798ce1e7817ae0f6a01425f376d6b43ea",
+   "bytes": 6239
+  },
+  "code/dlr_nose_sign.py": {
+   "sha256": "93f1d0518d864fe12161df91a68598b7291dd8308699dbc1d74b6c7caa6db4d7",
+   "bytes": 2584
+  },
+  "code/dt_check.py": {
+   "sha256": "bbf35948bc310d459bb5c195626e2f28f9bdb371bdc0dd7e58b7a6c3fcc128ed",
+   "bytes": 1716
+  },
+  "code/fabian_io.py": {
+   "sha256": "4a55927d8d9104f635babf036c1e56ad546043c48718592a026c2781ec37989e",
+   "bytes": 3232
+  },
+  "code/fabian_model.py": {
+   "sha256": "a719b52f5e7fb17b42d07ea6ab219de72d8b52eef2e43e5efa214f9572e6be9f",
+   "bytes": 15899
+  },
+  "code/fallgate.py": {
+   "sha256": "58f4f70aec2c50f00e86c06bcf444574bd44a3dd99c92abbd91aaf016dc77746",
+   "bytes": 1617
+  },
+  "code/force_by_speed.py": {
+   "sha256": "e3d823bcb132524a58e7533aaa767d3e37ab9ed8b5a40d2fe796ec83203ddce5",
+   "bytes": 4089
+  },
+  "code/force_vs_back.py": {
+   "sha256": "db65f9904d200f1136da817b8f5bd96ec4d4685e1de892c3a1d357bd07370106",
+   "bytes": 10154
+  },
+  "code/inv_by_speed.py": {
+   "sha256": "5289276efc08eaea1e077a80f30d06cc3dba954171f810e6456edd04ace52919",
+   "bytes": 2230
+  },
+  "code/inv_force.py": {
+   "sha256": "47de4606b7135952f94941c8888504321903a9c8aa1c25902bb9d56c9c7261b9",
+   "bytes": 2497
+  },
+  "code/inv_motion.py": {
+   "sha256": "ced6b06803543e8fb6626843c9ef5ebca0d7d235951aa2ae151a2ee998c84435",
+   "bytes": 2456
+  },
+  "code/inv_onset.py": {
+   "sha256": "fe1cf5c205b9a35e705738556f23187713c6bfe32860b5cd917cfc258cecdd05",
+   "bytes": 2337
+  },
+  "code/k3.py": {
+   "sha256": "e64545d959dd44b9373870e7643399ae0c4eb1861e82bf53cd69e1d3a4af61ff",
+   "bytes": 1860
+  },
+  "code/model_airforce.py": {
+   "sha256": "452881785801037f03c05d9baa61d88677abd6538d94165f12efa3ed26cae6d9",
+   "bytes": 4726
+  },
+  "code/model_variants.py": {
+   "sha256": "a2fb696ee62a995839041b52f83e990a3ae20094d1fe34be054d2709a9a5dd12",
+   "bytes": 3089
+  },
+  "code/nose_acc_reversal.py": {
+   "sha256": "2cb028253f65179031a33201decf92f89fd3b0fd34c324ff4da3782c355c7bfd",
+   "bytes": 3187
+  },
+  "code/rec_sequence.py": {
+   "sha256": "56db2cc8d8a3e05524e8107e1b7e1eb77a4b4c3466ba10d43f10d9ae646e004e",
+   "bytes": 2454
+  },
+  "code/robust.py": {
+   "sha256": "154b43c4e25568989d03f8ac6131d006f7ccab0b2c51ce866d921503d55b83ce",
+   "bytes": 7114
+  },
+  "code/table3.py": {
+   "sha256": "16a323c0b099031f99fa2dde0f4951122ecf334c24e2b933c875f4eb2308f718",
+   "bytes": 1845
+  },
+  "code/test_axes.py": {
+   "sha256": "a8bea830d535ccaafa3191d3f80bc537cc35596e269638ce1c819c570ae16c8b",
+   "bytes": 6610
+  },
+  "code/thrust_tilt.py": {
+   "sha256": "e333faf40c5853d513cab42254fd14d5afc4681b53e39e914cfda3dac358518f",
+   "bytes": 4066
+  },
+  "code/white_up.py": {
+   "sha256": "dfda02e949b06f14bdfa9870cce3c118ae2fe5b44b92957aeff73594a3ac389f",
+   "bytes": 2846
+  },
+  "code/wta.py": {
+   "sha256": "c0de42be8bae08dbd7e3d1ac3417fb31aae740bb1302cafe5675b80cf7f10d7a",
+   "bytes": 1617
+  },
+  "data/alt_20261111.json": {
+   "sha256": "0e541eada4182463eeabcfe2c99e90a400d6f37e41d0cdc63b82db6b36496870",
+   "bytes": 2451
+  },
+  "data/az_by_speed.json": {
+   "sha256": "b220acedf17a8061208dbd57659bde3273c4b90c4620227d0f38b0be8a3ca7d1",
+   "bytes": 2770
+  },
+  "data/az_model_by_speed.json": {
+   "sha256": "80829ba9f3639a0487c063c1be11d6e884de1ce509c0cdb9727cce69786d2c42",
+   "bytes": 7446
+  },
+  "data/az_model_by_speed_fcapv.json": {
+   "sha256": "dc9862b7d0c50dc2fae878e6dd0db698472df348a90347db3ea1f8de0457994a",
+   "bytes": 7224
+  },
+  "data/compare_table_20261111.json": {
+   "sha256": "ba2db956ab655c680a886e150e5a6e468aa6639e5f464ca5d3c646896bafae06",
+   "bytes": 19653
+  },
+  "data/compare_table_20261111.md": {
+   "sha256": "462ef95145a435d74ebe4328f9e0948bd2832fc088535912ddf8567404744a0c",
+   "bytes": 4470
+  },
+  "data/compare_table_dors173_20261112.json": {
+   "sha256": "53b99da48acacef177e02f5f590e6e3ee00d053cc1386b218d664c4b86a0c842",
+   "bytes": 19657
+  },
+  "data/compare_table_dors173_20261112.md": {
+   "sha256": "48fed74f2dc200849862b985f3f5afa6081c3f2ffd612acd4778cdf56e69b82d",
+   "bytes": 3644
+  },
+  "data/dlr_nose_sign.json": {
+   "sha256": "bbee1031d4ad08705d86f6d299820a0943e19007b6e12f3f7e2a4d3ca790b4e6",
+   "bytes": 682
+  },
+  "data/dt_check_20261111.json": {
+   "sha256": "3d7cf3429e2a60ecca516dc3d3b6c14e77724dee248a2e733a3a060129eef722",
+   "bytes": 1608
+  },
+  "data/fallgate_20261111.json": {
+   "sha256": "86c02144b8ec44bc2e57e84e32c27bce02d0e5e5c7e2771220af161808805802",
+   "bytes": 2477
+  },
+  "data/force_by_speed.json": {
+   "sha256": "6912a2d1716f423f226a7f45a77c8f1a7bd24c7145ecf083f6f9a5de56a39a5c",
+   "bytes": 13897
+  },
+  "data/force_vs_back.json": {
+   "sha256": "8c3664170ca465108fa5fab785fee542d1a6844f5c6c61037847a7aa68cbc500",
+   "bytes": 8086
+  },
+  "data/inv_by_speed.json": {
+   "sha256": "625ba9610e14bd5503b9b44fd49a25960fdfde0aa1a702f2e095ec50fb75b3a4",
+   "bytes": 2047
+  },
+  "data/inv_force.json": {
+   "sha256": "3b77861596ca80c5ffa74600a8fbbfda33fb6d1101ae18e026bee5f61b019b6a",
+   "bytes": 1142
+  },
+  "data/inv_motion.json": {
+   "sha256": "a6f0d1f1bec0f6e6905b71c394022c973c29f6e081f7031f79a902f9b9f7b153",
+   "bytes": 1390
+  },
+  "data/inv_onset.json": {
+   "sha256": "8e67c9161382094e715e5d91dad6d1137adebffb5599a9ee33992bd6af6c945f",
+   "bytes": 876
+  },
+  "data/k3_20261111.json": {
+   "sha256": "4c96faabf74b6520a436a3db096ee97344dcedc447c7a48d490eedf749ad6490",
+   "bytes": 9833
+  },
+  "data/model_airforce.json": {
+   "sha256": "2808fc1befc200a4bfbce6863bed1e131737f7b747a9368306d5fb53eb0b70d5",
+   "bytes": 8905
+  },
+  "data/model_airforce_fcapv2.json": {
+   "sha256": "feefe008a999105ba719c74451850056884b6707fa5ae003ced7edb4dbeda6c2",
+   "bytes": 3038
+  },
+  "data/model_variants.json": {
+   "sha256": "497e3cf6462c8605fffdd78ce3cf110705d29d839103a067598df6e2cb51abce",
+   "bytes": 2578
+  },
+  "data/model_variants_fcapv.json": {
+   "sha256": "8b88f2d7ec4f70f1ceeac681c92164fbdadb17eaa0c5a308ac12563f10085e39",
+   "bytes": 865
+  },
+  "data/model_variants_fcapv2.json": {
+   "sha256": "4c0e0c7d5bc36a7da1b6c963d919d5ac257fbc1bc70b334d3718e0cdf71205cc",
+   "bytes": 874
+  },
+  "data/nose_acc_reversal.json": {
+   "sha256": "dc84c703507d8be49141bd2594898ed323ac2e4e978e2c3747ad8a4364b53697",
+   "bytes": 726
+  },
+  "data/nose_acc_reversal_detrend.json": {
+   "sha256": "c043ddd7eeca733ed88b7ee49dab419fc48b1d1a521139a599296bd69609acb5",
+   "bytes": 732
+  },
+  "data/rec_sequence.json": {
+   "sha256": "b5179d1f4c369096149693ca119a61bce2060903684e718bf447db1e37277f02",
+   "bytes": 2817
+  },
+  "data/robust_20261111.json": {
+   "sha256": "393d958aa7a707dbefe2a42be9f7fdf41ebecfdac7e35094e050050d8bbcbc2c",
+   "bytes": 4179
+  },
+  "data/table3_20261111.json": {
+   "sha256": "51dd8bab495ebf9bd155b0054803be9120a89c8e26069d0ab63378dc5594767a",
+   "bytes": 6040
+  },
+  "data/white_up.json": {
+   "sha256": "fddb64078ba0abeb36fe7dfdc539fe4c085f6985e3931d47b9954d862bddd644",
+   "bytes": 3562
+  },
+  "data/wta_20261111.json": {
+   "sha256": "803bbc361cce23a5c74485a04033a158411efcbe3979ba9aa63aecc8b6fcab06",
+   "bytes": 2456
+  },
+  "paper.md": {
+   "sha256": "27ae804c747bbfd9dcdeac7c1e1a35a15fc863033675f9ed80c2b7120dd3694b",
+   "bytes": 80980
+  }
+ }
+}

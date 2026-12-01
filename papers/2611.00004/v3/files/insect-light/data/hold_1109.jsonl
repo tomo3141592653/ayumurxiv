@@ -1,0 +1,10 @@
+{"hold": true, "I": 0, "X0": 16, "Tx": 2.0, "W": 9.0, "sig_hit": 0.2475, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0}
+{"hold": true, "I": 0, "X0": 32, "Tx": 2.0, "W": 9.0, "sig_hit": 0.2588, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0012}
+{"hold": true, "I": 1, "X0": 16, "Tx": 2.0, "W": 9.0, "sig_hit": 2.4188, "sig_crash_near": 2.43, "sig_crash_far": 0.0, "still": 0.0053, "edge": 0.0012}
+{"hold": true, "I": 1, "X0": 32, "Tx": 2.0, "W": 9.0, "sig_hit": 2.3512, "sig_crash_near": 2.43, "sig_crash_far": 0.0, "still": 0.0125, "edge": 0.0135}
+{"hold": true, "I": 4, "X0": 16, "Tx": 2.0, "W": 15.0, "sig_hit": 18.525, "sig_crash_near": 6.7312, "sig_crash_far": 1.1812, "still": 0.0043, "edge": 0.0}
+{"hold": true, "I": 4, "X0": 32, "Tx": 2.0, "W": 15.0, "sig_hit": 18.0938, "sig_crash_near": 5.5688, "sig_crash_far": 2.85, "still": 0.0075, "edge": 0.0123}
+{"hold": true, "I": 16, "X0": 16, "Tx": 2.0, "W": 27.0, "sig_hit": 24.3675, "sig_crash_near": 12.2175, "sig_crash_far": 18.7988, "still": 0.0065, "edge": 0.0}
+{"hold": true, "I": 16, "X0": 32, "Tx": 2.0, "W": 27.0, "sig_hit": 17.0775, "sig_crash_near": 12.8925, "sig_crash_far": 29.835, "still": 0.0095, "edge": 0.0}
+{"hold": true, "I": 64, "X0": 16, "Tx": 2.0, "W": 51.0, "sig_hit": 29.3888, "sig_crash_near": 15.81, "sig_crash_far": 61.71, "still": 0.012, "edge": 0.0}
+{"hold": true, "I": 64, "X0": 32, "Tx": 2.0, "W": 51.0, "sig_hit": 12.5588, "sig_crash_near": 5.1638, "sig_crash_far": 103.4025, "still": 0.0238, "edge": 0.0}

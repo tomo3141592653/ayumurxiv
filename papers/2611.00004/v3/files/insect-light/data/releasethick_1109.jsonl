@@ -1,0 +1,4 @@
+{"I": 3.2, "release": 2.0, "sig_hit": 20.25, "crash_near": 6.15, "crash_far": 0.0, "still": 0.009}
+{"I": 4.0, "release": 2.0, "sig_hit": 20.15, "crash_near": 14.62, "crash_far": 0.0, "still": 0.007}
+{"I": 64.0, "release": 2.0, "sig_hit": 159.82, "crash_near": 249.8, "crash_far": 0.0, "still": 0.08}
+{"I": 400.0, "release": 2.0, "sig_hit": 229.97, "crash_near": 1762.02, "crash_far": 249.4, "still": 0.223}

@@ -1,0 +1,4 @@
+{"band": [0.5, 1.1], "new": 6.15, "full": 5.72, "ratio": 1.07, "new_crash_near": 1.97, "new_crash_far": 57.12}
+{"band": [0.5, 2.5], "new": 28.54, "full": 17.69, "ratio": 1.61, "new_crash_near": 12.46, "new_crash_far": 176.63}
+{"band": [3.0, 5.0], "new": 45.76, "full": 0.62, "ratio": 73.5, "new_crash_near": 70.03, "new_crash_far": 103.16}
+{"band": [7.0, 9.0], "new": 31.0, "full": 0.0, "ratio": null, "new_crash_near": 187.78, "new_crash_far": 0.0}

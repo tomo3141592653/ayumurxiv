@@ -1,0 +1,6 @@
+{"cond": "厚い層 I/B=4 v3 k8", "run": "基準", "total": 9.08, "hit": 6.32, "crash_near": 1.58, "stay": 1.18, "ever": 30.02, "still": 0.002}
+{"cond": "厚い層 I/B=4 v3 k8", "run": "X0×2", "total": 6.32, "hit": 2.37, "crash_near": 2.37, "stay": 1.58, "ever": 22.12, "still": 0.005}
+{"cond": "厚い層 I/B=4 v3 k8", "run": "時間×1.5", "total": 9.08, "hit": 6.32, "crash_near": 1.58, "stay": 1.18, "ever": 30.02, "still": 0.001}
+{"cond": "帯0.5-2.5 新月 v3", "run": "基準", "total": 72.0, "hit": 61.83, "crash_near": 10.17, "stay": 0.0, "ever": 66.42, "still": 0.01}
+{"cond": "帯0.5-2.5 新月 v3", "run": "X0×2", "total": 75.93, "hit": 65.44, "crash_near": 10.5, "stay": 0.0, "ever": 69.86, "still": 0.035}
+{"cond": "帯0.5-2.5 新月 v3", "run": "時間×1.5", "total": 72.0, "hit": 61.83, "crash_near": 10.17, "stay": 0.0, "ever": 66.42, "still": 0.0}

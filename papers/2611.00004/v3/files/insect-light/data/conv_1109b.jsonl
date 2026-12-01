@@ -1,0 +1,16 @@
+{"I": 0, "X0": 8, "Tx": 2.0, "W": 9.0, "sig_hit": 0.2362, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0}
+{"I": 0, "X0": 16, "Tx": 2.0, "W": 9.0, "sig_hit": 0.2475, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0}
+{"I": 0, "X0": 16, "Tx": 4.0, "W": 9.0, "sig_hit": 0.2475, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0}
+{"I": 0, "X0": 32, "Tx": 2.0, "W": 9.0, "sig_hit": 0.2588, "sig_crash_near": 0.0, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0012}
+{"I": 1, "X0": 8, "Tx": 2.0, "W": 9.0, "sig_hit": 3.105, "sig_crash_near": 0.9225, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0}
+{"I": 1, "X0": 16, "Tx": 2.0, "W": 9.0, "sig_hit": 2.9925, "sig_crash_near": 0.9225, "sig_crash_far": 0.0, "still": 0.001, "edge": 0.0025}
+{"I": 1, "X0": 16, "Tx": 4.0, "W": 9.0, "sig_hit": 2.9925, "sig_crash_near": 0.9225, "sig_crash_far": 0.0, "still": 0.0, "edge": 0.0025}
+{"I": 1, "X0": 32, "Tx": 2.0, "W": 9.0, "sig_hit": 3.2625, "sig_crash_near": 0.7088, "sig_crash_far": 0.0, "still": 0.0027, "edge": 0.0123}
+{"I": 4, "X0": 8, "Tx": 2.0, "W": 15.0, "sig_hit": 15.8062, "sig_crash_near": 9.6188, "sig_crash_far": 0.1875, "still": 0.0003, "edge": 0.0}
+{"I": 4, "X0": 16, "Tx": 2.0, "W": 15.0, "sig_hit": 14.025, "sig_crash_near": 9.5062, "sig_crash_far": 2.6812, "still": 0.0015, "edge": 0.0}
+{"I": 4, "X0": 16, "Tx": 4.0, "W": 15.0, "sig_hit": 14.025, "sig_crash_near": 9.5062, "sig_crash_far": 2.6812, "still": 0.0, "edge": 0.0}
+{"I": 4, "X0": 32, "Tx": 2.0, "W": 15.0, "sig_hit": 12.7875, "sig_crash_near": 9.5062, "sig_crash_far": 4.2, "still": 0.0045, "edge": 0.0049}
+{"I": 16, "X0": 8, "Tx": 2.0, "W": 27.0, "sig_hit": 8.2012, "sig_crash_near": 23.0513, "sig_crash_far": 19.9125, "still": 0.008, "edge": 0.0}
+{"I": 16, "X0": 16, "Tx": 2.0, "W": 27.0, "sig_hit": 6.1088, "sig_crash_near": 14.4788, "sig_crash_far": 35.0662, "still": 0.0047, "edge": 0.0}
+{"I": 16, "X0": 16, "Tx": 4.0, "W": 27.0, "sig_hit": 6.1088, "sig_crash_near": 14.4788, "sig_crash_far": 35.0662, "still": 0.0, "edge": 0.0}
+{"I": 16, "X0": 32, "Tx": 2.0, "W": 27.0, "sig_hit": 5.2312, "sig_crash_near": 5.5688, "sig_crash_far": 49.9163, "still": 0.0083, "edge": 0.0}

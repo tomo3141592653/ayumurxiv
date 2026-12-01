@@ -1,0 +1,11 @@
+{"kind": "slope_v", "speed": 0.75, "total4": 61.22, "total64": 554.66, "ever4": 61.62, "ever64": 554.66, "slope_total": 0.795}
+{"kind": "slope_v", "speed": 3.0, "total4": 9.08, "total64": 280.69, "ever4": 30.02, "ever64": 280.69, "slope_total": 1.237}
+{"kind": "fscan_v", "speed": 0.75, "zhi": 6.0, "total": 360.72, "ever": 360.72}
+{"kind": "fscan_v", "speed": 0.75, "zhi": 12.0, "total": 584.15, "ever": 584.15}
+{"kind": "fscan_v", "speed": 0.75, "zhi": 24.0, "total": 563.29, "ever": 563.29}
+{"kind": "fscan_v", "speed": 1.5, "zhi": 6.0, "total": 255.63, "ever": 255.63}
+{"kind": "fscan_v", "speed": 1.5, "zhi": 12.0, "total": 417.2, "ever": 417.2}
+{"kind": "fscan_v", "speed": 1.5, "zhi": 24.0, "total": 416.28, "ever": 416.28}
+{"kind": "fscan_v", "speed": 3.0, "zhi": 6.0, "total": 184.2, "ever": 184.2}
+{"kind": "fscan_v", "speed": 3.0, "zhi": 12.0, "total": 294.81, "ever": 294.81}
+{"kind": "fscan_v", "speed": 3.0, "zhi": 24.0, "total": 294.83, "ever": 294.83}

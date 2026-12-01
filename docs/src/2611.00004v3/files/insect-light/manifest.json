@@ -1,0 +1,1227 @@
+{
+ "source_commit": "3bd532dcf5fc62419a4dcf2130c7d2db05cf43d9",
+ "files": {
+  "code/background.py": {
+   "sha256": "a2ebddbc477f6e637fbb3b0b6fd00d8d906ffd77ae4485240199971d98358aee",
+   "bytes": 755
+  },
+  "code/band.py": {
+   "sha256": "20fbfe7fe70ed5dac7faa2d1e4779922905e17f07270f8f0e8f687666bb7016e",
+   "bytes": 564
+  },
+  "code/below.py": {
+   "sha256": "3485965bc8595193e9186906eba94585b1e60fb03eb4ab655ac902d0fed0fcc6",
+   "bytes": 450
+  },
+  "code/bg_adjust.py": {
+   "sha256": "0406ec46a280accc437e06d4ce08fbe6cb28d9e47fea9c12ee96e944a32dc8ca",
+   "bytes": 2233
+  },
+  "code/blackbody_uv.py": {
+   "sha256": "35b74c49cce335baf3688372ba6b1234c65038163e878aa2c383e040c5d096be",
+   "bytes": 541
+  },
+  "code/build_explainer.py": {
+   "sha256": "702e130cfdb2fec9e810e9865e68a230a66f5af039f60a65b5a8addbf4236a9c",
+   "bytes": 5985
+  },
+  "code/conv_a.py": {
+   "sha256": "e7957b5029e38d2e1d59948af097c5d1e6703e5b3bc55b0ddc177c95e52d163e",
+   "bytes": 1207
+  },
+  "code/crashdiag.py": {
+   "sha256": "0d0924ea37ab9e7da6bbbe78ba367b05831ef47cc9e1661f9a18226c77c84409",
+   "bytes": 304
+  },
+  "code/dlr_flux.py": {
+   "sha256": "645882aad72dfe81cb34138f896ce2ced60ffb79adbd84660919b390de2d5559",
+   "bytes": 2430
+  },
+  "code/dlr_impact.py": {
+   "sha256": "f07f5ddb9c4832c46f65b786892258bcbc411cf74911fcc8417ad36813e0b2aa",
+   "bytes": 1623
+  },
+  "code/dlr_sim.py": {
+   "sha256": "5c467917399969717ff107fbfba0e70b811df55f997f056850f03acf4c1b19cb",
+   "bytes": 2139
+  },
+  "code/dlr_traj.py": {
+   "sha256": "e00067bde33161b8f448706c8420b7430eb10703523896a87c4f7b25985b5a3b",
+   "bytes": 1697
+  },
+  "code/dlr_two.py": {
+   "sha256": "a24c167eb0ec2a6c8752612a82ec59655b96d8ad57441cf28ae9b7a137bd04b0",
+   "bytes": 1971
+  },
+  "code/fig_F.py": {
+   "sha256": "cbe8d34ecea77421defc24b229dcecc16e05848a9c4520629b9bd10860f574e5",
+   "bytes": 2503
+  },
+  "code/fig_edge_v.py": {
+   "sha256": "edcf29cb256e8d23af610f8eb93b4191a149e2218c31bdc8565220c702dbb316",
+   "bytes": 1738
+  },
+  "code/fig_lateral.py": {
+   "sha256": "fb40d192347dd3e3e9667ca2d857a8de69210b42fd689bb9318bd8d8b9b817ab",
+   "bytes": 2146
+  },
+  "code/fig_moon.py": {
+   "sha256": "f30383ada61fc2a3fbd6ee50e9bebcc20eff5707026468dc2cf892ebe7c0f054",
+   "bytes": 2428
+  },
+  "code/fig_release.py": {
+   "sha256": "f101133bb4630c8d360406542a9820661f4bc63d1e2dd56ee5f1094beb77dc9d",
+   "bytes": 2021
+  },
+  "code/fig_sigma.py": {
+   "sha256": "43f8bc4fdd3ea736eca1f5791adc91f844580586bdb2ffa293f326084214b7b5",
+   "bytes": 1590
+  },
+  "code/fig_traj.py": {
+   "sha256": "bba08a754c5d539548468768411014aeae3f53e32949e1be3309933505b68b6e",
+   "bytes": 3127
+  },
+  "code/fscan.py": {
+   "sha256": "cf75034a7ef4a9b84066c6a6670f558b32151c9dda6651110ec91c03e955a80c",
+   "bytes": 461
+  },
+  "code/fscan_gain.py": {
+   "sha256": "20711388363e46a2dfe5183457a7b18b97bfecc6d3883aa4c658a985c11457d1",
+   "bytes": 504
+  },
+  "code/fscan_rel.py": {
+   "sha256": "b15e9ada4523312310b3129e8cc292d26aca8f7195d45b3b89a4146066328721",
+   "bytes": 528
+  },
+  "code/fscan_v.py": {
+   "sha256": "6b679856927be763e1013f4234cc41e0713c9eb09f94b20199561e8d120c3f42",
+   "bytes": 502
+  },
+  "code/fsmall.py": {
+   "sha256": "a0e04a8bf291b29e9a521f5614b0a51fbeacb9142cfc85f8018bfb47752aca4c",
+   "bytes": 529
+  },
+  "code/history/release_02e0ed48b.py": {
+   "sha256": "c5225d06e3b688ae8a930f498bf97a32365ac07472afa2a9dc587009dcb2fa45",
+   "bytes": 2385
+  },
+  "code/history/release_2b349d34b.py": {
+   "sha256": "086df03dade100aa454559264a29fe18c0ae2d3fdc0b3b557f332a47a03513b6",
+   "bytes": 2490
+  },
+  "code/history/release_93b7e1b7e.py": {
+   "sha256": "c55a11d904e68004b2c391b7549de20cee766c3481d110b72087eb88f53bb98e",
+   "bytes": 2062
+  },
+  "code/history/release_e8ceb5d19.py": {
+   "sha256": "c96232da2c7ba865a058a5d3e3ba7b4ff2ffaea7be1f99227fabe259828bd814",
+   "bytes": 1894
+  },
+  "code/history/xsec_1472a2ac9.py": {
+   "sha256": "ebbff98cf310aea3c106b017e8af043b6d6f56c1f9d60d3c297b76321fc4020c",
+   "bytes": 13531
+  },
+  "code/history/xsec_16ccc8fe8.py": {
+   "sha256": "0c35b8c7ad99605684efb758622e4e32e01c13794ce4a5292424c13cd8587eac",
+   "bytes": 4963
+  },
+  "code/history/xsec_24106a02b.py": {
+   "sha256": "7afa51dcd86ddd13c6f204a9eae56a5e5a28c604316eb113060ffa66cc0175c2",
+   "bytes": 13865
+  },
+  "code/history/xsec_26d5255db.py": {
+   "sha256": "3bff5d1b934ba42ffa1e60c99d9bb52d5c929bd37abcc63a2a38e8bc52a6ef72",
+   "bytes": 6250
+  },
+  "code/history/xsec_2b349d34b.py": {
+   "sha256": "bed7ffede7854cdc25e89603ad3a303938dc0fcffd7a7fda702973c3039599e6",
+   "bytes": 7988
+  },
+  "code/history/xsec_2da152520.py": {
+   "sha256": "10cd9fc851a454bcc08e958703cc4c03981e7a864f528b8334274bbd6699ebba",
+   "bytes": 6958
+  },
+  "code/history/xsec_3331d351b.py": {
+   "sha256": "8f920fc06ce89446374f9ae8e9bafe98dec44b4eba53eb1578e5123754f5ce1c",
+   "bytes": 9387
+  },
+  "code/history/xsec_4859f2ecf.py": {
+   "sha256": "db43c00418d0332334c88eaaaa98a4cca0704e63b7d7e73ddb9f143a0b324791",
+   "bytes": 15030
+  },
+  "code/history/xsec_5317f8306.py": {
+   "sha256": "b344d471e00044aa043129acd6d150f1c3842fba6ce09a68e5cefb581d09bca1",
+   "bytes": 11904
+  },
+  "code/history/xsec_56afbb605.py": {
+   "sha256": "219e99d79a5725cfc619bc26e0f5ceff8bacd6cc8e18d5ab2db413364a893a15",
+   "bytes": 9924
+  },
+  "code/history/xsec_772a40036.py": {
+   "sha256": "5222435bd2c5faa3a7097dbdd25bf8851ae98eddd24074dfa43f366a2da27a5a",
+   "bytes": 4615
+  },
+  "code/history/xsec_782bdde2e.py": {
+   "sha256": "ec30b267f66b11eec3a2ef9594fdcdf7d396e2f52f51109c9bc5f5abc6c26d95",
+   "bytes": 9093
+  },
+  "code/history/xsec_9c29d7a34.py": {
+   "sha256": "2a11f980fa254f1f0e9cdfb5f26d85f87629f06c2aa46ee69775d6c515c7eed8",
+   "bytes": 13883
+  },
+  "code/history/xsec_b9688120d.py": {
+   "sha256": "f1da6addd87568322ee294625ca6cbb48afae1c4817b84128ae571f2115780e9",
+   "bytes": 4113
+  },
+  "code/history/xsec_c4cb34d96.py": {
+   "sha256": "e17ea87c6adfa2c59c0eeba3e43686e2dd7cb46f17cd4a6f4d4c95ee6326270e",
+   "bytes": 10866
+  },
+  "code/history/xsec_d7b587867.py": {
+   "sha256": "f4131b251b10401c92f748ce462dd2fe7c5478f593e667678242076ecfa1ccee",
+   "bytes": 14864
+  },
+  "code/history/xsec_db9bd904a.py": {
+   "sha256": "696b49a0f438e6cc5055c601e8f71fa58e1284998bbcf3a0422d5eb494b10e65",
+   "bytes": 5862
+  },
+  "code/history/xsec_df717dd29.py": {
+   "sha256": "93045c4651aecbf07af087424b2376397079bb3cfb5418bfafcfd08bd50aab5e",
+   "bytes": 8490
+  },
+  "code/history/xsec_e120d8795.py": {
+   "sha256": "0b23d86bed921841c1a8143299ac6912cca7aff639a29253d3725cd9641ea469",
+   "bytes": 14505
+  },
+  "code/history/xsec_e1a243d23.py": {
+   "sha256": "c240909bb0b9f21c28adb0ddc8ffb697efdfbee9375ed32f9e515e88911276af",
+   "bytes": 5398
+  },
+  "code/history/xsec_e4ec8a53c.py": {
+   "sha256": "20114019dbf9a274b4de9f44498ff8e066f81192fc34a8db0cb5fde790380183",
+   "bytes": 10422
+  },
+  "code/history/xsec_ec2973986.py": {
+   "sha256": "c7a77b63efa8e0a47edde258056109b5083e57e8f34e11dbbcf5b2fb730022ae",
+   "bytes": 11627
+  },
+  "code/lampband.py": {
+   "sha256": "cb513961dfa20ee0ee922d5d879af270744cbfd6869dc3bc188bc387b90906f7",
+   "bytes": 654
+  },
+  "code/lateral.py": {
+   "sha256": "7c7d8522f0ffecd1f5303fc424c67553f7cdb7567b0fdff64e8f1e11683a9833",
+   "bytes": 491
+  },
+  "code/lateral2.py": {
+   "sha256": "9b143cdc042b30647068d7de01b9adb9dd62f2e232d647eb1b5eeb589d23302c",
+   "bytes": 482
+  },
+  "code/lateral_edge_c.py": {
+   "sha256": "181af9d35e62c8e91a7bbeabec766f67d349cca1ecf99b1d3af3398fd2a7e7de",
+   "bytes": 488
+  },
+  "code/lateral_edge_g.py": {
+   "sha256": "22f0aea7b39d5d20860c7d24ae854e194bcf475afe7b2e69d4e66a870592f60a",
+   "bytes": 444
+  },
+  "code/lateral_edge_v.py": {
+   "sha256": "40c000ec59a0acbf3b81229753b6de369a68762f206513b9665ee84ea7f9eb7c",
+   "bytes": 594
+  },
+  "code/lateral_k.py": {
+   "sha256": "6002b3db783f27e63e40224aa39c2eaee448c16c073d81fdd42a80b870a1b1ff",
+   "bytes": 398
+  },
+  "code/lateral_prof.py": {
+   "sha256": "7e1fab4445cef1d4a49177110369381bb41b774c4da328971d728ea60c4ccbef",
+   "bytes": 383
+  },
+  "code/lateral_prof_speed.py": {
+   "sha256": "f40d44f13f62495cc5fd244a314fe6bb5ff4f08417c05b21c5ada774d635431b",
+   "bytes": 476
+  },
+  "code/moon_r.py": {
+   "sha256": "fc4eb146bf7adc50df9aec8ef153faab8da2cfced64feb370673e7e086c677d1",
+   "bytes": 748
+  },
+  "code/moon_v.py": {
+   "sha256": "2c98d7144db993286e1fe95a51cd3ef12730f5af673d2336cd6d11b03079f925",
+   "bytes": 636
+  },
+  "code/nearr.py": {
+   "sha256": "b0845f9b59062a79c36d22dc831a4755f4ac80d9687a96d29ddfc7be315fe0fe",
+   "bytes": 544
+  },
+  "code/ratio_ci.py": {
+   "sha256": "f93b4160e0b77e0d8538472e22530e0f2f6a2b78c7da0472f0e5fa11cbc6bbbf",
+   "bytes": 1811
+  },
+  "code/rc_total.py": {
+   "sha256": "d64555ea6bad41800dc22d7052f96c6d3366487820c7ff05da07c118499ec529",
+   "bytes": 584
+  },
+  "code/receptor_catch.py": {
+   "sha256": "48c4fe05b655c453203f9b2f60d86888d8690784cc273800c4129226cf82128a",
+   "bytes": 1683
+  },
+  "code/release.py": {
+   "sha256": "dec278e0a162d4f33ea0ba6403f0678c7165100f0321e2effcc4905b59e4411c",
+   "bytes": 2560
+  },
+  "code/release_ctl.py": {
+   "sha256": "741cf2a01cafafd146249b63cfbeb35db4600e9008c2febd1f0fff8d5ed232a0",
+   "bytes": 709
+  },
+  "code/release_ctl2.py": {
+   "sha256": "aa6287a4bd590047b4f4491ea4507fa241b9f53da4075be5d7af02851650cc5e",
+   "bytes": 724
+  },
+  "code/release_thick.py": {
+   "sha256": "13a997341a2f84a77a41657cd409f180efd91fa536fccbd5e314e22c610a19e6",
+   "bytes": 528
+  },
+  "code/rerun_a1.py": {
+   "sha256": "45427df4f10e9125918d93e53ab9e73cb008b2a349e1a3f584517a4b7988116b",
+   "bytes": 688
+  },
+  "code/rerun_a2.py": {
+   "sha256": "c3abe33e583c09aab8557c272318c03c057ae33bf91705e5277f5c0d4d70c09e",
+   "bytes": 939
+  },
+  "code/rerun_a3.py": {
+   "sha256": "f03915a9c960de743f17bb2b8efc850e4541625ffc05ef81e65a5aea0b65b9e1",
+   "bytes": 689
+  },
+  "code/rev4_a.py": {
+   "sha256": "b462a9c30049eb3e624eb80cbc9c5c254f532fd8114839fd0251ae9e58a2bf53",
+   "bytes": 915
+  },
+  "code/rev4_b.py": {
+   "sha256": "0abae4b16840be7b08c6080a6ed242af8314e5153bbc544362a7ad32ede6c143",
+   "bytes": 470
+  },
+  "code/rev4_c.py": {
+   "sha256": "1957b6dfb62d16775c5046ba62f33485ce632ed5589db38f85d2adce221faa49",
+   "bytes": 525
+  },
+  "code/rev5_conv.py": {
+   "sha256": "559fd6eb729ecc61d0cb975a617d9d8a553bca90f1622110249421c873f21822",
+   "bytes": 933
+  },
+  "code/rev5_x0seeds.py": {
+   "sha256": "8b0c350f5db7f3ec4ce80f1dd876cd639d475a9e0fd46e21fc6c44e3ae1b1774",
+   "bytes": 381
+  },
+  "code/slope_v.py": {
+   "sha256": "895e8a94a60a71e9c579db78b4ffd2bf42b91739716483c5822f9be5c9c36397",
+   "bytes": 476
+  },
+  "code/slope_v2.py": {
+   "sha256": "ab42852210353bebd8f920c2768c70a711d0fdade9a2f1ec6cfd926c95256c5e",
+   "bytes": 448
+  },
+  "code/to_clawrxiv_insect.py": {
+   "sha256": "06f2faae07e629d3e5e905452ad1602de9b5d603bf94f4e28074ae9b708d7b97",
+   "bytes": 2067
+  },
+  "code/xsec.py": {
+   "sha256": "4d6a0bb6c35a164552b69023e87834683d5970a3cbe0875b86a8013e03bcbf14",
+   "bytes": 15200
+  },
+  "data/background_1110.jsonl": {
+   "sha256": "e49985b986cac76c2a06945ef08d6358884407876ef6b203a2164c07f7348c8b",
+   "bytes": 1284
+  },
+  "data/band_1109.jsonl": {
+   "sha256": "e97ace6ea38734ff22b279bd19845ad261b70ffc4d3c428b0c59b4cbe6c2a8f4",
+   "bytes": 240
+  },
+  "data/below_1109.jsonl": {
+   "sha256": "df294e8628f14729d2d73fed666ca4f427ecd4d6b6fdea7c4b8dd48ea344e372",
+   "bytes": 238
+  },
+  "data/bg_adjust_1110.jsonl": {
+   "sha256": "dc5a48a2960d4624b75a66e438f00ab485cedccd5c9d67165a90eb30344a532c",
+   "bytes": 1075
+  },
+  "data/bigr10_1109.jsonl": {
+   "sha256": "80c84007b3422fd7cbc7f08da9da600f611603a45f20ee1f584bac7e1df786a9",
+   "bytes": 142
+  },
+  "data/bigr_1109.jsonl": {
+   "sha256": "b6686ba0294cfa68aae51106fec557383aa53ea9400d9c10f57d439c79d5cf87",
+   "bytes": 300
+  },
+  "data/canopy_1109.jsonl": {
+   "sha256": "ac6a7b55b9bca480c8c6318e1f87b6b51c8cca21029dbf891197fae3f7d23b29",
+   "bytes": 196
+  },
+  "data/conv_1109.jsonl": {
+   "sha256": "bfebf9167a5c57419d153b2fc1e2e93690f052554e4ec23b291d94552eb919a8",
+   "bytes": 2193
+  },
+  "data/conv_1109b.jsonl": {
+   "sha256": "0b18d15800fa84d58ee8295f938ec7dffc81d63d2c7adfad1a1b9b88513dbc79",
+   "bytes": 2206
+  },
+  "data/conv_a_A_1110.jsonl": {
+   "sha256": "bfc63eb57962685864d78a5d988c8242e9ff07c822e006f47ebc67440645ea83",
+   "bytes": 871
+  },
+  "data/conv_a_B_1110.jsonl": {
+   "sha256": "be509ffd3d36eaf0a92dd18e4dd389733bbc09bf1501a9241103cb00b37e1fd1",
+   "bytes": 829
+  },
+  "data/conv_a_C_1110.jsonl": {
+   "sha256": "f128310ee3ceb3ae2fccfac3998758ace6ad20f2c3973e1b6dd5a60ca299b534",
+   "bytes": 869
+  },
+  "data/crashdiag_1109.jsonl": {
+   "sha256": "251623cca1ee69bbc18ef1640f426f4d33740ebe9a71640483af7a59e5e00d54",
+   "bytes": 238
+  },
+  "data/domain_1109.jsonl": {
+   "sha256": "eb9d36cbe656b1820ff83eafe4d625c0d7ca9ad695ebe536b308fc4bc3ee7a90",
+   "bytes": 642
+  },
+  "data/fscan_1109.jsonl": {
+   "sha256": "5be97380d2f3c064d9baa4c867860527151c14d2681f3de55ae063d5293c9520",
+   "bytes": 545
+  },
+  "data/fscan_gain_1110.jsonl": {
+   "sha256": "7ddf344af143ddb8890517b4c146a0b8d26ec64690701d678e5a1d968eb5ed96",
+   "bytes": 774
+  },
+  "data/fscan_rel_1109.jsonl": {
+   "sha256": "8a5811034e28c2a736d484338f56848dd567d791239279948a013a43b0a5942d",
+   "bytes": 364
+  },
+  "data/fscan_v_1109.jsonl": {
+   "sha256": "bd9a5f3a34a803ac4b1cd17115b127b7fdd62be660617ca06e31374b36e6568f",
+   "bytes": 898
+  },
+  "data/fsmall_1109.jsonl": {
+   "sha256": "2e6d38e7e0ed576f9658ceb56f661824373ded59a1c899072b50eb8ead608950",
+   "bytes": 367
+  },
+  "data/hitconv96_1109.jsonl": {
+   "sha256": "83f7bd10b66f5bdd0dbc52208e0962fc2b4bfee6319bee8023f6c928f3b9a500",
+   "bytes": 454
+  },
+  "data/hitconv_1109.jsonl": {
+   "sha256": "713a867cd427062d86570d7c4ffd6fa3351236b3f8f612c7325ddd7fe8d28bb1",
+   "bytes": 852
+  },
+  "data/hitk_1109.jsonl": {
+   "sha256": "6eb11f020aadabd036a9738e7a2d2f608187b8da6017f64606c61e6e14163f6c",
+   "bytes": 364
+  },
+  "data/hitns_1109.jsonl": {
+   "sha256": "37c3b3d617027fba6c198eacfbb2bad3c11e685b30ca2cb520891c8a53dbb34d",
+   "bytes": 380
+  },
+  "data/hitonly_1109.jsonl": {
+   "sha256": "c36470f223b92d7d52ef4183a857173e1cfeeab4dd504725aca7ba37964a7f40",
+   "bytes": 618
+  },
+  "data/hitseeds_1109.jsonl": {
+   "sha256": "f0b0fab1237c665cc1220fefe0fe5e1d5620b9f4292c291a6812133ab4ed69f3",
+   "bytes": 368
+  },
+  "data/hold_1109.jsonl": {
+   "sha256": "00b2e0a4f28e0788e106b615abdd41748206cad33cc25f7a94ad72ff55dc7087",
+   "bytes": 1539
+  },
+  "data/kn_1109.jsonl": {
+   "sha256": "8acec484aec13569a27f8ca450a343128a86c984d8de10eef8873d53dbd66d9a",
+   "bytes": 3369
+  },
+  "data/lampband_1109.jsonl": {
+   "sha256": "e933801018c4a3403328c4e8bfb4442da5d307669f2ed88078590d339365c587",
+   "bytes": 212
+  },
+  "data/lateral2_1109.jsonl": {
+   "sha256": "d150c04087c0f49fcad80325867998f11840609df1cbf52eaaa85a6f287046a0",
+   "bytes": 768
+  },
+  "data/lateral_1109.jsonl": {
+   "sha256": "a363e84ad64692dbb28e177d950555d0ddf0514bf1f0f0e7a3080dca9f5bd38b",
+   "bytes": 1067
+  },
+  "data/lateral_edge_c_1110.jsonl": {
+   "sha256": "2a6ff86a887531abac56345e9ab8d40c0e671fe1e86274e7db0d3e357969dfbf",
+   "bytes": 118
+  },
+  "data/lateral_edge_g_1110.jsonl": {
+   "sha256": "f640c68211c476431066c647e8fd7ec2948a769e4d8fd8f1ee5f2a83ffca1a3c",
+   "bytes": 119
+  },
+  "data/lateral_edge_v_1109.jsonl": {
+   "sha256": "037bd6aa6ab071ec8498ddbbf88731069caa3abfe49164a0bd21f10f3a894ac3",
+   "bytes": 550
+  },
+  "data/lateral_k_1109.jsonl": {
+   "sha256": "0b503138ab1e3b259b2fbb510e3a0bf86a0bf40b16d1b57d92dda60d31746030",
+   "bytes": 304
+  },
+  "data/lateral_prof_1109.jsonl": {
+   "sha256": "bd77fb8b2f964111e906d2aa9adfa6386650617cdccb8937b05f09063ffcdef2",
+   "bytes": 1886
+  },
+  "data/lateral_prof_speed_1109.jsonl": {
+   "sha256": "532c51ffec5e57eafe2be34e29abee78d03d4dd12bf8120989ebd6dfbd67f2f3",
+   "bytes": 1716
+  },
+  "data/layer_1109.jsonl": {
+   "sha256": "79530eb97b19572f28501ee8c43a6325dd67bfcd3672b57b4ed863cc47540814",
+   "bytes": 6083
+  },
+  "data/level_1109.jsonl": {
+   "sha256": "7788fe740535a0ea72ef1fa50f6cec7639b1518e61b69acd4f0bbc79d06f3c65",
+   "bytes": 1894
+  },
+  "data/moon_1109.jsonl": {
+   "sha256": "e6af2c042a85d7be3e927fa9fc453afd90051ddbeccee23262bd2bbc464db12b",
+   "bytes": 1061
+  },
+  "data/moon_r_1110.jsonl": {
+   "sha256": "ef326ba87e81eda363f8988af0d70ed81dd03b90c09b7cfb1811059fe4e27404",
+   "bytes": 520
+  },
+  "data/moon_v_1109.jsonl": {
+   "sha256": "1679cabc45ccf946b3ebeed16faeeecee9dfe2c76fc342f967debb1533734771",
+   "bytes": 570
+  },
+  "data/moonconv_1109.jsonl": {
+   "sha256": "7f70431c05f7b8d573232c3d0a8d28160cd86872a9f7a35875af51acb579ff37",
+   "bytes": 536
+  },
+  "data/moonk16_1109.jsonl": {
+   "sha256": "be283103d5ece83b8bd63358f2ade88fb9d53b36d78eca58b979f2f31d4f3935",
+   "bytes": 299
+  },
+  "data/nearr_1109.jsonl": {
+   "sha256": "ef7af969510bad4f06694b97b879303ab3e389ce80ebe66834bbe01613defc70",
+   "bytes": 484
+  },
+  "data/occl10_1109.jsonl": {
+   "sha256": "c57f4ada8c73b725d7cd280ee2f9cd8d22e9d83ef6eb901b777b87eccd085340",
+   "bytes": 345
+  },
+  "data/occl5_1109.jsonl": {
+   "sha256": "fdb3c3b21b14f9a9628b303aa47e8f292336655680d6186c08cf19e13cc6e3c2",
+   "bytes": 340
+  },
+  "data/rcsweep_1109.jsonl": {
+   "sha256": "fcd1b5d6fa174fa61e32a87b3b4ab120c452309f36d704ba7f81c1be48b3274a",
+   "bytes": 250
+  },
+  "data/rctotal_1109.jsonl": {
+   "sha256": "6e63ffb9ec2f5536acba851d1bd9b41eeadb3cfca83f3b1f1911cb8e6ddb4ecb",
+   "bytes": 351
+  },
+  "data/release_I100_1109.jsonl": {
+   "sha256": "ba04d80cfab0b654158fe2e237e67aff7fdaa900269a784df25a9a88abb3d30d",
+   "bytes": 474
+  },
+  "data/release_I100_c05_1109.jsonl": {
+   "sha256": "06f419832a39d9e38550d6cda9acc88526cdf4b2f33f41fc3f95be384e23eae5",
+   "bytes": 581
+  },
+  "data/release_I100_c1_1109.jsonl": {
+   "sha256": "a257b2b1719e286130bc067b41fa174f1e0d5bd25a5f1de025d286eb4be7e2bb",
+   "bytes": 585
+  },
+  "data/release_I100_c2_1109.jsonl": {
+   "sha256": "66fe195b8396faa0b5ad8fba0c4e27e49a35825cfc15beadd21833359d905af5",
+   "bytes": 580
+  },
+  "data/release_I49_1109.jsonl": {
+   "sha256": "a3d71139ec36876920aad513896efab2d8c3ad1421cd84d2e2a79c1044eba330",
+   "bytes": 843
+  },
+  "data/release_k16_1109.jsonl": {
+   "sha256": "da84b7f9ad2d6226fed68e6103cfea3dfbc5d42bf84511c98d6a23a2e5d48240",
+   "bytes": 852
+  },
+  "data/release_taxis2_1109.jsonl": {
+   "sha256": "2d58edc1401edc0642317093f27dbd9d41fd9deae83fc36300586a84de7f5fcd",
+   "bytes": 680
+  },
+  "data/release_taxis3_1109.jsonl": {
+   "sha256": "09e552169bcabe78b6a6a3574a3a1d6a9df51e1004e0d1c56d2ddeac576a34e4",
+   "bytes": 680
+  },
+  "data/release_taxis4_1109.jsonl": {
+   "sha256": "e54cac15067c414c576f4bc2a36f18efd8a1ad460870962d9f3446dc549f9a6b",
+   "bytes": 683
+  },
+  "data/release_taxis5_1109.jsonl": {
+   "sha256": "54142695cd01e1e40a668006ba85a7ac9a41f99021403380a9d95ed93d01636f",
+   "bytes": 683
+  },
+  "data/release_taxis8_1109.jsonl": {
+   "sha256": "96d179ca01562911360cba0cb533415414edea7c5489d0e4b3f6b2792179d1fa",
+   "bytes": 681
+  },
+  "data/release_v5_1109.jsonl": {
+   "sha256": "30d4d887ac4ab368209a2a6eca3dc5f9f88cc63e30892e3964826cca9b0bd233",
+   "bytes": 780
+  },
+  "data/releasectl2_1109.jsonl": {
+   "sha256": "1101890accabd91d5eed0aad0fbedb22bbe207ce7d4bf9fbeede1408f71af777",
+   "bytes": 449
+  },
+  "data/releasectl_1109.jsonl": {
+   "sha256": "e418a014f3db958c3a6f8c1cd8c7451a543de0196022cb402c3b65677751dfa0",
+   "bytes": 450
+  },
+  "data/releasethick_1109.jsonl": {
+   "sha256": "7987c02cc542cc2b17450ee95e4b080d535aff17335fe4e786a7dfc79fea4c3a",
+   "bytes": 407
+  },
+  "data/rerun_a1_1110.jsonl": {
+   "sha256": "563a1d545f964082e754d4e90996f076ce63f5955979aefd0b9a7b2cc06d0fc1",
+   "bytes": 522
+  },
+  "data/rerun_a2_1110.jsonl": {
+   "sha256": "da376a2db91cdaf22421ec1a31ad1bbed8d148e6675b5128d3d327d38435c8f0",
+   "bytes": 968
+  },
+  "data/rerun_a3_1110.jsonl": {
+   "sha256": "4e979931d2579562057698cf10d3ce00285a42782055a619220becbea5fcfe12",
+   "bytes": 821
+  },
+  "data/rev4_a_1109.jsonl": {
+   "sha256": "83eec5c40d39ea95a8cb708cdea702c9262c5fc6226db5b371682000305f1581",
+   "bytes": 1627
+  },
+  "data/rev4_b_1109.jsonl": {
+   "sha256": "fe1f9743c87b1cc78b85ba240ce3c27f43544e577952115acf3000b2c0a4b688",
+   "bytes": 366
+  },
+  "data/rev4_c_1109.jsonl": {
+   "sha256": "d3adfe6910261e63eea677624e56cd56cd8112d0a0a9b3636cbde8529b2e786e",
+   "bytes": 550
+  },
+  "data/rev5_conv_1109.jsonl": {
+   "sha256": "66b67ddc40ec2da716be38676c6426d8a7d444b3ec8325304e1a653ebd981b63",
+   "bytes": 1442
+  },
+  "data/rev5_x0seeds_1109.jsonl": {
+   "sha256": "4bf035dfda949bc85b5ea091ffb6265e93ea9fca2b45037ec318ab1204ffd969",
+   "bytes": 169
+  },
+  "data/slope_v2_1110.jsonl": {
+   "sha256": "472c25f71b81271175d1970863b0718424caea11e6a8ec10995a6f1b8abe379f",
+   "bytes": 246
+  },
+  "data/slope_v_1109.jsonl": {
+   "sha256": "026d14fd9713f0f2f7f723dcb8d301d496ddaa1503e54ede0c4c4d029cd5d92c",
+   "bytes": 127
+  },
+  "data/speed_1109.jsonl": {
+   "sha256": "2f0b856479665acfd4c2929821ec87d25e72125d74512973dccbc1f084ba1d9d",
+   "bytes": 2432
+  },
+  "data/taxis_1109.jsonl": {
+   "sha256": "9d71d14cd22c31ec67c0a2a2248647b86199dc129d6cdcff85d82a5cf2b3f06c",
+   "bytes": 1984
+  },
+  "data/think16_1109.jsonl": {
+   "sha256": "9fc1508705e7526da44a45df6580ab5f7ca71a80be0e85532e05f1c9d6e7da3a",
+   "bytes": 219
+  },
+  "figures/fig_F.png": {
+   "sha256": "1f7467ef43778b0eda5f125ab4423169daa2d5fbf179b5137344d63e44de4330",
+   "bytes": 76158
+  },
+  "figures/fig_F_en.png": {
+   "sha256": "4bfc0c4b13e1dc1486e58753e4eb99d2c899dfdaac6ee4b9f44aef12e235b675",
+   "bytes": 66665
+  },
+  "figures/fig_edge_v.png": {
+   "sha256": "18700b9d860f174e011f569bf9c4301729ed18161b03b7ed7f29beb41e66bf44",
+   "bytes": 61722
+  },
+  "figures/fig_edge_v_en.png": {
+   "sha256": "3c1525ec725a83e63750b11541940ae4a54cb5e889e31b55c7da1ae23758d2b2",
+   "bytes": 59592
+  },
+  "figures/fig_lateral.png": {
+   "sha256": "ccd8cdbf2f5794bb8e59a3303d1fc31991e449008a60dd411a7957ffb1734e06",
+   "bytes": 117815
+  },
+  "figures/fig_lateral_en.png": {
+   "sha256": "2448cb126c08370502328eedd5ef2703614729fd5058fcfeb8f526a02c7a80ab",
+   "bytes": 109021
+  },
+  "figures/fig_moon.png": {
+   "sha256": "e43d5236dec85ccd58cb452be4da8ff3e645411ae3e9229aa49482713cb25495",
+   "bytes": 68675
+  },
+  "figures/fig_moon_en.png": {
+   "sha256": "7b0e16031ccbc6ccafbb7ba62de395b7a33a05a16c5c01736c028db199cb48fc",
+   "bytes": 55554
+  },
+  "figures/fig_release.png": {
+   "sha256": "f8af4a9baf2b44cd044e1fa049a2bd36ca5c5ba8dad90b592d550961dee2e101",
+   "bytes": 96476
+  },
+  "figures/fig_release_en.png": {
+   "sha256": "da9e40117a6293705c5f064b9e9b505cce3c3f68f7ab1dc9662927fc7bbb9e4a",
+   "bytes": 89093
+  },
+  "figures/fig_sigma.png": {
+   "sha256": "995d76c979120ac99daf53556a43ec75925d7f16d6c29d9d453378b14c0be593",
+   "bytes": 95906
+  },
+  "figures/fig_traj.png": {
+   "sha256": "b1a311bae558e11247dde104403bc218c559f89352b570e0fe8caec77aaab3c8",
+   "bytes": 161497
+  },
+  "figures/fig_traj_en.png": {
+   "sha256": "4168af7634f1dd4cd0f4de07cc880c768434db9257b0aa59e15a6232f48ebcf8",
+   "bytes": 153068
+  },
+  "insect-light-bundle.zip": {
+   "sha256": "f60d63863564984b3557507e45309bd21c70b229ee5478e0c5e7c18d7674f136",
+   "bytes": 1274904
+  }
+ },
+ "data": {
+  "background_1110.jsonl": {
+   "added_in_commit": "e47c0e308dc88484e4eee9348c8e7949ea7b1e3d",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "band_1109.jsonl": {
+   "added_in_commit": "1472a2ac9e291153bce19cce15004b2d2acecdcc",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_1472a2ac9.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "below_1109.jsonl": {
+   "added_in_commit": "c15f9c4e7f8357e4a0197bdb4cb014088c15d5d1",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_1472a2ac9.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "bg_adjust_1110.jsonl": {
+   "added_in_commit": "efa0e342e7f01a1404b1843f8587d675b9abf1c5",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "bigr10_1109.jsonl": {
+   "added_in_commit": "ec2973986dc0eaf6621ea71cdcd72ebb9b716d25",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_ec2973986.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "bigr_1109.jsonl": {
+   "added_in_commit": "ec2973986dc0eaf6621ea71cdcd72ebb9b716d25",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_ec2973986.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "canopy_1109.jsonl": {
+   "added_in_commit": "c4cb34d9645ee9738ea605293c00640fdae2d1c3",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_c4cb34d96.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "conv_1109.jsonl": {
+   "added_in_commit": "b9688120d4bc3ec151d1878211ed4819a7e9152f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_b9688120d.py",
+    "release.py": null
+   }
+  },
+  "conv_1109b.jsonl": {
+   "added_in_commit": "b9688120d4bc3ec151d1878211ed4819a7e9152f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_b9688120d.py",
+    "release.py": null
+   }
+  },
+  "conv_a_A_1110.jsonl": {
+   "added_in_commit": "b85b0750d9af045b3a8a289871d9112b683ba83f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "conv_a_B_1110.jsonl": {
+   "added_in_commit": "b85b0750d9af045b3a8a289871d9112b683ba83f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "conv_a_C_1110.jsonl": {
+   "added_in_commit": "b85b0750d9af045b3a8a289871d9112b683ba83f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "crashdiag_1109.jsonl": {
+   "added_in_commit": "24106a02b3c291f5e4bc6ac88653d1bf988ea683",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_24106a02b.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "domain_1109.jsonl": {
+   "added_in_commit": "2b349d34ba5b2da58fb7ed2d62f4efc722dd78a0",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2b349d34b.py",
+    "release.py": "code/history/release_2b349d34b.py"
+   }
+  },
+  "fscan_1109.jsonl": {
+   "added_in_commit": "e120d8795ce75770ca0dfcd8a3150ccb255071c6",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "fscan_gain_1110.jsonl": {
+   "added_in_commit": "4859f2ecf230b65e6ccb99f1b0067d41b71f530b",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_4859f2ecf.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "fscan_rel_1109.jsonl": {
+   "added_in_commit": "3373c5f4d49226779b00feb6cb8193f91900ea8e",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "fscan_v_1109.jsonl": {
+   "added_in_commit": "d7b58786765a4038780c1371bf2c2a439186b1d9",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_d7b587867.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "fsmall_1109.jsonl": {
+   "added_in_commit": "833524e40c69dba7a496614256d3acea1f9f00d0",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "hitconv96_1109.jsonl": {
+   "added_in_commit": "5317f83062350bf61e9ff46e8fd1f7ab972a3a0d",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_5317f8306.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "hitconv_1109.jsonl": {
+   "added_in_commit": "5317f83062350bf61e9ff46e8fd1f7ab972a3a0d",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_5317f8306.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "hitk_1109.jsonl": {
+   "added_in_commit": "782bdde2ed31669b0060078b65ceefcb68096b16",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_782bdde2e.py",
+    "release.py": "code/history/release_2b349d34b.py"
+   }
+  },
+  "hitns_1109.jsonl": {
+   "added_in_commit": "874894ed4dd05074a7d7ff25418978827e6b4d15",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_1472a2ac9.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "hitonly_1109.jsonl": {
+   "added_in_commit": "df717dd295b8ec28ee78e0fcf187cac7405ccd2d",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_df717dd29.py",
+    "release.py": "code/history/release_2b349d34b.py"
+   }
+  },
+  "hitseeds_1109.jsonl": {
+   "added_in_commit": "782bdde2ed31669b0060078b65ceefcb68096b16",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_782bdde2e.py",
+    "release.py": "code/history/release_2b349d34b.py"
+   }
+  },
+  "hold_1109.jsonl": {
+   "added_in_commit": "b9688120d4bc3ec151d1878211ed4819a7e9152f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_b9688120d.py",
+    "release.py": null
+   }
+  },
+  "kn_1109.jsonl": {
+   "added_in_commit": "16ccc8fe86e5c25acba503322340545bb1827623",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_16ccc8fe8.py",
+    "release.py": null
+   }
+  },
+  "lampband_1109.jsonl": {
+   "added_in_commit": "c15f9c4e7f8357e4a0197bdb4cb014088c15d5d1",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_1472a2ac9.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral2_1109.jsonl": {
+   "added_in_commit": "80c02fabc5c2141bcf0cd6db3cb40ad3d7ec7abf",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral_1109.jsonl": {
+   "added_in_commit": "d9e233d205e7d6e428271359162eb5aefa2cc367",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral_edge_c_1110.jsonl": {
+   "added_in_commit": "80fbf881dd2684a513337289692a87ad5c98a6c9",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral_edge_g_1110.jsonl": {
+   "added_in_commit": "3c30dcf5f9dbf8ab6256802b6574261ba28cd837",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral_edge_v_1109.jsonl": {
+   "added_in_commit": "300b90c849a656a3c6d1f4ad0e25b963ff4350a3",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_d7b587867.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral_k_1109.jsonl": {
+   "added_in_commit": "36fe9c6eefa5518eccde37b7f2509d3717f79008",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral_prof_1109.jsonl": {
+   "added_in_commit": "c338694ddcd944736f090e5ecb54803de5c88728",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_d7b587867.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "lateral_prof_speed_1109.jsonl": {
+   "added_in_commit": "300b90c849a656a3c6d1f4ad0e25b963ff4350a3",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_d7b587867.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "layer_1109.jsonl": {
+   "added_in_commit": "772a400362571feb08dfdd173f05408ac2dc61c6",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_772a40036.py",
+    "release.py": null
+   }
+  },
+  "level_1109.jsonl": {
+   "added_in_commit": "b9688120d4bc3ec151d1878211ed4819a7e9152f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_b9688120d.py",
+    "release.py": null
+   }
+  },
+  "moon_1109.jsonl": {
+   "added_in_commit": "26d5255dbe46778288469959f7c01b031deeb3f8",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_26d5255db.py",
+    "release.py": null
+   }
+  },
+  "moon_r_1110.jsonl": {
+   "added_in_commit": "e7ab95f71e5fb0bfed9138b1c6dabc34991baa5f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "moon_v_1109.jsonl": {
+   "added_in_commit": "56f06402978ac8ea462ca0d1fbdd04004947ce65",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_d7b587867.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "moonconv_1109.jsonl": {
+   "added_in_commit": "2da152520c2438ccba66fdceaccfc03a1f54c132",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": null
+   }
+  },
+  "moonk16_1109.jsonl": {
+   "added_in_commit": "3331d351bd85dc29252f0e6359b69866849a1ac5",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_3331d351b.py",
+    "release.py": "code/history/release_2b349d34b.py"
+   }
+  },
+  "nearr_1109.jsonl": {
+   "added_in_commit": "9c29d7a344952b6b6eb41dffcb7b9d1030f60750",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_9c29d7a34.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "occl10_1109.jsonl": {
+   "added_in_commit": "e4ec8a53cd59255c91c0f4165da0f79406e3b160",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e4ec8a53c.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "occl5_1109.jsonl": {
+   "added_in_commit": "e4ec8a53cd59255c91c0f4165da0f79406e3b160",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e4ec8a53c.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rcsweep_1109.jsonl": {
+   "added_in_commit": "77d6ee55846d03d7b65ff5af8290bbe6de66be46",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_5317f8306.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rctotal_1109.jsonl": {
+   "added_in_commit": "c07092413b5bb1ac744fcd339e24d302890eb93b",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_9c29d7a34.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "release_I100_1109.jsonl": {
+   "added_in_commit": "e8ceb5d19c53e53911ab15c66e581e0e2da8b95c",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_e8ceb5d19.py"
+   }
+  },
+  "release_I100_c05_1109.jsonl": {
+   "added_in_commit": "93b7e1b7e9863fb01107f86f2e24d0f5307ebe97",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_93b7e1b7e.py"
+   }
+  },
+  "release_I100_c1_1109.jsonl": {
+   "added_in_commit": "a77beb9cc8e7a6167eb04ced83863b9711e848bd",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_93b7e1b7e.py"
+   }
+  },
+  "release_I100_c2_1109.jsonl": {
+   "added_in_commit": "93b7e1b7e9863fb01107f86f2e24d0f5307ebe97",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_93b7e1b7e.py"
+   }
+  },
+  "release_I49_1109.jsonl": {
+   "added_in_commit": "9c043006742ab3e0ea10d05290185cde9fa523c0",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_5317f8306.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "release_k16_1109.jsonl": {
+   "added_in_commit": "56afbb60552e8ce4b91603d8bb42562231f77447",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_56afbb605.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "release_taxis2_1109.jsonl": {
+   "added_in_commit": "02e0ed48b54e6d7bbe265d8f1b5e8c37c27cb101",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_02e0ed48b.py"
+   }
+  },
+  "release_taxis3_1109.jsonl": {
+   "added_in_commit": "b77956d143f1c400bb7f6db3ffa1a0ae7060fa2f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_02e0ed48b.py"
+   }
+  },
+  "release_taxis4_1109.jsonl": {
+   "added_in_commit": "b77956d143f1c400bb7f6db3ffa1a0ae7060fa2f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_02e0ed48b.py"
+   }
+  },
+  "release_taxis5_1109.jsonl": {
+   "added_in_commit": "b77956d143f1c400bb7f6db3ffa1a0ae7060fa2f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_02e0ed48b.py"
+   }
+  },
+  "release_taxis8_1109.jsonl": {
+   "added_in_commit": "b77a7b0eeda9fb2331b6092cf0be39f389328af6",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_02e0ed48b.py"
+   }
+  },
+  "release_v5_1109.jsonl": {
+   "added_in_commit": "095b3ec2d5587012b4cbe247b0ed9612c1a19538",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_2da152520.py",
+    "release.py": "code/history/release_2b349d34b.py"
+   }
+  },
+  "releasectl2_1109.jsonl": {
+   "added_in_commit": "24106a02b3c291f5e4bc6ac88653d1bf988ea683",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_24106a02b.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "releasectl_1109.jsonl": {
+   "added_in_commit": "ffa38776a20fb6b636012ac483e2c5ea75d16e8a",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_24106a02b.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "releasethick_1109.jsonl": {
+   "added_in_commit": "06c5630ac8c775f48ae568bd20e489b39dc59359",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_24106a02b.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rerun_a1_1110.jsonl": {
+   "added_in_commit": "6e7091c38637f17d6ca11a0b7126e098fe3f120a",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rerun_a2_1110.jsonl": {
+   "added_in_commit": "6e7091c38637f17d6ca11a0b7126e098fe3f120a",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rerun_a3_1110.jsonl": {
+   "added_in_commit": "6e7091c38637f17d6ca11a0b7126e098fe3f120a",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rev4_a_1109.jsonl": {
+   "added_in_commit": "541b50d728684cfb5736cce04f8068007652905f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rev4_b_1109.jsonl": {
+   "added_in_commit": "a1966e4a7e8bb669b182160a27d52982d65fec7b",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rev4_c_1109.jsonl": {
+   "added_in_commit": "541b50d728684cfb5736cce04f8068007652905f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rev5_conv_1109.jsonl": {
+   "added_in_commit": "f54405b9a0265349117f31bec2009f8b31469473",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "rev5_x0seeds_1109.jsonl": {
+   "added_in_commit": "ec5fc7429dcadfaf16567014b445f4d15d0cb1af",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e120d8795.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "slope_v2_1110.jsonl": {
+   "added_in_commit": "549c886d5e8c04d659be58cd09a06ba4b422a542",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/xsec.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "slope_v_1109.jsonl": {
+   "added_in_commit": "7bb13668b4108e0f6f8f675cac9f25c81d6d9e66",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_d7b587867.py",
+    "release.py": "code/release.py"
+   }
+  },
+  "speed_1109.jsonl": {
+   "added_in_commit": "e1a243d233b0e349b5fd343cf0fd26a2d69a58ae",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_e1a243d23.py",
+    "release.py": null
+   }
+  },
+  "taxis_1109.jsonl": {
+   "added_in_commit": "db9bd904a684abeda7d85e5829cf8387cb059550",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_db9bd904a.py",
+    "release.py": null
+   }
+  },
+  "think16_1109.jsonl": {
+   "added_in_commit": "c8cb252af0d209e2c6f007f370305834e3705c0f",
+   "model_code_at_that_commit": {
+    "xsec.py": "code/history/xsec_56afbb605.py",
+    "release.py": "code/history/release_2b349d34b.py"
+   }
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{"cond": "帯0.5-2.5 満月 v3", "run": "基準", "total": 7.43, "hit": 6.19, "crash_near": 0.02, "stay": 1.23, "ever": 15.56, "still": 0.025}
+{"cond": "帯0.5-2.5 満月 v3", "run": "X0×2", "total": 7.2, "hit": 5.99, "crash_near": 0.0, "stay": 1.21, "ever": 14.03, "still": 0.035}
+{"cond": "帯0.5-2.5 満月 v3", "run": "時間×1.5", "total": 7.43, "hit": 6.19, "crash_near": 0.02, "stay": 1.23, "ever": 15.56, "still": 0.022}
+{"cond": "帯0.5-2.5 満月 v1.5", "run": "基準", "total": 20.22, "hit": 13.51, "crash_near": 0.0, "stay": 6.7, "ever": 20.76, "still": 0.129}
+{"cond": "帯0.5-2.5 満月 v1.5", "run": "X0×2", "total": 19.46, "hit": 13.46, "crash_near": 0.0, "stay": 6.01, "ever": 19.83, "still": 0.605}
+{"cond": "帯0.5-2.5 満月 v1.5", "run": "時間×1.5", "total": 20.22, "hit": 13.51, "crash_near": 0.0, "stay": 6.7, "ever": 20.76, "still": 0.122}

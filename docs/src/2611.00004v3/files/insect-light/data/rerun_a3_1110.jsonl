@@ -1,0 +1,6 @@
+{"band": [0.5, 2.5], "speed": 0.75, "new_total": 144.98, "full_total": 29.55, "ratio_total": 4.91, "new_ever": 132.51, "full_ever": 29.55}
+{"band": [0.5, 2.5], "speed": 1.5, "new_total": 106.76, "full_total": 20.22, "ratio_total": 5.28, "new_ever": 97.74, "full_ever": 20.76}
+{"band": [0.5, 2.5], "speed": 3.0, "new_total": 72.0, "full_total": 7.43, "ratio_total": 9.68, "new_ever": 66.42, "full_ever": 15.56}
+{"band": [3.0, 5.0], "speed": 0.75, "new_total": 289.79, "full_total": 15.86, "ratio_total": 18.27, "new_ever": 289.79, "full_ever": 17.3}
+{"band": [3.0, 5.0], "speed": 1.5, "new_total": 219.6, "full_total": 6.08, "ratio_total": 36.12, "new_ever": 219.6, "full_ever": 10.62}
+{"band": [3.0, 5.0], "speed": 3.0, "new_total": 163.34, "full_total": 0.6, "ratio_total": 270.32, "new_ever": 163.34, "full_ever": 7.2}

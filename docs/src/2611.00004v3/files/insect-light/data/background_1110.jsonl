@@ -1,0 +1,8 @@
+{"layer": "\u539a\u3044\u5c64", "lo": 0.5, "hi": 40.0, "k": 8.0, "sig0_ever": 18.17, "n_ever": 69, "sig0_total": 0.0, "sig0_hit": 0.0, "N": 6000, "A": 1580.0}
+{"layer": "\u539a\u3044\u5c64", "lo": 0.5, "hi": 40.0, "k": 16.0, "sig0_ever": 18.17, "n_ever": 69, "sig0_total": 0.0, "sig0_hit": 0.0, "N": 6000, "A": 1580.0}
+{"layer": "\u5730\u9762\u8fd1\u304f\u306e\u5c64", "lo": 0.5, "hi": 3.0, "k": 8.0, "sig0_ever": 14.97, "n_ever": 898, "sig0_total": 0.33, "sig0_hit": 0.333, "N": 6000, "A": 100.0}
+{"layer": "\u5730\u9762\u8fd1\u304f\u306e\u5c64", "lo": 0.5, "hi": 3.0, "k": 16.0, "sig0_ever": 14.97, "n_ever": 898, "sig0_total": 0.33, "sig0_hit": 0.333, "N": 6000, "A": 100.0}
+{"layer": "\u5e2f0.5-2.5", "lo": 0.5, "hi": 2.5, "k": 8.0, "sig0_ever": 12.05, "n_ever": 904, "sig0_total": 0.21, "sig0_hit": 0.213, "N": 6000, "A": 80.0}
+{"layer": "\u5e2f0.5-2.5", "lo": 0.5, "hi": 2.5, "k": 16.0, "sig0_ever": 12.05, "n_ever": 904, "sig0_total": 0.21, "sig0_hit": 0.213, "N": 6000, "A": 80.0}
+{"layer": "\u5e2f3-5", "lo": 3.0, "hi": 5.0, "k": 8.0, "sig0_ever": 5.37, "n_ever": 403, "sig0_total": 0.0, "sig0_hit": 0.0, "N": 6000, "A": 80.0}
+{"layer": "\u5e2f3-5", "lo": 3.0, "hi": 5.0, "k": 16.0, "sig0_ever": 5.37, "n_ever": 403, "sig0_total": 0.0, "sig0_hit": 0.0, "N": 6000, "A": 80.0}

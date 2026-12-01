@@ -1,0 +1,10 @@
+{"tag": "\u539a\u3044\u5c64k8", "I": 4.0, "sig_ever": 42.26, "sig_total": 39.11, "sig_hit": 9.88, "n_ever": 107, "n_hit": 25, "N": 3000, "still": 0.021}
+{"tag": "\u539a\u3044\u5c64k8", "I": 16.0, "sig_ever": 120.16, "sig_total": 120.16, "sig_hit": 24.17, "n_ever": 169, "n_hit": 34, "N": 3000, "still": 0.043}
+{"tag": "\u539a\u3044\u5c64k8", "I": 64.0, "sig_ever": 402.9, "sig_total": 402.9, "sig_hit": 112.81, "n_ever": 300, "n_hit": 84, "N": 3000, "still": 0.132}
+{"tag": "\u539a\u3044\u5c64k8", "I": 400.0, "sig_ever": 2137.74, "sig_total": 2140.98, "sig_hit": 1263.21, "n_ever": 660, "n_hit": 390, "N": 3000, "still": 0.311}
+{"tag": "\u8584\u3044\u5c64k16", "I": 3.2, "sig_ever": 25.57, "sig_total": 25.11, "sig_hit": 18.4, "n_ever": 1117, "n_hit": 804, "N": 3000, "still": 0.105}
+{"tag": "\u8584\u3044\u5c64k16", "I": 400.0, "sig_ever": 151.29, "sig_total": 160.11, "sig_hit": 144.73, "n_ever": 738, "n_hit": 706, "N": 3000, "still": 0.069}
+{"tag": "\u539a\u3044\u5c64k16", "I": 3.2, "sig_ever": 38.33, "sig_total": 31.82, "sig_hit": 18.81, "n_ever": 106, "n_hit": 52, "N": 3000, "still": 0.016}
+{"tag": "\u539a\u3044\u5c64k16", "I": 400.0, "sig_ever": 2140.98, "sig_total": 2140.98, "sig_hit": 2043.81, "n_ever": 661, "n_hit": 631, "N": 3000, "still": 0.232}
+{"tag": "\u539a\u3044\u5c64k8_\u6642\u95931.5", "I": 400.0, "sig_ever": 2163.65, "sig_total": 2166.89, "sig_hit": 1285.88, "n_ever": 668, "n_hit": 397, "N": 3000, "still": 0.155}
+{"tag": "\u539a\u3044\u5c64k8_\u958b\u59cb2\u500d", "I": 400.0, "sig_ever": 2254.34, "sig_total": 2260.82, "sig_hit": 1357.14, "n_ever": 696, "n_hit": 419, "N": 3000, "still": 0.787}

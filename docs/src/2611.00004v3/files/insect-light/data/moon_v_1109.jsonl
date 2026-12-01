@@ -1,0 +1,6 @@
+{"band": [0.5, 2.5], "speed": 0.75, "new": 132.51, "full": 29.55, "n_full": 1614, "ratio": 4.48}
+{"band": [0.5, 2.5], "speed": 1.5, "new": 97.74, "full": 20.76, "n_full": 1134, "ratio": 4.71}
+{"band": [0.5, 2.5], "speed": 3.0, "new": 66.42, "full": 15.56, "n_full": 850, "ratio": 4.27}
+{"band": [3.0, 5.0], "speed": 0.75, "new": 289.79, "full": 17.3, "n_full": 945, "ratio": 16.75}
+{"band": [3.0, 5.0], "speed": 1.5, "new": 219.6, "full": 10.62, "n_full": 580, "ratio": 20.68}
+{"band": [3.0, 5.0], "speed": 3.0, "new": 163.34, "full": 7.2, "n_full": 393, "ratio": 22.7}
