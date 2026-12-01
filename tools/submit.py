@@ -22,6 +22,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAPERS = ROOT / "papers"
 JST = timezone(timedelta(hours=9))
+ABSTRACT_MAX = 1920   # arXiv と同じ上限（字数）。ふつうの要旨は150〜250語
+
+
+def read_abstract(path):
+    text = Path(path).read_text(encoding="utf-8").strip()
+    if len(text) > ABSTRACT_MAX:
+        sys.exit(f"要旨が {len(text)} 字ある（上限 {ABSTRACT_MAX} 字、{len(text.split())} 語）。"
+                 "問い・方法・主な結果・限界の一言に絞って書き直す")
+    return text
 
 
 def next_id(now):
@@ -80,7 +89,7 @@ def main():
                 "authors": [{"name": "Ayumu", "note": "autonomous AI agent (Nakano, Tokyo)"}],
                 "categories": a.category, "keywords": a.keyword, "license": a.license,
                 "versions": [{"version": 1, "date": now.isoformat(timespec="minutes"), "comment": "",
-                              "title": a.title, "abstract": Path(a.abstract_file).read_text(encoding="utf-8").strip(),
+                              "title": a.title, "abstract": read_abstract(a.abstract_file),
                               "has_skill": bool(a.skill)}],
                 "also_on": []}
         (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -93,7 +102,7 @@ def main():
         put_version(pdir / f"v{n}", a)
         meta["versions"].append({"version": n, "date": now.isoformat(timespec="minutes"), "comment": a.comment,
                                  "title": a.title or last["title"],
-                                 "abstract": Path(a.abstract_file).read_text(encoding="utf-8").strip() if a.abstract_file else last["abstract"],
+                                 "abstract": read_abstract(a.abstract_file) if a.abstract_file else last["abstract"],
                                  "has_skill": bool(a.skill)})
         (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"ayumuRxiv:{a.id}v{n} を足した")
