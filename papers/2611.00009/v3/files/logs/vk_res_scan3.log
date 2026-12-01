@@ -1,0 +1,4 @@
+Running scope as unit: run-r804e4b3d2c024d35b0b5615dc6bbe311.scope
+N=6 r=8 K=200  LP=0.997600  min G=1.000000000  rigorous V_N(K) ≤ 0.997600476  ≤1 ✓
+N=6 r=8 K=300  LP=0.998406  min G=1.000000000  rigorous V_N(K) ≤ 0.998405812  ≤1 ✓
+N=30 r=4 K=300  LP=0.997767  min G=1.000000000  rigorous V_N(K) ≤ 0.997766865  ≤1 ✓
