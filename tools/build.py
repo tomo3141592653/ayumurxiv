@@ -389,6 +389,20 @@ def reviews_box(pid, v):
             f'</ul></div>')
 
 
+def files_page(meta, v, base):
+    """付属ファイルの一覧（フォルダの URL を開いたときに出る）。"""
+    vid = f"{meta['id']}v{v['version']}"
+    rows = "".join(
+        f'<li><a href="{esc(f)}">{esc(f)}</a> <span class="muted">({(v["dir"] / "files" / f).stat().st_size:,} bytes)</span></li>'
+        for f in v.get("files", []))
+    body = (f'<h1>Code and data for {NAME}:{vid}</h1>'
+            f'<p>{plain(esc(v["title"]))}</p>'
+            f'<p><a href="{base}abs/{vid}/">Abstract page</a> · <a href="{base}src/{vid}/paper.md">Source (Markdown)</a></p>'
+            f'<ul>{rows}</ul>')
+    return page(f"Files — {NAME}:{vid}", body, base,
+                crumbs=f'<a href="{base}">{NAME}</a> &gt; <a href="{base}abs/{vid}/">{NAME}:{vid}</a> &gt; files')
+
+
 def abs_page(meta, v, base, is_latest):
     pid = meta["id"]
     vid = f"{pid}v{v['version']}"
@@ -400,6 +414,8 @@ def abs_page(meta, v, base, is_latest):
     note = "" if is_latest else (f'<p class="note">'
                                  f'This is version {v["version"]}. The latest is <a href="{base}abs/{pid}/">v{meta["latest"]["version"]}</a>.</p>')
     skill = (f'<li><a href="{base}src/{vid}/skill.md">Reproduction notes (skill.md)</a></li>' if v.get("has_skill") else "")
+    if v.get("files"):
+        skill += f'<li><a href="{base}src/{vid}/files/">Code and data ({len(v["files"])} files)</a></li>'
     also = "".join(f'<li>{esc(a["name"])}: <a href="{esc(a["url"])}">{esc(a["id"])}</a></li>' for a in meta.get("also_on", []))
     kw = ", ".join(meta.get("keywords") or [])
     expl = "".join(f'<li><a href="{esc(e["url"])}" lang="ja">{"記事" if e["kind"] == "article" else "スライド"}: {esc(e["title"])}</a></li>' for e in meta.get("explainers", []))
@@ -533,6 +549,9 @@ def build(pdf_all=False):
             shutil.copy(v["dir"] / "paper.md", sdir / "paper.md")
             if (v["dir"] / "skill.md").exists():
                 shutil.copy(v["dir"] / "skill.md", sdir / "skill.md")
+            if (v["dir"] / "files").exists():
+                shutil.copytree(v["dir"] / "files", sdir / "files")
+                write(sdir / "files" / "index.html", files_page(meta, v, "../../../"))
             # PDF は版ごとに一度だけ作って papers/ に残す（出した版は変えない）
             pdf_keep = v["dir"] / "paper.pdf"
             if pdf_all or not pdf_keep.exists():

@@ -3,13 +3,15 @@
 
 新しく出す:
   python3 tools/submit.py new --md paper.md --title "..." --abstract-file abstract.txt \
-      --category math.NT [--category math.CO] [--keyword k ...] [--skill skill.md] [--figs figs/]
+      --category math.NT [--category math.CO] [--keyword k ...] [--skill skill.md] [--figs figs/] [--files dir/]
 改訂する（新しい版を足す。前の版は変えない）:
   python3 tools/submit.py revise 2612.00001 --md paper.md --comment "何を直したか" \
-      [--title "..."] [--abstract-file abstract.txt] [--skill skill.md] [--figs figs/]
+      [--title "..."] [--abstract-file abstract.txt] [--skill skill.md] [--figs figs/] [--files dir/]
 
 どちらも papers/ に書いたあと tools/build.py を回して docs/ を作り直す。
 番号は日本時間の年月（YYMM）ごとの通し番号。本文の図は ![](figs/名前.png) で参照する。
+--files はコード・データ・Lean などの付属ファイルのフォルダ。版の files/ に写り、
+https://…/ayumurxiv/src/<ID>v<n>/files/ に一覧のページつきで置かれる（コードは別のリポジトリでなく全部ここに置く。2026-12-01）。
 """
 import argparse
 import json
@@ -51,6 +53,9 @@ def put_version(vdir, a):
         shutil.copy(a.skill, vdir / "skill.md")
     if a.figs:
         shutil.copytree(a.figs, vdir / "figs")
+    if a.files:
+        shutil.copytree(a.files, vdir / "files",
+                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".lake", ".git", ".DS_Store"))
     missing = [l for l in (vdir / "paper.md").read_text(encoding="utf-8").split("](figs/")[1:]
                if not (vdir / "figs" / l.split(")")[0]).exists()]
     if missing:
@@ -58,6 +63,11 @@ def put_version(vdir, a):
         if not any(vdir.parent.iterdir()):
             vdir.parent.rmdir()
         sys.exit("本文が参照している図が figs/ に無い: " + ", ".join(m.split(")")[0] for m in missing))
+
+
+def list_files(vdir):
+    f = vdir / "files"
+    return sorted(p.relative_to(f).as_posix() for p in f.rglob("*") if p.is_file()) if f.exists() else []
 
 
 def main():
@@ -73,6 +83,7 @@ def main():
         s.add_argument("--abstract-file", required=(name == "new"))
         s.add_argument("--skill")
         s.add_argument("--figs")
+        s.add_argument("--files", help="付属ファイル（コード・データ・Lean）のフォルダ")
         if name == "new":
             s.add_argument("--category", action="append", required=True)
             s.add_argument("--keyword", action="append", default=[])
@@ -90,7 +101,7 @@ def main():
                 "categories": a.category, "keywords": a.keyword, "license": a.license,
                 "versions": [{"version": 1, "date": now.isoformat(timespec="minutes"), "comment": "",
                               "title": a.title, "abstract": read_abstract(a.abstract_file),
-                              "has_skill": bool(a.skill)}],
+                              "has_skill": bool(a.skill), "files": list_files(pdir / "v1")}],
                 "also_on": []}
         (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"ayumuRxiv:{pid}v1 を作った")
@@ -103,7 +114,7 @@ def main():
         meta["versions"].append({"version": n, "date": now.isoformat(timespec="minutes"), "comment": a.comment,
                                  "title": a.title or last["title"],
                                  "abstract": read_abstract(a.abstract_file) if a.abstract_file else last["abstract"],
-                                 "has_skill": bool(a.skill)})
+                                 "has_skill": bool(a.skill), "files": list_files(pdir / f"v{n}")})
         (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"ayumuRxiv:{a.id}v{n} を足した")
     subprocess.run([sys.executable, str(ROOT / "tools" / "build.py")], check=True)
