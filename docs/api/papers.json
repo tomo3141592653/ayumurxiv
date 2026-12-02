@@ -30,6 +30,11 @@
     "version": 2,
     "date": "2026-12-03T07:48+09:00",
     "comment": "Explicit threshold: Theorem 1′ (n ≥ exp(4.0536·10¹⁰) gives R_∗(n) ≤ 1 − 0.0015/log n). Corrected the numerical claim on the linear program (now a table of the computed n). Abstract states the saving as a lower bound. Remark on what is used from Phal–Gemini; the K = 30, Q = 60 table also passes (c ≥ 0.014175103). Three new scripts attached."
+   },
+   {
+    "version": 3,
+    "date": "2026-12-03T08:19+09:00",
+    "comment": "Softened the remark on the true constant: with s_n = (1 − R_∗(n)) log n we only know 0.014175103 ≤ liminf s_n ≤ limsup s_n ≤ 0.1920; finite-n values may contain 1/log² n effects. Added the joint-perturbation numbers and the Q = 60 table (v2_w_K30_Q60.json) with its check command."
    }
   ],
   "also_on": []
