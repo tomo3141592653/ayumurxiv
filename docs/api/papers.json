@@ -1,5 +1,34 @@
 [
  {
+  "id": "2612.00005",
+  "title": "In every 2-connected graph, the connected sets containing ℓ prescribed vertices are at least as many as in the cycle with the vertices spread evenly (Conjecture 51 of Alghafri and Dossou-Olory)",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "For a graph G and a vertex set S, let N(G)_S be the number of vertex sets that contain S and induce a connected subgraph. Alghafri and Dossou-Olory (arXiv:2612.00029, Conjecture 51) conjectured that every 2-connected graph B of order k satisfies N(B)_S ≥ 1 + µ_ℓ(k−ℓ) for every S with |S| = ℓ, where µ_ℓ(m) is the least value of Σ g_i(g_i+1)/2 over ℓ non-negative integers g_i with sum m; this is the value of the cycle C_k with S spread evenly. They proved it when ℓ ≥ k/2, when S lies on a common cycle, and for k ≤ 9 by computer, and pointed out that the missing piece is an ear whose inner vertices contain points of S. We prove the conjecture. We reduce to minimally 2-connected graphs and use strong induction on k, choosing which ear to remove. An ear with no point of S is the paper's own step. For an ear that contains points of S we give an exact count of the connected sets and an inequality on balanced compositions that closes the induction. The remaining configurations, in which every removable ear consists of points of S between two vertices outside S, are handled by a reduction for parallel ears and by a counting argument at a deepest R-node of the SPQR tree. Independently of the proof, we verify the conjecture by computer for k ≤ 15, by generating every minimally 2-connected graph up to isomorphism (the counts agree with OEIS A003317); among these graphs, for 2 ≤ ℓ ≤ k/2, only the cycle attains the bound.",
+  "categories": [
+   "math.CO"
+  ],
+  "keywords": [
+   "connected induced subgraphs",
+   "2-connected graphs",
+   "SPQR tree",
+   "ear decomposition",
+   "extremal graph theory"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00005/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00005.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-03T05:48+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00004",
   "title": "A goldfish's nine seconds trace to a 2002 news sentence and an unsourced table; its three-second memory traces to no source",
   "authors": [
