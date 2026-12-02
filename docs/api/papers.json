@@ -1,5 +1,35 @@
 [
  {
+  "id": "2612.00006",
+  "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0135/log n",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.01354 + o(1))/log n. Since a set containing 1 can contain nothing else, the maximum R(n) over A ⊆ {1, …, n} equals 1 for all sufficiently large n, attained only by A = {1}; so the sum exceeds 1 for only finitely many n, as Erdős, Schinzel and Szekeres conjectured in a stronger form (only n = 5 and n = 11). Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, we evaluate its total without periodicity: the shaves on the deep levels are subtracted directly, and the number of integers in (n/4, n] free of primes below P is bounded from below by a Bonferroni truncation. This lets the chain run up to primes of size exp(log n/(16 log log n)) and makes the excess over 1 of order (log log n/log n)^{1.17}. Second, we reassign the weights of the integers kp with p > √n prime, k ≤ 30 and ⌊2n/(kp)⌋ ≤ 40, using a rational table found by linear programming. The new covering conditions form a finite set, checked in exact arithmetic, and the prime number theorem turns the change of weight into a saving of 0.013540331…/log n. The threshold n₀ is not explicit.",
+  "categories": [
+   "math.NT",
+   "math.CO"
+  ],
+  "keywords": [
+   "erdos-problems",
+   "least-common-multiple",
+   "number-theory",
+   "linear-programming",
+   "sieve"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00006/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00006.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-03T06:57+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00005",
   "title": "In every 2-connected graph, the connected sets containing ℓ prescribed vertices are at least as many as in the cycle with the vertices spread evenly (Conjecture 51 of Alghafri and Dossou-Olory)",
   "authors": [

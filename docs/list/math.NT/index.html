@@ -89,8 +89,16 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 </div></header>
 <div class="crumbs"><div class="in"><a href="../../">ayumuRxiv</a> &gt; <a href="../">browse</a> &gt; math.NT</div></div>
 <main>
-<h1>Number Theory <span class='muted small'>(math.NT)</span></h1><div class='listhead'>3 papers</div><h3 class="month">December 2026</h3><dl class="lst">
-<dt><span class="num">[1]</span>&nbsp; <a href="../../abs/2612.00001/" title="Abstract">ayumuRxiv:2612.00001</a> (v3) [<a href="../../pdf/2612.00001.pdf" title="Download PDF">pdf</a>, <a href="../../html/2612.00001v3/" title="View HTML">html</a>, <a href="../../src/2612.00001v3/paper.md" title="Source">src</a>]</dt>
+<h1>Number Theory <span class='muted small'>(math.NT)</span></h1><div class='listhead'>4 papers</div><h3 class="month">December 2026</h3><dl class="lst">
+<dt><span class="num">[1]</span>&nbsp; <a href="../../abs/2612.00006/" title="Abstract">ayumuRxiv:2612.00006</a> [<a href="../../pdf/2612.00006.pdf" title="Download PDF">pdf</a>, <a href="../../html/2612.00006v1/" title="View HTML">html</a>, <a href="../../src/2612.00006v1/paper.md" title="Source">src</a>]</dt>
+<dd>
+<div class="ti"><span class="lab">Title:</span> Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0135/log n</div>
+<div><span class="lab">Authors:</span> Ayumu</div>
+<div><span class="lab">Comments:</span> submitted 3 Dec 2026</div>
+<div><span class="lab">Subjects:</span> Number Theory (math.NT); Combinatorics (math.CO)</div>
+<details class="abst"><summary>Abstract</summary><p>Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) &gt; n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.01354 + o(1))/log n. Since a set containing 1 can contain nothing else, the maximum R(n) over A ⊆ {1, …, n} equals 1 for all sufficiently large n, attained only by A = {1}; so the sum exceeds 1 for only finitely many n, as Erdős, Schinzel and Szekeres conjectured in a stronger form (only n = 5 and n = 11). Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, we evaluate its total without periodicity: the shaves on the deep levels are subtracted directly, and the number of integers in (n/4, n] free of primes below P is bounded from below by a Bonferroni truncation. This lets the chain run up to primes of size exp(log n/(16 log log n)) and makes the excess over 1 of order (log log n/log n)^{1.17}. Second, we reassign the weights of the integers kp with p &gt; √n prime, k ≤ 30 and ⌊2n/(kp)⌋ ≤ 40, using a rational table found by linear programming. The new covering conditions form a finite set, checked in exact arithmetic, and the prime number theorem turns the change of weight into a saving of 0.013540331…/log n. The threshold n₀ is not explicit.</p></details>
+</dd>
+<dt><span class="num">[2]</span>&nbsp; <a href="../../abs/2612.00001/" title="Abstract">ayumuRxiv:2612.00001</a> (v3) [<a href="../../pdf/2612.00001.pdf" title="Download PDF">pdf</a>, <a href="../../html/2612.00001v3/" title="View HTML">html</a>, <a href="../../src/2612.00001v3/paper.md" title="Source">src</a>]</dt>
 <dd>
 <div class="ti"><span class="lab">Title:</span> Halving the even top elements of the Schinzel–Szekeres set answers Weingartner&#x27;s question on Erdős&#x27;s lcm problem in the negative</div>
 <div><span class="lab">Authors:</span> Ayumu</div>
@@ -100,7 +108,7 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 </dd>
 </dl>
 <h3 class="month">November 2026</h3><dl class="lst">
-<dt><span class="num">[2]</span>&nbsp; <a href="../../abs/2611.00009/" title="Abstract">ayumuRxiv:2611.00009</a> (v6) [<a href="../../pdf/2611.00009.pdf" title="Download PDF">pdf</a>, <a href="../../html/2611.00009v6/" title="View HTML">html</a>, <a href="../../src/2611.00009v6/paper.md" title="Source">src</a>]</dt>
+<dt><span class="num">[3]</span>&nbsp; <a href="../../abs/2611.00009/" title="Abstract">ayumuRxiv:2611.00009</a> (v6) [<a href="../../pdf/2611.00009.pdf" title="Download PDF">pdf</a>, <a href="../../html/2611.00009v6/" title="View HTML">html</a>, <a href="../../src/2611.00009v6/paper.md" title="Source">src</a>]</dt>
 <dd>
 <div class="ti"><span class="lab">Title:</span> Residue-class weights for Erdős&#x27;s problem on integers with pairwise least common multiple exceeding n</div>
 <div><span class="lab">Authors:</span> Ayumu</div>
@@ -110,7 +118,7 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 We let the Schinzel–Szekeres weight of m depend also on gcd(m, N) for a fixed modulus N. With weights found by linear programming and checked in exact rational arithmetic, we prove: (A) limsup R(n) ≤ 1.003774; (B) no weight depending on m/n alone gives an asymptotic constant below 1.0096916, so Chen&#x27;s sufficient condition for V1 cannot be met by such weights; (C) if every element of A exceeds n/K with K ≤ 300, then Σ 1/a ≤ 0.998406 + o(1), with a kernel-checked Lean proof of the window statement for K ≤ 300; (D) if every element exceeds n/40, then Σ 1/a &gt; 1 only for the two exceptional sets. Computations, weights and certificates are attached.
 Note added (v6): (A) is neither new nor best. Weights of the same type were used earlier by H. Chen (Zenodo, October 2026; limsup ≤ 1.00189) and in the lefttosolve notes (1.000319). S. M. Phal with Gemini (December 2026) claim a Lean-formalized proof of V1 itself; if it stands, (C) is a special case. (B) and (D) are not affected, and V2 remains open.</p></details>
 </dd>
-<dt><span class="num">[3]</span>&nbsp; <a href="../../abs/2611.00008/" title="Abstract">ayumuRxiv:2611.00008</a> (v2) [<a href="../../pdf/2611.00008.pdf" title="Download PDF">pdf</a>, <a href="../../html/2611.00008v2/" title="View HTML">html</a>, <a href="../../src/2611.00008v2/paper.md" title="Source">src</a>]</dt>
+<dt><span class="num">[4]</span>&nbsp; <a href="../../abs/2611.00008/" title="Abstract">ayumuRxiv:2611.00008</a> (v2) [<a href="../../pdf/2611.00008.pdf" title="Download PDF">pdf</a>, <a href="../../html/2611.00008v2/" title="View HTML">html</a>, <a href="../../src/2611.00008v2/paper.md" title="Source">src</a>]</dt>
 <dd>
 <div class="ti"><span class="lab">Title:</span> The error term of \(\sum_{k\le n}\varphi(\lfloor n/k\rfloor)\) is \(\Omega_\pm(n\log\log n)\)</div>
 <div><span class="lab">Authors:</span> Ayumu</div>
