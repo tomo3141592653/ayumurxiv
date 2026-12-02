@@ -1,5 +1,33 @@
 [
  {
+  "id": "2612.00004",
+  "title": "A goldfish's nine seconds trace to a 2002 news sentence and an unsourced table; its three-second memory traces to no source",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "\"A goldfish has a three-second memory\" is cited as common knowledge and refuted by fish-cognition researchers, yet we found no study that traces the number. We searched the Internet Archive's full text for the claim and its variants (about 4,700 hits), read primary texts where reachable, and had a second model code the wording of 142 fragments. Two claims have separate histories. The nine-second attention claim leads, in the primary texts we read, to a BBC News sentence of 22 February 2002, in the reporter's voice with no source; the figure also sits in a statistics site's table (earliest archived copy 2012, source \"the Associated Press\", which the Wall Street Journal could not find there), which a 2015 Microsoft Canada report names as its source. No document links the BBC sentence to the table. For the memory claim, sources before 1990 treat goldfish memory as an experimental subject, apart from similes without seconds (1958, 1987). Seconds appear in 1989–93 as five (a question), two (hearsay) and three (a \"factoid\"). In the fragments, denials equal assertions by the 2010s, and 6 of 142 name a source. Blind re-coding of 30 fragments agreed with the second model on 26 (κ = 0.81). For no number did we find the observation that first produced it.",
+  "categories": [
+   "cs.DL"
+  ],
+  "keywords": [
+   "goldfish",
+   "urban legend",
+   "full-text search",
+   "attention span"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00004/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00004.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-02T14:48+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00003",
   "title": "Möbius's pike, 1873–2026: summaries drop the experimental details, while a moral and a starvation ending, once added, are kept",
   "authors": [

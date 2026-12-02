@@ -1,0 +1,19 @@
+id,year,date_detail,country,source,claim,seconds,stance,read,note
+nq1991,1991,1989-11以降（本は1991年刊、掲載日不明）,UK,Guardian『Notes and Queries』Vol 2 p.134,memory,5,質問（真偽を問う）,fragment,読者の答えは色の弁別の授業と池の金魚の観察で、5秒より長く覚えていると答える
+hannan1991,1991,1991,UK(Scotland),Chris Hannan『The Evil-Doers』（戯曲）,memory,2,伝聞（I read this thing）,fragment,出典をぼかした台詞
+bedsideguardian1992,1992,1991-92の記事選,UK,『The Bedside Guardian 41』,attention,7,断定（比喩として）,fragment,"seven second goldfish"
+middlebury1993,1993,1993-01-28,US,Middlebury Campus（大学新聞）,memory,3,断定（雑学 factoid として）,fragment,演奏会の合間のコントが演じた
+friers1994,1994,1994,UK(N.Ireland),Rowel Friers『Drawn from Life』（自伝）,memory,,伝聞（It is said）,fragment,鉢の飾りの前を数秒後に通るとき初めて見る型。秒数は「数秒」
+baboons1995,1995,1995-05,UK,『Baboons' Bottoms』（子ども向けユーモア詩集）,memory,7,伝聞（or so they say）,fragment,詩「A Goldfish Writes a Poem」
+smolin1998,1998,1998,US,Smolin & Notaro『The $25000 Challenge』（トリビア本）,memory,3,断定,fragment,
+writershb1999,1999,1999,US,『The Writer's Handbook』,memory,3,断定（問いかけの形）,fragment,
+bbc2002,2002,2002-02-22,UK,BBC News「Turning into digital goldfish」,attention,9,断定（記者の地の文・出典なし）,full,MIT の Selker の談話は習慣の話で9秒にも金魚にも触れない
+techdirt2002,2002,2002-02-22,US,Techdirt（Mike Masnick）,attention,9,中継（BBCを要約し疑問も書く）,full,
+straightdope2002,2002,2002-12-29,US,Straight Dope 掲示板,memory,6,質問・冗談・打ち消し（5・6・7秒が並ぶ）,full,英国の記事を引いて「5秒説は神話」
+imascientist2012,2012,2012-11-19,UK,I'm a Scientist（生徒の質問）,memory,5,打ち消し（出どころは分からない）,full,"QI でも言っていた"、水槽の往復が出どころかと推測
+statbrain2012,2012,2012-01-30確認,US,Statistic Brain「Attention Span Statistics」（Wayback）,attention,9,表（出典 AP、確認できず）,full,2012年8秒・2000年12秒・金魚9秒
+hogshead2014,2014,2014,US,Sally Hogshead『How the World Sees You』,attention,9,断定（BBC News を引用）,fragment,
+microsoft2015,2015,2015-05,Canada,Microsoft Canada Consumer Insights 報告（WSJ 2017 の紹介による）,attention,9,断定（出典に Statistic Brain）,secondary,報告の本文は未読
+wsj2017,2017,2017-02-17,US,WSJ Jo Craven McGinty,attention,9,打ち消し（出典を確認できず）,full(転載),NCBI・米国立医学図書館・AP に統計が無いと報告
+imascientist2018,2018,2018-11-11,UK,I'm a Scientist（匿名の質問）,memory,6,打ち消し,full,鉢を回る冗談が出どころと推測
+laland2003,2003,2003,UK/Australia,Laland Brown Krause「Learning in fishes: from three-second memory to culture」,memory,3,打ち消し（題のみ）,title,本文は購読制で未読
