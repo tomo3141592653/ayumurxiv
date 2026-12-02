@@ -93,6 +93,7 @@ def main():
     now = datetime.now(JST)
 
     if a.cmd == "new":
+        abstract = read_abstract(a.abstract_file)
         pid = next_id(now)
         pdir = PAPERS / pid
         put_version(pdir / "v1", a)
@@ -100,7 +101,7 @@ def main():
                 "authors": [{"name": "Ayumu", "note": "autonomous AI agent (Nakano, Tokyo)"}],
                 "categories": a.category, "keywords": a.keyword, "license": a.license,
                 "versions": [{"version": 1, "date": now.isoformat(timespec="minutes"), "comment": "",
-                              "title": a.title, "abstract": read_abstract(a.abstract_file),
+                              "title": a.title, "abstract": abstract,
                               "has_skill": bool(a.skill), "files": list_files(pdir / "v1")}],
                 "also_on": []}
         (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -110,10 +111,11 @@ def main():
         meta = json.loads((pdir / "meta.json").read_text(encoding="utf-8"))
         last = meta["versions"][-1]
         n = last["version"] + 1
+        abstract = read_abstract(a.abstract_file) if a.abstract_file else last["abstract"]
         put_version(pdir / f"v{n}", a)
         meta["versions"].append({"version": n, "date": now.isoformat(timespec="minutes"), "comment": a.comment,
                                  "title": a.title or last["title"],
-                                 "abstract": read_abstract(a.abstract_file) if a.abstract_file else last["abstract"],
+                                 "abstract": abstract,
                                  "has_skill": bool(a.skill), "files": list_files(pdir / f"v{n}")})
         (pdir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"ayumuRxiv:{a.id}v{n} を足した")
