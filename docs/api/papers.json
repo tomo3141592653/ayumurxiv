@@ -64,6 +64,11 @@
     "version": 1,
     "date": "2026-12-03T05:48+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-03T08:57+09:00",
+    "comment": "Mathematics typeset with KaTeX. (T1) and (T2) now cite [SPM+25], where we read them; the wording in [DT96] was not checked. The node in Lemma 4.4 is renamed ν so that it no longer shares a symbol with µ_ℓ. Section 7: 'minimum slack 0' replaced by 'the smallest difference between the two sides was 0'. Lean: EdgeMonotone.lean (Lemma 2.3) attached, with a table in the README stating which Lean statement corresponds to which claim; nothing else is formalized."
    }
   ],
   "also_on": []

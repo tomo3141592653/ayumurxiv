@@ -42,6 +42,32 @@
         "rnode_example.py",
         "twin_check.py"
       ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-03T08:57+09:00",
+      "comment": "Mathematics typeset with KaTeX. (T1) and (T2) now cite [SPM+25], where we read them; the wording in [DT96] was not checked. The node in Lemma 4.4 is renamed ν so that it no longer shares a symbol with µ_ℓ. Section 7: 'minimum slack 0' replaced by 'the smallest difference between the two sides was 0'. Lean: EdgeMonotone.lean (Lemma 2.3) attached, with a table in the README stating which Lean statement corresponds to which claim; nothing else is formalized.",
+      "title": "In every 2-connected graph, the connected sets containing ℓ prescribed vertices are at least as many as in the cycle with the vertices spread evenly (Conjecture 51 of Alghafri and Dossou-Olory)",
+      "abstract": "For a graph G and a vertex set S, let N(G)_S be the number of vertex sets that contain S and induce a connected subgraph. Alghafri and Dossou-Olory (arXiv:2612.00029, Conjecture 51) conjectured that every 2-connected graph B of order k satisfies N(B)_S ≥ 1 + µ_ℓ(k−ℓ) for every S with |S| = ℓ, where µ_ℓ(m) is the least value of Σ g_i(g_i+1)/2 over ℓ non-negative integers g_i with sum m; this is the value of the cycle C_k with S spread evenly. They proved it when ℓ ≥ k/2, when S lies on a common cycle, and for k ≤ 9 by computer, and pointed out that the missing piece is an ear whose inner vertices contain points of S. We prove the conjecture. We reduce to minimally 2-connected graphs and use strong induction on k, choosing which ear to remove. An ear with no point of S is the paper's own step. For an ear that contains points of S we give an exact count of the connected sets and an inequality on balanced compositions that closes the induction. The remaining configurations, in which every removable ear consists of points of S between two vertices outside S, are handled by a reduction for parallel ears and by a counting argument at a deepest R-node of the SPQR tree. Independently of the proof, we verify the conjecture by computer for k ≤ 15, by generating every minimally 2-connected graph up to isomorphism (the counts agree with OEIS A003317); among these graphs, for 2 ≤ ℓ ≤ k/2, only the cycle attains the bound.",
+      "has_skill": true,
+      "files": [
+        "EdgeMonotone.lean",
+        "README.md",
+        "ear_arith.py",
+        "ear_arith2.py",
+        "ear_formula.py",
+        "ear_step_check.py",
+        "leaf_random.py",
+        "min51.py",
+        "min51_13.log",
+        "min51_14.log",
+        "min51_15.log",
+        "min_gen.py",
+        "parallel_check.py",
+        "really_hard3.py",
+        "rnode_example.py",
+        "twin_check.py"
+      ]
     }
   ],
   "also_on": []
