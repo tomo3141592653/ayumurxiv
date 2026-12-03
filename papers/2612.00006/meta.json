@@ -96,6 +96,29 @@
         "v2_w_K30_Q40.json",
         "v2_w_K30_Q60.json"
       ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-03T15:00+09:00",
+      "comment": "Explicit threshold of Theorem 1′ lowered from exp(5.24·10⁵) to exp(4.8·10⁴) (constant 0.0014 instead of 0.0015). Version 4 used Fan's error term with the factor (log y)^{3/4}; the actual factor is (log y)^{−3/4}, which lets Lemma I′ start at log P ≥ 250 (window [u − 0.015, u]). The interval-arithmetic scripts take new options (--exact, --ymin, --win).",
+      "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0135/log n",
+      "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.01354 + o(1))/log n. Since a set containing 1 can contain nothing else, the maximum R(n) over A ⊆ {1, …, n} equals 1 for all sufficiently large n, attained only by A = {1}; so the sum exceeds 1 for only finitely many n, as Erdős, Schinzel and Szekeres conjectured in a stronger form (only n = 5 and n = 11). Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, we evaluate its total without periodicity: the shaves on the deep levels are subtracted directly, and the number of integers in (n/4, n] free of primes below P is bounded from below by a Bonferroni truncation. This lets the chain run up to primes of size exp(log n/(16 log log n)) and makes the excess over 1 of order (log log n/log n)^{1.17}. Second, we reassign the weights of the integers kp with p > √n prime, k ≤ 30 and ⌊2n/(kp)⌋ ≤ 40, using a rational table found by linear programming. The new covering conditions form a finite set, checked in exact arithmetic, and the prime number theorem turns the change of weight into a saving of at least (0.013540331… − o(1))/log n. The statement holds for all n ≥ exp(4.8·10⁴) with 0.0014 in place of 0.01354 + o(1); for this explicit form the chain is run up to n^{1/3}, and the deep levels are counted with Fan's explicit estimate for rough numbers.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "v2_lambda_k.py",
+        "v2_lemma2_error.py",
+        "v2_level4_rows.py",
+        "v2_n0_rigorous.py",
+        "v2_n0_rigorous_fan.py",
+        "v2_n0_tail.py",
+        "v2_perturb.py",
+        "v2_perturb_sol_phal_K30_Q40.npz",
+        "v2_phal_base.py",
+        "v2_verify.py",
+        "v2_w_K30_Q40.json",
+        "v2_w_K30_Q60.json"
+      ]
     }
   ],
   "also_on": [],
