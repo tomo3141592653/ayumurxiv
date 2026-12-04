@@ -1,5 +1,35 @@
 [
  {
+  "id": "2612.00007",
+  "title": "Cave scallops record floods when wall dissolution is fast enough to form them",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "Scallop lengths on cave walls are used to reconstruct past flow, and at the Glomdal conduit in Norway the discharge they record is exceeded less than 2 % of the time. We ask why a pattern shaped by a fluctuating discharge records the floods. Because one flood dissolves only micrometres of a wall whose relief is millimetres to centimetres, the wall responds to the forcing averaged over the flow-duration curve; a pseudo-spectral test confirms first-order convergence of switched to averaged dynamics for smooth profiles. We solve the linear dissolution instability of Claudin, Durán & Andreotti (2017) and average it with the measured flow-duration curve and dissolution partition at Glomdal. With laboratory (PWP) kinetics and a friction velocity proportional to discharge, the averaged instability selects discharges exceeded 9–34 % of the time, and a perturbation grows by at most 4 % while the wall retreats the 2 cm in which the scallops there renew themselves. With kinetics fast enough to grow the pattern (rate constant above about 3×10⁻⁴ m s⁻¹), the selected discharge is exceeded 1.3–4.4 % of the time, against 0.9 % and 2.2 % for the scallops on the measured and glacier-corrected curves; the spread comes mainly from floods beyond the 21-month record. A higher wall shear at low flow, or a chemical shut-off in which floods dissolve a few hundred times faster than low flows, also moves the selection to the floods but leaves growth as slow. A nonlinearity that does not depend on discharge and lengthens the pattern by merging cells cannot move the selection towards the floods. The flood record of scallops is thus tied to Covington's scallop paradox: for the flow regime of Glomdal, kinetics that let the pattern grow in centimetres of retreat also make it select the floods.",
+  "categories": [
+   "physics.flu-dyn",
+   "physics.geo-ph"
+  ],
+  "keywords": [
+   "cave scallops",
+   "dissolution instability",
+   "karst",
+   "flow-duration curve",
+   "averaging"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00007/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00007.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-04T13:51+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00006",
   "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0144/log n",
   "authors": [
