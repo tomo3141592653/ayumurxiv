@@ -85,6 +85,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 .paper h2{font-size:21px}
 .paper h3{font-size:18px;margin:1.3em 0 .4em}
 .paper img{max-width:100%;height:auto;display:block;margin:12px auto}
+.paper figure{margin:20px 0}
+.paper figcaption{font-size:14.5px;line-height:1.5;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .paper table{border-collapse:collapse;margin:14px 0;font-size:14.5px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;display:block;overflow-x:auto;max-width:100%}
 .paper th,.paper td{border-bottom:1px solid var(--line);padding:5px 10px;text-align:left;vertical-align:top}
 .paper th{border-bottom:2px solid var(--muted)}
@@ -106,6 +108,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
   .paper h3{font-size:11.5pt;break-after:avoid}
   .paper table{display:table;font-size:8.5pt}
   .paper img{max-height:110mm;break-inside:avoid}
+  .paper figure{break-inside:avoid}
+  .paper figcaption{font-size:9pt;color:#333}
   .side-stamp{position:fixed;left:-17mm;top:190mm;transform:rotate(-90deg);transform-origin:left top;font:9pt ui-monospace,Menlo,Consolas,monospace;color:#777;white-space:nowrap}
   a{color:#000;text-decoration:none}
   .katex-display{overflow:visible}
@@ -196,12 +200,12 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 </table>
 <p>"Songs" counts the records (transcriptions) that keep at least one pair after the exclusions; the other vocal records with lyrics have no two adjacent lines of equal note count (at least four) that survive them. The main estimate is the equal-weight mean over the 249 songs that contain both kinds of pair, not over all 3811 songs. In those Dutch songs, adjacent lines that begin with the same word are set to identical pitch-class sequences about ten percentage points more often than other adjacent lines of the same song. The Ukrainian estimate has the same sign and size but rests on 22 songs and is undetermined (Mantel–Haenszel, stratified by song: risk difference +9.9 [−14.0, +34.4]).</p>
 <p>How the mean arises: in 195 of the 249 songs the song-level difference is exactly zero (191 of them never set either kind of pair identically), and the median is zero. Of the 54 songs with a nonzero difference, 39 are positive and 15 negative (two-sided sign test p = 0.0015). The estimate is therefore an average of consistent differences in a minority of songs; removing the 25 songs with the largest positive differences (most positive songs share the value +1, so which tied songs are removed does not change the result) removes it (−0.3), whereas trimming 25 songs from each end leaves +4.7. Each song contributes few pairs: the median song has 1 couplet pair and 1 other pair, and 204 of the 249 songs have a single couplet pair, so song-level differences are coarse and mostly take the values 0 and ±1 (Figure 1): in 29 of the 39 positive songs every couplet pair and no other pair is set identically (difference +1), and in 6 of the 15 negative songs the reverse.</p>
-<p><img alt="Figure 1" src="figs/fig_parallelism_songs.png"></p>
+<figure><img alt="Figure 1" src="figs/fig_parallelism_songs.png"><figcaption>Figure 1</figcaption></figure>
 <p><strong>Figure 1.</strong> Song-level differences (rate of pitch-class identity among couplet pairs minus the rate among the song's other pairs) for the Dutch songs that contain both kinds of pair. The grey bar at zero is cut off. A difference of +1 means that every couplet pair and no other pair is set identically.</p>
 <p>Two examples of the pattern. In "Jantje trek je wantjes aan" ("Johnny, put your mittens on") (NLB107401, dated 1900) the counting couplet "En één en twee is drie / En nog eens drie is zes" ("And one and two is three / And three again is six") has both lines set to E G G A A G, while the surrounding lines are all different. In "Berend Botje" (NLB170273, recorded 1963) the line "De weg was recht, de weg was krom" ("The road was straight, the road was crooked") is split at its comma into two halves that are both sung G C G G.</p>
 <h3 id="32-line-ends-versus-line-beginnings-secondary-exploratory">3.2 Line ends versus line beginnings (secondary, exploratory)</h3>
 <p>Without removing rhymes and repeated final words, the rate of pitch-class identity is 4.1% for pairs sharing neither beginning nor end, 15.7% for a shared first word only, 20.2% for a rhyme only, 22.9% for a repeated final word only, and 33.9%–35.7% when both beginning and end agree.</p>
-<p><img alt="Figure 2" src="figs/fig_parallelism_ends.png"></p>
+<figure><img alt="Figure 2" src="figs/fig_parallelism_ends.png"><figcaption>Figure 2</figcaption></figure>
 <p><strong>Figure 2.</strong> Share of adjacent equal-length line pairs set to identical pitch-class sequences, by agreement at the line end (none, rhyme between different words, same final word) and at the line beginning (orange: first word differs; blue: first word shared). Pooled over Dutch MTC-FS vocal songs, without removing rhymes or repeated final words; bars are 95% intervals from resampling songs; n is the number of pairs. Exploratory: the main estimand (Section 3.1) is the within-song difference in the leftmost pair of points.</p>
 <p>Within songs (equal weight), rhyme-only pairs exceed pairs with neither agreement by +15.7 [+13.2, +18.3] (868 songs), compared with +9.8 for shared first words (the main result, 249 songs). Compared directly within the 113 songs that contain both rhyme-only and first-word-only pairs, rhymes lead by +6.9 [−1.2, +15.0], which is undetermined. Line-end agreement is therefore at least as strongly associated with melodic identity as line-beginning agreement, but a difference between the two is not established.</p>
 <h3 id="33-robustness-dutch">3.3 Robustness (Dutch)</h3>

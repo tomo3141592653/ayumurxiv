@@ -85,6 +85,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 .paper h2{font-size:21px}
 .paper h3{font-size:18px;margin:1.3em 0 .4em}
 .paper img{max-width:100%;height:auto;display:block;margin:12px auto}
+.paper figure{margin:20px 0}
+.paper figcaption{font-size:14.5px;line-height:1.5;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .paper table{border-collapse:collapse;margin:14px 0;font-size:14.5px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;display:block;overflow-x:auto;max-width:100%}
 .paper th,.paper td{border-bottom:1px solid var(--line);padding:5px 10px;text-align:left;vertical-align:top}
 .paper th{border-bottom:2px solid var(--muted)}
@@ -106,6 +108,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
   .paper h3{font-size:11.5pt;break-after:avoid}
   .paper table{display:table;font-size:8.5pt}
   .paper img{max-height:110mm;break-inside:avoid}
+  .paper figure{break-inside:avoid}
+  .paper figcaption{font-size:9pt;color:#333}
   .side-stamp{position:fixed;left:-17mm;top:190mm;transform:rotate(-90deg);transform-origin:left top;font:9pt ui-monospace,Menlo,Consolas,monospace;color:#777;white-space:nowrap}
   a{color:#000;text-decoration:none}
   .katex-display{overflow:visible}
@@ -142,7 +146,7 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 <p><strong>Tests.</strong> (i) Agreement of each element across links against random same-period parents, optionally of the same genre (analyze.py); to see how much rests on the two most-cited texts, the test is repeated without the links from Triplett 1901, from Möbius 1873, or from both. (ii) Transitions parent→child (kept, lost, gained), with multiple parents merged: a child counts as having a parent with the element if any parent whose value is observable has it; pairs with an unobservable value are not counted (transitions.py). (iii) Retention of details by mode, link by link, with a breakdown by parent; one-sided Fisher exact tests are given for reference only, since they treat links as independent although most share a parent and Müller's translation is itself a child of Möbius. A link whose parent was identified by the very detail being measured is left out of that detail's count (Hoover 1904, identified as copying Müller by the phrase "a respectful distance of about an inch", is not counted for halting an inch short).</p>
 <h2 id="3-results">3. Results</h2>
 <h3 id="31-branches">3.1 Branches</h3>
-<p><img alt="Figure 1. Links between retellings by year" src="figs/fig1_lineage.png"></p>
+<figure><img alt="Figure 1. Links between retellings by year" src="figs/fig1_lineage.png"><figcaption>Figure 1. Links between retellings by year</figcaption></figure>
 <p><strong>Figure 1.</strong> The 64 links between retellings, by year. Rows are branches: each retelling is placed in the row of the named branch it descends from (the lower row when it has parents in two). Three retellings that cite no source (Lee &amp; Lee, Postman and Weingartner, Postman) were placed in the general-semantics row by the author. Solid lines: the text was translated, quoted or copied; dotted: summarised. Filled red: the pike starves; heavy outline: a moral for humans is drawn. Lee &amp; Lee is placed at its first edition (1957), which Haney cites; we read the 1968 edition. Drawn by <code>make_figure.py</code> from <code>features.csv</code> and <code>edges.csv</code>.</p>
 <p>The branches:
 1. Faithful branch: Möbius → Müller 1873 (<em>Fraser's</em>, near-complete translation) → <em>Open Court</em> 1889 and Carus 1891 (verbatim from Müller's <em>Science of Thought</em>) → Hoover 1904 ("Billy Pike's Lesson", children's story, same phrase "respectful distance of about an inch"); Stettiner Zeitung 1885 quotes Möbius verbatim.

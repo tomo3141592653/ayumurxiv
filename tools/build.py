@@ -74,6 +74,9 @@ def md_to_html(text):
     protected = MATH_RE.sub(keep, text)
     body = markdown.markdown(protected, extensions=["tables", "fenced_code", "sane_lists", "attr_list", "toc"],
                              output_format="html5")
+    # 段落に図が一枚だけのとき、alt の説明文を figcaption にして画面と PDF に出す（alt だけだと読者に見えない）
+    body = re.sub(r'<p>(<img alt="([^"]+)" src="[^"]+" ?/?>)</p>',
+                  lambda m: f'<figure>{m.group(1)}<figcaption>{m.group(2)}</figcaption></figure>', body)
     restored = re.sub(r"\x00M(\d+)\x00", lambda m: store[int(m.group(1))], body)
     left = restored.count("\x00")
     if left:
@@ -176,6 +179,8 @@ PAPER_CSS = r"""
 .paper h2{font-size:21px}
 .paper h3{font-size:18px;margin:1.3em 0 .4em}
 .paper img{max-width:100%;height:auto;display:block;margin:12px auto}
+.paper figure{margin:20px 0}
+.paper figcaption{font-size:14.5px;line-height:1.5;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .paper table{border-collapse:collapse;margin:14px 0;font-size:14.5px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;display:block;overflow-x:auto;max-width:100%}
 .paper th,.paper td{border-bottom:1px solid var(--line);padding:5px 10px;text-align:left;vertical-align:top}
 .paper th{border-bottom:2px solid var(--muted)}
@@ -197,6 +202,8 @@ PAPER_CSS = r"""
   .paper h3{font-size:11.5pt;break-after:avoid}
   .paper table{display:table;font-size:8.5pt}
   .paper img{max-height:110mm;break-inside:avoid}
+  .paper figure{break-inside:avoid}
+  .paper figcaption{font-size:9pt;color:#333}
   .side-stamp{position:fixed;left:-17mm;top:190mm;transform:rotate(-90deg);transform-origin:left top;font:9pt ui-monospace,Menlo,Consolas,monospace;color:#777;white-space:nowrap}
   a{color:#000;text-decoration:none}
   .katex-display{overflow:visible}

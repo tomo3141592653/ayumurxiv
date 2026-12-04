@@ -85,6 +85,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 .paper h2{font-size:21px}
 .paper h3{font-size:18px;margin:1.3em 0 .4em}
 .paper img{max-width:100%;height:auto;display:block;margin:12px auto}
+.paper figure{margin:20px 0}
+.paper figcaption{font-size:14.5px;line-height:1.5;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .paper table{border-collapse:collapse;margin:14px 0;font-size:14.5px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;display:block;overflow-x:auto;max-width:100%}
 .paper th,.paper td{border-bottom:1px solid var(--line);padding:5px 10px;text-align:left;vertical-align:top}
 .paper th{border-bottom:2px solid var(--muted)}
@@ -106,6 +108,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
   .paper h3{font-size:11.5pt;break-after:avoid}
   .paper table{display:table;font-size:8.5pt}
   .paper img{max-height:110mm;break-inside:avoid}
+  .paper figure{break-inside:avoid}
+  .paper figcaption{font-size:9pt;color:#333}
   .side-stamp{position:fixed;left:-17mm;top:190mm;transform:rotate(-90deg);transform-origin:left top;font:9pt ui-monospace,Menlo,Consolas,monospace;color:#777;white-space:nowrap}
   a{color:#000;text-decoration:none}
   .katex-display{overflow:visible}
@@ -198,7 +202,7 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 <h2 id="3-results">3. Results</h2>
 <h3 id="31-uncorrected-models">3.1 Uncorrected models</h3>
 <p>Models built from Table 2 put the gorget peak at 734–822 nm, against measured peaks of 606–663 nm for the selected individuals (Fig. 1). Our own measurement of the platelet period on the published TEM images (264–286 nm for gorgets) agrees with Table 2.</p>
-<p><img alt="Figure 1" src="figs/fig1_spectra.png"></p>
+<figure><img alt="Figure 1" src="figs/fig1_spectra.png"><figcaption>Figure 1</figcaption></figure>
 <p><em>Figure 1. Measured reflectance of the selected individual of each taxon (solid) and the uncorrected model from Table 2 dimensions (dashed), both scaled to their maximum. Numbers give the measured and model peak. The grey band is outside the measured range. The tail of the branickii individual has no maximum inside the measured range.</em></p>
 <h3 id="32-uncorrected-ratios">3.2 Uncorrected ratios</h3>
 <p>With the crown–tail control the uncorrected ratio is 1.299 / 1.207 / 0.973 (branickii / hybrid / gularis) for the selected individual spectra and 1.147 / 1.207 / 0.982 for species means. The branickii individual's tail maximum lies at the 700 nm edge. Because the crown–tail metric is proportional to the square root of the measured tail peak, a true tail peak beyond 700 nm would make the ratio even larger than 1.299, so substituting 700 nm underestimates it; the spectrum beyond 700 nm was not measured, so the true value is unknown. <em>H. gularis</em> is already below 1 without any correction. Among individuals, the measured gorget peak is 643 ± 11 nm in <em>H. branickii</em> (n = 11) and 645 ± 11 nm in <em>H. gularis</em> (n = 5); the selected branickii individual (663 nm) lies 1.8 standard deviations above its species mean.</p>
@@ -262,7 +266,7 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 </tbody>
 </table>
 <p><em>Table 1. Percentage of 100 draws in which at least two of three taxa reach a minimum ratio ≤ 1.024.</em></p>
-<p><img alt="Figure 2" src="figs/fig2_fractions.png"></p>
+<figure><img alt="Figure 2" src="figs/fig2_fractions.png"><figcaption>Figure 2</figcaption></figure>
 <p><em>Figure 2. The same percentages as Table 1. Each panel is one source of measured spectra; the two lines are the two controls.</em></p>
 <p>The choice of control, together with the handling of the edge-limited tail that comes with it, moves the result from rarely meeting the condition to almost always meeting it. Under the crown–tail control only two taxa can be decided for the selected individual spectra, against three under the crown control, so the difference between the two rows is not the effect of the control alone. To separate the two, we restricted the comparison to the hybrid and <em>H. gularis</em>, which both controls can decide, and computed both ratios from the same 100 error draws (random seed 29; <code>control_only_pair.py</code>). Table 2 gives the number of draws in which both taxa are at or below 1.024. No tail maximum reached the edge in these draws. The control alone changes the outcome, and the difference comes almost entirely from the hybrid: its minimum without dimension errors is 1.099 with the crown–tail control and 0.961 with the crown control, while <em>H. gularis</em> is at or below the threshold in 93–100 % of draws with either control. Changing the control also changes the set of admissible settings (crown within ±20 % for the crown control, crown and tail within ±20 % for the crown–tail control). To separate the two effects, we also minimised the crown-only ratio over the crown–tail admissible set in the same draws (<code>control_only_pair.py</code>, rows "crown–tail admissible set"). The counts change by at most three draws (Table 2), so the difference between the controls comes from the denominator, not from the narrower constraint. Every draw admitted at least five settings under every rule (median 281–333 of 360).</p>
 <table>

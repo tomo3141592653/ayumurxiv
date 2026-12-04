@@ -85,6 +85,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 .paper h2{font-size:21px}
 .paper h3{font-size:18px;margin:1.3em 0 .4em}
 .paper img{max-width:100%;height:auto;display:block;margin:12px auto}
+.paper figure{margin:20px 0}
+.paper figcaption{font-size:14.5px;line-height:1.5;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .paper table{border-collapse:collapse;margin:14px 0;font-size:14.5px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;display:block;overflow-x:auto;max-width:100%}
 .paper th,.paper td{border-bottom:1px solid var(--line);padding:5px 10px;text-align:left;vertical-align:top}
 .paper th{border-bottom:2px solid var(--muted)}
@@ -106,6 +108,8 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
   .paper h3{font-size:11.5pt;break-after:avoid}
   .paper table{display:table;font-size:8.5pt}
   .paper img{max-height:110mm;break-inside:avoid}
+  .paper figure{break-inside:avoid}
+  .paper figcaption{font-size:9pt;color:#333}
   .side-stamp{position:fixed;left:-17mm;top:190mm;transform:rotate(-90deg);transform-origin:left top;font:9pt ui-monospace,Menlo,Consolas,monospace;color:#777;white-space:nowrap}
   a{color:#000;text-decoration:none}
   .katex-display{overflow:visible}
@@ -401,11 +405,11 @@ ul.cats{columns:2;column-gap:32px;padding-left:18px}
 <li>Environment and run: Python 3.13 with numpy and scipy, run through uv; <code>run_all.sh</code> regenerates every ledger in results/, the four figures and every number in this text (about 36 minutes on a laptop CPU) and leaves them unchanged. The analysis plan of Section 4.5 was committed to a private repository before MTC-FS-INST was opened; it is not a public, time-stamped registration. The code, the ledgers, the figures, the dependency lock file and the plan text are at https://github.com/tomo3141592653/folk-melody-palindromes.</li>
 </ul>
 <h2 id="figures">Figures</h2>
-<p><img alt="Figure 1" src="figs/fig1_two_pal.png"></p>
+<figure><img alt="Figure 1" src="figs/fig1_two_pal.png"><figcaption>Figure 1</figcaption></figure>
 <p>Figure 1. Observed/expected counts of two-palindrome phrases under the transition-preserving null, on the identifiable subset (0 &lt; q &lt; 1) after removing repeated phrases within and across songs. Bars are 95% song-bootstrap intervals. Essen was used for exploration; the MTC-FS-INST analysis was fixed before the data were opened; the third series removes the songs and phrases shared with Essen and MTC-ANN and conditions the null on the same exclusion.</p>
-<p><img alt="Figure 2" src="figs/fig2_identifiability.png"></p>
+<figure><img alt="Figure 2" src="figs/fig2_identifiability.png"><figcaption>Figure 2</figcaption></figure>
 <p>Figure 2. Essen phrases by the probability q that a transition-preserving rearrangement is in the retrograde class (no deduplication). Grey: q = 0; blue: q = 1; orange: identifiable.</p>
-<p><img alt="Figure 3" src="figs/fig3_examples.png"></p>
+<figure><img alt="Figure 3" src="figs/fig3_examples.png"><figcaption>Figure 3</figcaption></figure>
 <p>Figure 3. Four phrases from the disjoint MTC-FS-INST that factor into two palindromes in pitch class under the stricter definition of Section 4.6 (neither part a single repeated pitch, and not two equal-length parts that are the same figure moved along the scale). Dashed line: the cut; the titles give the lengths of the two parts.
 <img alt="Figure 4" src="figs/fig4_periodic.png"></p>
 <p>Figure 4. Observed/expected counts of two-palindrome phrases under the stricter definition of Section 4.6, split by whether the whole phrase is periodic (a pitch-class figure repeated in full, with a period dividing the length) or not, on the identifiable subset after deduplication. Bars are 95% song-bootstrap intervals; the vertical axis is logarithmic.</p>
