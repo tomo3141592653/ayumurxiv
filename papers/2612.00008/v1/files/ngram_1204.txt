@@ -1,0 +1,22 @@
+## 猿 M_apparatus（1970〜1993）  型: climb the {} / climb a {} / climbed the {} / climbed a {} / up the {}
+値                  頻度(百万語あたり)    最多との比  言い直しの版
+stairs                 0.5640    1.000  元E
+ladder                 0.2744    0.486  8
+steps                  0.2506    0.444  3
+staircase              0.0270    0.048  1
+pole                   0.0191    0.034  元H
+
+## カエル F_cold_start（1870〜1911）  型: in {} water / into {} water
+値                  頻度(百万語あたり)    最多との比  言い直しの版
+cold                   1.6274    1.000  7
+warm                   0.4751    0.292  元
+tepid                  0.0723    0.044  1
+lukewarm               0.0364    0.022  0
+cool                   0.0155    0.009  1
+
+## カエル F_boil_jump（1870〜1950）  型: into {} water / in {} water
+値                  頻度(百万語あたり)    最多との比  言い直しの版
+hot                    1.0374    1.000  3
+boiling                0.7346    0.708  0
+scalding               0.0113    0.011  0
+

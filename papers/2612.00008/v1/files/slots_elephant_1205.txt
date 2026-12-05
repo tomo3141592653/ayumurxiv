@@ -1,0 +1,11 @@
+枠                    版   値つき   値の種類 起点  値（初出の年と版の出典の書き方）
+E_anchor            90    90     10  なし  stake(1924 E1924 none); peg(1955 E1955 none); tree(1981 E1981Gl none); estaca(1992 E1992 none); iron stake(1994 E1994Pa unseen); post(1996 E1996Mi generic); heavy stake(2001 E2001No unseen); big stake(2002 E2002Mo unseen); tent stake(2004 E2004Br unseen); wooden stake(2009 E2009Wi unseen)
+E_tie               63    63      8  なし  cord(1924 E1924 none); chain(1932 E1932 generic); rope(1976 E1976 first_person); tether(1983 E1983Wa unseen); cadena(1992 E1992 none); bicycle chain(1992 E1992Yo unseen); string(1997 E1997Pa unseen); shackle(2003 E2003Ja unseen)
+E_could_pull        24     1      1  なし  as big as a telephone pole(1983 E1983 none)
+E_weight            11    11      9  なし  several tons(1979 E1979Jp first_person); thousands of pounds(1983 E1983 none); two-ton(1984 E1984Mc unseen); 300-pound baby(1988 E1988Co unseen); 6,000-pound(1989 E1989Fe unseen); 2,000 pound(1992 E1992Yo unseen); ten-ton(1997 E1997Je generic); 10-ton(2003 E2003Co same_author); four-ton(2008 E2008Mr unseen)
+E_lift_ton           8     8      4  なし  pick up a ton load with trunk(1976 E1976 first_person); lift hundreds of pounds with its trunk(1979 E1979St unseen); uproot trees, pull a railway car(1983 E1983 none); arrancar un árbol de cuajo(1994 E1994 first_person)
+E_duration           7     7      6  なし  18 years(1932 E1932 generic); a year(1965 E1965 same_author); several days(1983 E1983 none); months(1988 E1988Ri unseen); días(1994 E1994 first_person); two or three years(1998 E1998Jo unseen)
+E_place              5     5      3  なし  St. Louis(1965 E1965 same_author); Africa(1981 E1981Gl none); India(1983 E1983 none)
+E_stake_size         3     3      3  なし  3 ft iron(1983 E1983 none); six to twelve inches(1986 E1986Ab first_person); eighteen-inch(2001 E2001Wh unseen)
+E_chain_length       1     1      1  なし  4 foot(1982 E1982So unseen)
+E_height             1     1      1  なし  nine feet(1987 E1987Lo first_person)

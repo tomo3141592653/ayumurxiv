@@ -1,0 +1,30 @@
+F1935F1    ← F1935Rich  共通の枠 1 替わった 0  
+F1949      ← F1949McK   共通の枠 0 替わった 0  
+E1965      ← E1958      共通の枠 1 替わった 0  
+E2008      ← E1994      共通の枠 3 替わった 0  
+E2011P     ← E1994      共通の枠 2 替わった 0  
+M1999Swe   ← M1994Ham   共通の枠 4 替わった 0  
+M2003Uns   ← M2003Gro   共通の枠 6 替わった 0  
+M2004Isb   ← M2003Gro   共通の枠 6 替わった 0  
+M2004Jon   ← M2003Gro   共通の枠 6 替わった 0  
+M2005Jos   ← M1994Ham   共通の枠 5 替わった 1  M_punish: shower → water spray
+M2005Min   ← M2003Gro   共通の枠 6 替わった 0  
+M2006Jou   ← M2000Max   共通の枠 5 替わった 0  
+M2006Bae   ← M1998Bae   共通の枠 2 替わった 0  
+M2007Joh   ← M2003Gro   共通の枠 6 替わった 0  
+M2007Met   ← M2003Gro   共通の枠 6 替わった 0  
+M2008Isb   ← M2003Gro   共通の枠 6 替わった 0  
+M2008Max   ← M2000Max   共通の枠 6 替わった 0  
+M2010Syn   ← M2000Kau   共通の枠 7 替わった 2  M_punish_target: all → climber; M_reaction: pull down → attack
+M2010Val   ← M2003Gro   共通の枠 6 替わった 0  
+M2011QSA   ← M2003Gro   共通の枠 6 替わった 0  
+M2011Nic   ← M2003Gro   共通の枠 6 替わった 0  
+M2011Suc   ← M2010Par   共通の枠 3 替わった 0  
+M2011The   ← M2007The   共通の枠 2 替わった 0  
+M2012Val   ← M2003Gro   共通の枠 6 替わった 0  
+M2012Tiy   ← M1994Ham   共通の枠 3 替わった 0  
+M2012Jim   ← M2003Gro   共通の枠 4 替わった 1  M_apparatus: stairs → ladder
+M2000Pow   ← M1999Gar   共通の枠 2 替わった 0  
+M2002Arc   ← M1999Gar   共通の枠 3 替わった 1  M_punish_target: all → others
+
+合計: 共通の枠 119、替わらなかった 114（0.96）

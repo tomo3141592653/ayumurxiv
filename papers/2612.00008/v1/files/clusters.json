@@ -1,0 +1,111 @@
+{
+ "_rule": "plan.md 規則 11。英語の意味に直し、強さ・大きさの形容（ice-, freezing, large, long narrow, deep）と単数複数を落として同じ意味の値をまとめる。数値は単位をそろえる。系統の元の版の値と同じ塊に入る値は「元にある」とみなす。",
+ "frog": {
+  "F_cold_start": {
+   "cool": "cold",
+   "tepid": "cold",
+   "cool deep pot": "cold",
+   "room temperature": "cold",
+   "lukewarm": "cold"
+  },
+  "F_boil_jump": {
+   "boiling": "hot",
+   "hot pot": "hot"
+  }
+ },
+ "monkey": {
+  "M_apparatus": {
+   "steps": "stairs",
+   "staircase": "stairs",
+   "stepladder": "ladder"
+  },
+  "M_enclosure": {
+   "large cage": "cage",
+   "long narrow cage": "cage",
+   "enclosure": "cage",
+   "room-sized cage": "cage"
+  },
+  "M_reward": {
+   "banana": "bananas"
+  },
+  "M_punish": {
+   "cold water spray": "water spray",
+   "ice-cold water spray": "water spray",
+   "ice-cold water douse": "water spray",
+   "cold water in faces": "water spray",
+   "squirt": "water spray",
+   "cold shower": "shower",
+   "freezing shower": "shower",
+   "cold water hose": "hose",
+   "hose": "hose",
+   "ice-cold water fire hose": "hose",
+   "fire hose": "hose",
+   "water spray": "water spray",
+   "shower": "shower",
+   "douse": "water spray",
+   "water drench": "water spray",
+   "water jets": "water spray",
+   "cold blast of air": "air"
+  },
+  "M_reaction": {
+   "pull down": "pull down",
+   "drag down": "pull down",
+   "attack": "attack",
+   "beat": "attack",
+   "beat up": "attack",
+   "thrash": "attack",
+   "leap on": "attack"
+  },
+  "M_experimenter": {
+   "researchers": "researchers",
+   "scientists": "researchers",
+   "scientist": "researchers",
+   "social scientists": "researchers",
+   "experimenter": "researchers",
+   "professors": "researchers",
+   "behavioural scientists": "researchers",
+   "experimenters": "researchers"
+  },
+  "M_species": {
+   "ape": "ape",
+   "gorilla": "ape"
+  }
+ },
+ "elephant": {
+  "E_duration": {
+   "días": "days",
+   "several days": "days"
+  },
+  "E_lift_ton": {
+   "arrancar un árbol de cuajo": "uproot trees"
+  },
+  "E_anchor": {
+   "estaca": "stake",
+   "peg": "stake",
+   "iron stake": "stake",
+   "tent stake": "stake",
+   "wooden stake": "stake",
+   "heavy stake": "stake",
+   "big stake": "stake"
+  },
+  "E_tie": {
+   "cadena": "chain",
+   "cord": "rope",
+   "cuerda": "rope",
+   "soga": "rope",
+   "string": "rope",
+   "shackle": "chain",
+   "bicycle chain": "chain"
+  },
+  "E_weight": {
+   "two-ton": "2 t",
+   "ten-ton": "10 t",
+   "10-ton": "10 t",
+   "four-ton": "4 t",
+   "6,000-pound": "3 t",
+   "2,000 pound": "1 t",
+   "thousands of pounds": "数 t",
+   "300-pound baby": "子象 0.15 t"
+  }
+ }
+}

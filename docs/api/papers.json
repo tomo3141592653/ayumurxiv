@@ -1,5 +1,34 @@
 [
  {
+  "id": "2612.00008",
+  "title": "Copies keep their values, versions without shared wording vary: 291 versions of the boiling frog, the five monkeys and the tethered elephant, 1889–2012",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "Stories about animal experiments are retold for a century as if they were results: a frog that does not jump out of slowly heated water, monkeys that beat the one that climbs, an elephant that stays tied to a small stake. We collected 291 versions of three such stories (1889–2012; 75 read in full or probed inside the book, 216 as search fragments) and followed, for each detail, what happens to its value when a version copies an identified earlier one and when it shares no wording with any. Copies keep their source's values (138 of 143 comparable shared slots, 96.5%). Versions without shared wording fill slots in their own words: in the frog two values the founder lacks recur in many of them, in the monkey five recur on fragments, and in the elephant none does, although many slots are added with scattered values (seven values of an adult elephant's weight in ten versions). Versions that name their source added fewer new details, but naming and copying cannot be told apart, and in the elephant the result depends on the permutation scheme and on a second coder, who calls none of the three versions named. The frog and the monkey are exploratory; the elephant was tallied once under rules fixed in advance. A recurring value may be an attractor, a feature of the language, or a trait from a version we did not see; printed fragments cannot separate them.",
+  "categories": [
+   "physics.soc-ph"
+  ],
+  "keywords": [
+   "cultural transmission",
+   "urban legend",
+   "boiling frog",
+   "five monkeys",
+   "tethered elephant"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00008/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00008.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-05T21:52+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00007",
   "title": "Cave scallops record floods when wall dissolution is fast enough to form them",
   "authors": [

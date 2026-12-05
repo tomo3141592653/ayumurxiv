@@ -1,0 +1,49 @@
+1889 F1889    generic      新しい枠 ['F_dead', 'F_nopain', 'F_slow'] 新しい値 [] （蓄え）
+1895 F1895    origin       新しい枠 ['F_fig', 'F_law', 'F_nomove', 'F_rate', 'F_robbie', 'F_strange', 'F_time', 'F_warm_jump'] 新しい値 [] （蓄え）
+1896 F1896R   generic      新しい枠 ['F_sudden_jump'] 新しい値 [] 
+1897 F1897P   named        新しい枠 [] 新しい値 [] 
+1902 F1902M   named        新しい枠 ['F_attention'] 新しい値 [] 
+1902 F1902J   none         新しい枠 [] 新しい値 [] 
+1903 F1903S   named        新しい枠 [] 新しい値 [] 
+1905 F1905    generic      新しい枠 [] 新しい値 [] 
+1907 F1907    same_author  新しい枠 ['F_apparatus'] 新しい値 [] 
+1908 F1908    generic      新しい枠 [] 新しい値 [] 
+1909 F1909K   generic      新しい枠 [] 新しい値 [] 
+1910 F1910    none         新しい枠 [] 新しい値 [] 
+1911 F1911    generic      新しい枠 [] 新しい値 [] 
+1912 F1912P   first_person 新しい枠 ['F_cold_start'] 新しい値 [] 
+1912 F1912R   generic      新しい枠 [] 新しい値 [] 
+1912 F1912C   named        新しい枠 [] 新しい値 [] 
+1913 F1913    none         新しい枠 [] 新しい値 [] 
+1915 F1915    named        新しい枠 [] 新しい値 [] 
+1921 F1921S   same_author  新しい枠 [] 新しい値 [] 
+1924 F1924D   none         新しい枠 ['F_adapt'] 新しい値 [] 
+1925 F1925W   generic      新しい枠 [] 新しい値 [] 
+1927 F1927M   generic      新しい枠 [] 新しい値 [] 
+1929 F1929H   none         新しい枠 [] 新しい値 [] 
+1929 F1929RD  none         新しい枠 [] 新しい値 [] 
+1929 F1929PI  none         新しい枠 ['F_groggy'] 新しい値 ['F_cold_start=room temperature'] 
+1932 F1932K   same_author  新しい枠 [] 新しい値 [] 
+1934 F1934    generic      新しい枠 [] 新しい値 [] 
+1935 F1935Rich none         新しい枠 ['F_could_escape'] 新しい値 [] 
+1935 F1935F1  named        新しい枠 [] 新しい値 [] 
+1936 F1936M   named        新しい枠 [] 新しい値 [] 
+1949 F1949McK generic      新しい枠 ['F_natural_alert'] 新しい値 [] 
+1949 F1949    named        新しい枠 [] 新しい値 [] 
+1951 F1951    generic      新しい枠 ['F_boil_jump'] 新しい値 ['F_cold_start=cool', 'F_dead=almost'] 
+1953 F1953    generic      新しい枠 [] 新しい値 [] 
+1957 F1957    generic      新しい枠 [] 新しい値 [] 
+1959 F1959AO  first_person 新しい枠 [] 新しい値 ['F_cold_start=tepid'] 
+1959 F1959PW  generic      新しい枠 [] 新しい値 ['F_boil_jump=boiling'] 
+1960 F1960    generic      新しい枠 [] 新しい値 [] 
+1962 F1962    generic      新しい枠 [] 新しい値 [] 
+1963 F1963L   generic      新しい枠 ['F_paddles'] 新しい値 ['F_boil_jump=hot pot', 'F_cold_start=cool deep pot'] 
+1965 F1965    generic      新しい枠 ['F_tried'] 新しい値 [] 
+1966 F1966    generic      新しい枠 [] 新しい値 [] 
+
+出典の書き方ごと（蓄えを除く）: 版の数、版あたりの新しい枠、版あたりの新しい値
+  first_person n= 2  枠 0.50  値 0.50
+  generic      n=19  枠 0.26  値 0.26
+  named        n= 8  枠 0.12  値 0.00
+  none         n= 8  枠 0.38  値 0.12
+  same_author  n= 3  枠 0.33  値 0.00

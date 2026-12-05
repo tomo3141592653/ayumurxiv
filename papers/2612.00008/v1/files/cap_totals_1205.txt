@@ -1,0 +1,48 @@
+## frog: 組×年代 61、上限 40 に達した 7
+  degree_per_second_frog   1925-1934: 総数 1465（取得 40）
+  degree_per_second_frog   1935-1944: 総数 1444（取得 40）
+  degree_per_second_frog   1945-1954: 総数 1719（取得 40）
+  degree_per_second_frog   1955-1964: 総数 2196（取得 40）
+  degree_per_second_frog   1965-1974: 総数 2421（取得 40）
+  degree_per_second_frog   1975-1984: 総数 1580（取得 40）
+  degree_per_second_frog   1985-1990: 総数 1092（取得 40）
+## monkey: 組×年代 24、上限 60 に達した 9
+  five_monkeys             1990-1999: 総数 390（取得 60）
+  five_monkeys             2000-2005: 総数 269（取得 60）
+  five_monkeys             2006-2012: 総数 263（取得 60）
+  ice_cold_water           1990-1999: 総数 9015（取得 60）
+  ice_cold_water           2000-2005: 総数 7528（取得 60）
+  ice_cold_water           2006-2012: 総数 10995（取得 60）
+  new_monkey               1990-1999: 総数 389（取得 60）
+  new_monkey               2000-2005: 総数 358（取得 60）
+  new_monkey               2006-2012: 総数 503（取得 60）
+## elephant: 組×年代 93、上限 40 に達した 27
+  circus_elephant_stake    1900-1939: 総数 776（取得 40）
+  circus_elephant_stake    1940-1959: 総数 669（取得 40）
+  circus_elephant_stake    1960-1969: 総数 298（取得 40）
+  circus_elephant_stake    1970-1979: 総数 294（取得 40）
+  circus_elephant_stake    1980-1984: 総数 171（取得 40）
+  circus_elephant_stake    1985-1989: 総数 244（取得 40）
+  circus_elephant_stake    1990-1994: 総数 321（取得 40）
+  circus_elephant_stake    1995-1999: 総数 385（取得 40）
+  circus_elephant_stake    2000-2005: 総数 405（取得 40）
+  circus_elephant_stake    2006-2012: 総数 542（取得 40）
+  small_stake              1900-1939: 総数 1082（取得 40）
+  small_stake              1940-1959: 総数 564（取得 40）
+  small_stake              1960-1969: 総数 461（取得 40）
+  small_stake              1970-1979: 総数 286（取得 40）
+  small_stake              1980-1984: 総数 125（取得 40）
+  small_stake              1985-1989: 総数 193（取得 40）
+  small_stake              1990-1994: 総数 223（取得 40）
+  small_stake              1995-1999: 総数 278（取得 40）
+  small_stake              2000-2005: 総数 295（取得 40）
+  small_stake              2006-2012: 総数 404（取得 40）
+  ton_elephant_stake       1900-1939: 総数 247（取得 40）
+  ton_elephant_stake       1970-1979: 総数 96（取得 40）
+  ton_elephant_stake       1985-1989: 総数 49（取得 40）
+  ton_elephant_stake       1990-1994: 総数 75（取得 40）
+  ton_elephant_stake       1995-1999: 総数 103（取得 40）
+  ton_elephant_stake       2000-2005: 総数 137（取得 40）
+  ton_elephant_stake       2006-2012: 総数 172（取得 40）
+
+注（12/5 3時57分）: 総数は 12/5 の索引での値（12/4 の取得時とは少し違いうる）。カエルの語の AND の組は本の中に散った語の雑音が多い。象は集計前なので総数だけを測り、上限の先の中身は見ていない（規則 21e、24 冊の外は数えない）。

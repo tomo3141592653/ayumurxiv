@@ -1,0 +1,61 @@
+full-full F1897P     ← F1895      元の枠 10  F_fig:消えた F_strange:消えた F_robbie:消えた
+full-full F1903S     ← F1895      元の枠 10  F_fig:消えた F_law:消えた F_strange:消えた F_robbie:消えた
+full-full F1905      ← F1897P     元の枠 7  F_rate:消えた F_time:消えた
+full-full F1907      ← F1895      元の枠 10  F_strange:消えた F_robbie:消えた
+full-full F1908      ← F1903S     元の枠 7  F_attention:消えた
+full-full F1911      ← F1903S     元の枠 7  F_warm_jump:消えた F_slow:消えた
+full-full F1915      ← F1903S     元の枠 7  F_attention:消えた
+full-full F1921S     ← F1903S     元の枠 7  
+full-full F1929RD    ← F1929H     元の枠 3  
+full-full F1932K     ← F1909K     元の枠 3  
+full-full F1934      ← F1911      元の枠 5  
+full-full F1936M     ← F1911      元の枠 5  
+full-full F1962      ← F1959PW    元の枠 4  
+other     E1965      ← E1958      元の枠 7  E_nuts:消えた E_anchor:消えた
+other     E2008      ← E1994      元の枠 16  E_stake_shallow:消えた E_chain_thick:消えた E_reason_trained:消えた E_counterq:消えた E_tie:消えた
+other     E2011P     ← E1994      元の枠 16  E_chain_thick:消えた E_duration:消えた E_tie:消えた
+other     M1999Swe   ← M1994Ham   元の枠 9  M_apparatus:消えた M_none_wet:消えた M_punish_target:消えた M_reaction:消えた
+other     M2003Uns   ← M2003Gro   元の枠 8  
+other     M2004Isb   ← M2003Gro   元の枠 8  
+other     M2004Jon   ← M2003Gro   元の枠 8  
+other     M2005Jos   ← M1994Ham   元の枠 9  M_punish:替わった M_replace:消えた M_punish_target:消えた M_reaction:消えた
+other     M2005Min   ← M2003Gro   元の枠 8  
+other     M2006Jou   ← M2000Max   元の枠 7  M_reaction:消えた
+other     M2006Bae   ← M1998Bae   元の枠 5  M_apparatus:消えた M_punish:消えた
+other     M2007Joh   ← M2003Gro   元の枠 8  
+other     M2007Met   ← M2003Gro   元の枠 8  
+other     M2008Isb   ← M2003Gro   元の枠 8  
+other     M2008Max   ← M2000Max   元の枠 7  
+other     M2010Syn   ← M2000Kau   元の枠 8  M_punish_target:替わった M_reaction:替わった
+other     M2010Val   ← M2003Gro   元の枠 8  
+other     M2011QSA   ← M2003Gro   元の枠 8  
+other     M2011Nic   ← M2003Gro   元の枠 8  
+other     M2011Suc   ← M2010Par   元の枠 5  M_punish_stop:消えた
+other     M2011The   ← M2007The   元の枠 5  M_number:消えた M_enclosure:消えた M_none_wet:消えた
+other     M2012Val   ← M2003Gro   元の枠 8  
+other     M2012Tiy   ← M1994Ham   元の枠 9  M_number:消えた M_enclosure:消えた M_replace:消えた M_none_wet:消えた M_punish_target:消えた M_reaction:消えた
+other     M2012Jim   ← M2003Gro   元の枠 8  M_apparatus:替わった M_punish:消えた M_punish_target:消えた
+other     M2000Pow   ← M1999Gar   元の枠 7  M_reward:消えた M_apparatus:消えた M_punish:消えた M_punish_target:消えた M_reason_tradition:消えた
+other     M2002Arc   ← M1999Gar   元の枠 7  M_enclosure:消えた M_reward:消えた M_punish:消えた M_punish_target:替わった
+other     E1968S     ← E1968M     元の枠 2  
+other     E2001Ma    ← E1993Sc    元の枠 2  
+other     E2002Sa    ← E1993Sc    元の枠 2  
+other     E2003Jo    ← E1998Jo    元の枠 2  
+other     E2007Fe    ← E1989Fe    元の枠 7  E_anchor:消えた E_small_stake:消えた E_thin_tie:消えた E_weight:消えた
+other     E2007Pr    ← E2006Ge    元の枠 4  
+other     E2003Co    ← E1988Co    元の枠 4  E_weight:替わった
+other     F1975Ol    ← F1967CR    元の枠 3  
+other     F1983Pe    ← F1970Do    元の枠 2  F_slow:消えた
+other     F1988St    ← F1985St    元の枠 3  
+
+== full-full
+  値の枠 22: 同じ 20、消えた 2
+  有無の枠 63: 同じ 50、消えた 13
+
+== other
+  値の枠 160: 同じ 125、替わった 6、消えた 29
+  有無の枠 84: 同じ 68、消えた 16
+
+== 型ごと（カエルの全文どうし 13 組、codebook.md の型）
+① 細部: 残った 62・消えた 6（68）。② 理由の説明: 残った 8・消えた 9（17）。Fisher の正確検定 p=0.00016（記述として。親を共有する組が多く独立でない）
+消えた②: F_strange×3・F_robbie×3（Scripture の写し）、F_law×1、F_attention×2（Scott の写し）。消えた①: F_fig×2、F_warm_jump、F_slow、F_rate、F_time

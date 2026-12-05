@@ -1,0 +1,12 @@
+## E_anchor 1880〜1923
+tied to a {}         tree(34.1) > stake(25.1) > post(15.1) > peg(0.8)
+chained to a {}      post(4.0) > tree(3.6) > stake(2.9) > peg(0.0)
+tethered to a {}     tree(1.9) > stake(1.5) > post(0.8) > peg(0.4)
+a small {}           tree(338.4) > post(32.1) > stake(13.5) > peg(6.6)
+pull up the {}       stake(0.7) > tree(0.6) > peg(0.1) > post(0.1)
+## E_tie 1880〜1923
+tied with a {}       string(14.9) > rope(6.1) > cord(4.4) > chain(1.1) > shackle(0.0)
+fastened with a {}   string(3.1) > chain(2.5) > cord(1.4) > rope(1.1) > shackle(0.0)
+a thin {}            cord(7.7) > string(4.3) > rope(3.5) > chain(2.1) > shackle(0.0)
+a small {}           rope(25.3) > chain(23.0) > cord(18.4) > string(9.7) > shackle(0.2)
+by a {}              chain(405.1) > rope(222.6) > cord(220.6) > string(202.7) > shackle(4.9)

@@ -1,0 +1,13 @@
+F1897P	founder:1個 検出	bare:3個 検出
+F1903S	founder:2個 検出	bare:5個 検出
+F1905	founder:1個 検出	bare:1個 見落とし
+F1907	founder:1個 検出	bare:5個 検出
+F1908	founder:4個 検出	bare:5個 検出
+F1911	founder:当たらず	bare:5個 検出
+F1915	founder:2個 検出	bare:3個 検出
+F1921S	founder:2個 検出	bare:5個 検出
+F1929RD	founder:当たらず	bare:1個 検出
+F1932K	founder:当たらず	bare:当たらず
+F1934	founder:当たらず	bare:2個 検出
+F1936M	founder:当たらず	bare:2個 検出
+F1962	founder:当たらず	bare:2個 検出

@@ -1,0 +1,24 @@
+E1968M	僕 - / none	agy - / unseen	Same 1968 text as C5, not a copy; fragments omit the full parable and any source
+E1982So	僕 - / unseen	agy - / none	Unique wording; opens with rhetorical question and closes with 'this story', men
+E1983	僕 - / none	agy - / none	Same 1983 Sprague Log text as C7; complete printed passage states no source.
+E1987Cl	僕 - / unseen	agy - / unseen	Distinct wording from C8; snippets cut off the opening sentence where a source c
+E1988Co	僕 - / unseen	agy - / unseen	Same 1988 text as C9, not a copy; gap before parable hides how it is introduced.
+E1992Yo	僕 - / unseen	agy - / unseen	Distinct wording (bicycle chain, 2,000 pounds); snippets start mid-sentence, omi
+E1994	僕 - / first_person	agy - / first_person	Same 1994 Spanish text as C13; first-person narrator reflects on seeing the chai
+E1995Al	僕 - / unseen	agy - / unseen	Distinct wording from earlier candidates; snippet starts mid-sentence, hiding an
+E1995Er	僕 - / unseen	agy - / none	Unique wording; heading leads directly into the parable and moral with no source
+E1998Ne	僕 - / unseen	agy - / unseen	Unique phrasing ('silly little peg'); single short snippet does not show source 
+E1998Sh	僕 - / unseen	agy - / unseen	No candidate wording match; single brief snippet omits surrounding passage where
+E1999Do	僕 - / unseen	agy - / unseen	Distinct wording from earlier candidates; snippets begin mid-sentence and omit h
+E1999Ha	僕 - / unseen	agy - / none	Distinct wording; opens directly with rhetorical circus question and tells story
+E2000Ra	僕 - / unseen	agy - / none	Unique Aunt Jean anecdote; told as a third-person narrative with no external sou
+E2003Wi	僕 - / unseen	agy - / none	Distinct wording; transitions directly ('You see, when...') into the parable wit
+E2004Gh	僕 - / unseen	agy - / none	Distinct wording; transitions directly ('Think about a baby circus elephant') wi
+E2007Pr	僕 E2006Ge / unseen	agy E2006Ge / unseen	Copies 16 consecutive words from 2006 C15; tiny snippet omits surrounding contex
+E2009Ch	僕 - / unseen	agy - / unseen	No candidate wording match; single truncated snippet ends mid-sentence and omits
+E2009Od	僕 - / unseen	agy - / none	Unique wording; opens with rhetorical circus question and tells full story witho
+E2012Ma	僕 - / unseen	agy - / generic	Unique wording about mahouts; attributes story to an unnamed documentary ('watch
+写しか言い直しか: 一致 1.00、κ=1.00
+出典の書き方: 一致 0.55、κ=0.15
+
+注（12/5 5時52分）: 写しか言い直しかは 20 版すべて一致（κ=1.00、写しは 1 版）。出典の書き方は一致 0.55、κ=0.15。食い違いは主に僕の unseen（断片で出典の箇所が見えない）と agy の none（出典の言及なし）。規則 18h どおり僕の判定は変えず併記する。読みは象の集計のときに書く

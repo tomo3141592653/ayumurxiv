@@ -1,0 +1,55 @@
+E1976	retell	full	E_tie	rope	mixed
+E1983	retell	full	E_duration	several days	weaker
+E1992	retell	full	E_anchor	estaca	same
+E1992	retell	full	E_tie	cadena	mixed
+E1955	retell	probed	E_anchor	peg	weaker
+E1965	copy	probed	E_duration	a year	weaker
+E1994	retell	probed	E_duration	días	weaker
+E1994	retell	probed	E_anchor	estaca	same
+E1994	retell	probed	E_tie	cadena	mixed
+E2008	copy	probed	E_duration	días	weaker
+E2008	copy	probed	E_anchor	estaca	same
+E2011P	copy	probed	E_anchor	estaca	same
+E1987Pr	retell	fragment	E_tie	rope	mixed
+E1988Ri	retell	fragment	E_duration	months	weaker
+E1989Fe	retell	probed	E_tie	rope	mixed
+E1992Br	retell	fragment	E_tie	rope	mixed
+E1993Pa	retell	fragment	E_tie	rope	mixed
+E1993To	retell	fragment	E_tie	rope	mixed
+E1994Pa	retell	fragment	E_anchor	iron stake	stronger
+E1996Mi	retell	fragment	E_anchor	post	stronger
+E1997Pa	retell	fragment	E_tie	string	weaker
+E1998Jo	retell	probed	E_duration	two or three years	weaker
+E1998Ne	retell	fragment	E_anchor	peg	weaker
+E1999Le	retell	fragment	E_anchor	post	stronger
+E1999Ha	retell	fragment	E_tie	rope	mixed
+E1999Do	retell	fragment	E_tie	rope	mixed
+E2000Bo	retell	fragment	E_tie	rope	mixed
+E2000Ra	retell	fragment	E_tie	rope	mixed
+E2003Jo	copy	fragment	E_tie	rope	mixed
+E2003Ja	retell	fragment	E_tie	shackle	stronger
+E2003Wi	retell	fragment	E_tie	rope	mixed
+E2004Br	retell	fragment	E_anchor	tent stake	weaker
+E2004Br	retell	fragment	E_tie	rope	mixed
+E2006Ge	retell	fragment	E_tie	rope	mixed
+E2006Al	retell	fragment	E_tie	rope	mixed
+E2007Fe	copy	fragment	E_tie	rope	mixed
+E2007Pr	copy	fragment	E_tie	rope	mixed
+E2008Mr	retell	fragment	E_tie	rope	mixed
+E2009Sc	retell	fragment	E_anchor	tree	stronger
+E2009Sc	retell	fragment	E_tie	rope	mixed
+E2009Su	retell	fragment	E_tie	rope	mixed
+E2009Wi	retell	fragment	E_anchor	wooden stake	same
+E1992Yo	retell	fragment	E_tie	bicycle chain	mixed
+E2001No	retell	fragment	E_anchor	heavy stake	stronger
+E2002Mo	retell	fragment	E_anchor	big stake	stronger
+E1981Gl	retell	probed	E_anchor	tree	stronger
+E1983Wa	retell	probed	E_tie	tether	mixed
+E1997St	copy	probed	E_anchor	estaca	same
+E1997St	copy	probed	E_tie	cadena	mixed
+E2007An	retell	probed	E_tie	rope	mixed
+E2011Ha	retell	probed	E_tie	rope	mixed
+E2011Di	copy	probed	E_anchor	estaca	same
+E2011Di	copy	probed	E_tie	cadena	mixed
+retell {'mixed': 23, 'weaker': 8, 'same': 3, 'stronger': 8}
+copy {'weaker': 2, 'same': 4, 'mixed': 5}

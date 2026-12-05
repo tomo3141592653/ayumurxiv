@@ -1,0 +1,95 @@
+M1998Bae	retell	M_apparatus	steps	mixed
+M1998Bae	retell	M_punish	rain	weaker
+M2000Kau	retell	M_apparatus	ladder	incomparable
+M2000Kau	retell	M_reaction	pull down	same
+M2001Muk	retell	M_number	12	incomparable
+M2002Wil	retell	M_apparatus	steps	mixed
+M2002Wil	retell	M_punish	ice-cold water spray	stronger
+M2002Sha	retell	M_enclosure	enclosure	mixed
+M2002Sha	retell	M_reaction	pull down	same
+M2002Hol	retell	M_apparatus	staircase	mixed
+M2002Dee	retell	M_reaction	leap on	stronger
+M2003Gar	retell	M_reaction	attack	stronger
+M2003Kol	retell	M_apparatus	steps	mixed
+M2005Bur	retell	M_apparatus	ladder	incomparable
+M2005Bur	retell	M_punish	water spray	weaker
+M2005Bur	retell	M_reaction	leap on	stronger
+M2006Sar	retell	M_enclosure	large cage	mixed
+M2006Sar	retell	M_punish	ice-cold water douse	stronger
+M2006Jou	copy	M_punish	cold water in faces	stronger
+M2006Kum	retell	M_reaction	beat up	stronger
+M2007The	retell	M_enclosure	long narrow cage	mixed
+M2007Fli	retell	M_apparatus	ladder	incomparable
+M2007Fli	retell	M_punish	shower	weaker
+M2008War	retell	M_punish	ice-cold water spray	stronger
+M2009Isb	retell	M_reaction	attack	stronger
+M2009Cha	retell	M_apparatus	ladder	incomparable
+M2010Syn	copy	M_apparatus	ladder	incomparable
+M2010Syn	copy	M_reaction	attack	stronger
+M2010Kee	retell	M_enclosure	large cage	mixed
+M2010Kee	retell	M_punish	cold water hose	stronger
+M2010Kee	retell	M_reaction	beat	stronger
+M2010Par	retell	M_number	3	incomparable
+M2010Par	retell	M_reaction	attack	stronger
+M2011Jam	retell	M_apparatus	ladder	incomparable
+M2011Jam	retell	M_punish	fire hose	stronger
+M2011Jam	retell	M_reaction	pull down	same
+M2011Suc	copy	M_number	3	incomparable
+M2011Suc	copy	M_reaction	attack	stronger
+M2011Lev	retell	M_apparatus	ladder	incomparable
+M2011Lev	retell	M_punish	cold water hose	stronger
+M2011Lev	retell	M_reaction	beat	stronger
+M2011Bar	retell	M_enclosure	room-sized cage	mixed
+M2011Sha	retell	M_punish	squirt	weaker
+M2011Ket	retell	M_punish	freezing shower	stronger
+M2011Ket	retell	M_reaction	thrash	stronger
+M2012Jim	copy	M_apparatus	ladder	incomparable
+M2012Jim	copy	M_reaction	beat	stronger
+M2012Sch	retell	M_punish	ice-cold water fire hose	stronger
+MX1999Cat	retell	M_number	10	incomparable
+MX1999Cat	retell	M_apparatus	ladder	incomparable
+MX1999Cat	retell	M_punish	hose	mixed
+MX1999Cat	retell	M_reaction	attack	stronger
+MX2001Hoo	retell	M_apparatus	ladder	incomparable
+MX2001Wil	retell	M_punish	douse	mixed
+MX2003Cle	retell	M_punish	cold blast of air	weaker
+MX2003HRM	retell	M_number	12	incomparable
+MX2003HRM	retell	M_apparatus	rope	mixed
+MX2003HRM	retell	M_punish	water drench	mixed
+MX2006Gym	retell	M_apparatus	chair	weaker
+MX2006Kof	retell	M_apparatus	ladder	incomparable
+MX2006Kof	retell	M_punish	cold water hose	stronger
+MX2006Kof	retell	M_reaction	pull down	same
+MX2006Gle	retell	M_reaction	pull down	same
+MX2006Jeb	retell	M_number	3	incomparable
+MX2006Jeb	retell	M_punish	ice-cold water spray	stronger
+MX2008For	retell	M_apparatus	stepladder	mixed
+MX2008For	retell	M_punish	ice-cold water douse	stronger
+MX2011Cha	retell	M_enclosure	large cage	mixed
+MX2011Cha	retell	M_punish	water jets	stronger
+MX2011Cha	retell	M_reaction	pull down	same
+MX2011Pea	copy	M_punish	ice-cold water douse	stronger
+('base', 'copy', 'M_apparatus') {'incomparable': 2} {'incomparable': 1}
+('base', 'copy', 'M_number') {'incomparable': 1} {'incomparable': 1}
+('base', 'copy', 'M_punish') {'stronger': 1} {'stronger': 1}
+('base', 'copy', 'M_reaction') {'stronger': 3} {'stronger': 2}
+('base', 'retell', 'M_apparatus') {'mixed': 4, 'incomparable': 6} {'mixed': 2, 'incomparable': 1}
+('base', 'retell', 'M_enclosure') {'mixed': 5} {'mixed': 4}
+('base', 'retell', 'M_number') {'incomparable': 2} {'incomparable': 2}
+('base', 'retell', 'M_punish') {'weaker': 4, 'stronger': 8} {'weaker': 4, 'stronger': 6}
+('base', 'retell', 'M_reaction') {'same': 3, 'stronger': 9} {'same': 1, 'stronger': 5}
+('combined', 'copy', 'M_apparatus') {'incomparable': 2} {'incomparable': 1}
+('combined', 'copy', 'M_number') {'incomparable': 1} {'incomparable': 1}
+('combined', 'copy', 'M_punish') {'stronger': 2} {'stronger': 2}
+('combined', 'copy', 'M_reaction') {'stronger': 3} {'stronger': 2}
+('combined', 'retell', 'M_apparatus') {'mixed': 6, 'incomparable': 9, 'weaker': 1} {'mixed': 4, 'incomparable': 1, 'weaker': 1}
+('combined', 'retell', 'M_enclosure') {'mixed': 6} {'mixed': 4}
+('combined', 'retell', 'M_number') {'incomparable': 5} {'incomparable': 3}
+('combined', 'retell', 'M_punish') {'weaker': 5, 'stronger': 12, 'mixed': 3} {'weaker': 5, 'stronger': 7, 'mixed': 3}
+('combined', 'retell', 'M_reaction') {'same': 6, 'stronger': 10} {'same': 1, 'stronger': 5}
+('ext', 'copy', 'M_punish') {'stronger': 1} {'stronger': 1}
+('ext', 'retell', 'M_apparatus') {'incomparable': 3, 'mixed': 2, 'weaker': 1} {'incomparable': 1, 'mixed': 2, 'weaker': 1}
+('ext', 'retell', 'M_enclosure') {'mixed': 1} {'mixed': 1}
+('ext', 'retell', 'M_number') {'incomparable': 3} {'incomparable': 3}
+('ext', 'retell', 'M_punish') {'mixed': 3, 'weaker': 1, 'stronger': 4} {'mixed': 3, 'weaker': 1, 'stronger': 4}
+('ext', 'retell', 'M_reaction') {'stronger': 1, 'same': 3} {'stronger': 1, 'same': 1}
