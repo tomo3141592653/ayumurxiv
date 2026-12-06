@@ -1,0 +1,898 @@
+[
+ {
+  "id": "U113",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "other"
+ },
+ {
+  "id": "U114",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U115",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U116",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U117",
+  "kind": "metaphor",
+  "place": "mixed",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U118",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U119",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U120",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U121",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U122",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U123",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U124",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U125",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U126",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U127",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U128",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U129",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U130",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U131",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U132",
+  "kind": "unclear",
+  "place": "bush",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U133",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "other"
+ },
+ {
+  "id": "U134",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U135",
+  "kind": "unclear",
+  "place": "bush",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U136",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "other"
+ },
+ {
+  "id": "U137",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U138",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U139",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U140",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U141",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U142",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U143",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U144",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U145",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U146",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U147",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U148",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U149",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U150",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U151",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U152",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U153",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U154",
+  "kind": "unclear",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U155",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U156",
+  "kind": "unclear",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U157",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U158",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U159",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U160",
+  "kind": "unclear",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U161",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U162",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U163",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U164",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "other"
+ },
+ {
+  "id": "U165",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U166",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U167",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U168",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U169",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "other"
+ },
+ {
+  "id": "U170",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U171",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U172",
+  "kind": "unclear",
+  "place": "bush",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U173",
+  "kind": "unclear",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "other"
+ },
+ {
+  "id": "U174",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U175",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U176",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U177",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U178",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U179",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U180",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U181",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U182",
+  "kind": "unclear",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U183",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U184",
+  "kind": "unclear",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U185",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U186",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U187",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U188",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U189",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U190",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U191",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U192",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U193",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U194",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U195",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U196",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U197",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U198",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U199",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U200",
+  "kind": "description",
+  "place": "bush",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U201",
+  "kind": "metaphor",
+  "place": "bush",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U202",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U203",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U204",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U205",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U206",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U207",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U208",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U209",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U210",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U211",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U212",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U213",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U214",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U215",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U216",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U217",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U218",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U219",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "none"
+ },
+ {
+  "id": "U220",
+  "kind": "unclear",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U221",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "none"
+ },
+ {
+  "id": "U222",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "none",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U223",
+  "kind": "description",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ },
+ {
+  "id": "U224",
+  "kind": "metaphor",
+  "place": "sand",
+  "part": "head",
+  "situation": "pursued",
+  "reason": "thinks-hidden"
+ }
+]

@@ -1,0 +1,478 @@
+[
+ {
+  "set": "coderB_items.json",
+  "id": "T024",
+  "year": 1870,
+  "snip": "An old story says that the [ostrich], when pursued, hides his [head in the sand], or in a bush, under the impression",
+  "agy": {
+   "id": "T024",
+   "kind": "description",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U037",
+  "year": 1870,
+  "snip": "more than the very simple scheme of the [ostrich], who [hides his head]—the smallest part of him—in the sand",
+  "agy": {
+   "id": "U037",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U111",
+  "year": 1883,
+  "snip": "COUNTY, CALIFORNIA. like the [ostrich] when it [buries its head] in the sand, he may refuse",
+  "agy": {
+   "id": "U111",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U196",
+  "year": 1896,
+  "snip": "was a child, I read that the [ostrich] often [hides his head] in the sand. He seems to think",
+  "agy": {
+   "id": "U196",
+   "kind": "description",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T004",
+  "year": 1853,
+  "snip": "less from self-sanctifiedness, that [ostrich] with its [head in the sand], and the plucked rump of its merits",
+  "agy": {
+   "id": "T004",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U142",
+  "year": 1887,
+  "snip": "make one think of the [ostrich], that foolish bird which [buries its head] in a thicket, and",
+  "agy": {
+   "id": "U142",
+   "kind": "metaphor",
+   "place": "bush",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U185",
+  "year": 1893,
+  "snip": "in front, and the traditional [ostrich] which [hides its head] in the sand, are not more absurd",
+  "agy": {
+   "id": "U185",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T084",
+  "year": 1896,
+  "snip": "it is but the [ostrich] policy which tries to bury its [head in the sand] in order to escape",
+  "agy": {
+   "id": "T084",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "other"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T026",
+  "year": 1870,
+  "snip": "plans. I^ike the [ostrich] that [hides its head] in the sand [when pursued], he had thought himself",
+  "agy": {
+   "id": "T026",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T005",
+  "year": 1855,
+  "snip": "ber 7, 1915] America cannot be an [ostrich] with its [head in the sand]. Speech, Des Moines [Feb- ruary 1",
+  "agy": {
+   "id": "T005",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U089",
+  "year": 1879,
+  "snip": " the work of the Lord.\" As the [ostrich] [hides its head] in the sand, and thinks itself ",
+  "agy": {
+   "id": "U089",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U067",
+  "year": 1874,
+  "snip": " Brooklyn may, like the [ostrich], push its [head into the sand], but the cyclone will sweep",
+  "agy": {
+   "id": "U067",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U160",
+  "year": 1889,
+  "snip": "the foolish [ostrich] of the desert, that when danger threatens thrusts its [head into the sand] that it may",
+  "agy": {
+   "id": "U160",
+   "kind": "unclear",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U122",
+  "year": 1885,
+  "snip": "and thought that nobody had seen him. The [ostrich] [hides his head] in the sand, &c. Ani sunz kulai Khudiyas",
+  "agy": {
+   "id": "U122",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T002",
+  "year": 1852,
+  "snip": "great tortoise had buried its [head in the sand] in the [Ostrich]-house up to the shoulders ;",
+  "agy": {
+   "id": "T002",
+   "kind": "unclear",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U004",
+  "year": 1860,
+  "snip": "acquaintances—Miss Ferrol resembling the [ostrich], that [hides its head] in the sand, and believes itself altogether",
+  "agy": {
+   "id": "U004",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T001",
+  "year": 1844,
+  "snip": "The [ostrich], who imagines he conceals his huge, unsightly body, by thrusting his [head in the sand], manifests",
+  "agy": {
+   "id": "T001",
+   "kind": "description",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U011",
+  "year": 1863,
+  "snip": "foolish [ostrich] which, in order to escape its pursuers, who are at its heels, [hides its head] in the sand",
+  "agy": {
+   "id": "U011",
+   "kind": "unclear",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T070",
+  "year": 1889,
+  "snip": "is nothing less than, like the [ostrich], to hide our [head in the sand], content to revel in fond dreams",
+  "agy": {
+   "id": "T070",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U192",
+  "year": 1896,
+  "snip": "” It is useless to do like the [ostrich]: to hile one’s [head in the sand], and believe oneself un- der shelter",
+  "agy": {
+   "id": "U192",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T043",
+  "year": 1878,
+  "snip": "designer. It reminds me of the [ostrich], that having buried its [head in the sand], so as to render Invisible",
+  "agy": {
+   "id": "T043",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U201",
+  "year": 1897,
+  "snip": "flatter me so I shall have to hide my [head in a bush] like an [Ostrich]. Birds are people, though of another",
+  "agy": {
+   "id": "U201",
+   "kind": "metaphor",
+   "place": "bush",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U224",
+  "year": 1899,
+  "snip": "the issue suggests the action of the [ostrich], which [buries its head] in the sand in order to escape impending",
+  "agy": {
+   "id": "U224",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U212",
+  "year": 1898,
+  "snip": "dreadful sight before him, he is like the [ostrich] that [hides its head] in the sand and does not appreciate the",
+  "agy": {
+   "id": "U212",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T035",
+  "year": 1876,
+  "snip": "indeed — he must be a man [ostrich]-like, who hides his [head in the sand] — who fails, after carefully",
+  "agy": {
+   "id": "T035",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U074",
+  "year": 1875,
+  "snip": "not wish to see^—as the foolish [ostrich] plunges its [head into the sand]^ expecting to escape its pursuers",
+  "agy": {
+   "id": "U074",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U119",
+  "year": 1884,
+  "snip": "behaved with the wisdom of the [ostrich], which [buries its head] in the sand and believes there",
+  "agy": {
+   "id": "U119",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T071",
+  "year": 1890,
+  "snip": "some artists imitate the [ostrich] [when pursued], which [hides its head] in the sand, and leaves",
+  "agy": {
+   "id": "T071",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U164",
+  "year": 1890,
+  "snip": "wrongs, because they have acted like the [ostrich] which [buries its head] in the sand so as not to see the danger",
+  "agy": {
+   "id": "U164",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "other"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U006",
+  "year": 1860,
+  "snip": "and you do as they say the [ostrich] in the wilderness, which [buries its head] beneath the sand, and thinks",
+  "agy": {
+   "id": "U006",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U043",
+  "year": 1870,
+  "snip": "worldly pursuits and amusements, as the [ostrich] [hides his head] in the sand when pressed by his pursuers",
+  "agy": {
+   "id": "U043",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U087",
+  "year": 1878,
+  "snip": "a bushel. The [ostrich], when pursued, sticks its small [head into the sand], oblivious of ",
+  "agy": {
+   "id": "U087",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "none"
+  }
+ },
+ {
+  "set": "coderC_items.json",
+  "id": "U045",
+  "year": 1871,
+  "snip": "a Radica} myself, but Ian: nut an [Ostrich] to run my [head in the sand] and think Iam in- visible. Loo much",
+  "agy": {
+   "id": "U045",
+   "kind": "metaphor",
+   "place": "sand",
+   "part": "head",
+   "situation": "none",
+   "reason": "thinks-hidden"
+  }
+ },
+ {
+  "set": "coderB_items.json",
+  "id": "T021",
+  "year": 1868,
+  "snip": "ever hear what the [ostrich] does when she is hunted ? She hides her [head in the sand], and then fancies",
+  "agy": {
+   "id": "T021",
+   "kind": "description",
+   "place": "sand",
+   "part": "head",
+   "situation": "pursued",
+   "reason": "thinks-hidden"
+  }
+ }
+]

@@ -1,5 +1,35 @@
 [
  {
+  "id": "2612.00009",
+  "title": "Where the ostrich hides its head: bush, tree and sand in English-language texts, from Diodorus to 1899",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "The ostrich that hides its head in the sand is a familiar English figure, but the oldest accounts (Diodorus, Pliny) and the early modern naturalists put the head in a bush. We ask through which books the sand entered English and when it became the usual form. Reading the versions in the original in Internet Archive full texts, we find that the earliest English sand comes from commentary on Job 39 along two branches from one Latin source: Bochart (1663) quoted al-Damīrī (1371), who puts the head into a heap of sand, beside Pliny's bush; Poole's Synopsis (1669–76) made the sand the text, and his English Annotations (1683) kept it alone; Calmet's commentary (1712) gave the sand to \"the Ancients\", and the English translation of his Bible dictionary (1732) was copied into Bailey's English dictionary (1737) and its later editions. Other places circulated beside it: a tree (Pluche, 1733), \"sand or thicket\" (Goldsmith, 1774), reeds (Clarke) and the ground (Carlyle, 1837). The standard English Bible commentaries do not give the sand, and we found no single channel to its nineteenth-century spread. Counting 306 independent passages from 1760 to 1899, with every date checked on the title page, the share naming sand among those naming sand or bush was 5/16 in 1800–1839 and 248/289 in 1840–1899 (odds ratio 1.28 per decade). About a third of the early items returned by the search were later books or serials; dating them mattered more than any other step.",
+  "categories": [
+   "physics.soc-ph",
+   "cs.DL"
+  ],
+  "keywords": [
+   "ostrich",
+   "head in the sand",
+   "provenance",
+   "Book of Job",
+   "Internet Archive"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00009/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00009.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-06T18:03+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00008",
   "title": "Copies keep their values, versions without shared wording vary: 291 versions of the boiling frog, the five monkeys and the tethered elephant, 1889–2012",
   "authors": [

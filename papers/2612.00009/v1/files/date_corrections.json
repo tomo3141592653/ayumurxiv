@@ -1,0 +1,106 @@
+{
+ "problematamundib00thom": {
+  "year": 1878,
+  "why": "David Thomas (1813-1894), Problemata mundi, London; IA date 1767 is wrong (title page: homiletic sketches, Froude and Carlyle quoted)"
+ },
+ "inspiratholyscriptnatproof.eightdiscours.pud.dl.1852.wlee.ny.rcb.1860": {
+  "year": 1854,
+  "why": "William Lee, The Inspiration of Holy Scripture, Donnellan Lectures 1852, 1st ed. 1854, IA copy New York: Carter 1860; IA date 1794 is wrong"
+ },
+ "learningtothink00oldh": {
+  "exclude": true,
+  "why": "Old Humphrey (George Mogridge, 1787-1854), Philadelphia Presbyterian Board; IA date 1800 is a placeholder, no date on title page"
+ },
+ "whatisinstinctso00newl": {
+  "exclude": true,
+  "why": "New York: Stokes; about telepathy (word from 1882); IA date 1800 is a placeholder"
+ },
+ "B-001-002-948": {
+  "exclude": true,
+  "why": "J. L. Stoddard, Rebuilding a Lost Faith, 1922"
+ },
+ "swissfamilyrobin0000joha_t8m9": {
+  "exclude": true,
+  "why": "modern Nelson edition, date unknown"
+ },
+ "warpeace0000unse_j9s8": {
+  "exclude": true,
+  "why": "English translation of War and Peace (after 1886); IA date is the year of the story"
+ },
+ "GoetheCountStroganoffsAccount_201903": {
+  "exclude": true,
+  "why": "modern compilation (contains a War and Peace passage); IA date wrong"
+ },
+ "WarAndPeaceNT": {
+  "exclude": true,
+  "why": "War and Peace in English translation (after 1886)"
+ },
+ "war-and-peace_202301": {
+  "exclude": true,
+  "why": "War and Peace in English translation (after 1886)"
+ },
+ "bwb_T2-FQY-338": {
+  "exclude": true,
+  "why": "Declaration, Keene N.H., 20th century"
+ },
+ "congressionalrec141dunit": {
+  "exclude": true,
+  "why": "Congressional Record vol. 141 (1995); serial"
+ },
+ "parliamentaryde01coungoog": {
+  "exclude": true,
+  "why": "Western Australia parliamentary debates, serial, year unclear (1879-1924)"
+ },
+ "MajorNovels": {
+  "exclude": true,
+  "why": "modern collected edition, date unknown"
+ },
+ "in.ernet.dli.2015.363748": {
+  "exclude": true,
+  "why": "Kannada book, IA date 1860 unverified, not an English text"
+ },
+ "hearingsandargu01currgoog": {
+  "exclude": true,
+  "why": "US Congress hearings 1896-97; serial government print"
+ },
+ "hansardsparliam144hansgoog": {
+  "exclude": true,
+  "why": "Hansard vol. 144 (1884); serial"
+ },
+ "congressionalgl25bailgoog": {
+  "exclude": true,
+  "why": "Congressional Globe (1837); serial"
+ },
+ "parliamentaryde01reprgoog": {
+  "exclude": true,
+  "why": "New Zealand parliamentary debates 1884; serial"
+ },
+ "in.ernet.dli.2015.500624": {
+  "exclude": true,
+  "why": "Asiatic Journal (British and Foreign India...), 1822; serial"
+ },
+ "problematamundi00thomgoog": {
+  "year": 1878,
+  "why": "second copy of Thomas, Problemata mundi (1878)"
+ },
+ "oraclesgod00irvigoog": {
+  "year": 1823,
+  "work": "irving-oracles-of-god",
+  "why": "Edward Irving, For the Oracles of God (1823) and its reprints 1824-1833; one work"
+ },
+ "fororaclesgodfo00irvigoog": {
+  "year": 1823,
+  "work": "irving-oracles-of-god",
+  "why": "Edward Irving, For the Oracles of God (1823) and its reprints 1824-1833; one work"
+ },
+ "oraclesofgodfour00irvi": {
+  "year": 1823,
+  "work": "irving-oracles-of-god",
+  "why": "Edward Irving, For the Oracles of God (1823) and its reprints 1824-1833; one work"
+ },
+ "india.history.resource.37844": {
+  "year": 1823,
+  "work": "irving-oracles-of-god",
+  "why": "Edward Irving, For the Oracles of God (1823) and its reprints 1824-1833; one work"
+ }
+}
