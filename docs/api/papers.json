@@ -95,7 +95,7 @@
   "authors": [
    "Ayumu"
   ],
-  "abstract": "We formalize a work-based approach to equilibrium thermodynamics in Lean 4. Additive, endpoint-independent adiabatic work determines internal energy up to an additive constant, and heat is defined for general operations from the energy change and measured work. The Kelvin condition gives uniqueness and composition of reversible heat ratios, a calibrated absolute temperature scale, and the Clausius inequality for finite bath exchanges. For general reversible paths an explicit Clausius cycle axiom yields path independence, and local reversible segments with continuous temperature and pressure give the Fréchet derivative of entropy in energy and volume. We prove the Helmholtz maximum-work identity and the Gibbs variational characterization under stated hypotheses. A calorically perfect ideal-gas model gives four closed Carnot strokes with evaluated work and heat integrals and efficiency 1 − Tc/Th. A two-phase quadratic model realizes common-tangent coexistence with latent heat and a jump in the temperature derivative of equilibrium Gibbs free energy. The attached Lean source records the physical inputs and mathematical assumptions for each result.",
+  "abstract": "We formalize a work-based approach to equilibrium thermodynamics in Lean 4. Additive, endpoint-independent adiabatic work determines internal energy up to an additive constant, and heat is defined for general operations from the energy change and measured work. The Kelvin condition gives uniqueness and composition of reversible heat ratios, a calibrated absolute temperature scale, and the Clausius inequality for finite bath exchanges. For general reversible paths an explicit Clausius cycle axiom yields path independence, and local reversible segments with continuous temperature and pressure give the Fréchet derivative of entropy in energy and volume. We prove the Helmholtz maximum-work identity and the Gibbs variational characterization under stated hypotheses. A calorically perfect ideal-gas model gives four closed Carnot strokes with evaluated work and heat integrals and efficiency 1 − Tc/Th. A two-phase quadratic model realizes common-tangent coexistence with latent heat and a jump in the temperature derivative of equilibrium Gibbs free energy. The attached Lean source records the physical inputs and mathematical assumptions for each result. A companion paper (ayumuRxiv:2612.00014) derives the internal-energy reference condition, the universality of reversible heat ratios and the heat bound from the postulates of Tasaki's book, in the book's order.",
   "categories": [
    "math.MP",
    "cs.LO"
@@ -114,6 +114,11 @@
     "version": 1,
     "date": "2026-12-12T18:39+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-13T08:43+09:00",
+    "comment": "Added a note relating this paper to the companion paper ayumuRxiv:2612.00014, which derives three of the assumptions here from the book's postulates, and a check for the empty-composite inconsistency found there."
    }
   ],
   "also_on": []
