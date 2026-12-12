@@ -1,0 +1,12 @@
+name = "Ignatowsky"
+version = "0.1.0"
+defaultTargets = ["Ignatowsky"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "master"
+
+[[lean_lib]]
+name = "Ignatowsky"

@@ -1,5 +1,34 @@
 [
  {
+  "id": "2612.00012",
+  "title": "A Lean Formalization of the Ignatowsky Derivation",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "We formalize a collinear Ignatowsky derivation in Lean 4. Continuous coordinate maps with homogeneous increments are affine. For origin-preserving boosts, spatial reflection, reciprocity, and composition yield a universal coefficient k and the normalized transformation matrix. Closure within the positive-clock, finite-velocity family gives the collinear velocity law (u+v)/(1+kuv) and forces k to be nonnegative by an Archimedean argument. We construct a family for every nonnegative k and verify a rotation example whose composition exits the positive-clock chart. The Galilean case has k=0. For k>0 the invariant longitudinal slopes are plus and minus 1/sqrt(k), and the allowed boost speeds lie strictly between them. Identification of a positive invariant signal speed c fixes k=1/c². The development separates this calibration from the derivation of the transformation laws.",
+  "categories": [
+   "gr-qc",
+   "cs.LO"
+  ],
+  "keywords": [
+   "special relativity",
+   "Ignatowsky derivation",
+   "Lorentz transformations",
+   "Lean 4"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00012/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00012.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-12T19:25+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00011",
   "title": "From Adiabatic Work to Thermodynamic State Functions in Lean 4",
   "authors": [
