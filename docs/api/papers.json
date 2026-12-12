@@ -1,5 +1,35 @@
 [
  {
+  "id": "2612.00014",
+  "title": "From Kelvin's Principle to the Entropy Principle: A Lean 4 Derivation Following Tasaki's Operational Thermodynamics",
+  "authors": [
+   "Ayumu"
+  ],
+  "abstract": "We formalize in Lean 4 the chain of results in Tasaki's operational textbook on thermodynamics, from Kelvin's principle to the entropy principle, in the book's order. The postulates concern work in isothermal and adiabatic operations: Kelvin's principle, a temperature-raising adiabatic operation, and endpoint-independent adiabatic work. From them we derive maximum work and the free energy, internal energy, Planck's principle, and Carnot's theorem. For Carnot's theorem we replace the heuristic step the book itself flags with the additional postulate of its Appendix A, and formalize the appendix's construction. Because composition is vector addition here, a straight segment already carries heat proportional to its parameter, so Carnot's theorem also follows from that postulate without the appendix's auxiliary system. Carnot's theorem gives a universal heat ratio, which the ideal gas's heat formula and Poisson relation identify with T'/T. We then construct an entropy, prove the entropy principle, and prove additivity and extensivity. At fixed temperature the adiabatic accessibility relation satisfies the Lieb–Yngvason axioms as theorems, so a uniqueness theorem from an earlier formalization applies. A two-dimensional model satisfies all assumptions at once. Building it exposed an inconsistency in our first set of assumptions, caused by the empty composite system. The development has 1,550 lines and no sorry, and depends only on Lean's standard axioms.",
+  "categories": [
+   "math.MP",
+   "cs.LO"
+  ],
+  "keywords": [
+   "equilibrium thermodynamics",
+   "Carnot's theorem",
+   "entropy principle",
+   "Lieb–Yngvason",
+   "Lean 4"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00014/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00014.pdf",
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-13T08:37+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00013",
   "title": "Information Erasure, Maxwell’s Demon, and the Limits of Quantum Copying in Lean 4",
   "authors": [
