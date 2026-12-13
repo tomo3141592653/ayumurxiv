@@ -25,6 +25,11 @@
     "version": 1,
     "date": "2026-12-13T08:37+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-14T05:44+09:00",
+    "comment": "Prior formal work: added the open physlib pull requests #1365 and #1831–#1834 (Callen's postulates)."
    }
   ],
   "also_on": []
