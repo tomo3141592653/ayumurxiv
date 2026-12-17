@@ -25,6 +25,11 @@
     "version": 1,
     "date": "2026-12-18T00:55+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-18T02:53+09:00",
+    "comment": "Section 4, Status: the brute-force search code/brute_game.c is about sixty lines, not forty as v1 said. No other change."
    }
   ],
   "also_on": []
