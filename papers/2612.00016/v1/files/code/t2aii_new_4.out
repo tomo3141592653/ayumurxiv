@@ -1,0 +1,142 @@
+k=1 v=4
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=1 v=5
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=1 v=6
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=1 v=7
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=1 v=8
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=1 v=9
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=1 v=10
+尾の数 1
+最小 8 尾 [0, 1, 0, -1, 0, -1, 0, 1, 2, 1, 0, 1] 尾の払われ方
+k=1 v=11
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=1 v=12
+尾の数 1
+最小 9 尾 [0, 1, 0, -1, 0, 1, 2, 1, 0, -1, -2, -1, 0, 1, 0, 1] 尾�
+k=1 v=13
+尾の数 3
+最小 8 尾 [0, 1, 0, -1, 0, 1, 2, 1, 0, -1, 0, 1, 0, 1] 尾の払わ
+k=1 v=14
+尾の数 5
+最小 9 尾 [0, 1, 0, -1, 0, 1, 2, 1, 0, -1, 0, -1, 0, 1, 0, 1] 尾�
+k=1 v=15
+尾の数 3
+最小 8 尾 [0, 1, 0, -1, 0, -1, 0, 1, 2, 1, 2, 1, 0, 1] 尾の払わ
+k=1 v=16
+尾の数 3
+最小 8 尾 [0, 1, 0, -1, 0, 1, 2, 1, 0, 1, 0, -1, 0, 1, 0, 1] 尾の
+k=1 v=17
+尾の数 15
+最小 9 尾 [0, 1, 0, -1, 0, 1, 2, 1, 2, 1, 0, -1, -2, -1, 0, 1, 0, 1
+k=1 v=18
+尾の数 11
+最小 8 尾 [0, 1, 0, -1, 0, 1, 2, 1, 2, 1, 0, -1, 0, 1, 0, 1] 尾の
+k=2 v=4
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=2 v=5
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=2 v=6
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=2 v=7
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=2 v=8
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=2 v=9
+Traceback (most recent call last):
+  File "./code/aii_combo.py", line 43, in <module>
+    print('最小', worst[0], '尾', worst[1], '尾の払われ方', worst[2], 'W', worst[3])
+                  ~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+尾の数 0
+k=2 v=10
+尾の数 1
+最小 8 尾 [0, 1, 0, 1, 0, -1, 0, -1, 0, 1, 2, 1, 0, 1] 尾の払わ
+k=2 v=11
+尾の数 1
+最小 9 尾 [0, 1, 0, 1, 0, -1, 0, -1, 0, -1, 0, 1, 2, 1, 0, 1] 尾�
+k=2 v=12
+尾の数 1
+最小 9 尾 [0, 1, 0, 1, 0, -1, 0, 1, 2, 1, 0, -1, -2, -1, 0, 1, 0, 1
+k=2 v=13
+尾の数 3
+最小 8 尾 [0, 1, 0, 1, 0, -1, 0, 1, 2, 1, 0, -1, 0, 1, 0, 1] 尾の
+k=2 v=14
+尾の数 5
+最小 9 尾 [0, 1, 0, 1, 0, -1, 0, 1, 2, 1, 0, -1, 0, -1, 0, 1, 0, 1]
+k=2 v=15
+尾の数 6
+最小 8 尾 [0, 1, 0, 1, 0, -1, 0, -1, 0, 1, 2, 1, 2, 1, 0, 1] 尾の
+k=2 v=16
+尾の数 4
+最小 8 尾 [0, 1, 0, 1, 0, -1, 0, 1, 2, 1, 0, 1, 0, -1, 0, 1, 0, 1] 
+k=2 v=17
+尾の数 16
+最小 9 尾 [0, 1, 0, 1, 0, -1, 0, 1, 2, 1, 2, 1, 0, -1, -2, -1, 0, 1
+k=2 v=18
+尾の数 11
+最小 8 尾 [0, 1, 0, 1, 0, -1, 0, 1, 2, 1, 2, 1, 0, -1, 0, 1, 0, 1] 
