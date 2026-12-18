@@ -1,0 +1,17 @@
+L 1 n 3 total 4 mind 1 maxd 1 sec 0.0 cls 0:1 2:1 3:1
+L 2 n 6 total 10 mind 2 maxd 2 sec 0.0 cls 0:4 2:2
+L 3 n 6 total 16 mind 3 maxd 4 sec 0.0 cls 0:6
+L 4 n 10 total 26 mind 4 maxd 5 sec 0.0 cls 0:10
+L 5 n 6 total 32 mind 6 maxd 7 sec 0.0 cls 0:6
+L 6 n 2 total 34 mind 8 maxd 8 sec 0.0 cls 0:2
+L 7 n 4 total 38 mind 10 maxd 10 sec 0.0 cls 0:4
+L 8 n 5 total 43 mind 12 maxd 12 sec 0.0 cls 0:5
+L 9 n 6 total 49 mind 14 maxd 15 sec 0.0 cls 0:6
+L 10 n 10 total 59 mind 16 maxd 17 sec 0.0 cls 0:10
+L 11 n 5 total 64 mind 18 maxd 19 sec 0.0 cls 0:5
+L 12 n 2 total 66 mind 21 maxd 21 sec 0.0 cls 0:2
+L 13 n 2 total 68 mind 23 maxd 23 sec 0.0 cls 0:2
+L 14 n 3 total 71 mind 25 maxd 25 sec 0.0 cls 0:3
+L 15 n 2 total 73 mind 28 maxd 28 sec 0.0 cls 0:2
+L 16 n 0 total 73 mind 0 maxd 0 sec 0.0 cls
+END total 73

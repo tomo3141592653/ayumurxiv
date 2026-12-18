@@ -1,0 +1,81 @@
+L 1 n 13 total 14 mind 1 maxd 1 sec 0.0 cls 0:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 9:1 10:1 11:1 12:1 13:1
+L 2 n 34 total 48 mind 2 maxd 2 sec 0.0 cls 0:14 2:2 4:2 6:2 7:8 8:2 10:2 12:2
+L 3 n 57 total 105 mind 3 maxd 4 sec 0.0 cls 0:35 2:1 4:3 6:3 7:8 8:2 10:3 12:2
+L 4 n 83 total 188 mind 4 maxd 5 sec 0.0 cls 0:59 2:2 4:2 6:3 7:8 8:4 10:3 12:2
+L 5 n 131 total 319 mind 5 maxd 6 sec 0.0 cls 0:92 2:4 4:5 6:8 7:10 8:3 10:5 12:4
+L 6 n 168 total 487 mind 6 maxd 8 sec 0.0 cls 0:132 2:6 4:3 6:4 7:13 8:2 10:4 12:4
+L 7 n 192 total 679 mind 7 maxd 9 sec 0.0 cls 0:167 2:1 4:1 6:1 7:17 8:2 10:2 12:1
+L 8 n 226 total 905 mind 9 maxd 11 sec 0.0 cls 0:191 2:3 6:3 7:22 8:2 10:2 12:3
+L 9 n 278 total 1183 mind 10 maxd 13 sec 0.0 cls 0:257 6:2 7:16 8:1 10:1 12:1
+L 10 n 325 total 1508 mind 12 maxd 14 sec 0.0 cls 0:305 2:1 4:1 6:2 7:15 12:1
+L 11 n 360 total 1868 mind 14 maxd 16 sec 0.0 cls 0:350 7:10
+L 12 n 395 total 2263 mind 15 maxd 18 sec 0.0 cls 0:387 7:8
+L 13 n 384 total 2647 mind 17 maxd 20 sec 0.0 cls 0:376 7:8
+L 14 n 371 total 3018 mind 19 maxd 22 sec 0.0 cls 0:363 7:8
+L 15 n 393 total 3411 mind 20 maxd 23 sec 0.0 cls 0:387 7:6
+L 16 n 409 total 3820 mind 22 maxd 25 sec 0.0 cls 0:403 7:6
+L 17 n 464 total 4284 mind 24 maxd 27 sec 0.0 cls 0:456 7:8
+L 18 n 487 total 4771 mind 26 maxd 29 sec 0.0 cls 0:479 7:8
+L 19 n 464 total 5235 mind 28 maxd 31 sec 0.0 cls 0:457 7:7
+L 20 n 468 total 5703 mind 30 maxd 33 sec 0.0 cls 0:456 7:12
+L 21 n 491 total 6194 mind 31 maxd 35 sec 0.0 cls 0:477 7:14
+L 22 n 474 total 6668 mind 33 maxd 37 sec 0.0 cls 0:466 7:8
+L 23 n 485 total 7153 mind 35 maxd 39 sec 0.0 cls 0:475 7:10
+L 24 n 535 total 7688 mind 37 maxd 41 sec 0.0 cls 0:524 7:11
+L 25 n 540 total 8228 mind 39 maxd 43 sec 0.0 cls 0:532 7:8
+L 26 n 564 total 8792 mind 41 maxd 45 sec 0.0 cls 0:557 7:7
+L 27 n 579 total 9371 mind 43 maxd 47 sec 0.0 cls 0:576 7:3
+L 28 n 609 total 9980 mind 45 maxd 49 sec 0.0 cls 0:608 7:1
+L 29 n 593 total 10573 mind 47 maxd 51 sec 0.0 cls 0:593
+L 30 n 587 total 11160 mind 49 maxd 53 sec 0.0 cls 0:587
+L 31 n 523 total 11683 mind 52 maxd 55 sec 0.0 cls 0:523
+L 32 n 552 total 12235 mind 54 maxd 58 sec 0.0 cls 0:552
+L 33 n 524 total 12759 mind 56 maxd 60 sec 0.0 cls 0:524
+L 34 n 502 total 13261 mind 58 maxd 62 sec 0.0 cls 0:502
+L 35 n 480 total 13741 mind 60 maxd 64 sec 0.0 cls 0:480
+L 36 n 504 total 14245 mind 62 maxd 67 sec 0.0 cls 0:504
+L 37 n 564 total 14809 mind 64 maxd 69 sec 0.0 cls 0:564
+L 38 n 574 total 15383 mind 66 maxd 71 sec 0.0 cls 0:574
+L 39 n 600 total 15983 mind 69 maxd 73 sec 0.0 cls 0:600
+L 40 n 627 total 16610 mind 71 maxd 76 sec 0.0 cls 0:627
+L 41 n 616 total 17226 mind 73 maxd 78 sec 0.0 cls 0:616
+L 42 n 647 total 17873 mind 75 maxd 80 sec 0.0 cls 0:647
+L 43 n 630 total 18503 mind 77 maxd 83 sec 0.0 cls 0:630
+L 44 n 619 total 19122 mind 80 maxd 85 sec 0.0 cls 0:619
+L 45 n 612 total 19734 mind 82 maxd 87 sec 0.0 cls 0:612
+L 46 n 606 total 20340 mind 84 maxd 90 sec 0.0 cls 0:606
+L 47 n 588 total 20928 mind 86 maxd 92 sec 0.0 cls 0:588
+L 48 n 582 total 21510 mind 89 maxd 94 sec 0.0 cls 0:582
+L 49 n 556 total 22066 mind 91 maxd 97 sec 0.0 cls 0:556
+L 50 n 566 total 22632 mind 93 maxd 99 sec 0.0 cls 0:566
+L 51 n 608 total 23240 mind 96 maxd 101 sec 0.0 cls 0:608
+L 52 n 598 total 23838 mind 98 maxd 104 sec 0.0 cls 0:598
+L 53 n 583 total 24421 mind 100 maxd 106 sec 0.0 cls 0:583
+L 54 n 578 total 24999 mind 103 maxd 109 sec 0.0 cls 0:578
+L 55 n 544 total 25543 mind 105 maxd 111 sec 0.0 cls 0:544
+L 56 n 518 total 26061 mind 108 maxd 113 sec 0.0 cls 0:518
+L 57 n 533 total 26594 mind 110 maxd 116 sec 0.0 cls 0:533
+L 58 n 513 total 27107 mind 112 maxd 118 sec 0.0 cls 0:513
+L 59 n 534 total 27641 mind 115 maxd 121 sec 0.0 cls 0:534
+L 60 n 546 total 28187 mind 117 maxd 123 sec 0.0 cls 0:546
+L 61 n 538 total 28725 mind 120 maxd 125 sec 0.0 cls 0:538
+L 62 n 553 total 29278 mind 122 maxd 128 sec 0.0 cls 0:553
+L 63 n 551 total 29829 mind 125 maxd 130 sec 0.0 cls 0:551
+L 64 n 597 total 30426 mind 127 maxd 133 sec 0.0 cls 0:597
+L 65 n 599 total 31025 mind 130 maxd 135 sec 0.0 cls 0:599
+L 66 n 583 total 31608 mind 132 maxd 138 sec 0.0 cls 0:583
+L 67 n 578 total 32186 mind 135 maxd 140 sec 0.0 cls 0:578
+L 68 n 552 total 32738 mind 137 maxd 143 sec 0.0 cls 0:552
+L 69 n 542 total 33280 mind 139 maxd 145 sec 0.0 cls 0:542
+L 70 n 507 total 33787 mind 142 maxd 148 sec 0.0 cls 0:507
+L 71 n 561 total 34348 mind 144 maxd 150 sec 0.0 cls 0:561
+L 72 n 563 total 34911 mind 147 maxd 153 sec 0.0 cls 0:563
+L 73 n 547 total 35458 mind 149 maxd 155 sec 0.0 cls 0:547
+L 74 n 541 total 35999 mind 152 maxd 158 sec 0.0 cls 0:541
+L 75 n 527 total 36526 mind 154 maxd 160 sec 0.0 cls 0:527
+L 76 n 532 total 37058 mind 157 maxd 163 sec 0.0 cls 0:532
+L 77 n 519 total 37577 mind 159 maxd 166 sec 0.0 cls 0:519
+L 78 n 538 total 38115 mind 162 maxd 168 sec 0.0 cls 0:538
+L 79 n 508 total 38623 mind 165 maxd 171 sec 0.0 cls 0:508
+L 80 n 511 total 39134 mind 167 maxd 173 sec 0.1 cls 0:511
+END total 39134
