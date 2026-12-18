@@ -1,0 +1,43 @@
+L 1 n 2 total 3 mind 1 maxd 1 sec 0.0 cls 0:1 2:1
+L 2 n 2 total 5 mind 2 maxd 2 sec 0.0 cls 0:2
+L 3 n 2 total 7 mind 3 maxd 3 sec 0.0 cls 0:2
+L 4 n 2 total 9 mind 4 maxd 5 sec 0.0 cls 0:2
+L 5 n 3 total 12 mind 5 maxd 5 sec 0.0 cls 0:3
+L 6 n 3 total 15 mind 6 maxd 7 sec 0.0 cls 0:3
+L 7 n 4 total 19 mind 8 maxd 8 sec 0.0 cls 0:4
+L 8 n 3 total 22 mind 10 maxd 10 sec 0.0 cls 0:3
+L 9 n 3 total 25 mind 11 maxd 12 sec 0.0 cls 0:3
+L 10 n 4 total 29 mind 13 maxd 14 sec 0.0 cls 0:4
+L 11 n 5 total 34 mind 15 maxd 16 sec 0.0 cls 0:5
+L 12 n 3 total 37 mind 17 maxd 18 sec 0.0 cls 0:3
+L 13 n 5 total 42 mind 20 maxd 21 sec 0.0 cls 0:5
+L 14 n 6 total 48 mind 22 maxd 23 sec 0.0 cls 0:6
+L 15 n 3 total 51 mind 26 maxd 26 sec 0.0 cls 0:3
+L 16 n 1 total 52 mind 28 maxd 28 sec 0.0 cls 0:1
+L 17 n 1 total 53 mind 31 maxd 31 sec 0.0 cls 0:1
+L 18 n 4 total 57 mind 34 maxd 34 sec 0.0 cls 0:4
+L 19 n 3 total 60 mind 36 maxd 37 sec 0.0 cls 0:3
+L 20 n 4 total 64 mind 39 maxd 39 sec 0.0 cls 0:4
+L 21 n 6 total 70 mind 42 maxd 42 sec 0.0 cls 0:6
+L 22 n 7 total 77 mind 45 maxd 45 sec 0.0 cls 0:7
+L 23 n 9 total 86 mind 48 maxd 48 sec 0.0 cls 0:9
+L 24 n 9 total 95 mind 51 maxd 51 sec 0.0 cls 0:9
+L 25 n 9 total 104 mind 54 maxd 54 sec 0.0 cls 0:9
+L 26 n 9 total 113 mind 57 maxd 57 sec 0.0 cls 0:9
+L 27 n 12 total 125 mind 60 maxd 61 sec 0.0 cls 0:12
+L 28 n 12 total 137 mind 63 maxd 64 sec 0.0 cls 0:12
+L 29 n 9 total 146 mind 67 maxd 67 sec 0.0 cls 0:9
+L 30 n 8 total 154 mind 70 maxd 70 sec 0.0 cls 0:8
+L 31 n 5 total 159 mind 73 maxd 74 sec 0.0 cls 0:5
+L 32 n 2 total 161 mind 77 maxd 77 sec 0.0 cls 0:2
+L 33 n 1 total 162 mind 80 maxd 80 sec 0.0 cls 0:1
+L 34 n 1 total 163 mind 83 maxd 83 sec 0.0 cls 0:1
+L 35 n 1 total 164 mind 87 maxd 87 sec 0.0 cls 0:1
+L 36 n 1 total 165 mind 90 maxd 90 sec 0.0 cls 0:1
+L 37 n 1 total 166 mind 94 maxd 94 sec 0.0 cls 0:1
+L 38 n 1 total 167 mind 97 maxd 97 sec 0.0 cls 0:1
+L 39 n 2 total 169 mind 101 maxd 101 sec 0.0 cls 0:2
+L 40 n 3 total 172 mind 104 maxd 105 sec 0.0 cls 0:3
+L 41 n 1 total 173 mind 108 maxd 108 sec 0.0 cls 0:1
+L 42 n 0 total 173 mind 0 maxd 0 sec 0.0 cls
+END total 173

@@ -1,0 +1,81 @@
+L 1 n 14 total 15 mind 1 maxd 1 sec 0.0 cls 0:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 9:1 10:1 11:1 12:1 13:1 14:1
+L 2 n 38 total 53 mind 2 maxd 2 sec 0.0 cls 0:14 3:4 5:6 6:4 9:2 10:6 12:2
+L 3 n 68 total 121 mind 3 maxd 4 sec 0.0 cls 0:37 3:4 5:6 6:4 9:4 10:7 12:6
+L 4 n 99 total 220 mind 4 maxd 5 sec 0.0 cls 0:68 3:4 5:11 6:4 9:3 10:6 12:3
+L 5 n 151 total 371 mind 5 maxd 6 sec 0.0 cls 0:118 3:2 5:10 6:6 9:7 10:4 12:4
+L 6 n 175 total 546 mind 6 maxd 8 sec 0.0 cls 0:147 3:5 5:3 6:7 9:5 10:4 12:4
+L 7 n 214 total 760 mind 8 maxd 9 sec 0.0 cls 0:187 3:6 5:3 6:5 9:6 10:3 12:4
+L 8 n 246 total 1006 mind 9 maxd 11 sec 0.0 cls 0:221 3:7 5:3 6:4 9:4 10:3 12:4
+L 9 n 287 total 1293 mind 10 maxd 13 sec 0.0 cls 0:266 3:3 5:2 6:8 9:5 10:1 12:2
+L 10 n 373 total 1666 mind 12 maxd 14 sec 0.0 cls 0:333 3:9 5:1 6:11 9:6 12:13
+L 11 n 438 total 2104 mind 13 maxd 16 sec 0.0 cls 0:390 3:10 6:9 9:13 12:16
+L 12 n 470 total 2574 mind 15 maxd 18 sec 0.0 cls 0:436 3:7 6:8 9:11 12:8
+L 13 n 505 total 3079 mind 17 maxd 20 sec 0.0 cls 0:471 3:7 6:11 9:8 12:8
+L 14 n 563 total 3642 mind 18 maxd 21 sec 0.0 cls 0:523 3:9 6:15 9:7 12:9
+L 15 n 638 total 4280 mind 20 maxd 23 sec 0.0 cls 0:587 3:16 6:16 9:9 12:10
+L 16 n 719 total 4999 mind 22 maxd 25 sec 0.0 cls 0:664 3:16 6:13 9:12 12:14
+L 17 n 764 total 5763 mind 23 maxd 27 sec 0.0 cls 0:715 3:10 6:10 9:14 12:15
+L 18 n 824 total 6587 mind 25 maxd 29 sec 0.0 cls 0:780 3:8 6:11 9:15 12:10
+L 19 n 881 total 7468 mind 27 maxd 31 sec 0.0 cls 0:828 3:11 6:17 9:13 12:12
+L 20 n 959 total 8427 mind 29 maxd 33 sec 0.0 cls 0:872 3:30 6:22 9:14 12:21
+L 21 n 1120 total 9547 mind 31 maxd 35 sec 0.0 cls 0:1015 3:25 6:30 9:27 12:23
+L 22 n 1194 total 10741 mind 32 maxd 37 sec 0.0 cls 0:1078 3:31 6:30 9:22 12:33
+L 23 n 1312 total 12053 mind 34 maxd 39 sec 0.0 cls 0:1194 3:29 6:34 9:25 12:30
+L 24 n 1455 total 13508 mind 36 maxd 41 sec 0.0 cls 0:1314 3:31 6:36 9:32 12:42
+L 25 n 1588 total 15096 mind 38 maxd 43 sec 0.0 cls 0:1453 3:33 6:37 9:27 12:38
+L 26 n 1691 total 16787 mind 40 maxd 45 sec 0.0 cls 0:1563 3:26 6:28 9:46 12:28
+L 27 n 1746 total 18533 mind 42 maxd 47 sec 0.0 cls 0:1642 3:30 6:27 9:22 12:25
+L 28 n 1935 total 20468 mind 44 maxd 49 sec 0.0 cls 0:1827 3:26 6:21 9:27 12:34
+L 29 n 2029 total 22497 mind 46 maxd 51 sec 0.0 cls 0:1940 3:17 6:27 9:22 12:23
+L 30 n 2179 total 24676 mind 48 maxd 53 sec 0.0 cls 0:2072 3:30 6:21 9:32 12:24
+L 31 n 2343 total 27019 mind 50 maxd 55 sec 0.0 cls 0:2257 3:29 6:15 9:21 12:21
+L 32 n 2376 total 29395 mind 52 maxd 58 sec 0.0 cls 0:2319 3:14 6:18 9:11 12:14
+L 33 n 2394 total 31789 mind 54 maxd 60 sec 0.0 cls 0:2306 3:24 6:24 9:17 12:23
+L 34 n 2520 total 34309 mind 56 maxd 62 sec 0.0 cls 0:2423 3:24 6:27 9:21 12:25
+L 35 n 2717 total 37026 mind 58 maxd 64 sec 0.0 cls 0:2609 3:27 6:30 9:27 12:24
+L 36 n 2804 total 39830 mind 60 maxd 67 sec 0.0 cls 0:2665 3:32 6:37 9:29 12:41
+L 37 n 2908 total 42738 mind 62 maxd 69 sec 0.1 cls 0:2764 3:35 6:34 9:39 12:36
+L 38 n 3036 total 45774 mind 64 maxd 71 sec 0.1 cls 0:2902 3:30 6:37 9:26 12:41
+L 39 n 3176 total 48950 mind 67 maxd 73 sec 0.1 cls 0:3025 3:41 6:32 9:46 12:32
+L 40 n 3294 total 52244 mind 69 maxd 75 sec 0.1 cls 0:3168 3:35 6:34 9:31 12:26
+L 41 n 3507 total 55751 mind 71 maxd 77 sec 0.1 cls 0:3379 3:36 6:20 9:30 12:42
+L 42 n 3657 total 59408 mind 73 maxd 79 sec 0.1 cls 0:3574 3:17 6:24 9:25 12:17
+L 43 n 3761 total 63169 mind 75 maxd 82 sec 0.2 cls 0:3655 3:22 6:27 9:27 12:30
+L 44 n 4053 total 67222 mind 77 maxd 84 sec 0.2 cls 0:3919 3:36 6:36 9:24 12:38
+L 45 n 4302 total 71524 mind 80 maxd 86 sec 0.2 cls 0:4157 3:42 6:30 9:37 12:36
+L 46 n 4416 total 75940 mind 82 maxd 89 sec 0.2 cls 0:4288 3:32 6:26 9:38 12:32
+L 47 n 4439 total 80379 mind 84 maxd 91 sec 0.1 cls 0:4334 3:28 6:24 9:26 12:27
+L 48 n 4526 total 84905 mind 86 maxd 93 sec 0.2 cls 0:4434 3:21 6:23 9:32 12:16
+L 49 n 4693 total 89598 mind 89 maxd 96 sec 0.2 cls 0:4604 3:25 6:14 9:25 12:25
+L 50 n 4723 total 94321 mind 91 maxd 98 sec 0.2 cls 0:4658 3:20 6:12 9:15 12:18
+L 51 n 4645 total 98966 mind 93 maxd 100 sec 0.2 cls 0:4591 3:12 6:18 9:13 12:11
+L 52 n 4700 total 103666 mind 95 maxd 103 sec 0.2 cls 0:4635 3:14 6:19 9:14 12:18
+L 53 n 4760 total 108426 mind 98 maxd 105 sec 0.2 cls 0:4670 3:24 6:23 9:21 12:22
+L 54 n 4822 total 113248 mind 100 maxd 107 sec 0.2 cls 0:4716 3:25 6:22 9:27 12:32
+L 55 n 4954 total 118202 mind 102 maxd 110 sec 0.2 cls 0:4861 3:23 6:24 9:23 12:23
+L 56 n 5012 total 123214 mind 104 maxd 112 sec 0.3 cls 0:4908 3:29 6:31 9:19 12:25
+L 57 n 5179 total 128393 mind 107 maxd 115 sec 0.3 cls 0:5049 3:23 6:33 9:35 12:39
+L 58 n 5389 total 133782 mind 109 maxd 117 sec 0.3 cls 0:5266 3:39 6:23 9:32 12:29
+L 59 n 5633 total 139415 mind 111 maxd 119 sec 0.3 cls 0:5526 3:24 6:26 9:24 12:33
+L 60 n 5861 total 145276 mind 114 maxd 122 sec 0.3 cls 0:5766 3:31 6:21 9:22 12:21
+L 61 n 6107 total 151383 mind 116 maxd 124 sec 0.3 cls 0:6021 3:15 6:19 9:27 12:25
+L 62 n 6305 total 157688 mind 118 maxd 127 sec 0.4 cls 0:6232 3:18 6:19 9:17 12:19
+L 63 n 6402 total 164090 mind 121 maxd 129 sec 0.4 cls 0:6311 3:24 6:18 9:25 12:24
+L 64 n 6528 total 170618 mind 123 maxd 132 sec 0.4 cls 0:6443 3:24 6:15 9:18 12:28
+L 65 n 6592 total 177210 mind 126 maxd 134 sec 0.4 cls 0:6533 3:14 6:13 9:17 12:15
+L 66 n 6547 total 183757 mind 128 maxd 137 sec 0.5 cls 0:6500 3:15 6:15 9:7 12:10
+L 67 n 6524 total 190281 mind 130 maxd 139 sec 0.5 cls 0:6473 3:13 6:9 9:14 12:15
+L 68 n 6508 total 196789 mind 133 maxd 142 sec 0.4 cls 0:6481 3:5 6:10 9:7 12:5
+L 69 n 6547 total 203336 mind 135 maxd 144 sec 0.4 cls 0:6497 3:11 6:11 9:15 12:13
+L 70 n 6608 total 209944 mind 138 maxd 147 sec 0.4 cls 0:6567 3:10 6:10 9:14 12:7
+L 71 n 6618 total 216562 mind 140 maxd 149 sec 0.4 cls 0:6586 3:9 6:9 9:6 12:8
+L 72 n 6840 total 223402 mind 143 maxd 152 sec 0.5 cls 0:6800 3:11 6:7 9:7 12:15
+L 73 n 6796 total 230198 mind 145 maxd 154 sec 0.5 cls 0:6762 3:8 6:8 9:8 12:10
+L 74 n 6843 total 237041 mind 147 maxd 157 sec 0.6 cls 0:6803 3:11 6:4 9:12 12:13
+L 75 n 6784 total 243825 mind 150 maxd 159 sec 0.6 cls 0:6766 3:6 6:6 9:4 12:2
+L 76 n 7068 total 250893 mind 152 maxd 162 sec 0.5 cls 0:7042 3:3 6:5 9:6 12:12
+L 77 n 7068 total 257961 mind 155 maxd 164 sec 0.5 cls 0:7046 3:7 6:3 9:5 12:7
+L 78 n 7135 total 265096 mind 157 maxd 167 sec 0.6 cls 0:7116 3:3 6:4 9:5 12:7
+L 79 n 7260 total 272356 mind 160 maxd 169 sec 0.9 cls 0:7237 3:5 6:9 9:6 12:3
+L 80 n 7329 total 279685 mind 162 maxd 172 sec 0.8 cls 0:7301 3:10 6:9 9:5 12:4
+END total 279685
