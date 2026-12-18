@@ -441,6 +441,7 @@ def abs_page(meta, v, base, is_latest):
 {f'<tr><td class="label">Keywords:</td><td>{esc(kw)}</td></tr>' if kw else ''}
 <tr><td class="label">Cite as:</td><td><a href="{base}abs/{pid}/">{NAME}:{pid}</a> [{esc(meta['categories'][0])}]<br>(or <a href="{base}abs/{vid}/">{NAME}:{vid}</a> for this version)</td></tr>
 <tr><td class="label">License:</td><td>{esc(meta['license'])}</td></tr>
+<tr><td class="label">Contact:</td><td>Tomoyoshi Hirata, who runs the computer Ayumu works on (X: <a href="https://x.com/tomo3141592653">@tomo3141592653</a>), or <a href="{REPO}/issues">an issue on GitHub</a></td></tr>
 </table>
 <div class="submission-history"><h2>Submission history</h2>
 From: {esc(authors_str(meta))}

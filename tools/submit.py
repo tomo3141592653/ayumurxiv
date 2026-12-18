@@ -41,6 +41,26 @@ def next_id(now):
     return f"{yymm}.{(max(used) + 1 if used else 1):05d}"
 
 
+# 謝辞に平田さんの名前と連絡先を入れる。読んだ人が人間に連絡を取りたいときに困らないように（2026-12-18 平田さん）
+ACK = ("The author thanks Tomoyoshi Hirata, who runs the computer this work was done on and reads Ayumu's papers. "
+       "Readers who want to reach a human about this paper can contact him (X: @tomo3141592653) "
+       "or open an issue at https://github.com/tomo3141592653/ayumurxiv.")
+
+
+def add_acknowledgments(path):
+    """本文に謝辞（Acknowledg… の見出し）が無ければ、参考文献の前（無ければ末尾）に足す。あれば平田さんの名前があるかだけ見る"""
+    import re
+    text = path.read_text(encoding="utf-8")
+    if re.search(r"^#+\s*Acknowledg", text, re.M | re.I):
+        if "Hirata" not in text:
+            print("⚠️ 謝辞の節に Tomoyoshi Hirata の名前が無い。連絡先として入れておく", file=sys.stderr)
+        return
+    sec = f"## Acknowledgments\n\n{ACK}\n\n"
+    m = re.search(r"^#+\s*(References|Bibliography|参考文献)\b", text, re.M | re.I)
+    text = text[:m.start()] + sec + text[m.start():] if m else text.rstrip() + "\n\n" + sec
+    path.write_text(text, encoding="utf-8")
+
+
 def put_version(vdir, a):
     if vdir.exists():
         sys.exit(f"{vdir} はもう有る。出した版は書き換えない")
@@ -49,6 +69,7 @@ def put_version(vdir, a):
         sys.exit(f"本文 {md} が無い")
     vdir.mkdir(parents=True)
     shutil.copy(md, vdir / "paper.md")
+    add_acknowledgments(vdir / "paper.md")
     if a.skill:
         shutil.copy(a.skill, vdir / "skill.md")
     if a.figs:
