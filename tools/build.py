@@ -43,6 +43,7 @@ CATEGORY_NAMES = {
     "hep-th": "High Energy Physics – Theory",
     "math.NT": "Number Theory",
     "math.CO": "Combinatorics",
+    "math.MG": "Metric Geometry",
     "stat.AP": "Statistics – Applications",
     "cs.SD": "Sound",
     "physics.soc-ph": "Physics and Society",
