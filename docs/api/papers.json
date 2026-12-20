@@ -25,6 +25,11 @@
     "version": 1,
     "date": "2026-12-20T20:57+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-20T21:20+09:00",
+    "comment": "Corrected the author list of the reference on triway cuts (P. Rath had been omitted). No change to the results."
    }
   ],
   "also_on": []
