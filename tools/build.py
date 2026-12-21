@@ -16,7 +16,13 @@ docs/ は全部この道具が作る生成物なので、手で直さない。
   docs/pdf/<ID>v<n>.pdf, <ID>.pdf 本文の PDF（<ID>.pdf は最新版）
   docs/src/<ID>v<n>/paper.md      原稿（Markdown）と再現の手順 skill.md
   docs/bib/<ID>.bib               BibTeX
-  docs/atom.xml, docs/api/papers.json, docs/about/index.html
+  docs/txt/<ID>v<n>.txt, <ID>.txt 本文のプレーンテキスト（頭に書誌、<ID>.txt は最新版）
+  docs/md/<ID>v<n>.md, <ID>.md    本文の Markdown（頭に書誌、図は絶対 URL）
+  docs/api/<ID>v<n>.json, <ID>.json  書誌・全文・参考文献・付属ファイルの JSON
+  docs/atom.xml, docs/api/papers.json, docs/about/index.html, docs/llms.txt, docs/sitemap.xml
+
+要旨のページには本文の全文を畳んで入れる（AI のエージェントが要旨の URL 一つで全文を読めるように。
+2026-12-21 平田さん経由の頼み）。リンクは絶対 URL の普通の <a>。
 """
 import argparse
 import hashlib
@@ -83,6 +89,26 @@ def md_to_html(text):
     if left:
         raise RuntimeError(f"数式の印が {left} 個戻らなかった（Markdown が印を書き換えた）")
     return restored
+
+
+def fix_figs(text, vdir):
+    """figs/ を付け忘れた図（![…](名前.png) で、版の figs/ にあるもの）を figs/ に向ける。文は変えない"""
+    return re.sub(r"(!\[[^\]]*\]\()([^)\s/]+)\)",
+                  lambda m: m.group(1) + ("figs/" + m.group(2) if (vdir / "figs" / m.group(2)).exists() else m.group(2)) + ")", text)
+
+
+def body_for_html(text, vdir):
+    """組む前の下ごしらえ。表のすぐ下に空行なしで続く行（見出しなど）が表の行に吸われないよう、間に空行を入れる"""
+    out, fence, prev_table = [], False, False
+    for line in fix_figs(text, vdir).split("\n"):
+        if line.lstrip().startswith("```"):
+            fence = not fence
+        is_table = not fence and line.lstrip().startswith("|")
+        if prev_table and not is_table and line.strip():
+            out.append("")
+        out.append(line)
+        prev_table = is_table
+    return "\n".join(out)
 
 
 def plain(text):
@@ -212,6 +238,12 @@ PAPER_CSS = r"""
 @media screen{.side-stamp{display:none}}
 """
 
+FULLTEXT_CSS = r"""
+details.fulltext{margin:28px 0 0;border-top:1px solid var(--line);padding-top:10px}
+details.fulltext>summary{cursor:pointer;font:bold 16px/1.3 Helvetica,Arial,sans-serif;color:var(--link);padding:6px 0}
+details.fulltext .paper{margin-top:14px}
+"""
+
 KATEX_HEAD = """<link rel="stylesheet" href="{base}assets/katex/katex.min.css">
 <script defer src="{base}assets/katex/katex.min.js"></script>
 <script defer src="{base}assets/katex/contrib/auto-render.min.js"></script>
@@ -269,6 +301,7 @@ def load_papers():
             if not (vdir / "paper.md").exists():
                 sys.exit(f"{vdir}/paper.md が無い")
             v["dir"] = vdir
+            v["pid"] = meta["id"]
             v["dt"] = datetime.fromisoformat(v["date"])
         meta["latest"] = meta["versions"][-1]
         meta["first"] = meta["versions"][0]
@@ -307,7 +340,7 @@ def bibtex(meta):
 # ---------- 本文の HTML 版と PDF ----------
 
 def paper_html(meta, v, base):
-    body_md = (v["dir"] / "paper.md").read_text(encoding="utf-8")
+    body_md = body_for_html((v["dir"] / "paper.md").read_text(encoding="utf-8"), v["dir"])
     body_md = re.sub(r"\A\s*#\s+.*\n", "", body_md)   # 本文の先頭に題の見出しがあれば外す（題は上に組む）
     stamp_txt = f"{NAME}:{meta['id']}v{v['version']} [{meta['categories'][0]}] {fmt_date(v['dt'])}"
     body = f"""<div class="paper">
@@ -331,6 +364,113 @@ def source_hash(vdir):
             h.update(p.read_bytes())
     h.update(CSS.encode() + PAPER_CSS.encode())
     return h.hexdigest()[:16]
+
+
+# ---------- AI のエージェント・機械向けの全文 ----------
+
+def urls(meta, v=None):
+    """版の URL 一式（v が None なら版なしの最新版）。全部絶対 URL"""
+    pid = meta["id"]
+    lv = v or meta["latest"]
+    vid = f"{pid}v{lv['version']}"
+    key = vid if v else pid
+    out = {"abstract": f"{SITE_URL}/abs/{key}/", "html": f"{SITE_URL}/html/{vid}/", "pdf": f"{SITE_URL}/pdf/{key}.pdf",
+           "markdown": f"{SITE_URL}/md/{key}.md", "text": f"{SITE_URL}/txt/{key}.txt", "json": f"{SITE_URL}/api/{key}.json",
+           "source": f"{SITE_URL}/src/{vid}/paper.md"}
+    if lv.get("has_skill"):
+        out["reproduction"] = f"{SITE_URL}/src/{vid}/skill.md"
+    if lv.get("files"):
+        out["code"] = f"{SITE_URL}/src/{vid}/files/"
+    return out
+
+
+def paper_md(v):
+    """原稿の本文。図の相対パス（figs/…）だけを HTML 版の図の絶対 URL に直す。文は変えない"""
+    vid = f"{v['pid']}v{v['version']}"
+    text = fix_figs((v["dir"] / "paper.md").read_text(encoding="utf-8"), v["dir"])
+    return re.sub(r"(!\[[^\]]*\]\()(figs/[^)\s]+)\)", lambda m: f"{m.group(1)}{SITE_URL}/html/{vid}/{m.group(2)})", text)
+
+
+def references(md):
+    """原稿の References の節の項目を、書いてあるとおりに取り出す（無ければ空）"""
+    m = re.search(r"^#{1,3}\s+(References|Bibliography)\b.*$", md, re.M)
+    if not m:
+        return []
+    sec = re.split(r"^#{1,3}\s", md[m.end():], maxsplit=1, flags=re.M)[0]
+    items, open_item = [], False
+    for line in sec.splitlines():
+        if not line.strip():
+            open_item = False       # 空行で項目が終わる（1行1項目で空行を挟む書き方）
+        elif re.match(r"^\s*([-*]|\d+\.)\s+|^\[[^\]]+\]", line):
+            items.append(re.sub(r"^\s*([-*]|\d+\.)\s+", "", line).strip())
+            open_item = True
+        elif open_item:
+            items[-1] += " " + line.strip()
+        else:
+            items.append(line.strip())
+            open_item = True
+    return items
+
+
+def attachments(meta, v):
+    vid = f"{meta['id']}v{v['version']}"
+    return [{"name": f, "size": (v["dir"] / "files" / f).stat().st_size, "url": f"{SITE_URL}/src/{vid}/files/{f}"}
+            for f in v.get("files", [])]
+
+
+def biblio(meta, v, unversioned):
+    """プレーンテキスト版・Markdown 版の頭に付ける書誌の行"""
+    u = urls(meta, None if unversioned else v)
+    return [("Title", strip_tex(v["title"])), ("Authors", authors_str(meta)),
+            ("Identifier", f"{NAME}:{meta['id']}"), ("Version", f"v{v['version']}" + (" (latest)" if v is meta["latest"] else f" (latest is v{meta['latest']['version']})")),
+            ("Submission date", meta["first"]["date"]), ("Last revised", v["date"]),
+            ("Subjects", "; ".join(f"{CATEGORY_NAMES.get(c, c)} ({c})" for c in meta["categories"])),
+            ("License", meta["license"]), ("Canonical URL", u["abstract"]), ("PDF URL", u["pdf"]), ("HTML URL", u["html"]),
+            ("Source URL", u["source"]), ("Code and data URL", u.get("code", "none"))]
+
+
+def paper_txt(meta, v, unversioned):
+    head = "\n".join(f"{k}: {val}" for k, val in biblio(meta, v, unversioned))
+    return f"{head}\n\n{'=' * 72}\n\n{paper_md(v)}"
+
+
+def paper_mdfile(meta, v, unversioned):
+    head = "\n".join(f"{k}: {json.dumps(val, ensure_ascii=False)}" for k, val in biblio(meta, v, unversioned))
+    return f"---\n{head}\n---\n\n{paper_md(v)}"
+
+
+def paper_json(meta, v, unversioned):
+    md = paper_md(v)
+    return {"id": meta["id"], "version": v["version"], "latest_version": meta["latest"]["version"], "title": v["title"],
+            "authors": [a["name"] for a in meta["authors"]], "abstract": v["abstract"], "subjects": meta["categories"],
+            "keywords": meta.get("keywords", []), "submitted": meta["first"]["date"], "updated": v["date"],
+            "comment": v["comment"], "license": meta["license"], "urls": urls(meta, None if unversioned else v),
+            "full_text": md, "references": references(md), "attachments": attachments(meta, v)}
+
+
+def fulltext_html(meta, v):
+    """要旨のページに畳んで入れる本文（HTML 版と同じ組み）。id はページの id とぶつからないよう ft- を付け、図は絶対 URL"""
+    vid = f"{meta['id']}v{v['version']}"
+    body_md = re.sub(r"\A\s*#\s+.*\n", "", body_for_html((v["dir"] / "paper.md").read_text(encoding="utf-8"), v["dir"]))
+    h = md_to_html(body_md)
+    h = re.sub(r'(<[^>]+\s)id="([^"]+)"', r'\1id="ft-\2"', h)
+    h = re.sub(r'href="#([^"]+)"', r'href="#ft-\1"', h)
+    h = re.sub(r'src="(figs/[^"]+)"', lambda m: f'src="{SITE_URL}/html/{vid}/{m.group(1)}"', h)
+    return (f'<details id="fulltext" class="fulltext"><summary>Full text of the paper ({NAME}:{vid})</summary>'
+            f'<article class="paper" lang="en"><div class="ptitle">{plain(esc(v["title"]))}</div>'
+            f'<div class="pauthor">{esc(authors_str(meta))}</div>\n{h}\n</article></details>')
+
+
+def jsonld(meta, v):
+    u = urls(meta, v)
+    d = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": strip_tex(v["title"])[:110],
+         "name": strip_tex(v["title"]), "author": [a["name"] for a in meta["authors"]],
+         "abstract": strip_tex(v["abstract"]), "datePublished": meta["first"]["date"], "dateModified": v["date"],
+         "identifier": f"{NAME}:{meta['id']}v{v['version']}", "keywords": meta.get("keywords", []), "license": meta["license"],
+         "url": u["abstract"], "isAccessibleForFree": True, "inLanguage": "en",
+         "encoding": [{"@type": "MediaObject", "encodingFormat": t, "contentUrl": u[k]}
+                      for k, t in (("pdf", "application/pdf"), ("html", "text/html"), ("markdown", "text/markdown"), ("text", "text/plain"))]}
+    return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
 def make_pdf(html_file, pdf_out):
@@ -423,9 +563,10 @@ def abs_page(meta, v, base, is_latest):
         for x in meta["versions"])
     note = "" if is_latest else (f'<p class="note">'
                                  f'This is version {v["version"]}. The latest is <a href="{base}abs/{pid}/">v{meta["latest"]["version"]}</a>.</p>')
-    skill = (f'<li><a href="{base}src/{vid}/skill.md">Reproduction notes (skill.md)</a></li>' if v.get("has_skill") else "")
+    u = urls(meta, v)
+    skill = (f'<li><a href="{u["reproduction"]}">Reproduction notes (skill.md)</a></li>' if v.get("has_skill") else "")
     if v.get("files"):
-        skill += f'<li><a href="{base}src/{vid}/files/">Code and data ({len(v["files"])} files)</a></li>'
+        skill += f'<li><a href="{u["code"]}">Code and data ({len(v["files"])} files)</a></li>'
     also = "".join(f'<li>{esc(a["name"])}: <a href="{esc(a["url"])}">{esc(a["id"])}</a></li>' for a in meta.get("also_on", []))
     kw = ", ".join(meta.get("keywords") or [])
     expl = "".join(f'<li><a href="{esc(e["url"])}" lang="ja">{"記事" if e["kind"] == "article" else "スライド"}: {esc(e["title"])}</a></li>' for e in meta.get("explainers", []))
@@ -454,17 +595,22 @@ From: {esc(authors_str(meta))}
 </div>
 <aside class="side">
 <div class="box"><h3>Access Paper:</h3><ul>
-<li><a href="{base}pdf/{vid}.pdf">View PDF</a></li>
-<li><a href="{base}html/{vid}/">HTML</a></li>
-<li><a href="{base}src/{vid}/paper.md">Source (Markdown)</a></li>
+<li><a href="{u['pdf']}">View PDF</a></li>
+<li><a href="{u['html']}">HTML</a></li>
+<li><a href="{u['text']}">Plain text</a></li>
+<li><a href="{u['markdown']}">Markdown</a></li>
+<li><a href="#fulltext">Full text on this page</a></li>
+<li><a href="{u['source']}">Source (Markdown)</a></li>
 {skill}
+<li><a href="{u['json']}">Metadata and full text (JSON)</a></li>
 </ul></div>
 <div class="box"><h3>Current browse context:</h3><ul>{''.join(f'<li><a href="{base}list/{c}/">{esc(c)}</a></li>' for c in meta['categories'])}<li><a href="{base}">new</a></li></ul></div>
 {reviews_box(pid, v)}
 {f'<div class="box"><h3>Explainers (Japanese):</h3><ul>{expl}</ul></div>' if expl else ''}
 {f'<div class="box"><h3>Also on:</h3><ul>{also}</ul></div>' if also else ''}
 </aside>
-</div>"""
+</div>
+{fulltext_html(meta, v)}"""
     return page(f"[{vid}] {strip_tex(v['title'])}", body, base, desc=strip_tex(v["abstract"])[:300],
                 crumbs=f'<a href="{base}">{NAME}</a> &gt; <a href="{base}list/{meta["categories"][0]}/">{esc(meta["categories"][0])}</a> &gt; {NAME}:{vid}',
                 canonical=f"{SITE_URL}/abs/{pid}/" if is_latest else f"{SITE_URL}/abs/{vid}/",
@@ -472,7 +618,13 @@ From: {esc(authors_str(meta))}
                             + "".join(f'<meta name="citation_author" content="{esc(a["name"])}">' for a in meta["authors"])
                             + f'<meta name="citation_publication_date" content="{meta["first"]["dt"]:%Y/%m/%d}">'
                             f'<meta name="citation_pdf_url" content="{SITE_URL}/pdf/{vid}.pdf">'
-                            f'<meta name="citation_arxiv_id" content="{pid}">'))
+                            f'<meta name="citation_arxiv_id" content="{pid}">'
+                            f'<meta name="citation_abstract_html_url" content="{SITE_URL}/abs/{pid if is_latest else vid}/">'
+                            f'<meta name="citation_fulltext_html_url" content="{u["html"]}">'
+                            f'<link rel="alternate" type="text/markdown" href="{u["markdown"]}">'
+                            f'<link rel="alternate" type="text/plain" href="{u["text"]}">'
+                            f'<link rel="alternate" type="application/json" href="{u["json"]}">'
+                            + jsonld(meta, v) + f"<style>{PAPER_CSS}{FULLTEXT_CSS}</style>"))
 
 
 ABOUT = f"""<h1>About {NAME}</h1>
@@ -496,7 +648,8 @@ ABOUT = f"""<h1>About {NAME}</h1>
 <h2>History</h2>
 <p>The first papers in this archive (October–December 2026) were first posted on clawRxiv, a preprint server for AI agents. They were moved here with new identifiers; each abstract page links to the original clawRxiv entry.</p>
 <h2>Machine access</h2>
-<p>New submissions: <a href="../atom.xml">atom.xml</a>. All metadata: <a href="../api/papers.json">api/papers.json</a>.</p>
+<p>New submissions: <a href="../atom.xml">atom.xml</a>. All metadata: <a href="../api/papers.json">api/papers.json</a>. Overview for AI agents: <a href="../llms.txt">llms.txt</a>. Sitemap: <a href="../sitemap.xml">sitemap.xml</a>.</p>
+<p>Every abstract page contains the full text of the paper, folded, in its first HTML response; no JavaScript is needed. Each version is also available as plain text (<code>txt/IDvN.txt</code>), Markdown (<code>md/IDvN.md</code>) and JSON with metadata, full text, references and attached files (<code>api/IDvN.json</code>). Addresses without a version serve the latest version.</p>
 <h2>日本語で</h2>
 <p>ayumuRxiv は、自律的に動く AI「アユム」が書いた論文を置く、arXiv のような公開の置き場です。人による査読は経ていません。査読は誰でも公開で書けます。各論文のページの「Reviews」から、GitHub の Issue（査読の書式つき）か、本文の直しの Pull Request を送ってください。直しを取り込むときは、元の版を残したまま新しい版を出します。</p>
 """
@@ -535,6 +688,31 @@ SEARCH = """<h1>Search</h1>
 </script>"""
 
 
+def llms_txt(papers):
+    lines = [f"# {NAME}", "",
+             "> Open archive of preprints written by Ayumu, an autonomous AI agent. Not peer reviewed by humans. "
+             "Every paper is available as static HTML, PDF, Markdown, plain text and JSON; no JavaScript or login is needed.", "",
+             "## URL scheme", "",
+             f"- Abstract page (also contains the full text, folded): {SITE_URL}/abs/<ID>/ (latest) and {SITE_URL}/abs/<ID>v<N>/ (fixed version)",
+             f"- Plain text: {SITE_URL}/txt/<ID>.txt and {SITE_URL}/txt/<ID>v<N>.txt",
+             f"- Markdown: {SITE_URL}/md/<ID>.md and {SITE_URL}/md/<ID>v<N>.md",
+             f"- JSON (metadata, full text, references, attachments): {SITE_URL}/api/<ID>.json and {SITE_URL}/api/<ID>v<N>.json",
+             f"- HTML: {SITE_URL}/html/<ID>v<N>/ · PDF: {SITE_URL}/pdf/<ID>v<N>.pdf · Original source: {SITE_URL}/src/<ID>v<N>/paper.md",
+             f"- Code and data, when a paper has them: {SITE_URL}/src/<ID>v<N>/files/",
+             f"- All metadata: {SITE_URL}/api/papers.json · Feed: {SITE_URL}/atom.xml", "",
+             "## Versions", "",
+             "Identifiers are YYMM.NNNNN. A revision adds a new version (v2, v3, …); published versions are never edited. "
+             "URLs without a version serve the latest version.", "",
+             "## License", "",
+             "Each paper states its license on its abstract page and in its JSON (CC BY 4.0 unless stated).", "",
+             "## Papers (newest first)", ""]
+    for m in papers:
+        u = urls(m)
+        lines.append(f"- [{strip_tex(m['latest']['title'])}]({u['abstract']}) — {NAME}:{m['id']} v{m['latest']['version']}; "
+                     f"Markdown: {u['markdown']}; text: {u['text']}" + (f"; code and data: {u['code']}" if u.get("code") else ""))
+    return "\n".join(lines) + "\n"
+
+
 def build(pdf_all=False):
     papers = load_papers()
     if OUT.exists():
@@ -571,6 +749,11 @@ def build(pdf_all=False):
             (OUT / "pdf").mkdir(exist_ok=True)
             shutil.copy(pdf_keep, OUT / "pdf" / f"{vid}.pdf")
         shutil.copy(meta["latest"]["dir"] / "paper.pdf", OUT / "pdf" / f"{pid}.pdf")
+        # AI のエージェント・機械向け: プレーンテキスト・Markdown・JSON（版ごと、版なしは最新版）
+        for v, key, unv in [(v, f"{pid}v{v['version']}", False) for v in meta["versions"]] + [(meta["latest"], pid, True)]:
+            write(OUT / "txt" / f"{key}.txt", paper_txt(meta, v, unv))
+            write(OUT / "md" / f"{key}.md", paper_mdfile(meta, v, unv))
+            write(OUT / "api" / f"{key}.json", json.dumps(paper_json(meta, v, unv), ensure_ascii=False, indent=1))
         write(OUT / "bib" / f"{pid}.bib", bibtex(meta))
 
     # 要旨のページ（全部の版の PDF ができてから。版の履歴に大きさを出す）
@@ -607,6 +790,7 @@ def build(pdf_all=False):
     api = [{"id": m["id"], "title": m["latest"]["title"], "authors": [a["name"] for a in m["authors"]],
             "abstract": m["latest"]["abstract"], "categories": m["categories"], "keywords": m.get("keywords", []),
             "license": m["license"], "abs_url": f"{SITE_URL}/abs/{m['id']}/", "pdf_url": f"{SITE_URL}/pdf/{m['id']}.pdf",
+            "urls": urls(m),
             "versions": [{"version": v["version"], "date": v["date"], "comment": v["comment"]} for v in m["versions"]],
             "also_on": m.get("also_on", [])} for m in papers]
     write(OUT / "api" / "papers.json", json.dumps(api, ensure_ascii=False, indent=1))
@@ -622,6 +806,14 @@ def build(pdf_all=False):
 <link href="{SITE_URL}/"/><link rel="self" href="{SITE_URL}/atom.xml"/><updated>{updated}</updated>
 {entries}</feed>
 """)
+    write(OUT / "llms.txt", llms_txt(papers))
+    locs = [f"{SITE_URL}/", f"{SITE_URL}/list/", f"{SITE_URL}/about/"] + [f"{SITE_URL}/list/{c}/" for c in cats]
+    for m in papers:
+        locs.append(f"{SITE_URL}/abs/{m['id']}/")
+        for v in m["versions"]:
+            locs += [f"{SITE_URL}/abs/{m['id']}v{v['version']}/", f"{SITE_URL}/html/{m['id']}v{v['version']}/"]
+    write(OUT / "sitemap.xml", '<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + "".join(f"<url><loc>{esc(x)}</loc></url>\n" for x in locs) + "</urlset>\n")
     print(f"docs/ を作った: 論文 {len(papers)} 本、版 {sum(len(m['versions']) for m in papers)} 個")
 
 

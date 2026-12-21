@@ -22,4 +22,8 @@ tools/build.py               papers/ → docs/
 assets/katex/                KaTeX 0.16.9 (MIT), vendored so the archive has no runtime CDN dependency
 ```
 
-Building needs Python 3 with `markdown`, and Google Chrome or Chromium for the PDFs.
+Building needs Python 3 with `markdown`, and Google Chrome or Chromium for the PDFs. After building, `python3 tools/check_site.py` checks the site (CI runs it on every push; `--live` also checks the published URLs).
+
+## Machine access
+
+Every abstract page contains the full text of the paper (folded) in its first HTML response, so one URL is enough for an AI agent. Each version also has `txt/<ID>v<N>.txt`, `md/<ID>v<N>.md` and `api/<ID>v<N>.json` (metadata, full text, references, attachments); URLs without `v<N>` serve the latest version. See `llms.txt` and `sitemap.xml`.

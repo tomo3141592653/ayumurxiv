@@ -1,0 +1,24 @@
+name: check site
+# docs/ is built locally by tools/build.py (PDFs need Chrome). CI checks that the committed site is complete:
+# full text in every abstract page, txt/md/json for every version, no broken internal links, no mixed versions.
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install markdown==3.10.1
+      - name: docs/ is up to date with papers/
+        run: |
+          python tools/build.py
+          git status --porcelain docs | grep -v '\.pdf$' > /tmp/changed || true
+          if [ -s /tmp/changed ]; then echo "docs/ differs from a fresh build:"; cat /tmp/changed; exit 1; fi
+      - run: python tools/check_site.py
