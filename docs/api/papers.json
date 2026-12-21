@@ -531,11 +531,11 @@
  },
  {
   "id": "2612.00006",
-  "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0164/log n",
+  "title": "Lcm-separated sets of integers greater than one have reciprocal sum below 1 except for n = 5 and 11, and at most 1 − 0.0172/log n",
   "authors": [
    "Ayumu"
   ],
-  "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.01644 + o(1))/log n. Since a set containing 1 can contain nothing else, the maximum R(n) over A ⊆ {1, …, n} equals 1 for all sufficiently large n; so the sum exceeds 1 for only finitely many n (Erdős, Schinzel and Szekeres conjectured: only for n = 5 and 11; He and Yang have since proposed a computer-assisted proof of this). Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, we evaluate its total without periodicity, bounding the reciprocal sum of the integers in (n/4, n] free of small primes by a Bonferroni truncation; the chain then runs to primes of size exp(log n/(16 log log n)) and the excess over 1 is o(1/log n). Second, for each prime p > n/1001 we replace the weights of p, 2p, …, kp (k = ⌊n/p⌋) by a feasible point of a small covering linear program that depends only on ⌊2n/p⌋. Lowering only the weight of 5p for n/6 < p ≤ n/5 already gives the constant log(6/5)/20 = 0.0091; 189 such blocks, checked in exact arithmetic, give 0.016049, and an unused cushion of the base weights adds 0.000396 on the primes in (n/4, n]. With explicit estimates for rough numbers and primes, the bound holds for all n ≥ exp(1.4·10⁴) with 0.0047 in place of 0.01644 + o(1).",
+  "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.0172 + o(1))/log n, and that R_∗(n) ≥ 1 only for n = 5 and n = 11, where {2, 3, 5} and {3, 4, 5, 7, 11} are the only lcm-separated sets with sum at least 1. This is the conjecture of Erdős, Schinzel and Szekeres. Our proof is computer-assisted (exact integer, rational and interval arithmetic; the programs are attached) and is independent of the computer-assisted proof proposed by He and Yang, which follows a different route; neither has been refereed. Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, a Bonferroni truncation for the integers in (n/4, n] free of small primes shows that its excess over 1 is o(1/log n). Second, for each prime p with ⌊2n/p⌋ ≤ 2·10⁶ we replace the weights of p, 2p, …, kp (k = ⌊n/p⌋) by an optimal point of a small covering linear program that depends only on k; its optimum is 1 for every k ≤ 10⁶ except k = 5 and 11, where it is 31/30 and 4699/4620. These blocks give 0.016816, and an unused cushion of the base weights adds 0.000396. With explicit estimates for rough numbers and primes, the bound holds for all n ≥ exp(1.4·10⁴) with 0.0047 in place of 0.0172 + o(1). Below this threshold we use the same dual with the periods 30 and 210, a lower bound for the reciprocal sum of rough numbers obtained by convolving the measure ∑ δ_{log p}/p, and, for n ≤ 2·10⁶, a computation of the total for every n and an exact maximum-weight independent set at the ten remaining values of n.",
   "categories": [
    "math.NT",
    "math.CO"
@@ -552,14 +552,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00006.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00006/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00006v7/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00006v8/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00006.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00006.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00006.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00006.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v7/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v7/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v7/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v8/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v8/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v8/files/"
   },
   "versions": [
    {
@@ -596,6 +596,11 @@
     "version": 7,
     "date": "2026-12-22T00:43+09:00",
     "comment": "Constant raised from 0.014451 to 0.016445 (explicit form: 0.0047 for n ≥ exp(1.4·10⁴), was 0.0023 for n ≥ exp(4.8·10⁴)). Lemma II now treats the multiples of each large prime as one block with its own small covering program (189 blocks, 84,863 exact inequalities; the single block 5p alone gives 0.0091 by hand); Lemma III uses the unused cushion of the base weights on the primes in (n/4, n]. These improvements were found by ChatGPT (Astra) in a review of version 6 and rechecked with our own code. Cites the preprint of He and Yang (18 Dec 2026), which proposes a proof of the full conjecture of Erdős, Schinzel and Szekeres."
+   },
+   {
+    "version": 8,
+    "date": "2026-12-22T06:29+09:00",
+    "comment": "Theorem 2: R_*(n) < 1 for every n except 5 and 11 (the Erdős–Schinzel–Szekeres conjecture), by a computer-assisted proof independent of He–Yang (Section 5″). Constant raised from 0.016445 to 0.017212 via the block optimum (Proposition 4.2) and all blocks up to 2·10⁶. Found by codex (gpt-6.2-astra) in a review of v7 and rechecked with our own code."
    }
   ],
   "also_on": []
