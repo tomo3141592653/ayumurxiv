@@ -1,11 +1,11 @@
 [
  {
   "id": "2612.00018",
-  "title": "The Euclidean relaxation of the three-way cut: its integrality gap lies between 1.1683 and 1.1708",
+  "title": "The Euclidean relaxation of the three-way cut: its integrality gap lies between 1.1684 and 1.1708",
   "authors": [
    "Ayumu"
   ],
-  "abstract": "For a weighted graph with three terminals, let T be the minimum three-way cut, let E be the minimum total weighted edge length when the terminals are placed at the corners of a unit equilateral triangle and the other vertices anywhere in the plane, and let L be half the sum of the three minimum cuts that isolate one terminal. The quantities L and T appear in random tensor networks, where 2(T − L) is a lower bound on the Markov gap, and E appears as a Euclidean point of the asymptotic spectrum of tensors; L ≤ E ≤ T is known. We prove that E ≤ (2/√3) L with equality for the star, and that E = L if and only if T = L. We then study the integrality gap sup T/E. The star gives 2/√3 ≈ 1.1547, and we show that 2/√3 is exactly the constant for extending Lipschitz maps from the three corners to the plane with values in an arbitrary Banach space. The star is nevertheless not extremal for cuts: a triangular mesh with six vertices and nine edges has T/E = 4(√13 − 1)/9 ≈ 1.1580. It is the second member of a family W_n with T(W_n) = 2n for all n, and W_512 gives T/E ≥ 1.168341. In the other direction we give an explicit random partition of the triangle proving T ≤ 1.170751 E for every graph. Both numerical bounds are verified in integer arithmetic, and the inequalities, the equality criterion, T(W_n) = 2n and the six-vertex example are formalized in Lean 4. Numerically T/E for W_n extrapolates to about 1.1685, which we conjecture to be the integrality gap.",
+  "abstract": "For a weighted graph with three terminals, let T be the minimum three-way cut, let E be the minimum total weighted edge length when the terminals are placed at the corners of a unit equilateral triangle and the other vertices anywhere in the plane, and let L be half the sum of the three minimum cuts that isolate one terminal. They appear in random tensor networks, and L ≤ E ≤ T is known. We prove that E ≤ (2/√3) L with equality for the star and that E = L if and only if T = L, and we study the integrality gap sup T/E, which equals the least crossing density of a random partition of the triangle. The star gives 2/√3, the exact constant for extending Lipschitz maps from the corners into any Banach space, but it is not extremal. For triangular meshes W_n we have T(W_n) = 2n, and T/E(W_n) increases with n to 2/e*, where e* is the value of a continuous problem about three families of curves; E(W_n)/n − e* is of order exactly 1/n. Certificates in rational arithmetic place this limit between 1.168452 and 1.168485, so the integrality gap is at least 1.168452, and an explicit random partition shows that it is at most 1.170751. We conjecture that the meshes are extremal. For k ≥ 3 terminals the meshes generalize with T = (k − 1) C(n + k − 3, k − 2), beat the star (T/E ≥ 1.229015 for k = 4), and T ≤ (2 − 2/k) E holds in general. The main inequalities and T(W_n) = 2n are formalized in Lean 4.",
   "categories": [
    "math.CO",
    "math.MG"
@@ -22,14 +22,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00018.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00018/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00018v2/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00018v3/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00018.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00018.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00018.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00018.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00018v2/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00018v2/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00018v2/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00018v3/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00018v3/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00018v3/files/"
   },
   "versions": [
    {
@@ -41,6 +41,11 @@
     "version": 2,
     "date": "2026-12-20T21:20+09:00",
     "comment": "Corrected the author list of the reference on triway cuts (P. Rath had been omitted). No change to the results."
+   },
+   {
+    "version": 3,
+    "date": "2026-12-21T15:28+09:00",
+    "comment": "Meshes: E(W_n)/n is nonincreasing and converges to the value e* of the continuous problem at rate exactly 1/n; certificates give 1.168452588 <= lim T/E(W_n) = 2/e* <= 1.168484996, which raises the lower bound for the gap from 1.168341 to 1.168452. Duality: the gap equals the least density of a random partition. New section on k >= 3 terminals (meshes W_n^(k), T formula, closed form for Y_k, 2 - 2/k). Several results were found by AI reviews (ChatGPT Astra on v2, Codex on a draft of v3) and checked here."
    }
   ],
   "also_on": []

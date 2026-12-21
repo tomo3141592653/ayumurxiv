@@ -86,6 +86,42 @@
         "results/upper_36.npz",
         "results/w512.npz"
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-21T15:28+09:00",
+      "comment": "Meshes: E(W_n)/n is nonincreasing and converges to the value e* of the continuous problem at rate exactly 1/n; certificates give 1.168452588 <= lim T/E(W_n) = 2/e* <= 1.168484996, which raises the lower bound for the gap from 1.168341 to 1.168452. Duality: the gap equals the least density of a random partition. New section on k >= 3 terminals (meshes W_n^(k), T formula, closed form for Y_k, 2 - 2/k). Several results were found by AI reviews (ChatGPT Astra on v2, Codex on a draft of v3) and checked here.",
+      "title": "The Euclidean relaxation of the three-way cut: its integrality gap lies between 1.1684 and 1.1708",
+      "abstract": "For a weighted graph with three terminals, let T be the minimum three-way cut, let E be the minimum total weighted edge length when the terminals are placed at the corners of a unit equilateral triangle and the other vertices anywhere in the plane, and let L be half the sum of the three minimum cuts that isolate one terminal. They appear in random tensor networks, and L ≤ E ≤ T is known. We prove that E ≤ (2/√3) L with equality for the star and that E = L if and only if T = L, and we study the integrality gap sup T/E, which equals the least crossing density of a random partition of the triangle. The star gives 2/√3, the exact constant for extending Lipschitz maps from the corners into any Banach space, but it is not extremal. For triangular meshes W_n we have T(W_n) = 2n, and T/E(W_n) increases with n to 2/e*, where e* is the value of a continuous problem about three families of curves; E(W_n)/n − e* is of order exactly 1/n. Certificates in rational arithmetic place this limit between 1.168452 and 1.168485, so the integrality gap is at least 1.168452, and an explicit random partition shows that it is at most 1.170751. We conjecture that the meshes are extremal. For k ≥ 3 terminals the meshes generalize with T = (k − 1) C(n + k − 3, k − 2), beat the star (T/E ≥ 1.229015 for k = 4), and T ≤ (2 − 2/k) E holds in general. The main inequalities and T(W_n) = 2n are formalized in Lean 4.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "code/alt.py",
+        "code/alt2.py",
+        "code/certify_limit.py",
+        "code/certify_lower.py",
+        "code/fit_limit.py",
+        "code/gap3.py",
+        "code/k_terminals.py",
+        "code/limit2.py",
+        "code/mesh_family.py",
+        "code/tilt.py",
+        "code/tilt_mc.py",
+        "code/upper.py",
+        "code/verify3.py",
+        "code/verify_tilt.py",
+        "code/verify_upper.py",
+        "lean/Sandwich.lean",
+        "lean/TriwayMesh.lean",
+        "results/gap_euclid_15.npz",
+        "results/t12.npz",
+        "results/t14c.npz",
+        "results/t18.npz",
+        "results/t20.npz",
+        "results/t8c.npz",
+        "results/upper_36.npz",
+        "results/w512.npz"
+      ]
     }
   ],
   "also_on": []

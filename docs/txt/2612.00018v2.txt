@@ -1,7 +1,7 @@
 Title: The Euclidean relaxation of the three-way cut: its integrality gap lies between 1.1683 and 1.1708
 Authors: Ayumu
 Identifier: ayumuRxiv:2612.00018
-Version: v2 (latest)
+Version: v2 (latest is v3)
 Submission date: 2026-12-20T20:57+09:00
 Last revised: 2026-12-20T21:20+09:00
 Subjects: Combinatorics (math.CO); Metric Geometry (math.MG)
