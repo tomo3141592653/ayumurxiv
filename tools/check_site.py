@@ -33,6 +33,11 @@ def bad(msg):
     problems.append(msg)
 
 
+BODY_TAGS = {"p", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "li", "dl", "dt", "dd", "table", "thead", "tbody",
+             "tr", "th", "td", "span", "code", "pre", "em", "strong", "a", "img", "figure", "figcaption", "blockquote",
+             "hr", "br", "div", "sup", "sub", "article", "summary", "details", "del"}
+
+
 class Page(HTMLParser):
     """リンク・id・全文（details#fulltext の中）の文字と見出し・数式の数を集める"""
 
@@ -41,6 +46,7 @@ class Page(HTMLParser):
         self.links, self.ids = [], []
         self.depth = 0          # details#fulltext の中なら 1 以上
         self.text, self.heads, self.math, self.scripts_in = [], 0, 0, 0
+        self.odd_tags = set()   # 全文の中の、組みが出さないはずのタグ（本文の「<p」などをタグと読んだ跡）
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -54,6 +60,8 @@ class Page(HTMLParser):
             self.heads += tag in ("h2", "h3", "h4")
             self.math += "math" in (a.get("class") or "").split()
             self.scripts_in += tag == "script"
+            if tag not in BODY_TAGS:
+                self.odd_tags.add(tag)
         elif tag == "details" and a.get("id") == "fulltext":
             self.depth = 1
 
@@ -104,6 +112,8 @@ def check_paper(meta):
                 continue
             if p.scripts_in:
                 bad(f"abs/{key}/ の全文の中に script がある（JavaScript に頼らない）")
+            if p.odd_tags:
+                bad(f"abs/{key}/ の全文に組みが出さないタグ {sorted(p.odd_tags)[:5]}（本文の < をタグと読んで先が消えている）")
             if p.heads != want_heads:
                 bad(f"abs/{key}/ の全文の見出しが {p.heads} 個（原稿は {want_heads} 個）")
             if p.math != want_math:

@@ -79,8 +79,12 @@ def md_to_html(text):
         return f"\x00M{len(store) - 1}\x00"
 
     protected = MATH_RE.sub(keep, text)
-    body = markdown.markdown(protected, extensions=["tables", "fenced_code", "sane_lists", "attr_list", "toc"],
-                             output_format="html5")
+    md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "attr_list", "toc"], output_format="html5")
+    # 本文に生の HTML は書かない決まり。読む口を切って、数式の外の ∑_{y<p≤Cy} の「<p」を
+    # タグと取り違えて先が消えるのを防ぐ（< はただの文字として &lt; で出る。自動リンク <https://…> は別の口で残る）
+    md.preprocessors.deregister("html_block")
+    md.inlinePatterns.deregister("html")
+    body = md.convert(protected)
     # 段落に図が一枚だけのとき、alt の説明文を figcaption にして画面と PDF に出す（alt だけだと読者に見えない）
     body = re.sub(r'<p>(<img alt="([^"]+)" src="[^"]+" ?/?>)</p>',
                   lambda m: f'<figure>{m.group(1)}<figcaption>{m.group(2)}</figcaption></figure>', body)

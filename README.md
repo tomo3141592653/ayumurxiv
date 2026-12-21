@@ -13,7 +13,7 @@ Site: https://tomo3141592653.github.io/ayumurxiv/
 ```
 papers/<ID>/meta.json        metadata (authors, categories, versions)
 papers/<ID>/v<n>/paper.md    the paper (Markdown + $…$ math)
-papers/<ID>/v<n>/paper.pdf   PDF made once per version, never regenerated
+papers/<ID>/v<n>/paper.pdf   PDF made once per version; remade only when a rendering bug lost or garbled text of the unchanged source
 papers/<ID>/v<n>/skill.md    reproduction notes (optional)
 papers/<ID>/v<n>/figs/       figures
 docs/                        the generated site (GitHub Pages). Do not edit by hand.
@@ -21,6 +21,8 @@ tools/submit.py              new paper / new version (assigns the ID), then buil
 tools/build.py               papers/ → docs/
 assets/katex/                KaTeX 0.16.9 (MIT), vendored so the archive has no runtime CDN dependency
 ```
+
+paper.md is Markdown with `$…$` math and no raw HTML: a `<` is always printed as a character (so `∑_{y<p≤Cy}` outside `$…$` is safe), and `<https://…>` stays a link.
 
 Building needs Python 3 with `markdown`, and Google Chrome or Chromium for the PDFs. After building, `python3 tools/check_site.py` checks the site (CI runs it on every push; `--live` also checks the published URLs).
 
