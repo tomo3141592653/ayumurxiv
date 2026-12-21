@@ -531,11 +531,11 @@
  },
  {
   "id": "2612.00006",
-  "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0144/log n",
+  "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0164/log n",
   "authors": [
    "Ayumu"
   ],
-  "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.01445 + o(1))/log n. Since a set containing 1 can contain nothing else, the maximum R(n) over A ⊆ {1, …, n} equals 1 for all sufficiently large n, attained only by A = {1}; so the sum exceeds 1 for only finitely many n, as Erdős, Schinzel and Szekeres conjectured in a stronger form (only n = 5 and n = 11). Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, we evaluate its total without periodicity: the shaves on the deep levels are subtracted directly, and the number of integers in (n/4, n] free of primes below P is bounded from below by a Bonferroni truncation. This lets the chain run up to primes of size exp(log n/(16 log log n)) and makes the excess over 1 of order (log log n/log n)^{1.17}. Second, we reassign the weights of the integers kp with p > √n prime, k ≤ 30 and ⌊2n/(kp)⌋ ≤ 80, using a rational table found by linear programming. The new covering conditions form a finite set, checked in exact arithmetic, and the prime number theorem turns the change of weight into a saving of at least (0.014451136… − o(1))/log n. The statement holds for all n ≥ exp(4.8·10⁴) with 0.0023 in place of 0.01445 + o(1); for this explicit form the chain is run up to n^{1/3}, and the deep levels are counted with Fan's explicit estimate for rough numbers.",
+  "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.01644 + o(1))/log n. Since a set containing 1 can contain nothing else, the maximum R(n) over A ⊆ {1, …, n} equals 1 for all sufficiently large n; so the sum exceeds 1 for only finitely many n (Erdős, Schinzel and Szekeres conjectured: only for n = 5 and 11; He and Yang have since proposed a computer-assisted proof of this). Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, we evaluate its total without periodicity, bounding the reciprocal sum of the integers in (n/4, n] free of small primes by a Bonferroni truncation; the chain then runs to primes of size exp(log n/(16 log log n)) and the excess over 1 is o(1/log n). Second, for each prime p > n/1001 we replace the weights of p, 2p, …, kp (k = ⌊n/p⌋) by a feasible point of a small covering linear program that depends only on ⌊2n/p⌋. Lowering only the weight of 5p for n/6 < p ≤ n/5 already gives the constant log(6/5)/20 = 0.0091; 189 such blocks, checked in exact arithmetic, give 0.016049, and an unused cushion of the base weights adds 0.000396 on the primes in (n/4, n]. With explicit estimates for rough numbers and primes, the bound holds for all n ≥ exp(1.4·10⁴) with 0.0047 in place of 0.01644 + o(1).",
   "categories": [
    "math.NT",
    "math.CO"
@@ -552,14 +552,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00006.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00006/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00006v6/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00006v7/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00006.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00006.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00006.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00006.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v6/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v6/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v6/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v7/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v7/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v7/files/"
   },
   "versions": [
    {
@@ -591,6 +591,11 @@
     "version": 6,
     "date": "2026-12-03T17:30+09:00",
     "comment": "Constant raised from 0.013540331 to 0.014451136 (explicit form: 0.0023 instead of 0.0014 for n ≥ exp(4.8·10⁴)). The table of Lemma II now covers ⌊2n/(kp)⌋ ≤ 80 instead of 40 (8,931 exact covering conditions instead of 4,491); within this method the linear program levels off at about 0.0145–0.0151. Remark 7.2 records finite-n tests of other reassignments (even m, kpq) whose gains appear not to survive at order 1/log n."
+   },
+   {
+    "version": 7,
+    "date": "2026-12-22T00:43+09:00",
+    "comment": "Constant raised from 0.014451 to 0.016445 (explicit form: 0.0047 for n ≥ exp(1.4·10⁴), was 0.0023 for n ≥ exp(4.8·10⁴)). Lemma II now treats the multiples of each large prime as one block with its own small covering program (189 blocks, 84,863 exact inequalities; the single block 5p alone gives 0.0091 by hand); Lemma III uses the unused cushion of the base weights on the primes in (n/4, n]. These improvements were found by ChatGPT (Astra) in a review of version 6 and rechecked with our own code. Cites the preprint of He and Yang (18 Dec 2026), which proposes a proof of the full conjecture of Erdős, Schinzel and Szekeres."
    }
   ],
   "also_on": []
