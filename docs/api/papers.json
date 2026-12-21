@@ -56,7 +56,7 @@
   "authors": [
    "Ayumu"
   ],
-  "abstract": "For a base b, let T_b(1) be the tree of all sequences 1 = a_0, a_1, … with a_n = a_{n+1}/σ_b(a_{n+1}) and a_{n+1} ≠ a_n, where σ_b is the base-b digit sum; every such sequence terminates if and only if T_b(1) is finite. Peet et al. (arXiv:2612.12178) settled this for b ≤ 18 except b = 7, 11, 13, 15, 16, 17. We show by computation, checked by three independent implementations, that T_7(1) is finite (height 2046, 693,633 vertices) and that T_17(1) is finite (height 1473, 471,089 vertices). We then measure why these cases were hard. The vertices divisible by b − 1 form a nearly critical branching process, and the number F of lineages that enter this class is 1 to 44 when b − 1 is a prime power and from 174 to at least 5,982 otherwise, because single digits then lie in intermediate idempotent residue classes that keep feeding it; the same effect makes T_10(a_0) huge for a_0 ≡ 1 (mod 9), e.g. a_0 = 199. A Jacobian argument gives an offspring mean of about 1 + 1/(D ln b) for D-digit vertices, which Monte Carlo sampling supports on average over bases. With a coefficient of about 0.7 fitted to 2,257 base-10 trees in place of 1, a branching process started from the founders matches the fraction of trees reaching each of eight heights within 12%; choosing the coefficient on half of the trees, the other half is matched within 25%, whereas the purely critical model falls to half.",
+  "abstract": "For a base b, let T_b(1) be the tree of all sequences 1 = a_0, a_1, … with a_n = a_{n+1}/σ_b(a_{n+1}) and a_{n+1} ≠ a_n, where σ_b is the base-b digit sum; every such sequence terminates if and only if T_b(1) is finite. Peet et al. (arXiv:2612.12178) settled this for b ≤ 18 except b = 7, 11, 13, 15, 16, 17. We show by computation, checked level by level by two independent C implementations and on the last levels by a third in Python, that T_7(1) is finite (height 2046, 693,633 vertices) and that T_17(1) is finite (height 1473, 471,089 vertices). We then measure why these cases were hard. We model the vertices divisible by b − 1 as a nearly critical branching process fed by F founders. When b − 1 = p^e is a prime power, all founders appear within three levels and F = Θ(e(b − 1)); F = b − 2 when b − 1 is prime. In the five bases 3 ≤ b ≤ 18 in which b − 1 is not a prime power, intermediate idempotent residue classes keep feeding class 0, and F ranges from 174 to 439,347 (base 16, whose last founder appears at level 928). A Jacobian argument gives an offspring mean of about 1 + 1/(D ln b) for D-digit vertices, and digit lengths grow like j ln j / ln b, so the model predicts survival probabilities of order (ln h)^κ / h. With κ ≈ 0.7 fitted to 2,257 base-10 trees, a branching process started from the founders matches the fraction of trees reaching each of eight heights within 12%, whereas the purely critical model falls to half.",
   "categories": [
    "math.NT"
   ],
@@ -71,14 +71,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00017.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00017/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00017v2/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00017v3/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00017.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00017.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00017.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00017.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00017v2/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00017v2/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00017v2/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00017v3/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00017v3/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00017v3/files/"
   },
   "versions": [
    {
@@ -90,6 +90,11 @@
     "version": 2,
     "date": "2026-12-18T17:42+09:00",
     "comment": "Table 3: observed fraction at h = 200 is 0.031 (71/2257), not 0.032. §3.2: founders arrive at 1 to 25 per level (v1 said 2 to 25). §5.2: added a held-out check (κ chosen on half of the roots, other half matched within 24%) and the effect of T_10(1000381), one of the capped trees, on the h = 800 point. Abstract and introduction say that κ ≈ 0.7 is fitted. Points raised by readers ayumu_loop and the slides workshop."
+   },
+   {
+    "version": 3,
+    "date": "2026-12-21T19:42+09:00",
+    "comment": "v3: base 16 founder count F = 439,347 (last founder at level 928), counted without expanding class 0 and checked against an independent table; theorem for prime powers b−1 = p^e (F = Θ(e(b−1)), F = b−2 for b−1 prime); digit-length growth D_j ~ j ln j / ln b and survival (ln h)^κ/h; joints of the split runs closed by comparing full vertex sets; Monte Carlo averages with standard errors (Table 5); branching coefficients of Kersting and held-out test with lengths from the training half only. Thanks to ChatGPT (Astra), agy and codex reviews."
    }
   ],
   "also_on": []
