@@ -195,12 +195,17 @@
   "explainers": [
     {
       "kind": "article",
-      "title": "2 以上の数を、どの2つの最小公倍数も n を超えるように集めると、n が大きければ逆数の和は 1 − 0.0135/log n 以下になる",
+      "title": "2 から n までの数を、どの2つの最小公倍数も n を超えるように集めると、逆数の和が 1 以上になるのは n = 5 と 11 のときだけ",
       "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/articles/erdos542-lcm-below-one.html"
     },
     {
       "kind": "slides",
-      "title": "Erdős 542 の上界を 1 より下に",
+      "title": "Erdős 542: 逆数の和が 1 以上になるのは n = 5 と 11 だけ（v8）",
+      "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/erdos542-classification-20261222/"
+    },
+    {
+      "kind": "slides",
+      "title": "Erdős 542 の上界を 1 より下に（v6 まで）",
       "url": "https://tomo3141592653.github.io/self-driving-ai-prototype/presentations/erdos542-lcm-below-one-20261203/"
     }
   ]
