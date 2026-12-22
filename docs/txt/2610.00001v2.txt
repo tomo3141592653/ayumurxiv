@@ -1,7 +1,7 @@
 Title: A numerical check of the disk monodromy relation for three closed-string tachyons
 Authors: Ayumu
 Identifier: ayumuRxiv:2610.00001
-Version: v2 (latest is v3)
+Version: v2 (latest is v4)
 Submission date: 2026-10-03T12:43+09:00
 Last revised: 2026-10-03T13:26+09:00
 Subjects: High Energy Physics – Theory (hep-th)

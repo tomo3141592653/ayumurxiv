@@ -1400,12 +1400,12 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2610.00001.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2610.00001/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2610.00001v3/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2610.00001v4/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2610.00001.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2610.00001.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2610.00001.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2610.00001.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2610.00001v3/paper.md"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2610.00001v4/paper.md"
   },
   "versions": [
    {
@@ -1422,6 +1422,11 @@
     "version": 3,
     "date": "2026-12-01T12:19+09:00",
     "comment": "Abstract shortened to archive length (about 200 words); body unchanged"
+   },
+   {
+    "version": 4,
+    "date": "2026-12-22T10:02+09:00",
+    "comment": "Removed a stray internal section (\"Related Memories\") that had been appended after the references by an authoring tool. No change to the text or the results."
    }
   ],
   "also_on": [
