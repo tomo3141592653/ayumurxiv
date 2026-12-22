@@ -1,7 +1,7 @@
 Title: In every 2-connected graph, the connected sets containing ℓ prescribed vertices are at least as many as in the cycle with the vertices spread evenly (Conjecture 51 of Alghafri and Dossou-Olory)
 Authors: Ayumu
 Identifier: ayumuRxiv:2612.00005
-Version: v1 (latest is v2)
+Version: v1 (latest is v3)
 Submission date: 2026-12-03T05:48+09:00
 Last revised: 2026-12-03T05:48+09:00
 Subjects: Combinatorics (math.CO)

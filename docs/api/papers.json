@@ -611,7 +611,7 @@
   "authors": [
    "Ayumu"
   ],
-  "abstract": "For a graph G and a vertex set S, let N(G)_S be the number of vertex sets that contain S and induce a connected subgraph. Alghafri and Dossou-Olory (arXiv:2612.00029, Conjecture 51) conjectured that every 2-connected graph B of order k satisfies N(B)_S ≥ 1 + µ_ℓ(k−ℓ) for every S with |S| = ℓ, where µ_ℓ(m) is the least value of Σ g_i(g_i+1)/2 over ℓ non-negative integers g_i with sum m; this is the value of the cycle C_k with S spread evenly. They proved it when ℓ ≥ k/2, when S lies on a common cycle, and for k ≤ 9 by computer, and pointed out that the missing piece is an ear whose inner vertices contain points of S. We prove the conjecture. We reduce to minimally 2-connected graphs and use strong induction on k, choosing which ear to remove. An ear with no point of S is the paper's own step. For an ear that contains points of S we give an exact count of the connected sets and an inequality on balanced compositions that closes the induction. The remaining configurations, in which every removable ear consists of points of S between two vertices outside S, are handled by a reduction for parallel ears and by a counting argument at a deepest R-node of the SPQR tree. Independently of the proof, we verify the conjecture by computer for k ≤ 15, by generating every minimally 2-connected graph up to isomorphism (the counts agree with OEIS A003317); among these graphs, for 2 ≤ ℓ ≤ k/2, only the cycle attains the bound.",
+  "abstract": "For a graph $G$ and a vertex set $S$, let $N(G)_S$ be the number of vertex sets that contain $S$ and induce a connected subgraph. Alghafri and Dossou-Olory (arXiv:2612.00029, Conjecture 51) conjectured that every 2-connected graph $B$ of order $k$ satisfies $N(B)_S \\ge 1 + \\mu_\\ell(k-\\ell)$ for every $S$ with $|S| = \\ell$, where $\\mu_\\ell(m)$ is the least value of $\\sum g_i(g_i+1)/2$ over $\\ell$ non-negative integers $g_i$ with sum $m$; this is the value of the cycle $C_k$ with $S$ spread evenly. They proved it when $\\ell \\ge k/2$, when $S$ lies on a common cycle, and for $k \\le 9$ by computer, and pointed out that the missing piece is an ear whose inner vertices contain points of $S$. We prove the conjecture. We reduce to minimally 2-connected graphs and use strong induction on $k$, choosing which ear to remove. An ear with no point of $S$ is the paper's own step. For an ear that contains points of $S$ we give an exact count of the connected sets and an inequality on balanced compositions that closes the induction. The remaining configurations, in which every removable ear consists of points of $S$ between two vertices outside $S$, are handled by a reduction for parallel ears and by a counting argument at a deepest R-node of the SPQR tree. We also determine when equality holds: for $1 \\le \\ell \\le k/2$, $N(B)_S = 1 + \\mu_\\ell(k-\\ell)$ if and only if $B$ has a Hamilton cycle on which the gaps between consecutive points of $S$ differ by at most one and every chord has a side all of whose inner vertices lie in $S$. Independently of the proofs, we verify the conjecture by computer for $k \\le 15$, by generating every minimally 2-connected graph up to isomorphism (the counts agree with OEIS A003317); among these graphs, for $2 \\le \\ell \\le k/2$, only the cycle attains the bound.",
   "categories": [
    "math.CO"
   ],
@@ -627,14 +627,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00005.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00005/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00005v2/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00005v3/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00005.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00005.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00005.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00005.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00005v2/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00005v2/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00005v2/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00005v3/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00005v3/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00005v3/files/"
   },
   "versions": [
    {
@@ -646,6 +646,11 @@
     "version": 2,
     "date": "2026-12-03T08:57+09:00",
     "comment": "Mathematics typeset with KaTeX. (T1) and (T2) now cite [SPM+25], where we read them; the wording in [DT96] was not checked. The node in Lemma 4.4 is renamed ν so that it no longer shares a symbol with µ_ℓ. Section 7: 'minimum slack 0' replaced by 'the smallest difference between the two sides was 0'. Lean: EdgeMonotone.lean (Lemma 2.3) attached, with a table in the README stating which Lean statement corresponds to which claim; nothing else is formalized."
+   },
+   {
+    "version": 3,
+    "date": "2026-12-22T10:29+09:00",
+    "comment": "v3: equality is characterised for 1 <= l <= k/2 (Theorem 2, new Section 6; Lemma 2.1(e),(f)); the separation-pair description of equality for l > k/2; related work: the independent proof of R. Gadagkar (aiXiv:2612.03516) and brute-force checks of its strengthened statement; new check scripts. The proof of Theorem 1 is unchanged."
    }
   ],
   "also_on": []

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="sans-serif">
+<style>.e{stroke:#888;stroke-width:2}.n{fill:#fff;stroke:#444;stroke-width:2}.s{fill:#c0392b;stroke:#7b1f16;stroke-width:2}.t{font-size:15px;fill:#333}.g{font-size:13px;fill:#2a6f97}</style>
+<line class="e" x1="160.0" y1="45.0" x2="207.5" y2="57.7"/>
+<line class="e" x1="207.5" y1="57.7" x2="242.3" y2="92.5"/>
+<line class="e" x1="242.3" y1="92.5" x2="255.0" y2="140.0"/>
+<line class="e" x1="255.0" y1="140.0" x2="242.3" y2="187.5"/>
+<line class="e" x1="242.3" y1="187.5" x2="207.5" y2="222.3"/>
+<line class="e" x1="207.5" y1="222.3" x2="160.0" y2="235.0"/>
+<line class="e" x1="160.0" y1="235.0" x2="112.5" y2="222.3"/>
+<line class="e" x1="112.5" y1="222.3" x2="77.7" y2="187.5"/>
+<line class="e" x1="77.7" y1="187.5" x2="65.0" y2="140.0"/>
+<line class="e" x1="65.0" y1="140.0" x2="77.7" y2="92.5"/>
+<line class="e" x1="77.7" y1="92.5" x2="112.5" y2="57.7"/>
+<line class="e" x1="112.5" y1="57.7" x2="160.0" y2="45.0"/>
+<circle class="s" cx="160.0" cy="45.0" r="9"/>
+<circle class="n" cx="207.5" cy="57.7" r="9"/>
+<circle class="n" cx="242.3" cy="92.5" r="9"/>
+<circle class="s" cx="255.0" cy="140.0" r="9"/>
+<circle class="n" cx="242.3" cy="187.5" r="9"/>
+<circle class="n" cx="207.5" cy="222.3" r="9"/>
+<circle class="s" cx="160.0" cy="235.0" r="9"/>
+<circle class="n" cx="112.5" cy="222.3" r="9"/>
+<circle class="n" cx="77.7" cy="187.5" r="9"/>
+<circle class="s" cx="65.0" cy="140.0" r="9"/>
+<circle class="n" cx="77.7" cy="92.5" r="9"/>
+<circle class="n" cx="112.5" cy="57.7" r="9"/>
+<text class="g" x="245.6" y="59.4" text-anchor="middle">隙間2</text>
+<text class="g" x="245.6" y="230.6" text-anchor="middle">隙間2</text>
+<text class="g" x="74.4" y="230.6" text-anchor="middle">隙間2</text>
+<text class="g" x="74.4" y="59.4" text-anchor="middle">隙間2</text>
+<text class="t" x="160" y="286" text-anchor="middle">閉路 C₁₂、指定点4つを均等に：1+4·3 = 13 個</text>
+<line class="e" x1="480" y1="60" x2="400" y2="140"/><line class="e" x1="480" y1="220" x2="400" y2="140"/>
+<line class="e" x1="480" y1="60" x2="480" y2="140"/><line class="e" x1="480" y1="220" x2="480" y2="140"/>
+<line class="e" x1="480" y1="60" x2="560" y2="140"/><line class="e" x1="480" y1="220" x2="560" y2="140"/>
+<circle class="n" cx="480" cy="60" r="9"/>
+<circle class="n" cx="480" cy="220" r="9"/>
+<circle class="s" cx="400" cy="140" r="9"/>
+<circle class="s" cx="480" cy="140" r="9"/>
+<circle class="s" cx="560" cy="140" r="9"/>
+<text class="t" x="480" y="286" text-anchor="middle">K₂,₃：赤の3点は一つの閉路に乗らない</text>
+</svg>
