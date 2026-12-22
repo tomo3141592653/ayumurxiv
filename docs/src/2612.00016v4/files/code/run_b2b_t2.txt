@@ -1,0 +1,5 @@
+env T2J=2 nice python3 b2b.py 8 5 > b2b_t2_2_5.out 2>&1
+env T2J=3 nice python3 b2b.py 8 5 > b2b_t2_3_5.out 2>&1
+env T2J=4 nice python3 b2b.py 8 5 > b2b_t2_4_5.out 2>&1
+env T2J=5 nice python3 b2b.py 8 5 > b2b_t2_5_5.out 2>&1
+env T2J=6 nice python3 b2b.py 8 5 > b2b_t2_6_5.out 2>&1

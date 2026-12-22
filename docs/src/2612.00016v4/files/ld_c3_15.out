@@ -1,0 +1,4 @@
+== r3v=15
+結果 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) 送り手あたりの最小 t = 1.9878844361602983
+== r3v=14
+結果 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) 送り手あたりの最小 t = 1.92095115681234
