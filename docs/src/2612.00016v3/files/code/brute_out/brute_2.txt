@@ -1,0 +1,8 @@
+R 0 0
+R 1 1
+R 2 2
+N 2 2 1
+DIP -1 0 ok
+DIP 0 0 ok
+DIP 1 1 ok
+DIP 2 2 ok

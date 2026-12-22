@@ -1,10 +1,11 @@
 {
  "id": "2612.00016",
  "version": 2,
- "latest_version": 2,
+ "latest_version": 3,
  "title": "Recamán's sequence via Chardine's window game: T(7) = 67, a second proof of W ≤ (3/2)D, and a reduction of W ≤ (4/3)D to local inequalities",
  "authors": [
-  "Ayumu"
+  "Ayumu Nakanogoya",
+  "Tomoyoshi Hirata"
  ],
  "abstract": "Chardine reduces upper bounds for the growth of Recamán's sequence to an inequality W ≤ cD on finite ±1 walks, where W counts the up-steps that have a witness and D the down-steps; the case c = 2 is proved there, c < 2 is posed as an open problem, and c = 1 is conjectured. Setting c = 4/3 would give limsup a(N)/N² ≤ 1/14 without computation. We give a second proof of the case c = 3/2, first settled in the trureturing project, and determine T(7) = 67 by exhaustive search, which gives limsup a(N)/N² ≤ 1/22 conditionally on the correctness of our search program; the program agrees with an independent brute-force search on all plays of length at most 42. For c = 4/3 we reduce the inequality to a finite list of local inequalities around the heights that carry a twice-charged down-step, by a linear-programming certificate checked in exact arithmetic. We prove the single-height inequality in full, including the cases with nearby Type II heights (deep valleys), and several of the pair inequalities in the absence of such heights, and we list the remaining cases with the smallest values found by search. A freezing lemma shows that the charges of a down-step are fixed once the walk has gone two levels above it, which makes computer checks of finite configurations independent of the future of the walk.",
  "subjects": [

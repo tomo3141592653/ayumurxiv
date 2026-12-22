@@ -1,0 +1,22 @@
+python3 bc_auto.py 8 9 c > fix_bc_auto_9.out 2>&1
+python3 bc_auto.py 8 9 b --dprime --gap > fix_bb_dp_gap.out 2>&1
+python3 ba_auto.py 8 9 x --dprime --gap > fix_ba_auto_9.out 2>&1
+python3 ba_auto.py 8 9 x --dprime --gap --fxpre > fix_ba_fxpre_9.out 2>&1
+python3 ba_auto.py 7 9 x --dprime --aii > fix_ba_aii_9.out 2>&1
+python3 ba_auto.py 7 9 x --dprime --fxpre --aii > fix_ba_fxpre_aii_9.out 2>&1
+python3 bc_auto.py 7 9 b --dprime --aii > fix_aii_b.out 2>&1
+python3 bc_auto.py 7 9 c --dprime --aii > fix_aii_c.out 2>&1
+python3 bc_auto.py 8 9 r > fix_rev_9.out 2>&1
+python3 ba_auto.py 8 9 x --rev > fix_rev_ba_9.out 2>&1
+env REVT=0,40 python3 ba_auto.py 7 9 x --rev > fix_revdip7.out 2>&1
+env REVT=-30,40 python3 ba_auto.py 4 9 x --rev > fix_revdip4.out 2>&1
+env REVT=20,80 python3 ba_auto.py 8 9 x --rev > fix_revbig8.out 2>&1
+env REVGE=81 python3 ba_auto.py 8 9 x --rev > fix_revge81_8.out 2>&1
+env REVGE=41 python3 ba_auto.py 7 9 x --rev > fix_revge41_7.out 2>&1
+env REVGE=41 python3 ba_auto.py 4 9 x --rev > fix_revge41_4.out 2>&1
+env FRESH=1 REVT=-30,80 python3 ba_auto.py 8 9 x --rev --fxpre > fix_revfx_all8_fresh.out 2>&1
+env FRESH=1 REVGE=41 python3 ba_auto.py 8 9 x --rev --fxpre > fix_revfxge41_8.out 2>&1
+env PLO=4 python3 bc_auto.py 7 9 b --dprime --aii > fix_ordO_b.out 2>&1
+env PLO=4 python3 bc_auto.py 7 9 c --dprime --aii > fix_ordO_c.out 2>&1
+env PLO=4 python3 ba_auto.py 7 9 x --dprime --aii > fix_ordO_ba.out 2>&1
+env PLO=4 python3 ba_auto.py 7 9 x --dprime --aii --fxpre > fix_ordO_fx.out 2>&1

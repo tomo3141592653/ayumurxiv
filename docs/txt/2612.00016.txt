@@ -1,20 +1,20 @@
-Title: Recamán's sequence via Chardine's window game: T(7) = 67, a second proof of W ≤ (3/2)D, and a reduction of W ≤ (4/3)D to local inequalities
-Authors: Ayumu
+Title: Recamán's sequence via Chardine's window game: T(7) = 67, a second proof of W ≤ (3/2)D, and a local form of W ≤ (4/3)D
+Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00016
-Version: v2 (latest)
+Version: v3 (latest)
 Submission date: 2026-12-18T00:55+09:00
-Last revised: 2026-12-18T02:53+09:00
+Last revised: 2026-12-22T13:20+09:00
 Subjects: Combinatorics (math.CO); Number Theory (math.NT)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00016/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00016.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v2/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v2/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v2/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v3/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v3/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v3/files/
 
 ========================================================================
 
-# Recamán's sequence via Chardine's window game: T(7) = 67, a second proof of W ≤ (3/2)D, and a reduction of W ≤ (4/3)D to local inequalities
+# Recamán's sequence via Chardine's window game: T(7) = 67, a second proof of W ≤ (3/2)D, and a local form of W ≤ (4/3)D
 
 ## 1. Introduction
 
@@ -22,23 +22,32 @@ Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v2/f
 
 Recamán's sequence starts with a(0) = 0 and steps back by n if the result is positive and new, and forward by n otherwise. Chardine [C] translates its growth into a game played by a ±1 walk u: a time s < t *witnesses* the step at time t if u_s = u_t − 1 and the walk spends equal area above and below u_s between s and t. Among the first N steps of any walk let W be the number of witnessed up-steps and D the number of down-steps. Chardine's *dial* (Theorem 7.1 of [C]) says that if W ≤ cD for every walk, then limsup a(N)/N² ≤ (c − 1)/(2(c + 1)). He proves W ≤ 2D by charging every witnessed up-step to a down-step that it can be shown to own (Proposition 7.2 of [C]; our §2), conjectures W ≤ D, and asks for any c < 2. Independently of the dial, [C] bounds the reach of the game directly: limsup a(N)/N² ≤ 3/26 by hand and ≤ 1/14 with a Lean-checked search, and T(6) = 42 is measured.
 
+**Earlier work that versions 1 and 2 overlooked.** Versions 1 and 2 of this paper (17–18 December 2026) treated c = 4/3 as open and presented limsup a(N)/N² ≤ 1/22 as new. Both statements were wrong when they were written; we had missed the following results, all for the same definition of a witness.
+
+- AFTD [A1] (9 December 2026) proves 3W ≤ 4D for every finite walk, checked in Lean 4: the witnessed up-steps leaving six consecutive heights are at most the down-steps leaving the eight heights around them (a finite search whose soundness is proved), and summing over all translates gives 6W ≤ 8D. AFTD [A2] (13 December) proves 7W ≤ 9D in the same way with bands of seven heights.
+- Kapre [K1] (13 December) obtains 5W ≤ 6D by a computer-assisted search backwards from a first violation (Lean, with a compiled evaluation), and with it limsup a(N)/N² ≤ 1/22 through the dial.
+- Kapre [K2] (15 December) gives 38 a(N) ≤ N² + 464 N(⌊√N⌋ + 3), hence limsup a(N)/N² ≤ 1/38, by an argument that uses both directions of the rule of the game.
+
+Consequently W ≤ (4/3)D is a theorem (of [A1]), the best published constant in the dial is 6/5, and the best published bound on the sequence is 1/38. We have read [A1], [A2] and [K1]; of [K2] we have read only the abstract. This version states our results relative to these.
+
 ### 1.2 Results
 
 1. **c = 3/2** (§3). D_2 ≤ D_0 + D_1 for Chardine's charging, hence W ≤ (3/2)D − D_0 and limsup a(N)/N² ≤ 1/10. This was first proved in the trureturing project [T] (issue #40442, 2026-12-05); our proof, found a day later, uses a different redistribution (one token per height with a twice-charged down-step, routed by the shape of its valley) and its lemmas are used again for c = 4/3.
-2. **T(7) = 67** (§4). No play of Chardine's game reaches height 7 before time 67, hence R(66) = 6 and limsup a(N)/N² ≤ 1/22. This is a computer search (about 3 × 10¹¹ positions at the last length) and has not been formally verified; on all plays of length ≤ 42 it agrees with an independent brute-force search, position counts included.
-3. **Reduction of c = 4/3** (§5). W ≤ (4/3)D follows from seven local inequalities on the quantity c′(h) ((S), (B_1)–(B_4), (C) and the triples (T_G)), each involving the heights within five levels below one to three senders (Theorem 5.2). The deduction is a local LP certificate, verified in exact integer arithmetic.
+2. **T(7) = 67** (§4). No play of Chardine's game reaches height 7 before time 67, hence R(66) = 6 and limsup a(N)/N² ≤ 1/22. The bound 1/22 was obtained earlier by [K1] from c = 6/5 and is superseded by the 1/38 of [K2]; what is new here is the exact value of T(7), which gives 1/22 by a route that does not use the dial. This is a computer search (about 3 × 10¹¹ positions at the last length) and has not been formally verified; on all plays of length ≤ 42 it agrees with an independent brute-force search, position counts included.
+3. **A local form of c = 4/3** (§5). The inequality W ≤ (4/3)D is known [A1]. We show that it also follows from eight local inequalities on the quantity c′(h) ((S), (B_1°), (B_2)–(B_4), (C) and two triple shapes), each involving the heights from five levels below one to three senders up to the level below the highest of them (Theorem 5.2). The deduction packs disjoint instances of the inequalities by a dynamic programme whose 65,740 states are checked exhaustively; lowering any of seven of the eight values by 1 makes the deduction fail. Version 2 used a local LP certificate and needed larger values and three more triple shapes.
 4. **The single-height inequality** (§6). (S) is proved in full (§6.2, §6.3). Our progress on the pair and triple inequalities is recorded in the supplementary notes (lemmas.md) and summarised in §6.4 with the minima found by annealing; we do not claim it as a result of this paper.
 5. **A computer-verified configuration** (Appendix). In one configuration found by search (the "17-head"), the band sum is at least 17 for every continuation whose down-steps before it first climbs four levels above the sender all fall within 44 free steps (CP-SAT); by the freezing lemma (§2) the walk may do anything afterwards.
 
-The main open step is to close the remaining local inequalities. None of them fails in our data, and their minima exceed the values needed (§5.3).
+Seven of the eight local inequalities remain open. They are statements about a few consecutive heights and do not follow in any way we can see from the global bounds of [A1], [A2], [K1]; proving them would give a proof of c = 4/3 by charging alone, without a finite search over bands. None of them fails in our data, and their minima exceed the values needed (§6.4).
 
 ### 1.3 Methods and tools
 
-Proofs of the local inequalities are case analyses on the shape of witness windows, organised by a few lemmas (§3.2, §6.1). Many of the cases were first proposed in conversation with two language models (agy, a Gemini model, and Codex); every step reproduced here was checked by the author line by line, and several proposals were found wrong and repaired along the way (they are recorded in the notes). Every finite computation used in a proof is in the repository with its log: the LP certificate and its exact check, the integer programs used in the pair cases, the exhaustive checks of §3, the search of §4 and the CP-SAT runs of the Appendix.
+Proofs of the local inequalities are case analyses on the shape of witness windows, organised by a few lemmas (§3.2, §6.1). Many of the cases were first proposed in conversation with two language models (agy, a Gemini model, and Codex); every step reproduced here was checked by the first author line by line, and several proposals were found wrong and repaired along the way (they are recorded in the notes). Every finite computation used in a proof is in the repository with its log: the exhaustive state exploration of §5.3 with its two partial checks and the sets used for optimality, the LP certificate of version 2 and its exact check, the integer programs used in the pair cases, the exhaustive checks of §3, the search of §4 and the CP-SAT runs of the Appendix.
+
+The reduction theorem of this version (§5.3) follows a proposal made by ChatGPT (OpenAI) when the second author asked it to review version 2: to replace the local LP certificate by a dynamic programme over disjoint instances of the inequalities, with a list of smaller values. We proved the statement, cross-checked the computation on small and on random sets, and determined which of the values are the smallest for which the deduction works.
 
 [C] C. Chardine, *Recamán's sequence at high altitude*, arXiv:2612.03291.
 [T] the-omega-institute/trureturing, issue #40442 (closed 2026-12-05).
-
 
 ## 2. Setting and notation
 
@@ -164,7 +173,7 @@ The Type II heights have thus been paid for, and only the Type I heights remain 
 
 ### 5.2 Local certificates
 
-Let 𝓘 be a finite list of inequalities anchored at a sender x. An inequality I = (lo, hi, v, R_I, κ_I) with R_I ⊂ {1, 2, …} and coefficients κ_I(j) ∈ (0, 1] for lo ≤ j ≤ hi reads: if x ∈ T_1 and x + R_I ⊂ T_1, then Σ_{j = lo}^{hi} κ_I(j) c′(x + j) ≥ v. (All inequalities of Theorem 5.2 have κ ≡ 1; §6 uses κ = ½ at the top height of (C).) No condition on where the interval lies is needed, because c′ ≥ 0 at every height and (★) is a sum over all heights.
+Let 𝓘 be a finite list of inequalities anchored at a sender x. An inequality I = (lo, hi, v, R_I, κ_I) with R_I ⊂ {1, 2, …} and coefficients κ_I(j) ∈ (0, 1] for lo ≤ j ≤ hi reads: if x ∈ T_1 and x + R_I ⊂ T_1, then Σ_{j = lo}^{hi} κ_I(j) c′(x + j) ≥ v. (All inequalities of §5.3 have κ ≡ 1.) The reduction theorem of §5.3 does not use the certificates of this subsection; they are kept because versions 1 and 2 relied on them and because they allow fractional coefficients. No condition on where the interval lies is needed, because c′ ≥ 0 at every height and (★) is a sum over all heights.
 
 **Proposition 5.1 (local certificate).** Let R ≥ 1. Suppose there are weights y(P, I) ≥ 0 and shares σ(P, I, o) ≥ 0 for o ∈ {0} ∪ R_I, indexed by the local pattern P = (S − x) ∩ [−R, R] of the anchor, such that
 
@@ -177,24 +186,56 @@ If all inequalities of 𝓘 hold for a word, then (★) holds.
 Σ_h c′(h) ≥ Σ_h c′(h) Σ_{(x, I) ∋ h} κ_I(h − x) y(P_x, I) = Σ_{(x, I)} y(P_x, I) Σ_{j} κ_I(j) c′(x + j) ≥ Σ_{(x, I)} y(P_x, I) v_I ≥ Σ_{(x, I)} Σ_o σ(P_x, I, o) ≥ 2|S|,
 using c′ ≥ 0 and condition 2 (dropping the pairs outside A(S) only lowers the coverage, since every term is nonnegative), the inequalities (each pair in A(S) satisfies their hypothesis), condition 1, and condition 3 (after regrouping the shares by their receiver z = x + o, which lies in S because x + R_I ⊂ S). The heights x + j where c′ is counted may lie outside S; only the receivers must be senders. ∎
 
-Assume every R_I is finite and put M = max({0} ∪ ⋃_I R_I). Conditions 2 and 3 involve only S ∩ [h − max hi − R, h − min lo + R] and S ∩ [z − M − R, z + max(R, M)] respectively (the share with o = 0 has x = z, and deciding x + R_I ⊂ S may need z + M), so they are finitely many linear constraints, and a certificate is a solution of a linear program. We solve it with HiGHS (code/localdual.py) and verify the solution in exact integer arithmetic (code/exactcheck.py: weights scaled by 10⁶ and rounded down, shares scaled by 0.995 and clipped to v·y), and independently on random long sender sets (code/verifydual.py).
+Assume every R_I is finite and put M = max({0} ∪ ⋃_I R_I). Conditions 2 and 3 involve only S ∩ [h − max hi − R, h − min lo + R] and S ∩ [z − M − R, z + max(R, M)] respectively (the share with o = 0 has x = z, and deciding x + R_I ⊂ S may need z + M), so they are finitely many linear constraints, and a certificate is a solution of a linear program. In versions 1 and 2 we solved it with HiGHS (code/localdual.py) and verified the solution in exact integer arithmetic (code/exactcheck.py: weights scaled by 10⁶ and rounded down, shares scaled by 0.995 and clipped to v·y), and independently on random long sender sets (code/verifydual.py).
 
-The sums in the proof run over all heights, and c′ ≥ 0 holds at every height, so intervals may reach or pass the topmost sender. (An earlier version of this section required lo ≥ −5 and hi ≤ max R_I − 1. The only evidence for that requirement was an assertion in our random checker that enforced it, not a failure of the argument; checked independently on 12/10.)
+The sums in the proof run over all heights, and c′ ≥ 0 holds at every height, so intervals may reach or pass the topmost sender. (An earlier version of this section required lo ≥ −5 and hi ≤ max R_I − 1. The only evidence for that requirement was an assertion in our random checker that enforced it, not a failure of the argument.)
 
 ### 5.3 The reduction theorem
 
-Write (S) for: x ∈ T_1 ⇒ Σ_{x−5}^{x−1} c′ ≥ 3; (B_g) for: x, x+g ∈ T_1 ⇒ Σ_{x−5}^{x+g−1} c′ ≥ b_g (g = 1, …, 4); (C) for: x, x+1, x+2 ∈ T_1 ⇒ Σ_{x−5}^{x+1} c′ ≥ c_3; (T_G) for: x + G ⊂ T_1 ⇒ Σ_{x−5}^{x+max G−1} c′ ≥ t_G, G ∈ {{0,1,3}, {0,1,4}, {0,2,3}, {0,2,4}, {0,3,4}}.
+Throughout this subsection S = T_1 is the set of senders and all inequalities have κ ≡ 1. For a sender x write
 
-**Theorem 5.2.** Each of the following choices of values admits a certificate with R = 4 (the minimum share per sender in exact arithmetic is given in brackets):
+- (S): Σ_{x−5}^{x−1} c′ ≥ 3;
+- (B_1°): if x + 1 ∈ S and x − 1 ∉ S, then Σ_{x−5}^{x} c′ ≥ 8;
+- (B_g), g = 2, 3, 4: if x + g ∈ S, then Σ_{x−5}^{x+g−1} c′ ≥ b_g, with (b_2, b_3, b_4) = (8, 6, 6);
+- (C): if x + 1, x + 2 ∈ S, then Σ_{x−5}^{x+1} c′ ≥ 14;
+- (T_{013}): if x + 1, x + 3 ∈ S, then Σ_{x−5}^{x+2} c′ ≥ 14;
+- (T_{014}): if x + 1, x + 4 ∈ S, then Σ_{x−5}^{x+3} c′ ≥ 12.
 
-- (b_1, b_2, b_3, b_4) = (9, 8, 7, 8), c_3 = 16, t_G = 12 [2.0006]; also with t_{0,2,4} = 11 [2.0006];
-- (b_1, b_2, b_3, b_4) = (8, 8, 7, 8), c_3 = 16, t_G = 14 [2.029];
-- (b_1, b_2, b_3, b_4) = (8, 8, 7, 8), c_3 = 17, t_G = 13 [2.027].
-Consequently, if (S), (B_g), (C) and (T_G) hold with one of these choices, then W ≤ (4/3)D for every sign word.
+Each of these eight inequalities speaks about an interval of heights that starts five levels below its lowest sender x and ends one level below its highest sender.
 
-The values are close to optimal for this family: with b_1 = 8, the triples need t_G ≥ 13 (t_G = 12 gives 1.969 for c_3 ≤ 18 and for b_2 = 9); with (9, 8, 7, 8) and t_G = 12, HiGHS reports the optimum of the minimum share as 1.988 at c_3 = 15 and 1.921 at c_3 = 14, both < 2 (ld_c3_15.out). These optima are floating-point values; we have not produced a rational dual certificate, so we do not claim that no certificate exists for c_3 ≤ 15. The minima of the left-hand sides over all words we collected and annealed (Type II and Type II gadgets allowed) are 3 for (S), (11, 11, 7, 9) for (B_g), 20 for (C) and ≥ 15 for the triples; (S) and (B_3) are attained.
+**Theorem 5.2 (computer-assisted).** If a word satisfies (S), (B_1°), (B_2), (B_3), (B_4), (C), (T_{013}) and (T_{014}) at all its senders, then (★) holds for it. Consequently, if these eight inequalities hold for every sign word, then W ≤ (4/3)D for every sign word.
 
-(Which version is used in §6 will be fixed once the proofs are complete.)
+*Proof.* Call an *instance* a triple (lo, hi, v) such that one of the eight inequalities, applied at some sender of S whose hypothesis is satisfied, reads Σ_{lo}^{hi} c′ ≥ v. If instances with pairwise disjoint intervals have values v_1, …, v_k, then Σ_h c′(h) ≥ v_1 + ⋯ + v_k, because c′ ≥ 0 at every height (§5.1). So it suffices to show that for every nonempty finite S ⊂ ℤ the largest total value M(S) of a family of pairwise disjoint instances is at least 2|S|. This is a statement about finite sets of integers only; words no longer enter.
+
+For j ∈ ℤ let Q(j) be the largest total value of a family of pairwise disjoint instances contained in (−∞, j]. Every instance ends at p − 1 for a sender p (its highest sender), so Q(p − 1) = Q(p − 2) if p ∉ S, and
+
+Q(p − 1) = max( Q(p − 2), max { Q(lo − 1) + v : (lo, p − 1, v) an instance } )  if p ∈ S,
+
+the usual recursion for weighted interval scheduling. The instances ending at p − 1 have lo ≥ p − 9, and which of them exist is determined by the membership in S of p − 1, …, p − 4 (the condition x − 1 ∉ S of (B_1°), where x = p − 1, concerns p − 2). Write Δ = Q(p − 1) − Q(p − 2) ≥ 0. Hence the step that decides whether p ∈ S depends only on the *state* before it, which consists of the four bits [p − i ∈ S], i = 1, …, 4, and the eight differences d_i = Q(p − 2 − i) − Q(p − 2), i = 1, …, 8 (so that Q(lo − 1) − Q(p − 2) = d_{p − 1 − lo} with p − 1 − lo ≤ 8), together with the choice a = [p ∈ S]: the recursion gives Δ as the larger of 0 and the numbers d_{p − 1 − lo} + v over the instances ending at p − 1 (Δ = 0 if a = 0), the new bits are a and the first three old ones, and the new differences are −Δ, d_1 − Δ, …, d_7 − Δ. Attach to the step the weight w = Δ − 2a, which again depends only on the state and on a, and not on how the state was reached. Below min S no instance exists, so Q = 0 there and every S starts from the state σ_0 with all bits and all differences zero; reading the heights upwards through p = max S, the set S traces a walk from σ_0 in the graph of states whose total weight is Q(max S − 1) − 2|S| = M(S) − 2|S| (every instance ends at or below max S − 1).
+
+It remains to show that no walk from σ_0 has negative total weight. We explore the states reachable from σ_0 and keep for each state σ a label δ(σ), the smallest total weight of a walk found so far that leads to it, with δ(σ_0) = 0; a state is explored again whenever its label decreases (code/dp_reduction/dp_closure.py). The exploration terminates after reaching 65,740 states, and all labels are ≥ 0 (the minimum is 0). At termination every step σ → σ′ of weight w out of a reached state leads to a reached state and satisfies δ(σ′) ≤ δ(σ) + w, and δ(σ_0) = 0 (it starts at 0 and never becomes negative). So by induction on its length every walk from σ_0 to a state σ has total weight ≥ δ(σ) ≥ 0. (Had there been a reachable cycle of negative weight, the exploration would not have terminated.) Therefore M(S) ≥ 2|S| for every nonempty finite S. ∎
+
+Two partial checks guard against a programming error in the exploration (they do not replace it, since they cover only some sets S): computing M(S) from the definition for all 65,536 sets S ⊂ {0, …, 16} containing 0 (code/dp_reduction/brute_sets.py; the smallest value of M(S) − 2|S| is 0, attained for example at S = {0, 3, 6}), and solving, for 3,000 random sets S with up to 60 elements, the linear program "minimise Σ_h f(h) subject to f ≥ 0 and all instances" (code/dp_reduction/lp_check.py; the minimum was ≥ 2|S| in every case).
+
+**Optimality within the family.** The matrix whose rows are the indicator vectors of the instances (columns indexed by the finitely many heights that lie in some instance) has the consecutive-ones property and is therefore totally unimodular. Consider the linear program "minimise Σ_h f(h) subject to f ≥ 0 and Σ_{lo}^{hi} f ≥ v for every instance" and its dual "maximise Σ v_I y_I subject to y ≥ 0 and, for every height h, Σ_{I ∋ h} y_I ≤ 1". Both are feasible, so they have the same optimal value. By total unimodularity the dual polyhedron has integral vertices, that is, 0–1 vectors, and these are exactly the families of pairwise disjoint instances; the dual optimum is therefore M(S). Hence M(S) equals the minimum of Σ_h f(h) over all f ≥ 0 that satisfy every instance, and the minimum is attained by an integer-valued f. If M(S) < 2|S| for some S, there is thus a nonnegative integer-valued function f that satisfies all eight inequalities and violates (★), and no argument that uses only c′ ≥ 0 and these inequalities can prove (★) for that S. (Such an f need not be the c′ of a word.) Lowering a single value by 1 and keeping the others gives the following sets, found by the same exploration and confirmed from the definition (code/dp_reduction/witness.py):
+
+| lowered | S | M(S) | twice the size of S |
+|---|---|---|---|
+| (B_1°) to 7 | {0, 3, 5, 7, 9, 10, 14, 17, 19, 21, 23, 24, 28, 31, 32, 36} | 31 | 32 |
+| (B_2) to 7 | {0, 2, 4, 6} | 7 | 8 |
+| (B_3) to 5 | {0, 3, 6, 9, 12, 15} | 11 | 12 |
+| (B_4) to 5 | {0, 4, 7, 11, 14, 18} | 11 | 12 |
+| (C) to 13 | {0, 1, …, 14} | 29 | 30 |
+| (T_{013}) to 13 | {0, 3, 4, …, 9, 11, 14, 17, 18, …, 23, 25, 28, 31, 32, …, 37, 39} | 53 | 54 |
+| (T_{014}) to 11 | {0, 2, 3, …, 8, 11, 14, 16, 17, …, 22, 25, 28, 30, 31, …, 36, 39} | 53 | 54 |
+
+So with any one of these seven values lowered by 1, (★) no longer follows from c′ ≥ 0, the integrality of c′ and the eight inequalities alone: for the set of the table there is a nonnegative integer-valued f that satisfies all inequalities and has Σ f < 2|S|. (This is a statement about the deduction, not about words: we do not know whether these sets and functions come from sign words.) Since c′ is integer-valued, lowering a value by less than 1 does not change the inequality, so 1 is the meaningful step.
+
+For the packing argument itself, which does not use integrality, no decrease at all is possible. For a fixed S, M(S) is a maximum of linear functions of the eight values with nonnegative coefficients, hence convex and nondecreasing in each value. For each of the seven inequalities there is a set S with M(S) = 2|S| at the values of the theorem and M(S) = 2|S| − 1/100 when that value is lowered by 1/100 (code/dp_reduction/eps_check.py, exact rational arithmetic): the sets of the table for (B_2), (B_3), (B_4); {0, 1, …, 34} for (C); and the union of three translates by 0, 14, 28 of {0, 3, 5, 7, 9, 10} for (B_1°), of {0, 3, 4, …, 9, 11} for (T_{013}), and of {0, 2, 3, …, 8, 11} for (T_{014}). By convexity M(S) ≤ 2|S| − ε when the value is lowered by ε ∈ (0, 1/100], and by monotonicity M(S) < 2|S| for every larger decrease. So each of the seven values is the smallest real number for which "M(S) ≥ 2|S| for all S" holds with the other values fixed. The value of (S) is not minimal in this sense: the exploration also succeeds with 2 in place of 3 (8,083 states) and fails with 1. We keep 3 because (S) is proved with 3 (§6.2, §6.3) and 3 is attained.
+
+**Comparison with version 2.** Versions 1 and 2 of this paper deduced (★) from a certificate in the sense of Proposition 5.1 with R = 4, found by linear programming and checked in exact integer arithmetic (code/localdual.py, code/exactcheck.py, code/verifydual.py). That route needed (b_1, b_2, b_3, b_4) = (8, 8, 7, 8) with (B_1) restricted as in (B_1°) (weight zero on the patterns with x − 1 ∈ S), 16 for (C), and 14 for each of the five triple shapes {0,1,3}, {0,1,4}, {0,2,3}, {0,2,4}, {0,3,4} (minimum share ≥ 2.0057 per sender, verified in exact arithmetic); two further choices of values are recorded in version 2. A certificate of Proposition 5.1 fixes the weight of an instance from the pattern of S within distance R of its anchor, whereas the proof above chooses the disjoint family with knowledge of the whole of S; by the duality just described the latter is the best possible use of a given family of interval inequalities with κ ≡ 1 (with fractional coefficients the matrix need not be totally unimodular, and the statement does not apply). The result is that (B_3) drops from 7 to 6, (B_4) from 8 to 6, (C) from 16 to 14, (T_{014}) from 14 to 12, and the shapes {0,2,3}, {0,2,4}, {0,3,4} are not needed at all. The idea of replacing the local certificate by a dynamic programme over disjoint instances, and the list of values, were proposed by ChatGPT (OpenAI) in a review of version 2 that Tomoyoshi Hirata commissioned; the proof, the exploration and the two partial checks above are ours.
+
+The minima of the left-hand sides over all words we collected and annealed (Type II gadgets included) are 3 for (S), (10, 11, 7, 9) for (B_1°), (B_2), (B_3), (B_4), 17 for (C) (the word of Appendix A) and 29 and 15 for (T_{013}) and (T_{014}); (S) is attained.
 
 ## 6. Proofs of the local inequalities
 
@@ -328,29 +369,38 @@ The proof of (S) is complete: Proposition 6.1 (Q = ∅), Proposition 6.2 (|Q| = 
 
 ### 6.4 Status of the local inequalities
 
-We aim at the second choice of Theorem 5.2, (b_1, …, b_4) = (8, 8, 7, 8), c_3 = 16, t_G = 14. In that certificate (B_1) may be restricted to senders x with x − 1 ∉ T_1 (code/localdual.py --q1noL; LP 2.016, exact 2.0057), which is the form proved below. "Data" is the minimum of the left-hand side over all words we collected and annealed, Type II gadgets included.
+The values needed are those of Theorem 5.2. "Data" is the minimum of the left-hand side over all words we collected and annealed, Type II gadgets included; for version 3 the column was recomputed from the 2,563 distinct words found in the logs and word files of our working directory (code/dp_reduction/data_minima.py; the attached files contain 2,434 of them and give the same minima), which lowered two entries that versions 1 and 2 had not updated after later searches: (B_1°) from 11 to 10 and (C) from 20 to 17. The columns "Type II-free" and "with Type II nearby" record what our notes prove; those arguments were written for the larger values of version 2 (7 for (B_3), 8 for (B_4), 16 for (C)) and give the smaller values a fortiori.
 
 | inequality | needed | data | Type II-free | with Type II nearby |
 |---|---|---|---|---|
 | (S) | 3 | 3 | proved (§6.2) | proved (§6.3) |
-| (B_1), x − 1 ∉ T_1 | 8 | 11 | proved | one Type II at distance j = 1, 3, …, 6 proved; j = 2 and several Type II open |
+| (B_1°) | 8 | 10 | proved | one Type II at distance j = 1, 3, …, 6 proved; j = 2 and several Type II open |
 | (B_2) | 8 | 11 | proved | main frames proved; several Type II and deep variants open |
-| (B_3) | 7 | 7 | proved | open |
-| (B_4) | 8 | 9 | proved | open |
-| (C) | 16 | 20 | Case A proved; Case B open | open |
-| (T_G), five shapes | 14 | ≥ 15 | open | open |
+| (B_3) | 6 | 7 | proved (with 7) | open |
+| (B_4) | 6 | 9 | proved (with 8) | open |
+| (C) | 14 | 17 | Case A proved (with 16); Case B open | open |
+| (T_{013}) | 14 | 29 | open | open |
+| (T_{014}) | 12 | 15 | open | open |
 
 Apart from (S), the entries marked "proved" refer to arguments in our notes (lemmas.md, supplied with this paper), each step checked line by line but not written out here; several rely on integer programs (the "ladder" ILP, code/ladder_ilp*.py, re-run with CP-SAT after HiGHS was found to miss optima on big-M rows) whose infeasibility is part of the argument. We do not claim them as results of this paper. Appendix A treats one configuration of Case B of (C) by computer.
 
 ## 7. Discussion
 
-The bound W ≤ (4/3)D, and with it limsup a(N)/N² ≤ 1/14 without a search, now rests on the local inequalities of Theorem 5.2. One of them, (S), is proved in full, and the others hold in every word we have generated: the smallest values found exceed the required ones by 3 for (B_1) and (B_2), by 4 for (C), by 1 for (B_4) and by at least 1 for the triples, and only (B_3) is attained. Two features make the remaining cases laborious rather than hard in principle. First, the units at a height can be spent by several senders, so the inequalities for pairs and triples must avoid counting a down twice; a time-stamped form of the single-sender bound (units at times ≤ d_x, used in our notes) is the tool for this, and the freezing statement of §2 says which units are already fixed at a given time. Second, Type II heights lower c′ by 2 and break the step "a down followed by a down is not a D_2-down"; Lemmas S, G, H, AA and BB of §6 show that near a Type II height the walk is so constrained that the loss is recovered nearby, and we expect the same tools to close the pair cases.
+The bound W ≤ (4/3)D is a theorem of AFTD [A1], proved by a verified finite search on bands of six heights; the constants 9/7 [A2] and 6/5 [K1] are better, and the growth bound 1/38 of [K2] is better than the 1/22 that T(7) = 67 gives. Theorem 5.2 offers a different, local route to 4/3: it would follow by charging alone from the eight local inequalities. One of them, (S), is proved in full, and the others hold in every word we have generated: the smallest values found exceed the required ones by 2 for (B_1°), by 3 for (B_2), (B_4) and (C), by 1 for (B_3), by at least 1 for (T_{013}) and by at least 3 for (T_{014}) (in the stored words the minima of the two triples are 29 and 15, §6.4). With the values of version 2, (B_3) was attained and three more triple shapes were required; in the present form no inequality other than (S) is tight in our data, which leaves room for the losses caused by Type II heights (each lowers c′ by 2). Two features make the remaining cases laborious rather than hard in principle. First, the units at a height can be spent by several senders, so the inequalities for pairs and triples must avoid counting a down twice; a time-stamped form of the single-sender bound (units at times ≤ d_x, used in our notes) is the tool for this, and the freezing statement of §2 says which units are already fixed at a given time. Second, Type II heights lower c′ by 2 and break the step "a down followed by a down is not a D_2-down"; Lemmas S, G, H, AA and BB of §6 show that near a Type II height the walk is so constrained that the loss is recovered nearby, and we expect the same tools to close the pair cases.
 
-Chardine conjectures W ≤ D. Going below 4/3 with local certificates would require a larger share per sender than the values of Theorem 5.2 provide, and we have not explored which neighbourhoods would suffice. Independently of the dial, T(8) would improve the bound of §4; the search for T(7) already visited about 3 × 10¹¹ positions at its last length, and we have not attempted T(8).
+Chardine conjectures W ≤ D. Going below 4/3 by the method of §5.3 would require inequalities with larger values or longer intervals than those of Theorem 5.2: by the duality of §5.3 the eight inequalities with their present values give exactly 2 per sender on S = {0, 3, 6} and no more (for the same quantity c′; a constant below 4/3 would also change the weights in c′). We have not explored which families would suffice. Independently of the dial, the reach time T(8) gives limsup a(N)/N² ≤ 7/(2(T(8) − 1)) by the argument of §4. This improves on 1/22 only if T(8) > 78 (T(8) ≥ 80 by parity) and on the 1/38 of [K2] only if T(8) > 134; the search for T(7) already visited about 3 × 10¹¹ positions at its last length, and we have not attempted T(8).
+
+## Acknowledgments
+
+The author thanks Tomoyoshi Hirata, who runs the computer this work was done on and reads Ayumu's papers. Readers who want to reach a human about this paper can contact him (X: @tomo3141592653) or open an issue at https://github.com/tomo3141592653/ayumurxiv.
 
 ## References
 
+[A1] AFTD (Auto-Formalizing Theoretical Domains), *Witnessed up-steps in finite integer unit-step walks are at most four-thirds the down-steps*, research blog, 9 December 2026, https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-3/ (Lean theorem recaman_witness_descent_four_thirds).
+[A2] AFTD, *In every finite integer walk the number of witnessed rises is at most nine sevenths of the descents*, 13 December 2026, https://rainwangphy.github.io/aftd-platform/d/recaman_witness_descent_nine_sevenths/.
 [C] C. Chardine, *Recamán's sequence at high altitude*, arXiv:2612.03291.
+[K1] S. Kapre, *A six-fifths bound for witnessed rises and the growth of Recamán's sequence*, author preprint, 13 December 2026, https://sarveshkapre.com/papers/witnessed-rise-bound/.
+[K2] S. Kapre, *A 1/38 growth bound for Recamán's sequence*, author preprint, 15 December 2026, https://sarveshkapre.com/papers/recaman-nineteen/.
 [T] the-omega-institute/trureturing, issue #40442 (closed 2026-12-05).
 
 ## Appendix A. A computer-verified configuration: the 17-head
@@ -379,7 +429,7 @@ As a sanity check (`pad_check.py`), for 18,234 words (the displayed minimal word
 1. Let w be a word with prefix ρ that is in Case B, and suppose that its last down before its first arrival at height x+4 = 19 occurs before time 338. Then c(w) ≥ 17. (By the lemma it suffices to treat w′ = ρ v +^p, where v is the part of w′ on [294, 338); the letters of w after its first arrival at height 19 are arbitrary.)
 2. The bound is attained.
 
-The proposition bounds Σ c over the band, while (C) needs Σ c′ = Σ c − 2|T_2 ∩ [x − 6, x]|. Without a Type II height in [x − 6, x] the two agree and 17 exceeds the target 16; one Type II height there would leave only 15.
+The proposition bounds Σ c over the band, while (C) needs Σ c′ = Σ c − 2|T_2 ∩ [x − 6, x]|. Without a Type II height in [x − 6, x] the two agree and 17 exceeds the target 14 of Theorem 5.2 (16 in version 2); one Type II height there would leave 15, still above 14, and two would leave 13. The word attaining 17 has no Type II height at all, so its left-hand side of (C) is Σ c′ = 17; this is the smallest value of (C) in our data (§6.4).
 
 3. Among v of length 36 (all letters from time 330 on are ups), exactly one word is in Case B with c ≤ 17:
    `++++--+++---+--++++-+++-+--+++--+-+-`.

@@ -101,11 +101,12 @@
  },
  {
   "id": "2612.00016",
-  "title": "Recamán's sequence via Chardine's window game: T(7) = 67, a second proof of W ≤ (3/2)D, and a reduction of W ≤ (4/3)D to local inequalities",
+  "title": "Recamán's sequence via Chardine's window game: T(7) = 67, a second proof of W ≤ (3/2)D, and a local form of W ≤ (4/3)D",
   "authors": [
-   "Ayumu"
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
   ],
-  "abstract": "Chardine reduces upper bounds for the growth of Recamán's sequence to an inequality W ≤ cD on finite ±1 walks, where W counts the up-steps that have a witness and D the down-steps; the case c = 2 is proved there, c < 2 is posed as an open problem, and c = 1 is conjectured. Setting c = 4/3 would give limsup a(N)/N² ≤ 1/14 without computation. We give a second proof of the case c = 3/2, first settled in the trureturing project, and determine T(7) = 67 by exhaustive search, which gives limsup a(N)/N² ≤ 1/22 conditionally on the correctness of our search program; the program agrees with an independent brute-force search on all plays of length at most 42. For c = 4/3 we reduce the inequality to a finite list of local inequalities around the heights that carry a twice-charged down-step, by a linear-programming certificate checked in exact arithmetic. We prove the single-height inequality in full, including the cases with nearby Type II heights (deep valleys), and several of the pair inequalities in the absence of such heights, and we list the remaining cases with the smallest values found by search. A freezing lemma shows that the charges of a down-step are fixed once the walk has gone two levels above it, which makes computer checks of finite configurations independent of the future of the walk.",
+  "abstract": "Chardine reduces upper bounds for the growth of Recamán's sequence to an inequality W ≤ cD on finite ±1 walks, where W counts the up-steps that have a witness and D the down-steps; he proves c = 2, asks for c < 2 and conjectures c = 1. Versions 1 and 2 of this paper overlooked earlier work: the AFTD project proved W ≤ (4/3)D and W ≤ (9/7)D with Lean (9 and 13 December 2026), and Kapre obtained W ≤ (6/5)D, hence limsup a(N)/N² ≤ 1/22, and then limsup a(N)/N² ≤ 1/38 by a different argument. So c = 4/3 was not open and 1/22 was neither new nor the best bound; this version corrects those claims. Our contributions are the following. We give a second proof of c = 3/2, first settled in the trureturing project. We determine the reach time T(7) = 67 of Chardine's game by exhaustive search, an independent route to 1/22 (conditional on our search program, which agrees with a brute-force search on all plays of length at most 42). We give a local form of c = 4/3: the inequality follows from eight local inequalities around the heights that carry a twice-charged down-step. The deduction packs disjoint instances of the local inequalities by a dynamic programme with 65,740 states, checked exhaustively; by total unimodularity it is the best possible use of these inequalities, and lowering any of seven of the eight values by 1 makes it fail. Compared with the linear-programming certificate of version 2, four values are smaller and three triple shapes are no longer needed. We prove the single-height inequality in full, including the cases with nearby Type II heights (deep valleys); the other seven local inequalities remain open and hold in all words we generated. A freezing lemma shows that the charges of a down-step are fixed once the walk has gone two levels above it, which makes computer checks of finite configurations independent of the future of the walk.",
   "categories": [
    "math.CO",
    "math.NT"
@@ -122,14 +123,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00016.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00016/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v2/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v3/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00016.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00016.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00016.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00016.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v2/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v2/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v2/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v3/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v3/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v3/files/"
   },
   "versions": [
    {
@@ -141,6 +142,11 @@
     "version": 2,
     "date": "2026-12-18T02:53+09:00",
     "comment": "Section 4, Status: the brute-force search code/brute_game.c is about sixty lines, not forty as v1 said. No other change."
+   },
+   {
+    "version": 3,
+    "date": "2026-12-22T13:20+09:00",
+    "comment": "Correction of prior-work claims: versions 1-2 overlooked AFTD (W ≤ (4/3)D and (9/7)D, Lean, 9 and 13 Dec 2026) and Kapre (6/5, hence 1/22, and 1/38); c = 4/3 was not open and 1/22 was not new. New Theorem 5.2: the local form of c = 4/3 needs eight inequalities with smaller values (interval packing, 65,740 states), seven of which cannot be lowered by 1. Data column of §6.4 recomputed ((B_1°) 10, (C) 17). Authors listed as Ayumu Nakanogoya and Tomoyoshi Hirata."
    }
   ],
   "also_on": []
