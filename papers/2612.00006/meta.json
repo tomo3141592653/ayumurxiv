@@ -252,6 +252,39 @@
         "v9_C.py",
         "v9_mellin.py"
       ]
+    },
+    {
+      "version": 11,
+      "date": "2026-12-23T06:31+09:00",
+      "comment": "Section 4″ rebuilt around Theorem A: all blocks of the primes above √n can be changed together with any lowering, on the integers without a prime factor above √n, whose total tends to 0, and C is not passed. Corollary A.12 replaces Theorem 8; Theorems B, C, D and Proposition E are new; Lemma A.2 has an explicit threshold. Section 2 now states the exact range of the base-weight rule and the finite support of all five levels, taken from [Ph26]. Six imprecise statements found in a review by codex are corrected.",
+      "title": "Lcm-separated sets of integers greater than one have reciprocal sum below 1 except for n = 5 and 11, and at most 1 − 0.0248/log n",
+      "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (C + o(1))/log n with C = 0.0248135…, and that R_∗(n) ≥ 1 only for n = 5 and n = 11, where {2, 3, 5} and {3, 4, 5, 7, 11} are the only lcm-separated sets with sum at least 1. This is the conjecture of Erdős, Schinzel and Szekeres. Our proof is computer-assisted and independent of the one proposed by He and Yang; neither has been refereed. So 1 − R_∗(n) ≍ 1/log n. Starting from the divisibility-chain dual of Phal and Gemini, a Bonferroni truncation shows that its excess over 1 is o(1/log n). Then, for each prime p > 2n/(T + 1), we replace the weights of p, 2p, …, kp (k = ⌊n/p⌋) by an optimal point of a covering linear program depending only on k; its optimum is 1 except for k = 5 and 11 (31/30 and 4699/4620). As T → ∞ the savings add up to C = ∑_{t≥2} G_t log(1 + 1/t), evaluated through a Mellin transform: 0.0248135 < C < 0.0248136. It is the best constant of the method in this sense: a dual weight whose total lowering of the chain weight on the integers without a prime factor above √n is o(1) has total at least 1 − (C + o(1))/log n; nor is C passed when, instead, blocks of two medium-sized primes or, for θ ≥ 1/4, integers with exactly two prime factors above n^θ are changed (each separately). The bound holds for all n ≥ exp(1.4·10⁴) with 0.0047 in place of C + o(1). Below this threshold we use the same dual with the periods 30 and 210, a lower bound for the reciprocal sum of rough numbers, and, for n ≤ 2·10⁶, a computation for every n and exact optima at ten values of n.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "v10_block_bound.py",
+        "v10_fuel_exact.py",
+        "v10_lp_families.py",
+        "v11_check_theorem_a.py",
+        "v11_check_x0.py",
+        "v2_lambda_k.py",
+        "v2_n0_rigorous_fan.py",
+        "v2_n0_tail.py",
+        "v2_phal_base.py",
+        "v7_blocks189.json",
+        "v7_cert.py",
+        "v7_check_blocks.py",
+        "v7_delta_sum.py",
+        "v8_base_int64.py",
+        "v8_block_sum.py",
+        "v8_exact_small.py",
+        "v8_lp_small.py",
+        "v8_mid_const.py",
+        "v8_middle_table.py",
+        "v8_small_scan.py",
+        "v9_C.py",
+        "v9_mellin.py"
+      ]
     }
   ],
   "also_on": [],
