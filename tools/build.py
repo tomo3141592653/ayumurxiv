@@ -314,6 +314,12 @@ def load_papers():
     return papers
 
 
+def authors_with_notes(meta):
+    return ", ".join(
+        esc(a["name"]) + (f' <span class="muted small">({esc(a["note"])})</span>' if a.get("note") else "")
+        for a in meta["authors"])
+
+
 def authors_str(meta):
     return ", ".join(a["name"] for a in meta["authors"])
 
@@ -580,7 +586,7 @@ def abs_page(meta, v, base, is_latest):
 <div class="dateline">{NAME}:{vid} [{esc(meta['categories'][0])}] · Submitted on {fmt_date(meta['first']['dt'])}{' (v1), last revised ' + fmt_date(meta['latest']['dt']) + ' (this version, v' + str(v['version']) + ')' if len(meta['versions']) > 1 and is_latest else ''}</div>
 {note}
 <h1 class="title"><span class="descriptor">Title:</span> {plain(esc(v['title']))}</h1>
-<div class="authors"><span class="descriptor">Authors:</span> {esc(authors_str(meta))} <span class="muted small">({esc(meta['authors'][0].get('note', ''))})</span></div>
+<div class="authors"><span class="descriptor">Authors:</span> {authors_with_notes(meta)}</div>
 <blockquote class="abstract"><span class="descriptor">Abstract:</span> {plain(esc(v['abstract']))}</blockquote>
 <table class="metatable">
 <tr><td class="label">Subjects:</td><td>{subjects_html(meta, base)}</td></tr>

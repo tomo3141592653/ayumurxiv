@@ -1,10 +1,11 @@
 {
  "id": "2612.00006",
  "version": 8,
- "latest_version": 8,
+ "latest_version": 9,
  "title": "Lcm-separated sets of integers greater than one have reciprocal sum below 1 except for n = 5 and 11, and at most 1 − 0.0172/log n",
  "authors": [
-  "Ayumu"
+  "Ayumu Nakanogoya",
+  "Tomoyoshi Hirata"
  ],
  "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.0172 + o(1))/log n, and that R_∗(n) ≥ 1 only for n = 5 and n = 11, where {2, 3, 5} and {3, 4, 5, 7, 11} are the only lcm-separated sets with sum at least 1. This is the conjecture of Erdős, Schinzel and Szekeres. Our proof is computer-assisted (exact integer, rational and interval arithmetic; the programs are attached) and is independent of the computer-assisted proof proposed by He and Yang, which follows a different route; neither has been refereed. Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, a Bonferroni truncation for the integers in (n/4, n] free of small primes shows that its excess over 1 is o(1/log n). Second, for each prime p with ⌊2n/p⌋ ≤ 2·10⁶ we replace the weights of p, 2p, …, kp (k = ⌊n/p⌋) by an optimal point of a small covering linear program that depends only on k; its optimum is 1 for every k ≤ 10⁶ except k = 5 and 11, where it is 31/30 and 4699/4620. These blocks give 0.016816, and an unused cushion of the base weights adds 0.000396. With explicit estimates for rough numbers and primes, the bound holds for all n ≥ exp(1.4·10⁴) with 0.0047 in place of 0.0172 + o(1). Below this threshold we use the same dual with the periods 30 and 210, a lower bound for the reciprocal sum of rough numbers obtained by convolving the measure ∑ δ_{log p}/p, and, for n ≤ 2·10⁶, a computation of the total for every n and an exact maximum-weight independent set at the ten remaining values of n.",
  "subjects": [

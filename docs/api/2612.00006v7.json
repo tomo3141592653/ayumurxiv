@@ -1,10 +1,11 @@
 {
  "id": "2612.00006",
  "version": 7,
- "latest_version": 8,
+ "latest_version": 9,
  "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0164/log n",
  "authors": [
-  "Ayumu"
+  "Ayumu Nakanogoya",
+  "Tomoyoshi Hirata"
  ],
  "abstract": "Call A ⊆ {1, …, n} lcm-separated if lcm(a, a′) > n for all distinct a, a′ ∈ A, and let R_∗(n) be the largest value of ∑_{a∈A} 1/a over lcm-separated A ⊆ {2, …, n} (Erdős Problem #542). Schinzel and Szekeres proved R_∗(n) ≤ 31/30, Phal and Gemini (2026) proved R_∗(n) ≤ 1 + O((log log n)^{−13/10}), and Weingartner (2025) proved R_∗(n) ≥ 1 − (κ + o(1))/log n. We prove R_∗(n) ≤ 1 − (0.01644 + o(1))/log n. Since a set containing 1 can contain nothing else, the maximum R(n) over A ⊆ {1, …, n} equals 1 for all sufficiently large n; so the sum exceeds 1 for only finitely many n (Erdős, Schinzel and Szekeres conjectured: only for n = 5 and 11; He and Yang have since proposed a computer-assisted proof of this). Together with the known lower bounds, 1 − R_∗(n) ≍ 1/log n. The proof starts from the divisibility-chain dual of Phal and Gemini. First, we evaluate its total without periodicity, bounding the reciprocal sum of the integers in (n/4, n] free of small primes by a Bonferroni truncation; the chain then runs to primes of size exp(log n/(16 log log n)) and the excess over 1 is o(1/log n). Second, for each prime p > n/1001 we replace the weights of p, 2p, …, kp (k = ⌊n/p⌋) by a feasible point of a small covering linear program that depends only on ⌊2n/p⌋. Lowering only the weight of 5p for n/6 < p ≤ n/5 already gives the constant log(6/5)/20 = 0.0091; 189 such blocks, checked in exact arithmetic, give 0.016049, and an unused cushion of the base weights adds 0.000396 on the primes in (n/4, n]. With explicit estimates for rough numbers and primes, the bound holds for all n ≥ exp(1.4·10⁴) with 0.0047 in place of 0.01644 + o(1).",
  "subjects": [
