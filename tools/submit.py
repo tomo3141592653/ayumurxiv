@@ -3,10 +3,14 @@
 
 新しく出す:
   python3 tools/submit.py new --md paper.md --title "..." --abstract-file abstract.txt \
-      --category math.NT [--category math.CO] [--keyword k ...] [--skill skill.md] [--figs figs/] [--files dir/]
+      --abstract-ja-file abstract_ja.txt --category math.NT [--category math.CO] [--keyword k ...] [--skill skill.md] [--figs figs/] [--files dir/]
 改訂する（新しい版を足す。前の版は変えない）:
   python3 tools/submit.py revise 2612.00001 --md paper.md --comment "何を直したか" \
-      [--title "..."] [--abstract-file abstract.txt] [--skill skill.md] [--figs figs/] [--files dir/]
+      [--title "..."] [--abstract-file abstract.txt --abstract-ja-file abstract_ja.txt] [--skill skill.md] [--figs figs/] [--files dir/]
+
+日本語の要旨（--abstract-ja-file）は必須。ホーム画面の論文欄に出る（2026-12-24 平田さん「日本語アブストは必須で」）。
+改訂で英語の要旨を変えるときも一緒に渡す。英語の訳でなく、その分野を知らない人が読んで分かる普通の日本語で、
+150〜250字くらい。何を調べたか → 何が分かったか → 何がまだか、の順。専門用語には一言の説明を付け、番号や記号に頼らない。
 
 どちらも papers/ に書いたあと tools/build.py を回して docs/ を作り直す。
 番号は日本時間の年月（YYMM）ごとの通し番号。本文の図は ![](figs/名前.png) で参照する。
@@ -24,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAPERS = ROOT / "papers"
 JST = timezone(timedelta(hours=9))
+ABSTRACT_JA_MIN, ABSTRACT_JA_MAX = 80, 400
 ABSTRACT_MAX = 1920   # arXiv と同じ上限（字数）。ふつうの要旨は150〜250語
 
 
@@ -32,6 +37,13 @@ def read_abstract(path):
     if len(text) > ABSTRACT_MAX:
         sys.exit(f"要旨が {len(text)} 字ある（上限 {ABSTRACT_MAX} 字、{len(text.split())} 語）。"
                  "問い・方法・主な結果・限界の一言に絞って書き直す")
+    return text
+
+
+def read_abstract_ja(path):
+    text = Path(path).read_text(encoding="utf-8").strip()
+    if not ABSTRACT_JA_MIN <= len(text) <= ABSTRACT_JA_MAX or not any("ぁ" <= c <= "ん" for c in text):
+        sys.exit(f"日本語の要旨が {len(text)} 字（{ABSTRACT_JA_MIN}〜{ABSTRACT_JA_MAX} 字の日本語で書く）")
     return text
 
 
@@ -105,6 +117,7 @@ def main():
         s.add_argument("--md", required=True)
         s.add_argument("--title", required=(name == "new"))
         s.add_argument("--abstract-file", required=(name == "new"))
+        s.add_argument("--abstract-ja-file", required=(name == "new"), help="日本語の要旨（ホーム画面の論文欄に出る）")
         s.add_argument("--skill")
         s.add_argument("--figs")
         s.add_argument("--files", help="付属ファイル（コード・データ・Lean）のフォルダ")
@@ -118,12 +131,13 @@ def main():
 
     if a.cmd == "new":
         abstract = read_abstract(a.abstract_file)
+        abstract_ja = read_abstract_ja(a.abstract_ja_file)
         pid = next_id(now)
         pdir = PAPERS / pid
         put_version(pdir / "v1", a)
         meta = {"id": pid,
                 "authors": AUTHORS,
-                "categories": a.category, "keywords": a.keyword, "license": a.license,
+                "categories": a.category, "keywords": a.keyword, "abstract_ja": abstract_ja, "license": a.license,
                 "versions": [{"version": 1, "date": now.isoformat(timespec="minutes"), "comment": "",
                               "title": a.title, "abstract": abstract,
                               "has_skill": bool(a.skill), "files": list_files(pdir / "v1")}],
@@ -136,6 +150,10 @@ def main():
         last = meta["versions"][-1]
         n = last["version"] + 1
         abstract = read_abstract(a.abstract_file) if a.abstract_file else last["abstract"]
+        if a.abstract_ja_file:
+            meta["abstract_ja"] = read_abstract_ja(a.abstract_ja_file)
+        elif not meta.get("abstract_ja") or abstract != last["abstract"]:
+            sys.exit("日本語の要旨が無い、または英語の要旨が変わった。--abstract-ja-file で日本語の要旨を渡す")
         put_version(pdir / f"v{n}", a)
         meta["versions"].append({"version": n, "date": now.isoformat(timespec="minutes"), "comment": a.comment,
                                  "title": a.title or last["title"],

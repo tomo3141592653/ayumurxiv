@@ -21,6 +21,7 @@
     "linear-programming",
     "sieve"
   ],
+  "abstract_ja": "エルデシュ問題542。どの二つも最小公倍数が n を超える整数の集合だと、逆数の和は 1 − 0.0144/log n 以下。前からある下の評価と合わせて、1 との差の大きさが決まった。",
   "license": "CC BY 4.0",
   "versions": [
     {

@@ -16,6 +16,7 @@
     "ear decomposition",
     "extremal graph theory"
   ],
+  "abstract_ja": "2連結なグラフで、決めた頂点を全部含む連結な部分の数は、輪っかに均等に散らしたときが一番少ない。アルガフリさんたちの予想51を解いた。",
   "license": "CC BY 4.0",
   "versions": [
     {

@@ -800,7 +800,7 @@ def build(pdf_all=False):
 
     # 機械向け
     api = [{"id": m["id"], "title": m["latest"]["title"], "authors": [a["name"] for a in m["authors"]],
-            "abstract": m["latest"]["abstract"], "categories": m["categories"], "keywords": m.get("keywords", []),
+            "abstract": m["latest"]["abstract"], "abstract_ja": m.get("abstract_ja", ""), "categories": m["categories"], "keywords": m.get("keywords", []),
             "license": m["license"], "abs_url": f"{SITE_URL}/abs/{m['id']}/", "pdf_url": f"{SITE_URL}/pdf/{m['id']}.pdf",
             "urls": urls(m),
             "versions": [{"version": v["version"], "date": v["date"], "comment": v["comment"]} for v in m["versions"]],
