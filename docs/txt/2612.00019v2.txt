@@ -1,0 +1,606 @@
+Title: Non-Gaussian moments of the Narain ensemble at the square torus: the shortest connected terms for every number of boundaries
+Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
+Identifier: ayumuRxiv:2612.00019
+Version: v2 (latest)
+Submission date: 2026-12-23T09:44+09:00
+Last revised: 2026-12-23T12:36+09:00
+Subjects: High Energy Physics – Theory (hep-th); Combinatorics (math.CO)
+License: CC BY 4.0
+Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00019v2/
+PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00019v2.pdf
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v2/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v2/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v2/files/
+
+========================================================================
+
+## 1. The question and the results
+
+Consider $c$ compact free bosons with left and right central charges both equal to $c$. Draw the background $m$ from normalized invariant measure on the Narain moduli space
+
+$$
+O(c,c;\mathbb Z)\backslash O(c,c;\mathbb R)/(O(c)\times O(c)).
+$$
+
+In the convention $h=p_L^2/2$, $\bar h=p_R^2/2$ for lattice primaries, define
+
+$$
+X_c(m)=\Theta_m(i)=\sum_{(p_L,p_R)\in\Gamma_m}
+ e^{-\pi(p_L^2+p_R^2)},\qquad
+ Y_c=\frac{X_c-\mathbb E X_c}{\sqrt{\operatorname{Var} X_c}} .
+$$
+
+The oscillator factor $|\eta(i)|^{-2c}$ cancels upon standardization, so $Y_c$ also describes fluctuations of the full torus partition function at fixed $c$. Write $\kappa_n$ for the cumulant of order $n$.
+
+Put $V=\bigoplus_{j=1}^n U_j$, where $U_j=\mathbb Z e_j\oplus\mathbb Z f_j$ is the first homology of the $j$-th torus with intersection pairing $\langle e_j,f_j\rangle=1$. A *primitive Lagrangian* $L\subset V$ is an isotropic sublattice of rank $n$ with torsion-free quotient. Its *height* is the Euclidean covolume
+
+$$
+H(L)=\sqrt{\det(RR^t)}=|\det(iC+D)|,
+\tag{1}
+$$
+
+where the rows of the $n\times 2n$ integer matrix $R=(C\ D)$ form a basis of $L$ in the coordinates $(e_1,\dots,e_n,f_1,\dots,f_n)$. The second equality uses $CD^t=DC^t$. $L$ is *split* across a set of tori $A$ if it is the direct sum of its intersections with $\bigoplus_{j\in A}U_j$ and $\bigoplus_{j\notin A}U_j$, and *indecomposable* if it is split across no proper nonempty $A$.
+
+For each $j$ choose an oriented frame $(u_j,v_j)\in\{(e_j,f_j),(f_j,-e_j)\}$ and a sign $s_j=\pm1$ with $s_1=1$, and set
+
+$$
+L_{u,s}=\mathbb Z\Big(\sum_j s_j u_j\Big)
+ \ \oplus\ \Big\{\sum_j y_jv_j:\ y\in\mathbb Z^n,\ s\cdot y=0\Big\}.
+\tag{2}
+$$
+
+With all frames $(e_j,f_j)$ and all signs positive, the first generator is the boundary relation of a common section and the other generators equate the fibre classes. These are the boundary relations of a sphere with $n$ holes times a circle.
+
+**Theorem 1 (shortest connected terms).**
+Let $n\ge2$ and let $L\subset V$ be an indecomposable primitive Lagrangian. Then $H(L)^2\ge n^2$. Equality holds if and only if $L=L_{u,s}$ for some frames and signs. If $L$ is not of this form then $H(L)^2\ge n^2+1$. For $n\ge3$ the $2^{2n-1}$ lattices (2) are distinct. For $n=2$ they coincide in pairs and give $4$ lattices.
+
+**Theorem 2 (second shortest terms).**
+Let $n\ge2$. The indecomposable primitive Lagrangians with $H(L)^2=n^2+1$ are exactly the lattices
+
+$$
+\mathbb Z\Big(\sum_j s_j u_j+\sum_j b_jv_j\Big)
+ \ \oplus\ \Big\{\sum_j y_jv_j:\ y\in\mathbb Z^n,\ s\cdot y=0\Big\},\qquad b\in\mathbb Z^n,\ \ b\cdot s=\pm1,
+\tag{3}
+$$
+
+with frames and signs as in (2). The lattice depends on $b$ only through $b\cdot s$, and there are exactly $2^n\cdot2^{n-1}\cdot2=2^{2n}$ of them.
+
+**Theorem 3 (cumulants).**
+As $c\to\infty$ through integers,
+
+$$
+\operatorname{Var} X_c=4\cdot 2^{-c}\,\bigl(1+O((4/5)^{c/2})\bigr),
+\tag{4}
+$$
+
+and for each fixed $n\ge3$
+
+$$
+\begin{aligned}
+ \kappa_n(X_c)&=2^{2n-1}\,n^{-c}+2^{2n}\,(n^2+1)^{-c/2}+O_n\bigl((n^2+2)^{-c/2}\bigr),\\
+ \kappa_n(Y_c)&=2^{n-1}\Bigl(\frac{2^{n/2}}{n}\Bigr)^{c}\bigl(1+o(1)\bigr).
+ \end{aligned}
+\tag{5}
+$$
+
+In particular
+
+$$
+\kappa_3(Y_c)=4\Bigl(\frac{2\sqrt2}{3}\Bigr)^{c}(1+o(1))\to0^+,\qquad
+ \kappa_4(Y_c)\to8,\qquad \mathbb E Y_c^4\to 11,
+$$
+
+and $\kappa_n(Y_c)\to+\infty$ for every fixed $n\ge5$.
+
+**Theorem 4 (fillings).**
+For every primitive Lagrangian $L\subset V$ there is a connected compact oriented three-manifold $M_L$ with $n$ marked torus boundaries such that
+
+$$
+\ker[H_1(\partial M_L;\mathbb Z)\longrightarrow H_1(M_L;\mathbb Z)]=L,
+ \qquad H_1(M_L;\mathbb Z)\simeq\mathbb Z^n .
+$$
+
+## 2. Connected terms
+
+For $c>n+1$ the Siegel–Weil formula at $\Omega=iI_n$ holds with an absolutely convergent Eisenstein series [MW20, CM22, KY26] and gives
+
+$$
+\mathbb E X_c^n=\sum_{L} H(L)^{-c},
+\tag{6}
+$$
+
+the sum running over all primitive Lagrangians of $V$ (the cosets $P_n\backslash Sp(2n,\mathbb Z)$, via the row space of $(C\ D)$). The discriminant group is trivial and the signatures are equal, so there is neither a vector coefficient nor a phase: every term is positive. Every $L$ is split across a unique finest partition of the tori, heights multiply over blocks, and comparison with the moment–cumulant relation gives [KY26, Sec. 5.1]
+
+$$
+\kappa_n(X_c)=\sum_{L\ {\rm indecomposable}} H(L)^{-c}.
+\tag{7}
+$$
+
+The boundaries are labelled. We sum over sublattices, with no quotient by rotations of individual tori.
+
+**Remark 5 (two boundaries).**
+For $n=2$ the indecomposable $L$ are graphs of rational maps $U_1\otimes\mathbb Q\to U_2\otimes\mathbb Q$. Let $B_j$ be the $2\times2$ matrix of the projection of a basis to $U_j$. Both have full rank, isotropy gives $\det B_1=-\det B_2=:\pm k$, and with $A=B_1^{-1}B_2$ (so $\det A=-1$)
+
+$$
+H(L)^2=k^2\det(I+AA^t)=k^2\,(2+\|A\|_F^2)\ \ge\ 4k^2 .
+$$
+
+Equality at $H^2=4$ forces $k=1$ and $A$ integral orthogonal of determinant $-1$: four signed permutations. By the enumeration of Appendix A the next values are $H^2=5,8,9,13$ with $16$ lattices each. This gives a direct proof of (4).
+
+## 3. Heights count bases
+
+Fix a basis matrix $R$ of $L$ and index its $2n$ columns by $E=\{e_1,f_1,\dots,e_n,f_n\}$. Let $M=M(L)$ be the matroid on $E$ whose independent sets are the linearly independent sets of columns. It does not depend on the basis. Write $\operatorname{r}$ for its rank function, $b(M)$ for its number of bases, and $\tau$ for the involution of $E$ exchanging $e_j$ and $f_j$. For a set of tori $A$ put $E_A=\{e_j,f_j:j\in A\}$.
+
+### Step 1: Cauchy–Binet
+
+By the Cauchy–Binet formula,
+
+$$
+H(L)^2=\det(RR^t)=\sum_{S\subset E,\ |S|=n}\det(R_S)^2 ,
+\tag{8}
+$$
+
+where $R_S$ is the square submatrix on the columns $S$. The minor $\det R_S$ is an integer, and it is nonzero exactly when $S$ is a basis of $M$. Hence
+
+$$
+H(L)^2\ \ge\ b(M),\qquad\text{with equality iff every nonzero maximal minor is }\pm1 .
+\tag{9}
+$$
+
+### Step 2: what isotropy and indecomposability say about $M$
+
+**Lemma 6.**
+$M^*=\tau(M)$: the dual matroid is the image of $M$ under the exchange of $e_j$ and $f_j$.
+
+*Proof.*
+Let $J$ be the matrix of the pairing, so that isotropy reads $RJR^t=0$. Then the rows of $RJ$ are orthogonal to the rows of $R$ for the standard inner product, and since $RJ$ has rank $n$ its row space is the orthogonal complement of the row space of $R$. The column matroid of a matrix whose row space is the orthogonal complement is the dual matroid. Finally $RJ$ is $R$ with the columns $e_j$ and $f_j$ exchanged and some signs changed, and signs of columns do not affect the matroid. ∎
+
+**Lemma 7.**
+$L$ is split across $A$ if and only if $\operatorname{r}(E_A)+\operatorname{r}(E_{A^c})=n$, that is, if and only if $E_A$ is a union of connected components of $M$.
+
+*Proof.*
+The intersection of $L$ with $\bigoplus_{j\in A}U_j$ is the kernel of the projection to the coordinates $E_{A^c}$, so it has rank $n-\operatorname{r}(E_{A^c})$. If $L$ is split the two ranks add to $n$, which is the displayed equation. Conversely, if they add to $n$ the direct sum of the two intersections has finite index in $L$. For $w\in L$ some multiple $Nw$ is a sum $a+b$ of elements of the two intersections; then $a/N$ is the part of $w$ on the tori in $A$, an integral vector in the rational span of $L$, so it lies in $L$ by primitivity. Hence $L$ is split. ∎
+
+A matroid and its dual have the same connected components. By Lemma 6, $\tau$ therefore permutes the components of $M$, and the union of a $\tau$-orbit of components is a set of the form $E_A$. Conversely every $E_A$ is $\tau$-invariant, so if it is a union of components it is a union of $\tau$-orbits. By Lemma 7, $L$ is indecomposable if and only if the components form a single $\tau$-orbit. An orbit of an involution has one or two elements, so there are two cases.
+
+- (I) $M$ is connected.
+
+- (II) $M=M_1\oplus M_2$ with two components $C$ and $\tau(C)$. Then $C$ is a transversal (it contains exactly one of $e_j,f_j$ for each $j$, so $|C|=n$), and by Lemma 6 $M_2=\tau(M_1)^*$. If $M_1$ has rank $r$ then $M_2$ has rank $n-r$, and $b(M_2)=b(M_1)$.
+
+### Step 3: a connected matroid has many bases
+
+**Lemma 8.**
+A connected matroid with rank $r$ and nullity $r^*$ has at least $rr^*+1$ bases.
+
+*Proof.*
+Induction on the number of elements. A one-element matroid has one basis and $rr^*=0$. Let $M$ be connected with at least two elements. Then $M$ has no loop and no coloop. We first record two consequences of the induction hypothesis for a matroid $N$ with fewer elements, of rank $\rho$ and nullity $\sigma$, with components of ranks $\rho_i$ and nullities $\sigma_i$:
+
+$$
+b(N)=\prod_i b(N_i)\ \ge\ \prod_i(\rho_i\sigma_i+1)\ \ge\ 1+\sum_i\rho_i\sigma_i .
+$$
+
+If $N$ has no loop, every component with $\sigma_i\ge1$ has $\rho_i\ge1$, so $b(N)\ge\sigma+1$. If $N$ has no coloop, every component with $\rho_i\ge1$ has $\sigma_i\ge1$, so $b(N)\ge\rho+1$.
+
+Fix an element $x$ of $M$. Since $x$ is neither a loop nor a coloop, $b(M)=b(M\setminus x)+b(M/x)$, where $M\setminus x$ has rank $r$, nullity $r^*-1$ and no loop, and $M/x$ has rank $r-1$, nullity $r^*$ and no coloop. By a theorem of Tutte [Ox11, Thm. 4.3.1], $M\setminus x$ or $M/x$ is connected. In the first case
+
+$$
+b(M)\ \ge\ \bigl(r(r^*-1)+1\bigr)+\bigl((r-1)+1\bigr)=rr^*+1,
+$$
+
+and in the second case
+
+$$
+b(M)\ \ge\ \bigl((r^*-1)+1\bigr)+\bigl((r-1)r^*+1\bigr)=rr^*+1 .\qquad\blacksquare
+$$
+
+The bound is attained by the uniform matroids $U_{1,m}$ ($m$ parallel elements) and $U_{m-1,m}$ (a circuit), and by others. According to [Fe22, Thm. 2.1] it is due to Dinolt and to Murty (1971); we have not consulted these papers, so we give the proof.
+
+### Step 4: proof of Theorem 1
+
+Let $n\ge2$ and let $L$ be indecomposable. In case (I), Lemma 8 with $r=r^*=n$ and (9) give $H(L)^2\ge n^2+1$. In case (II), $M_1$ is connected on $n\ge2$ elements, so its rank $r$ satisfies $1\le r\le n-1$, and
+
+$$
+H(L)^2\ \ge\ b(M)=b(M_1)^2\ \ge\ \bigl(r(n-r)+1\bigr)^2\ \ge\ n^2,
+\tag{10}
+$$
+
+because $r(n-r)+1-n=(r-1)(n-r-1)\ge0$. This proves $H(L)\ge n$. Since $H(L)^2$ is an integer, it remains to identify the lattices with $H(L)^2=n^2$.
+
+Suppose $H(L)^2=n^2$. Then we are in case (II) with equality throughout (10): $r\in\{1,n-1\}$, $b(M_1)=n$, and all nonzero maximal minors are $\pm1$. Exchanging $C$ and $\tau(C)$ if necessary, $r=1$. A connected matroid of rank one is $U_{1,n}$, so the $n$ columns in $C$ are nonzero and mutually proportional. Choose the oriented frames so that $C=\{u_1,\dots,u_n\}$; the columns in $\tau(C)$ are then $v_1,\dots,v_n$ up to signs. Let $N$ be the intersection of $L$ with the span of the $v_j$. It is primitive of rank $n-\operatorname{r}(C)=n-1$. Choose $w\in L$ generating $L/N$ and write $w=\sum_ja_ju_j+\sum_jb_jv_j$ with all $a_j\ne0$. Isotropy of $w$ against $\sum_jy_jv_j\in N$ reads $a\cdot y=0$, so $N=\{y\in\mathbb Z^n: a\cdot y=0\}$ by primitivity and rank. Let $\hat a$ be the primitive vector with $a=g\hat a$, $g\ge1$. Let $B$ be a basis matrix of $N$. The vector of its signed $(n-1)$-minors $\bigl((-1)^{k-1}\det B_{\hat k}\bigr)_k$, where $k$ is the omitted column, is orthogonal to the rows of $B$ and primitive, so it equals $\epsilon\hat a$ with one sign $\epsilon$. So the maximal minor of $L$ on the columns $u_j$ and all $v$ except $v_k$ is $\pm a_j\hat a_k$. These $n^2$ minors are nonzero, hence all equal to $\pm1$, which forces $a_j=\pm1$ for every $j$. The only other maximal minor that can be nonzero uses all the columns $v_1,\dots,v_n$ and equals $\pm\,b\cdot\hat a$ by expansion along the row of $w$. Since $b(M)=n^2$ it vanishes, so $b\in N$, and $w-\sum_jb_jv_j=\sum_ja_ju_j$ lies in $L$. Thus $L=L_{u,s}$ with $s_j=a_j/a_1$.
+
+Conversely every $L_{u,s}$ is primitive, isotropic and has, by the same computation, exactly $n^2$ nonzero maximal minors, all $\pm1$, with matroid $U_{1,n}\oplus U_{n-1,n}$ on $\{u_j\}\sqcup\{v_j\}$. The two parts are exchanged by $\tau$, so $L_{u,s}$ is indecomposable and $H(L_{u,s})^2=n^2$.
+
+For $n\ge3$ the ranks $1$ and $n-1$ differ, so $L$ determines the transversal $\{u_j\}$ of rank one, hence the frames, and then $s$ up to an overall sign: the $2^n\cdot2^{n-1}$ lattices are distinct. For $n=2$ both transversals have rank one, each lattice arises from two choices of frames and signs (one for each transversal), and $8/2=4$ lattices remain. ∎
+
+### Step 5: uniqueness in Lemma 8 and proof of Theorem 2
+
+For $r,k\ge1$ let $T_{r,k}$ be the cycle matroid of the graph obtained from a cycle of length $r+1$ by replacing one edge by $k$ parallel edges. It has rank $r$ and nullity $k$; its ground set is the disjoint union of a set $P$ of $k$ mutually parallel elements and a set $S$ of $r$ elements (for $r\ge2$, $P$ is a parallel class), and its circuits are the pairs in $P$ and the sets $S\cup\{p\}$, $p\in P$. It has $rk+1$ bases, $T_{1,k}=U_{1,k+1}$, $T_{r,1}=U_{r,r+1}$, and $T_{r,k}^*\simeq T_{k,r}$ (planar duality).
+
+**Lemma 9.**
+A connected matroid with rank $r\ge1$, nullity $k\ge1$ and exactly $rk+1$ bases is isomorphic to $T_{r,k}$.
+
+*Proof.*
+Induction on the number of elements. If $r=1$ the matroid is connected of rank one, so it is $U_{1,k+1}$; the case $k=1$ is dual. Let $r,k\ge2$ and fix an element $x$. As in the proof of Lemma 8, $M\setminus x$ or $M/x$ is connected. If $M/x$ is connected, pass to $M^*$ (which is connected with the same number of bases, and $M^*\setminus x=(M/x)^*$); the family $T_{r,k}$ is closed under duality. So let $M\setminus x$ be connected. Then $b(M\setminus x)\ge r(k-1)+1$ and $b(M/x)\ge r$, and the sum is $rk+1$, so both are equalities.
+
+By induction $M\setminus x\simeq T_{r,k-1}$. For $N=M/x$ (rank $\rho=r-1\ge1$, no coloop, $b(N)=\rho+1$) look at the chain $b(N)\ge\prod_i(\rho_i\sigma_i+1)\ge\prod_{\rho_i\ge1}(1+\rho_i)\ge1+\sum_i\rho_i$ over the components: equality forces exactly one component of positive rank, of nullity one, hence a circuit, and all other elements are loops. There are $k-1$ loops. A loop of $M/x$ is an element of $M$ parallel to $x$. So $x$ is parallel in $M$ to a set $Q$ of $k-1$ mutually parallel elements of $M\setminus x\simeq T_{r,k-1}$. If $k-1\ge2$, the only parallel pairs of $T_{r,k-1}$ lie in $P$ (every circuit meeting $S$ has $r+1\ge3$ elements), so $Q=P$; if $k-1=1$, $T_{r,1}$ is a circuit and all its elements are alike. Adding an element parallel to $Q$ gives $T_{r,k}$. ∎
+
+The statement is known: according to [Fe22, Thm. 2.1], the bound of Lemma 8 and this uniqueness are due to Dinolt and to Murty (1971). We have not seen the two original papers, so we include the proofs.
+
+*Proof of Theorem 2.*
+Let $L$ be indecomposable with $H(L)^2=n^2+1$. In case (II), $b(M)=b(M_1)^2$ with $b(M_1)\ge n$. If $b(M_1)\ge n+1$ then $H^2\ge(n+1)^2$. If $b(M_1)=n$ then $H^2=n^2+\sum(d^2-1)$ over the nonzero maximal minors $d$, and a sum of numbers from $\{0,3,8,\dots\}$ is not $1$. So we are in case (I), and by Lemma 8 and (8), $b(M)=n^2+1$ and all nonzero maximal minors are $\pm1$. By Lemma 9, $M\simeq T_{n,n}$.
+
+Since $n\ge2$, $M$ has a unique parallel class $P$ of size $n$, and a unique series class $S$ of size $n$ (the parallel class of $M^*$). By Lemma 6, $\tau$ maps $P$ to a parallel class of size $n$ of $M^*$, so $\tau(P)=S$: $P$ is a transversal. Choose the frames so that $P=\{u_j\}$ and argue as in Step 4: with $N$ and $w=\sum_ja_ju_j+\sum_jb_jv_j$ as there, the $n^2$ minors $\pm a_j\hat a_k$ are $\pm1$, so $a=\pm s$ with $s_j=\pm1$ and $N=\{s\cdot y=0\}$. A set with two columns of $P$ is dependent. The only remaining basis is $\{v_1,\dots,v_n\}$, with minor $\pm\,b\cdot s$, which must be $\pm1$. This is (3).
+
+Conversely, a lattice (3) is isotropic, its nonzero maximal minors are the $n^2$ minors $\pm s_js_k$ and the minor $\pm b\cdot s=\pm1$, so it is primitive with $H^2=n^2+1$. Its matroid is connected: $S=\{v_j\}$ is a basis, and $S-v_k+u_j$ is a basis for all $j,k$, so $S\cup\{u_j\}$ is a circuit for every $j$. So $L$ is indecomposable.
+
+Counting: $L$ determines $P$, hence the frames ($2^n$ choices), then $N$, hence $s$ with $s_1=1$ ($2^{n-1}$ choices). Normalize $w$ so that its $u$-part is $\sum_js_ju_j$. Then $w$ is determined modulo $N$, that is by $b\cdot s\in\{1,-1\}$, and the two values give different lattices. ∎
+
+**Remark 10.**
+The same computation shows that (3) with $b\cdot s=m$ for an arbitrary integer $m$ is an indecomposable primitive Lagrangian of height $H^2=n^2+m^2$ ($m=0$ is (2)). These are the lattices $L_{u,s}$ sheared by the integral symmetric matrix $mE_{11}$ in the coordinates of the chosen frames.
+
+## 4. Proof of Theorem 3 and the size of the corrections
+
+Fix $n\ge2$ and $c_0=n+2$. By Theorem 1 and positivity in (7), for $c\ge c_0$
+
+$$
+0\ \le\ \kappa_n(X_c)-N_n\,n^{-c}\ \le\ (n^2+1)^{-(c-c_0)/2}\sum_{L\ {\rm indecomposable}}H(L)^{-c_0},
+$$
+
+with $N_n=2^{2n-1}$ for $n\ge3$ and $N_2=4$. The last sum is finite by absolute convergence. This gives (4) (for $n=2$ the bound is $H^2\ge5$). For the first formula in (5) use Theorem 2 as well: apart from the $2^{2n-1}$ and the $2^{2n}$ lattices of heights $n^2$ and $n^2+1$, every indecomposable $L$ has $H^2\ge n^2+2$, and the same tail bound applies with $n^2+2$. Dividing by $(\operatorname{Var} X_c)^{n/2}=2^n2^{-cn/2}(1+O((4/5)^{c/2}))$ gives the second; since $4/5<n^2/(n^2+1)$ for $n\ge3$, its error term is also $O_n((1+n^{-2})^{-c/2})$. At $n=4$ the base $2^{n/2}/n$ equals one and the constant is $2^7/2^4=8$; $\mathbb E Y_c^4=3+\kappa_4(Y_c)$. For $n=3$ the base is $2\sqrt2/3<1$, and for $n\ge5$ it exceeds one and increases.
+
+| Order $n$ | Shortest terms | $2^{n/2}/n$ | $\kappa_n(Y_c)$ as $c\to\infty$ |
+|---|---|---|---|
+| 3 | 32 at $H=3$ | $0.943$ | $\sim4\cdot(0.943)^c\to0$ |
+| 4 | 128 at $H=4$ | $1$ | $\to8$ |
+| 5 | 512 at $H=5$ | $1.131$ | $\sim16\cdot(1.131)^c$ |
+| 6 | 2048 at $H=6$ | $1.333$ | $\sim32\cdot(1.333)^c$ |
+
+**Remark 11 (the limits are approached slowly).**
+By Theorem 2 the relative error of the leading term in (5) is $2\,(n^2/(n^2+1))^{c/2}(1+o(1))$, which is close to two unless $c\gg n^2$. For example
+
+$$
+\kappa_3(X_c)=32\cdot3^{-c}+64\cdot10^{-c/2}+O(13^{-c/2}),\qquad
+ \kappa_4(X_c)=128\cdot4^{-c}+256\cdot17^{-c/2}+O(18^{-c/2}).
+$$
+
+(For $n=3$ the next height after $10$ is at least $13$: by (1) $H^2=|\det(iC+D)|^2$ is the norm of a Gaussian integer, hence a sum of two squares, and $11$ and $12$ are not. The enumeration of Appendix A agrees.) So the numerator of $\kappa_4(Y_c)$ exceeds its limit by the factor $1+2\,(16/17)^{c/2}+\cdots$, while the denominator contributes only $1-8\,(4/5)^{c/2}+\cdots$, which is exponentially smaller. Thus $\kappa_4(Y_c)$ tends to $8$ from above, and $(16/17)^{c/2}$ halves only every $23$ units of $c$. The value $8$ is a statement about very large $c$. The asymptotics are not uniform in $n$.
+
+## 5. A connected filling for every boundary kernel
+
+The family (2) has a Seifert representative. What geometry can one assign to an arbitrary term of (7)? Kaneda and Yamazaki give a two-torus construction using an exceptional fibre [KY26, Sec. 5.2]. A different construction works in all degrees if we allow general compact three-manifolds.
+
+*Proof of Theorem 4.*
+Start with $n$ torus cylinders and join their upper ends by $n-1$ three-dimensional 1-handles along a tree. The resulting compression body $W$ has upper boundary $\Sigma_n$ of genus $n$. The tree creates no new one-cycle. The standard pairs of cycles on the punctured tori therefore give integral bases under both inclusions
+
+$$
+H_1(\partial_- W)\ \xrightarrow{\ \sim\ }\ H_1(W)
+ \ \xleftarrow{\ \sim\ }\ H_1(\Sigma_n).
+$$
+
+Transport $L$ to the upper boundary. The reversal of the overall boundary orientation preserves isotropy.
+
+A primitive Lagrangian extends to an integral symplectic basis: a primitive first vector has a dual of pairing one by unimodularity; split off this hyperbolic plane, subtract multiples of the first vector from the remaining generators to make them orthogonal to the dual, and iterate in the unimodular complement. So $Sp(2n,\mathbb Z)$ acts transitively on primitive Lagrangians.
+
+Choose a genus-$n$ handlebody $B$ and an orientation-reversing gluing carrying its meridian lattice to the transported $L$. Such a map exists by composing a fixed orientation reversal with a surface mapping class realizing the required symplectic action [FM12, Thm. 6.4]. The map $H_1(\Sigma_n)\to H_1(B)$ is onto with kernel the meridians. Since the gluing surface is connected, Mayer–Vietoris gives
+
+$$
+H_1(W\cup B)\simeq H_1(W)/L\simeq V/L\simeq\mathbb Z^n,
+$$
+
+and the map from the lower boundary is the quotient map in these coordinates. ∎
+
+**Scope of the construction.**
+
+The same construction works for split $L$. A connected manifold can therefore represent statistically disconnected data. The cumulant selects an indecomposable kernel. The theorem neither singles out a homeomorphism class nor guarantees a Seifert fibration or a gravitational saddle.
+
+**The shortest terms and the Seifert core of [KY26].**
+
+Kaneda and Yamazaki contract the $n$ boundary tori with the abelian Chern–Simons functional of the core $(\Sigma_{0,n+1}\times S^1)\cup V_0$: a sphere with $n+1$ holes times a circle, with one boundary filled by a solid torus [KY26]. With section classes $l_j$ and fibre classes $m_j$ on the boundary tori and Euler number $\chi\in\mathbb Z$, the solid torus is attached along $l_0+\chi m_0$, and since $\sum_{j=0}^nl_j=0$ in the core, its boundary relations on the $n$ free tori are $\sum_{j\ge1} l_j=\chi m$ and $m_i=m_j$ (the sign of $\chi$ depends on orientation conventions). In Section 5 of [KY26] the cumulant $\kappa_n$ is the connected part of the average for trivial discriminant group, the term of an indecomposable $L$ with $n=2$ is identified with a wormhole with one exceptional fibre, and the cobordisms for indecomposable blocks of three or more tori are left unidentified.
+
+In the frames $u_j=e_j=l_j$, $v_j=f_j=m_j$ with all $s_j=1$, the lattice of Remark 10 is exactly the kernel of $H_1(\partial M)\to H_1(M)$ for this core $M$, with $b\cdot s=-\chi$: by Mayer–Vietoris $H_1(M)$ is generated by $l_1,\dots,l_n$ and the fibre with the single relation $\sum_{j\ge1}l_j=\chi m$, so a boundary class $\sum_ja_jl_j+\sum_jy_jm_j$ dies in $M$ exactly when all $a_j$ are equal to some $k$ and $\sum_jy_j=-k\chi$. Hence the core with Euler number $\chi$ has $H^2=n^2+\chi^2$, and Theorems 1 and 2 say that among the boundary kernels of all connected terms, the largest weight at $\tau=i$ is that of the core with $\chi=0$, namely $n^{-c}$, and the next is that of the core with $\chi=\pm1$, namely $(n^2+1)^{-c/2}$.
+
+For two boundaries the comparison can be made for a single exceptional fibre of any type. In [KY26, Sec. 5.2] the annulus times a circle with one exceptional fibre of type $(\alpha,\beta)$ ($\alpha\ge1$, $\gcd(\alpha,\beta)=1$) has as boundary kernel the graph of $A_{\alpha,\beta}=\bigl(\begin{smallmatrix}1&0\\-\beta/\alpha&-1\end{smallmatrix}\bigr)$ in the bases $(l_i,m_i)$, acting on column vectors. In the notation of Remark 5, where $A$ acts on rows, this is the transpose, with $k=\alpha$ and $\|A\|_F^2=2+\beta^2/\alpha^2$, so
+
+$$
+H^2=4\alpha^2+\beta^2 .
+$$
+
+For $\alpha=1$ this is $n^2+\chi^2$ with $n=2$, $\chi=\pm\beta$. The first term with a genuine exceptional fibre is $(\alpha,\beta)=(2,\pm1)$ with $H^2=17$. The value $H^2=9$ of Appendix A is not of this form: there $k=1$ and $A$ is an integral matrix with $\|A\|_F^2=7$, a mapping cylinder of the torus in the description of [KY26].
+
+Three qualifications. First, the kernel does not see the genus: the core $(\Sigma_{g,n+1}\times S^1)\cup V_0$ has the same boundary kernel for every $g\ge0$, and as an unmarked manifold the genus-zero core is $\Sigma_{0,n}\times S^1$ for every $\chi$, so $\chi$ is an Euler number relative to the section framings of the boundaries. This is the geometric side of Remark 10, where $\chi$ appears as a shear of the first torus. Second, the markings. The stabilizer of $\tau=i$ on each torus is generated by $S$, of order four: $S$ exchanges the frames $(e_j,f_j)$ and $(f_j,-e_j)$, and $S^2=-1$ is the sign $s_j$. The group $\langle S\rangle^n$ acts on the lattices of a given height, the diagonal element $(-1,\dots,-1)$ fixes every lattice, and $b\cdot s$ is invariant. For $n\ge3$ the orbit of the core with a given $\chi$ therefore has $4^n/2=2^{2n-1}$ elements, which is the multiplicity in Theorem 1 for $\chi=0$ and, with the two signs of $\chi$, the multiplicity $2^{2n}$ in Theorem 2. Only the standard marking is matched with [KY26] here; we have not worked out which marked Seifert presentations of [KY26] correspond to the other elements of the orbits. Third, we have not identified manifolds for the terms outside these families at larger heights or larger $n$; the first heights at $n=3$ are treated at the end of this section.
+
+The markings that do not preserve the square torus also occur among the connected terms. Change the marking of one boundary torus of $\Sigma_{0,n}\times S^1$ by a Dehn twist, $m_1=f_1+\nu e_1$ with $\nu\in\mathbb Z$, and keep $l_1=e_1$ and the standard markings elsewhere. The boundary kernel is generated by $\sum_jl_j$ and the $m_j-m_1$, and it is a primitive Lagrangian lattice with
+
+$$
+H^2=n^2+(n-1)^2\nu^2
+$$
+
+for every $n\ge2$ and $\nu$. Indeed a basis is $v_0=\sum_je_j$ and $v_j=f_j-f_1-\nu e_1$ ($2\le j\le n$); the symplectic pairings vanish, the minor on the coordinates $e_2,f_2,\dots,f_n$ is $1$, and the Gram matrix has $v_0\cdot v_0=n$, $v_0\cdot v_j=-\nu$, $v_j\cdot v_k=1+\nu^2+\delta_{jk}$. With $a=1+\nu^2$ and $J$ the all-ones matrix of size $n-1$, $\det(I+aJ)=1+a(n-1)$ and $\mathbf 1^T(I+aJ)^{-1}\mathbf 1=(n-1)/(1+a(n-1))$, so $H^2=n(1+a(n-1))-\nu^2(n-1)=n^2+(n-1)^2\nu^2$. At $n=3$, $\nu=\pm1$ this gives $H^2=13$. The images of these lattices under $\langle S\rangle^3$, for the three choices of the twisted torus and the two signs of $\nu$, are $192$ lattices, and they are exactly the $192$ lattices of height $H^2=13$ in the enumeration of Appendix A that are not of the form of Remark 10 (script `twisted_marking.py`). Together with Theorems 1 and 2 and the enumeration of Appendix A (no lattice with $H^2=11$ or $12$, and $256$ with $H^2=13$), this shows that at $n=3$ the single manifold $\Sigma_{0,3}\times S^1$, with varying boundary markings, realizes the boundary kernel of every connected term with $H^2\le13$. As in the first qualification above, the kernel does not determine the manifold, so this is a statement about one realization. Theorem 12 below extends it to all $H^2<32$ without enumeration.
+
+## 6. Three boundaries: which terms are product kernels
+
+Call a basis $(l_j,m_j)$ of $U_j$ with $\langle l_j,m_j\rangle=1$ a *marking* of the $j$-th torus. The boundary kernel of $\Sigma_{0,n}\times S^1$ in the markings $(l_j,m_j)$ is
+
+$$
+K(l,m)=\mathbb Z\Big(\sum_jl_j\Big)\ \oplus\ \Big\{\sum_jy_jm_j:\ y\in\mathbb Z^n,\ \textstyle\sum_jy_j=0\Big\}.
+\tag{11}
+$$
+
+The lattices (2), (3), those of Remark 10 and the twisted lattices of Section 5 are of this form. For three boundaries we can say exactly which connected terms are.
+
+**Theorem 12 (normal form for $n=3$).**
+Let $n=3$ and let $L\subset V$ be an indecomposable primitive Lagrangian. Then there are markings $(u_j,v_j)$ of the three tori, a primitive $h\in\mathbb Z^3$ with all $h_j\ne0$, an integer $g\ge1$ and $b\in\mathbb Z^3$ such that
+
+$$
+L=\mathbb Z\Big(\sum_j(g\,h_ju_j+b_jv_j)\Big)\ \oplus\ \Big\{\sum_jy_jv_j:\ y\in\mathbb Z^3,\ h\cdot y=0\Big\}.
+\tag{12}
+$$
+
+Each $v_j$ is determined by $L$ up to sign; once the signs of the $v_j$ are fixed, $h$ is determined up to an overall sign; and $g$ and the $|h_j|$ are determined by $L$. With $x_j=|v_j|$ the Euclidean length in the basis $e_j,f_j$,
+
+$$
+H(L)\ \ge\ g\,x_1x_2x_3\sum_j\frac{h_j^2}{x_j^2}.
+\tag{13}
+$$
+
+$L$ is a product kernel (11) for some markings if and only if $g=1$ and $|h_1|=|h_2|=|h_3|=1$. If $L$ is not a product kernel, then $H(L)^2\ge32$, and the value $32$ occurs.
+
+*Proof.*
+Write $\pi_j$ for the projection to $U_j$ and $\langle\ ,\ \rangle_j$ for the pairing of $U_j$.
+
+*The projections have rank two.* $\pi_j(L)\ne0$, since otherwise $L$ would be an isotropic lattice of rank three in the other two tori. Suppose $\pi_j(L)$ has rank one and let $w\in U_j$ be the primitive vector on its line. For $l\in L$ we get $\langle w,l\rangle=\langle w,\pi_jl\rangle_j=0$, so $w$ lies in the rational span of $L$ and hence in $L$. Then $\pi_j(L)=\mathbb Z w\subset L$, and $L$ is the sum of $\mathbb Z w$ and its intersection with the other two tori: $L$ is split. So $\pi_j(L)$ has rank two, its kernel $L\cap(U_i\oplus U_k)$ has rank one, and we let $\lambda_j$ be a generator. If $\lambda_j$ lay in a single torus $U_k$, then $\langle\lambda_j,\pi_kl\rangle_k=0$ for $l\in L$ would force $\pi_k(L)$ to have rank one. So both components of $\lambda_j$ are nonzero, and $L\cap U_k=0$ for every $k$.
+
+*The directions $v_j$.* Since $\langle\lambda_1,\lambda_2\rangle=0$ and the two vectors share only the third torus, their components in $U_3$ are proportional; likewise for the other pairs. Let $v_j\in U_j$ be the primitive vector on the common line of the components of the two $\lambda$'s that meet $U_j$. The three $\lambda_j$ lie in the Lagrangian subspace $\bigoplus_j\mathbb Q v_j$. They are not linearly independent: otherwise $L$ would be contained in $\bigoplus_j\mathbb Q v_j$, so $L=\bigoplus_j\mathbb Z v_j$ by primitivity, which is split. Any two of them are independent, having different supports. Their span is therefore a plane $\{\sum y_jv_j:h\cdot y=0\}$ with $h\in\mathbb Z^3$ primitive. If $h_1=0$ the plane would contain $v_1$, so $v_1\in L$ by primitivity, contradicting $L\cap U_1=0$; so all $h_j\ne0$. The rational span of $L$ meets $\bigoplus_j\mathbb Q v_j$ in this plane and not in more, because $L\not\subset\bigoplus_j\mathbb Q v_j$. Since $L$ and the $v_j$ are primitive, $P=L\cap\bigoplus_j\mathbb Q v_j$ is exactly the second summand of (12).
+
+*The remaining generator.* $P$ is saturated in $L$, so $L=\mathbb Z w\oplus P$. Complete $v_j$ to a marking $(u_j,v_j)$ and write $w=\sum_j(p_ju_j+b_jv_j)$. Isotropy against $\sum y_jv_j$ gives $p\cdot y=0$ whenever $h\cdot y=0$, so $p=gh$ with $g\in\mathbb Z$; $g\ne0$ because $w\notin\bigoplus\mathbb Q v_j$, and we may take $g>0$. This is (12). The line $\mathbb Q v_j$ is the projection to $U_j$ of $L\cap(U_j\oplus U_k)$, the plane is $L\cap\bigoplus\mathbb Q v_j$, and $gh_j=\langle\pi_jw,v_j\rangle_j$ for a generator $w$ of $L/P$; this gives the uniqueness.
+
+*The height.* Identify $U_j$ with the Gaussian integers by $ae_j+bf_j\mapsto b+ia$, so that $H(L)=|\det Z|$ for the complex $3\times3$ matrix $Z$ of a basis, and write $\hat u_j,\hat v_j$ for the images of $u_j,v_j$. Then $|\hat v_j|=x_j$ and $\operatorname{Im}(\hat u_j\overline{\hat v_j})=\langle u_j,v_j\rangle_j=1$. Take the basis $w$, $\sum_jy_jv_j$, $\sum_jz_jv_j$ of $L$, with $y,z$ a basis of $h^\perp\cap\mathbb Z^3$ oriented so that $y\times z=h$. Expanding along the first row,
+
+$$
+\det Z\cdot\overline{\hat v_1\hat v_2\hat v_3}=g\sum_jh_j^2\,\hat u_j\overline{\hat v_j}\prod_{k\ne j}x_k^2\ +\ (b\cdot h)\,x_1^2x_2^2x_3^2 ,
+$$
+
+and the imaginary part of the right-hand side is $g\sum_jh_j^2\prod_{k\ne j}x_k^2$. Dividing by $x_1x_2x_3$ gives (13).
+
+*Product kernels.* If $g=1$ and $h_j=\pm1$, put $m_j=h_jv_j$ and $l_j=h_ju_j+b_jv_j$. These are markings, and (12) is $K(l,m)$. Conversely $K(l,m)$ is (12) with $v_j=m_j$, $u_j=l_j$, $g=1$, $h=(1,1,1)$, $b=0$, and $g$ and the $|h_j|$ are determined by $L$.
+
+*The bound.* The $x_j^2$ are positive integers. If $g\ge2$, then by (13) and the inequality of arithmetic and geometric means
+
+$$
+H\ \ge\ 2\Big(\frac{x_2x_3}{x_1}+\frac{x_1x_3}{x_2}+\frac{x_1x_2}{x_3}\Big)\ \ge\ 6\,(x_1x_2x_3)^{1/3}\ \ge\ 6 .
+$$
+
+If $g=1$ and, say, $|h_1|\ge2$, then
+
+$$
+H\ \ge\ \frac{4x_2x_3}{x_1}+x_1\Big(\frac{x_3}{x_2}+\frac{x_2}{x_3}\Big)\ \ge\ 4\sqrt{x_2^2+x_3^2}\ \ge\ 4\sqrt2 .
+$$
+
+So $H^2\ge32$ in both cases. For the value $32$ take $v_1=e_1+f_1$, $u_1=e_1$, $(u_j,v_j)=(e_j,f_j)$ for $j=2,3$, $g=1$, $h=(2,1,1)$, $b=(-1,0,0)$: then $\det Z=-4+4i$. The lattice is isotropic by construction, and it is primitive because its maximal minors have greatest common divisor one (the basis $w=(e_1-f_1)+e_2+e_3$, $v_1-2v_2$, $v_2-v_3$ has the minor $1$ on the coordinates $e_1,e_2,f_3$). It is indecomposable: a split lattice on three tori has a summand in a single torus, but a vector of (12) in a single $U_k$ has no component along $w$ and is then $y_kv_k$ with $h_ky_k=0$. It is not a product kernel because $|h_1|=2$. ∎
+
+Together with the enumeration of Appendix A, which lists the lattices with $H^2\le14$ for $n=3$, Theorem 12 says that every connected term of the third cumulant below $H^2=32$ is the boundary kernel of the single manifold $\Sigma_{0,3}\times S^1$ in suitable markings, and that the lattices with $g\ge2$ or some $|h_j|\ge2$ are the first that need another manifold. For $n=4$ a review (see the Acknowledgments) proposes that the first such value is $H^2=25$, attained by the row space of $(I_4\ B)$ with $B$ the adjacency matrix of the path with four vertices; we have checked that this lattice is a primitive Lagrangian of that height, and nothing more.
+
+## 7. Away from the square torus
+
+At the modulus $\Omega=iy\,I_n$ ($y>0$) the term of a primitive Lagrangian $L$ in the Siegel–Weil sum is $H_y(L)^{-c}$ with $H_y(L)=|\det(iyC+D)|$, as in [CM22, (4.39), (4.41)] for $n=2$. The shortest connected terms are as follows.
+
+**Proposition 13.**
+Let $n\ge2$. The minimum of $H_y(L)$ over indecomposable primitive Lagrangians is $ny$ for $y\ge1$ and $ny^{n-1}$ for $y\le1$.
+
+*Proof.*
+For $y=1$ this is Theorem 1. Put $x=y^2$. Multiplying the $e$-columns of $R$ by $y$ in (8) gives
+
+$$
+H_y(L)^2=\det(x\,CC^t+DD^t)=\sum_{S}x^{|S\cap\{e_1,\dots,e_n\}|}\det(R_S)^2 ,
+$$
+
+and by Step 4 of Section 3 the matroid of an indecomposable $L$ has at least $n^2$ bases. Let $x>1$ and let $F=\{f_1,\dots,f_n\}$.
+
+If $C$ has rank at least two, two independent $e$-columns extend to a basis, which has weight at least $x^2$. If $F$ is not a basis, each of the other bases contains an $e$-column, and $H_y^2\ge x^2+(n^2-1)x>n^2x$. If $F$ is a basis, it has weight at least $1$ and the remaining bases at least $x$ each, so $H_y^2\ge1+x^2+(n^2-2)x=n^2x+(x-1)^2>n^2x$.
+
+If $C$ has rank one, the kernel of $L\to\mathbb Z^n$, $(c\,|\,d)\mapsto c$, is a saturated sublattice $L_F$ of rank $n-1$ consisting of vectors $(0\,|\,d)$, and $L=\mathbb Z w\oplus L_F$ with $w=(gh\,|\,b)$, $h\in\mathbb Z^n$ primitive, $g\ge1$. Isotropy gives $h\cdot d=0$ on $L_F$, and by primitivity $L_F=\{(0\,|\,d):h\cdot d=0\}$. If some $h_j$ vanished, $f_j$ would lie in $L$, no vector of $L$ would have an $e_j$-component, and $L$ would be split; so $|h|^2\ge n$. The covolume of $h^\perp\cap\mathbb Z^n$ is $|h|$, and the squared distance of $(ygh\,|\,b)$ from the span of $L_F$ is $xg^2|h|^2+(b\cdot h)^2/|h|^2$. Hence
+
+$$
+H_y(L)^2=x\,g^2|h|^4+(b\cdot h)^2\ \ge\ n^2x .
+$$
+
+If $C=0$ then $L$ is the span of the $f_j$, which is split.
+
+The lattice (2) with all frames $(e_j,f_j)$ has $H_y^2=n^2x$, so the minimum is $ny$. For $y<1$ apply $S$ on every torus, $(C\ D)\mapsto(-D\ C)$. It permutes the indecomposable primitive Lagrangians and $H_y(SL)=|\det(-iyD+C)|=y^n\,|\det(iy^{-1}C+D)|=y^nH_{1/y}(L)$, so the minimum is $y^n\cdot n/y$. ∎
+
+The proof also identifies the minimizers. For $y>1$ equality requires $C$ of rank one, $g=1$, $|h_j|=1$ and $b\cdot h=0$; then $(0\,|\,b)\in L_F$, so $L=\mathbb Z(h\,|\,0)\oplus L_F$ is the lattice (2) with all frames $(e_j,f_j)$ and signs $h$, and $h$ is determined by $L$ up to an overall sign. So for every $n\ge2$ and $y>1$ the minimum is attained on exactly $2^{n-1}$ lattices, instead of $2^{2n-1}$ at $y=1$ ($4$ for $n=2$). The other lattices $L_{u,s}$ move up: if $k$ of the frames are $(e_j,f_j)$, then $H_y(L_{u,s})^2=(kx+n-k)^2x^{\,n-k-1}$. The lattices of minimal height thus contribute $2^{n-1}(ny)^{-c}$ to the order-$n$ cumulant of $\Theta_m(iy)$ for $y>1$ and $c>n+1$; we have not bounded the remaining terms.
+
+## 8. Machine-checked statements
+
+Some of the finite computations above have been formalized in Lean 4 with Mathlib; the files are attached (`lean/`). They contain no `sorry` and depend only on the three standard axioms. Checked: for the twisted lattices of Section 5, the Gram matrix of the basis $v_0,v_j$, the value $H^2=n^2+(n-1)^2\nu^2$ of its determinant, isotropy of the basis and the unit minor; for Theorem 12, the identity for $\det Z\cdot\overline{\hat v_1\hat v_2\hat v_3}$, the bound $|\det Z|^2\ge32$ unless $g=1$ and all $|h_j|=1$ (for real $x_j^2\ge1$ and nonzero integers $h_j$), and $|\det Z|^2=32$ for the example. Not formalized: the reduction to the normal form (12), Theorems 1 and 2, and everything that uses the Siegel–Weil formula or a limit in $c$.
+
+## 9. Light vectors are rare and carry no variance
+
+Write $t_p=\pi(p_L^2+p_R^2)=2\pi\Delta$ for a lattice vector $p$ of dimension $\Delta=h+\bar h$, so that $\Theta_m(iy)=\sum_pe^{-yt_p}$ and $X_c=\sum_pe^{-t_p}$. For $\theta>0$ let
+
+$$
+N_\theta=\#\{p\ne0:\ t_p\le\theta c\},\qquad S_\theta=\sum_{p\ne0,\ t_p\le\theta c}e^{-t_p}
+$$
+
+be the number of light vectors and their part of $X_c$. Let $\theta_*=0.3806\ldots$ be the root of $\theta e^{1-\theta}=1/\sqrt2$ in $(0,1)$, and $\sigma_c^2=\operatorname{Var} X_c$.
+
+**Proposition 14.**
+
+- (a) For fixed $\theta$, $\ \Pr(N_\theta>0)\le\mathbb E N_\theta\le(e\theta)^c(1+o(1))$. This tends to zero for $\theta<1/e$.
+
+- (b) For fixed $\theta<\theta_*$, $\ \mathbb E S_\theta^2=o(2^{-c})$.
+
+- (c) For fixed $\theta<\theta_*$ and fixed real $a$, $\operatorname{Var}(X_c-aS_\theta)=\sigma_c^2(1+o(1))$, and the standardized variable of $X_c-aS_\theta$ differs from $Y_c$ by a term that tends to zero in $L^2$.
+
+So $Y_c$ converges in law if and only if the standardized $X_c-aS_\theta$ does, with the same limit. Note that $1/e<\theta_*$: (b) and (c) hold in the whole range $\theta<1/e$ in which light vectors are absent with high probability.
+
+The proof uses the formulas of Section 2 at $\Omega=iyI_n$, $y>0$. There the height is replaced by
+
+$$
+H_y(L)=|\det(iyC+D)|,\qquad H_y(L)^2=\sum_{B}y^{2|B\cap\{e_1,\dots,e_n\}|}\,\Delta_B^2,
+\tag{14}
+$$
+
+the sum running over the $n$-element sets $B$ of columns and $\Delta_B$ being the maximal minors (Cauchy–Binet for $(yC\ D)$, as in (8)). For $c>n+1$, $\mathbb E\,\Theta_m(iy)^n=\sum_LH_y(L)^{-c}$ and the $n$-th cumulant of $\Theta_m(iy)$ is the sum over indecomposable $L$. For one torus, $L=\mathbb Z(g e+d f)$ with $\gcd(g,d)=1$, so
+
+$$
+\mathbb E\,\Theta_m(iy)-1=\sum_{g\ge1,\ \gcd(g,d)=1}(g^2y^2+d^2)^{-c/2}=y^{-c}\bigl(1+O_y((1+y^{-2})^{-c/2})\bigr).
+\tag{15}
+$$
+
+**Lemma 15.**
+For $y>0$ and integers $c\ge4$,
+
+$$
+\operatorname{Var}\Theta_m(iy)=2\bigl(\mathbb E\,\Theta_m(2iy)-1\bigr)+R_y,\qquad 0\le R_y=O_y\bigl(\min(y^4+2y^2,\,25y^2)^{-c/2}\bigr).
+$$
+
+*Proof.*
+Let $n=2$ and let $L$ be indecomposable, with basis matrix $(C\ D)$. By (14), $H_y^2=y^4(\det C)^2+y^2m+(\det D)^2$, where $m$ is the sum of the squares of the four minors with one column $e_j$ and one column $f_k$. The matroid $M(L)$ has at least four bases (Lemma 8 in case (I), $b(M)=b(M_1)^2\ge4$ in case (II)).
+
+If $\det C\ne0$, at least two of the four mixed minors are nonzero, so $H_y^2\ge y^4+2y^2$.
+
+If $\det C=0$, then $C\ne0$ (otherwise $L$ is spanned by $f_1,f_2$ and splits), so $N=L\cap\langle f_1,f_2\rangle$ has rank one. Write $N=\mathbb Z(\alpha f_1+\beta f_2)$ with $\gcd(\alpha,\beta)=1$ and $L=\mathbb Z w\oplus N$, $w=a_1e_1+a_2e_2+b_1f_1+b_2f_2$. Isotropy gives $a=g(\beta,-\alpha)$ with an integer $g\ge1$ (after a change of sign of $w$). The mixed minors are $a_j\alpha$ and $a_j\beta$, and the remaining minor is $d=b_1\beta-b_2\alpha$, so
+
+$$
+H_y(L)^2=g^2(\alpha^2+\beta^2)^2y^2+d^2,\qquad\gcd(g,d)=1 .
+$$
+
+$L$ is determined by $(\alpha,\beta)$ up to sign, $g$ and $d$ (changing the sign of $(\alpha,\beta)$ and of $w$ leaves $d$ unchanged), every $g\ge1$ and $d$ with $\gcd(g,d)=1$ occurs (the maximal minors have greatest common divisor $\gcd(g,d)$), and $L$ is indecomposable exactly when $\alpha\beta\ne0$. For $(\alpha,\beta)=(1,\pm1)$ the sum of $H_y^{-c}$ over $g$ and $d$ is $\mathbb E\,\Theta_m(2iy)-1$ by (15). For all other $(\alpha,\beta)$, $\alpha^2+\beta^2\ge5$ and $H_y^2\ge25y^2$.
+
+So all indecomposable $L$ outside the two families $(\alpha,\beta)=(1,\pm1)$ have $H_y^2\ge b_y:=\min(y^4+2y^2,25y^2)$, and their sum $R_y$ is at most $b_y^{-(c-4)/2}\sum_LH_y(L)^{-4}=O_y(b_y^{-c/2})$. ∎
+
+The two families are the Lagrangians of pairs $(p,\pm p)$: the term $2(\mathbb E\,\Theta_m(2iy)-1)$ is the mean of $\sum_{p\ne0,\,q=\pm p}e^{-y(t_p+t_q)}$.
+
+*Proof of Proposition 14.*
+(a) For $s>0$, $\mathbf 1[t\le\theta c]\le e^{s(\theta c-t)}$, so $N_\theta\le e^{s\theta c}(\Theta_m(is)-1)$. Take $s=1/\theta$ and use (15): $\mathbb E N_\theta\le e^{c}\theta^{c}(1+o(1))$.
+
+(b) $S_\theta$ increases with $\theta$, so we may assume $0.3\le\theta<\theta_*$. Write $h(p)=e^{-t_p}\mathbf 1[t_p\le\theta c]$. Then
+
+$$
+S_\theta^2=2\sum_{p\ne0}h(p)^2+\sum_{p,q\ne0,\ q\ne\pm p}h(p)h(q).
+$$
+
+For the first sum use $h(p)^2\le e^{2\mu\theta c}e^{-2(1+\mu)t_p}$ with $1+\mu=1/(2\theta)$ ($\mu>0$ since $\theta<1/2$). By (15) its mean is at most $2e^{(1-2\theta)c}\theta^{c}(1+o(1))$, and $2\theta e^{1-2\theta}<1$ because $2\theta\ne1$. So the first sum is $o(2^{-c})$ in mean.
+
+For the second sum use $h(p)\le e^{\lambda\theta c}e^{-yt_p}$ with $y=1+\lambda=1/\theta$ (so $\lambda>0$). The sum of $e^{-y(t_p+t_q)}$ over all $p,q\ne0$ is $(\Theta_m(iy)-1)^2$, the pairs $q=\pm p$ contribute $2(\Theta_m(2iy)-1)$. So Lemma 15 gives
+
+$$
+\mathbb E\sum_{p,q\ne0,\ q\ne\pm p}e^{-y(t_p+t_q)}=\bigl(\mathbb E\,\Theta_m(iy)-1\bigr)^2+R_y .
+$$
+
+Multiplied by $2^ce^{2\lambda\theta c}=2^ce^{2(1-\theta)c}$, the first term is $(2\theta^2e^{2-2\theta})^c(1+o(1))$, which tends to zero exactly when $\theta<\theta_*$. Here $y=1/\theta<\sqrt{23}$, so $b_y=y^4+2y^2$ and the second term is $O\bigl((2\theta^2e^{2-2\theta}/\sqrt{1+2\theta^2})^c\bigr)$, which is smaller.
+
+(c) By (b) and Theorem 3, $\|S_\theta\|_2=o(\sigma_c)$. So $\|(X_c-aS_\theta)-\mathbb E(X_c-aS_\theta)-(X_c-\mathbb E X_c)\|_2\le2|a|\,\|S_\theta\|_2=o(\sigma_c)$, and the claims follow. ∎
+
+## 10. Where the non-Gaussian weight sits: a heuristic
+
+This section is not a proof. It explains the numbers in Theorem 3 in terms of light primaries and leads to a conjecture.
+
+With $t=t_p$ as in Section 9, for fixed $y>0$ the mean of $\Theta_m(iy)$ is $1+y^{-c}$ up to exponentially smaller terms, and $y^{-c}=\int_0^\infty e^{-yt}\,t^{c-1}dt/\Gamma(c)$. So to leading order, in the range $t\asymp c$ used below, the pairs $\pm p$ of nonzero vectors have mean density
+
+$$
+\rho(dt)=\frac{t^{c-1}}{2\,\Gamma(c)}\,dt .
+$$
+
+The expected number of pairs below $t$ is $t^c/(2\,c!)$, which is of order one at $t\approx c/e$.
+
+Now observe that for $n\ge3$ the leading term of Theorem 3 is exactly
+
+$$
+2^{2n-1}n^{-c}=\int_0^\infty\bigl(4e^{-t}\bigr)^n\rho(dt).
+\tag{16}
+$$
+
+The right side is the order-$n$ cumulant of a Poisson sum of jumps of size $4e^{-t}$ with intensity $\rho$. The integrand peaks at $t=c/n$, that is at
+
+$$
+\Delta_n=\frac{c}{2\pi n},
+$$
+
+and the probability of a pair that low is about $(e/n)^c$. For $n=2$ this is the bulk of the spectrum ($2<e$): many pairs, each with a tiny weight. For $n\ge3$ it lies below the typical gap ($n>e$): the cumulant is carried by rare lattices with one unusually light primary. The comparison of $(e/n)^c$ with the weight $(4e^{-c/n})^n$ in units of the standard deviation $2\cdot2^{-c/2}$ reproduces the base $2^{n/2}/n$.
+
+Why is the jump $4e^{-t}$ and not the $2e^{-t}$ contributed by $\pm p$ themselves? If $p$ is short, every lattice vector $q$ has integral Lorentzian product with $p$, so the lattice lies on hyperplanes at Euclidean spacing $1/|p|$. Smoothing the lattice inside the hyperplanes and applying Poisson summation across them multiplies the continuum part of the sum, which is $1$ for a typical lattice, by $\sum_{k}e^{-k^2t}=1+2e^{-t}+\cdots$. So a short pair contributes $2e^{-t}$ directly and $2e^{-t}$ through its modular image. In the language of (2) these are the two frames at each boundary. The same picture with the multiples $kp$ reproduces the rank-one terms $\sum_m(\sum_im_i^2)^{-c}$ of [CM22, (5.7)]. For $n=2$ formula (16) would give $8\cdot2^{-c}$, twice the true variance: in the bulk the direct and the dual sums are the same sum, and changing the frames at both boundaries at once gives the same Lagrangian.
+
+In this picture a jump of size at least $\delta$ standard deviations needs a pair with $t\le\tfrac c2\log2+O(1)$, an event of probability about $(\tfrac e2\log2)^c\approx(0.942)^c\to0$, while the variance comes from $t\approx c/2$, well above that threshold. This suggests the following.
+
+**Conjecture.**
+
+$Y_c$ converges in distribution to a standard Gaussian, although $\kappa_4(Y_c)\to8$ and $\kappa_n(Y_c)\to\infty$ for $n\ge5$. For each $n\ge3$ the leading part of $\kappa_n$ is carried by backgrounds with a primary of dimension $c/(2\pi n)\,(1+o(1))$, which have probability $e^{-c(\log n-1)+o(c)}$.
+
+**What removing the light vectors does.**
+
+By Proposition 14 the conjecture is equivalent to a Gaussian limit for the standardized $X_c-aS_\theta$, for any fixed $a$ and $\theta<\theta_*$. The picture above says which $a$ to take. A light pair carries $2e^{-t}$ directly and $2e^{-t}$ through its modular image. Removing $S_\theta$ removes only the direct part, so the jump of a light pair becomes $2e^{-t}$ and the Poisson model gives the cumulant $2^{n-1}n^{-c}$ in place of (16) whenever $\theta>1/n$: the excess kurtosis would drop from $8$ to $1/2$ and not to zero. Removing $2S_\theta$ removes both parts. Formally, $X_c-2S_\theta=\sum_p\phi(p)$ with $\phi=e^{-t}(1-2\chi)$, $\chi=\mathbf 1[t\le\theta c]$; the lattice is self-dual, so $\phi$ may be replaced by $\psi=(\phi+\hat\phi)/2$, and for a general test function the terms of the family (2) sum to $2^{n-1}\int(\phi+\hat\phi)^n$ in place of $2^{2n-1}n^{-c}$. The main part of $\psi$ is $e^{-t}(1-\chi)$, and
+
+$$
+\frac{2^{2n-1}}{\sigma_c^n}\int\bigl(e^{-t}(1-\chi)\bigr)^n=2^{n-1}\bigl(2^{n/2}\,\theta e^{1-n\theta}\bigr)^{c+o(c)}\qquad(n\theta>1),
+$$
+
+which tends to zero for every $n\ge3$ when $\theta>\tfrac12\log2=0.3466$ (for $n=3$, $\theta=0.36$ the base is $0.94$). So in the window $\tfrac12\log2<\theta<1/e$ the shortest terms no longer contribute in any order, light vectors are absent with probability tending to one, and the variance is unchanged. The lower end of the window is the threshold $t\le\frac c2\log2$ found above. This computation is formal: the Siegel–Weil formula was used for a test function that is not a Gaussian, and a sharp cutoff has to be replaced by a smooth one before the transform $\hat\phi$ can be summed over the lattice.
+
+What is missing for a proof is a bound on the terms outside the family for such test functions. For Gaussians every term is $H(L)^{-c}>0$; for $\psi$ the terms are oscillatory integrals. For $n=3,4$ the terms with $H^2\ge n^2+2$ are small enough that a bound uniform in $L$, losing only $e^{o(c)}$, would suffice ($10>2^3$, $17>2^4$). For $n\ge5$ Gaussian terms with $n^2<H^2<2^n$ are themselves larger than $\sigma_c^n$, so one must show Lagrangian by Lagrangian that the cutoff removes them.
+
+The analogous question for random unimodular lattices in $\mathbb R^n$ is open as well: Strömbergsson and Södergren [SS19] prove a central limit theorem for the number of lattice points in a set of volume $f(n)$ when $f$ grows subexponentially, show that the $k$-th moment converges to the Gaussian value for $f(n)=O(e^{\epsilon n})$ below an explicit threshold $\epsilon<c_k$ and diverges above it, and leave open whether a limit distribution exists for more rapidly growing $f$.
+
+If $Y_c$ did converge in law to a standard normal $G$, bounded continuous truncations would satisfy $\mathbb E\min(Y_c^4,R)\to\mathbb E\min(G^4,R)$ for every fixed $R$, and Theorem 3 would give
+
+$$
+\lim_{R\to\infty}\lim_{c\to\infty}\mathbb E[(Y_c^4-R)_+]=8,\qquad z_+=\max(z,0),
+$$
+
+so exactly eight units of fourth moment would escape into the tails. The conjecture says that they escape to the region of moduli space with a primary near $\Delta_4=c/(8\pi)$. A form that can be tested separately from the Gaussian limit: with $A_c=\{\exists\,p\ne0:\ |t_p-c/4|\le c^{2/3}\}$, one expects $\mathbb E[Y_c^4\mathbf 1_{A_c}]\to8$.
+
+## 11. Open issues
+
+- Prove or refute the conjecture. By Proposition 14 it suffices to treat $X_c-2S_\theta$ with a smooth cutoff supported in $t\le\theta c$, in the window $\frac12\log2<\theta<1/e$. A proof needs the Siegel–Weil formula for such test functions and a bound on the Lagrangians outside the family (2); see the end of Section 10.
+
+- Away from the fixed point only the leading term is known (Proposition 13), and only on the diagonal $\Omega=iy\,I_n$.
+
+- For nontrivial discriminant groups the Weil coefficients carry phases, so the terms are not positive and a subset of them does not bound the sum.
+
+- The next heights. By Remark 10 the values $n^2+m^2$ occur. Since $H^2$ is a sum of two squares, $11$, $12$ and $14$ do not occur for any $n$. For $n=3$ the enumeration finds $256$ lattices at $H^2=13$, of which $64$ are those of Remark 10 with $m=\pm2$. A classification of all $L$ with $H^2<(1+\delta)n^2$ is not known to us.
+
+- Identify the three-manifolds of the connected terms beyond the Seifert core, starting with the lattices of Theorem 12 with $g\ge2$ or some $|h_j|\ge2$ and with the first such heights for $n\ge4$, and find the marked presentations of [KY26] that give the images of the core under $\langle S\rangle^n$.
+
+- A state-level version of Theorem 4 would require control of the compression-body map and its framing.
+
+**Note added.**
+ A review of this manuscript by codex (OpenAI), asked to solve what is left open here, arrived on the day the first version was posted. It contains arguments for the following statements. Two of them have been checked line by line and are now Theorem 12 and Proposition 13. The others have not been checked yet, so they are recorded as claims and not as results of this paper.
+
+- For fixed $0<a<1/e$ the probability that exactly one pair $\pm p$ has $t_p\le ac+c^{2/3}$, and that it lies in $|t_p-ac|\le c^{2/3}$, is $\exp\{c(1+\log a)+o(c)\}$. With $a=1/n$ and $A_n$ this event, $\mathbb E[(X_c-\mathbb E X_c)^n\mathbf 1_{A_n}]\sim2^{2n-1}n^{-c}$ for every fixed $n\ge5$, and $\liminf\mathbb E[Y_c^4\mathbf 1_{A_4}]\ge8$. The argument uses the covariance of $X_c$ with the theta series at $y=n-1$ and Hölder's inequality, and no Poisson assumption. This would prove the second sentence of the conjecture for $n\ge5$.
+
+- For a smooth cutoff between $\alpha c$ and $\beta c$ with $\frac12\log2<\alpha<\beta<1/e$, the terms of the family (2) in the $n$-th cumulant of the smoothed $X_c-2S_\theta$ are $o(\sigma_c^n)$ for every fixed $n\ge3$. The other connected Lagrangians are not controlled.
+
+- A normalization of the states of Theorem 4, and the leading coefficient for a nontrivial discriminant group.
+
+## Appendix A. Enumeration for $n\le4$
+
+Independently of Section 3, all indecomposable primitive Lagrangians of small height were listed by computer: a reduced basis of $L$ consists of short isotropic vectors, none supported on a single torus, with product of squared norms at most $\gamma_n^nH^2$ (Hermite's constant). The script `enum_lagr.py` lists them (`python enum_lagr.py 2 13`, `python enum_lagr.py 3 14`, `python enum_lagr.py 4 17`; the attached `.out` and `.npy` files are its output), and `matroid_lemma_check.py` recomputes their minors.
+
+| $n$ | range searched | indecomposable primitive Lagrangians ($H^2$: number) |
+|---|---|---|
+| 2 | $H^2\le13$ | $4$: 4,  $5$: 16,  $8$: 16,  $9$: 16,  $13$: 16 |
+| 3 | $H^2\le14$ | $9$: 32,  $10$: 64,  $13$: 256 |
+| 4 | $H^2\le17$ | $16$: 128,  $17$: 256 |
+
+In every case with $H^2=n^2$ the matroid has $n^2$ bases and unit minors; in every case with $H^2=n^2+1$ it has $n^2+1$ bases, unit minors and exactly one transversal of rank one (`check_n2p1.py`), as in the proof of Theorem 2. Lemma 8 was also tested on $2052$ random connected matroids of rank at most $4$ on at most $8$ elements.
+
+## Acknowledgments
+
+The question, the lower bounds of Theorem 3 from the family (2), and Theorem 4 come from a conversation of T.H. with ChatGPT (OpenAI), whose note was the starting point of this paper. The classification (Theorems 1 and 2), Section 9 and the comparison with [KY26] were added afterwards. A review by codex (OpenAI) pointed out that $H^2$ is a sum of two squares and supplied the testable form of the conjecture at the end of Section 10; it also supplied the arguments behind Theorem 12 and Proposition 13, which we checked and rewrote, and its further claims are listed in the Note added. Gemini (Google) refereed Sections 6 and 7, corrected the count of minimizers for $n=2$ there and shortened the proof of Proposition 13. Gemini (Google) and Claude (Anthropic) checked the proofs line by line and found the references for Lemma 8; the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
+
+## References
+
+- [MW20] A. Maloney and E. Witten, *Averaging over Narain moduli space*, JHEP 10 (2020) 187. [arXiv:2006.04855](https://arxiv.org/abs/2006.04855).
+
+- [CM22] S. Collier and A. Maloney, *Wormholes and spectral statistics in the Narain ensemble*, JHEP 03 (2022) 004. [arXiv:2106.12760](https://arxiv.org/abs/2106.12760).
+
+- [KY26] K. Kaneda and M. Yamazaki, *Summing over Seifert Manifolds in Narain Ensemble Averages* (2026). [arXiv:2611.02515v1](https://arxiv.org/abs/2611.02515v1).
+
+- [FM12] B. Farb and D. Margalit, *A Primer on Mapping Class Groups*, Princeton Mathematical Series 49, Princeton University Press (2012).
+
+- [Fe22] L. Ferroni, *On the Ehrhart polynomial of minimal matroids*, Discrete Comput. Geom. 68 (2022) 255–273. [arXiv:2003.02679](https://arxiv.org/abs/2003.02679).
+
+- [SS19] A. Strömbergsson and A. Södergren, *On the generalized circle problem for a random lattice in large dimension*, Adv. Math. 345 (2019) 1042–1074. [arXiv:1611.06332](https://arxiv.org/abs/1611.06332).
+
+- [Ox11] J. Oxley, *Matroid Theory*, 2nd ed., Oxford Graduate Texts in Mathematics 21, Oxford University Press (2011).
