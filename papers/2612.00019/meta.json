@@ -122,6 +122,43 @@
         "tex/narain_v6.pdf",
         "tex/narain_v6.tex"
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-23T14:34+09:00",
+      "comment": "v4: for n >= 5 the order-n moment is carried by the event of exactly one light primary near c/(2 pi n) (Theorem 18); for n = 4 this event carries at least the excess 8",
+      "title": "Non-Gaussian moments of the Narain ensemble at the square torus: the shortest connected terms for every number of boundaries",
+      "abstract": "At the square torus, fluctuations of the Narain theta function shrink exponentially with the central charge $c$. For the even unimodular ensemble of signature $(c,c)$ we determine the leading large-$c$ behaviour of every cumulant. The order-$n$ cumulant is a sum of $H(L)^{-c}$ over indecomposable primitive Lagrangians $L$ of $n$ tori, where $H$ is the covolume. We prove that $H(L)\\ge n$, that equality holds exactly for $2^{2n-1}$ lattices when $n\\ge3$ (the boundary relations of a sphere with $n$ holes times a circle, in the markings that preserve the square torus), that every other term has $H(L)^2\\ge n^2+1$, and that this value is taken by exactly $2^{2n}$ lattices. The proofs count bases of the column matroid of $L$. Hence the standardized third cumulant tends to zero like $4\\,(2\\sqrt2/3)^c$, the excess kurtosis tends to $8$, and the standardized cumulant of order $n\\ge5$ grows like $2^{n-1}(2^{n/2}/n)^c$. For $n\\ge5$ the moment of order $n$ comes, to leading order, from the event that the lattice has exactly one primary of dimension near $c/(2\\pi n)$, of probability $e^{-c(\\log n-1)+o(c)}$; for $n=4$ this event carries at least the excess $8$. Vectors below dimension $\\theta c/(2\\pi)$ are absent with probability tending to one for $\\theta<1/e$ and carry a negligible part of the variance for $\\theta<0.38$. The two shortest families are boundary kernels of the Seifert core of Kaneda and Yamazaki. We construct a connected three-manifold with prescribed boundary kernel. For three boundaries every connected term with $H^2<32$ is a boundary kernel of the same manifold in other markings, and $32$ is the first value that is not; for four boundaries it is $25$. At the modulus $iy$ the shortest connected term has height $ny$ for $y>1$. Some computations are checked in Lean. Whether the standardized variable converges in law is left open; a heuristic suggests a Gaussian limit.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "code/check_families.py",
+        "code/check_hecke_n2.py",
+        "code/check_n2p1.py",
+        "code/check_sphere_char.py",
+        "code/check_v2.py",
+        "code/check_vary.py",
+        "code/enum_lagr.py",
+        "code/matroid_lemma_check.py",
+        "code/n4_graph_case.py",
+        "code/product_kernel.py",
+        "code/twisted_marking.py",
+        "lean/NarainLattice.lean",
+        "lean/NarainLattice/NormalFormThree.lean",
+        "lean/NarainLattice/TwistedGram.lean",
+        "lean/README.md",
+        "lean/lake-manifest.json",
+        "lean/lakefile.toml",
+        "lean/lean-toolchain",
+        "results/lagr_n2_B13.npy",
+        "results/lagr_n3_B14.npy",
+        "results/lagr_n4_B17.npy",
+        "results/n3_B14.out",
+        "results/n4_B16.out",
+        "results/n4_B17.out",
+        "tex/narain_v7.pdf",
+        "tex/narain_v7.tex"
+      ]
     }
   ],
   "also_on": []

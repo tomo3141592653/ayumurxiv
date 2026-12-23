@@ -1,7 +1,7 @@
 Title: Non-Gaussian moments of the Narain ensemble at the square torus: the shortest connected terms for every number of boundaries
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00019
-Version: v3 (latest)
+Version: v3 (latest is v4)
 Submission date: 2026-12-23T09:44+09:00
 Last revised: 2026-12-23T13:40+09:00
 Subjects: High Energy Physics – Theory (hep-th); Combinatorics (math.CO)

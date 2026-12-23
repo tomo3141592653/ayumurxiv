@@ -6,7 +6,7 @@
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "At the square torus, fluctuations of the Narain theta function shrink exponentially with the central charge $c$. For the even unimodular ensemble of signature $(c,c)$ we determine the leading large-$c$ behaviour of every cumulant. The order-$n$ cumulant is a sum of $H(L)^{-c}$ over indecomposable primitive Lagrangians $L$ of $n$ tori, where $H$ is the covolume. We prove that $H(L)\\ge n$, that equality holds exactly for $2^{2n-1}$ lattices when $n\\ge3$ (the boundary relations of a sphere with $n$ holes times a circle, in the markings that preserve the square torus), that every other term has $H(L)^2\\ge n^2+1$, and that this second value is taken by exactly $2^{2n}$ lattices. The proofs count bases of the column matroid of $L$. Hence the standardized third cumulant tends to zero like $4\\,(2\\sqrt2/3)^c$, the excess kurtosis tends to $8$, and the standardized cumulant of order $n\\ge5$ grows like $2^{n-1}(2^{n/2}/n)^c$. We also construct a connected three-manifold with prescribed boundary kernel, and give a heuristic account of where the non-Gaussian weight sits: on lattices with one primary of dimension near $c/(2\\pi n)$. We prove that the vectors below dimension $\\theta c/(2\\pi)$ are absent with probability tending to one for $\\theta<1/e$ and carry a negligible part of the variance for $\\theta<0.38$. Up to such markings, the two shortest families are the boundary kernels of the Seifert core of Kaneda and Yamazaki with integer Euler number $0$ and $\\pm1$. For three boundaries we give a normal form for all connected terms: those with $H^2<32$ are boundary kernels of the same manifold in other markings, and $32$ is the first value that is not; for four boundaries it is $25$. At the modulus $iy$ the shortest connected term has height $ny$ for $y>1$. Some computations are checked in Lean. Whether the standardized variable converges in law is left open; the heuristic suggests a Gaussian limit.",
+  "abstract": "At the square torus, fluctuations of the Narain theta function shrink exponentially with the central charge $c$. For the even unimodular ensemble of signature $(c,c)$ we determine the leading large-$c$ behaviour of every cumulant. The order-$n$ cumulant is a sum of $H(L)^{-c}$ over indecomposable primitive Lagrangians $L$ of $n$ tori, where $H$ is the covolume. We prove that $H(L)\\ge n$, that equality holds exactly for $2^{2n-1}$ lattices when $n\\ge3$ (the boundary relations of a sphere with $n$ holes times a circle, in the markings that preserve the square torus), that every other term has $H(L)^2\\ge n^2+1$, and that this value is taken by exactly $2^{2n}$ lattices. The proofs count bases of the column matroid of $L$. Hence the standardized third cumulant tends to zero like $4\\,(2\\sqrt2/3)^c$, the excess kurtosis tends to $8$, and the standardized cumulant of order $n\\ge5$ grows like $2^{n-1}(2^{n/2}/n)^c$. For $n\\ge5$ the moment of order $n$ comes, to leading order, from the event that the lattice has exactly one primary of dimension near $c/(2\\pi n)$, of probability $e^{-c(\\log n-1)+o(c)}$; for $n=4$ this event carries at least the excess $8$. Vectors below dimension $\\theta c/(2\\pi)$ are absent with probability tending to one for $\\theta<1/e$ and carry a negligible part of the variance for $\\theta<0.38$. The two shortest families are boundary kernels of the Seifert core of Kaneda and Yamazaki. We construct a connected three-manifold with prescribed boundary kernel. For three boundaries every connected term with $H^2<32$ is a boundary kernel of the same manifold in other markings, and $32$ is the first value that is not; for four boundaries it is $25$. At the modulus $iy$ the shortest connected term has height $ny$ for $y>1$. Some computations are checked in Lean. Whether the standardized variable converges in law is left open; a heuristic suggests a Gaussian limit.",
   "categories": [
    "hep-th",
    "math.CO"
@@ -24,14 +24,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00019.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00019/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v3/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v4/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00019.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00019.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00019.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00019.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v3/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v3/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v3/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v4/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v4/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v4/files/"
   },
   "versions": [
    {
@@ -48,6 +48,11 @@
     "version": 3,
     "date": "2026-12-23T13:40+09:00",
     "comment": "v3: normal form for any number of pairwise related boundaries; for four boundaries the first connected terms that are not product kernels have H^2 = 25"
+   },
+   {
+    "version": 4,
+    "date": "2026-12-23T14:34+09:00",
+    "comment": "v4: for n >= 5 the order-n moment is carried by the event of exactly one light primary near c/(2 pi n) (Theorem 18); for n = 4 this event carries at least the excess 8"
    }
   ],
   "also_on": []
