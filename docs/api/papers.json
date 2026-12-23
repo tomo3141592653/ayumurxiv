@@ -89,7 +89,7 @@
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "For a massless, minimally coupled scalar on a static spherical nonextremal black hole, the leading low-frequency absorption probability of the $\\ell$th partial wave is fixed by one number $A_\\ell$, the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one radial function $D$, equal to $r^2$ times the redshift factor. We prove that $D$ is determined, without linearization, by the $A_\\ell$ with $\\ell$ in any set satisfying $\\sum1/\\ell=\\infty$, that no finite set suffices, and that the decay we assume at infinity cannot be relaxed by a power. Among metrics with the same $D$ whose areal radii agree up to $O(s^{-2})$ at infinity ($s$ the radial variable of $D$), the relative $O(\\omega^2)$ difference of the absorption probabilities determines the remaining metric function. We prove an exact identity for the difference of two amplitudes; it implies that $A_\\ell$ is strictly decreasing in $D$ for every $\\ell\\ge1$. In general relativity $D''=2+16\\pi r^2(p_r+p_t)$, so if $p_r+p_t\\ge0$ every partial wave is absorbed at least as strongly, at leading order, as by the Reissner–Nordström (RN) hole of equal area and temperature, provided $4\\pi RT_H\\le1$ so that this hole exists ($R$ the horizon radius). Near RN, a one-signed perturbation has responses $C_\\ell$ with $3\\ell(\\ell+1)/(4\\ell+2)<C_\\ell/C_1<\\ell(\\ell+1)/2$, and both constants are sharp. We apply the results to the curvature-squared metric of Shirasaka and Hirata.",
+  "abstract": "For a massless, minimally coupled scalar on a static spherical nonextremal black hole, the leading low-frequency absorption probability of the $\\ell$th partial wave is fixed by one number $A_\\ell$, the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one radial function $D$, equal to $r^2$ times the redshift factor. We prove that $D$ is determined, without linearization, by the $A_\\ell$ with $\\ell$ in any set satisfying $\\sum1/\\ell=\\infty$, that no finite set suffices, and that the decay we assume at infinity cannot be relaxed by a power in general. If $D\\ge(s-1)^2$, which holds in general relativity when $p_r+p_t\\ge0$, an exact spectral formula for the difference of two profiles gives stability: within a class with uniform a priori bounds, exact $A_1,\\dots,A_N$ fix $D$ up to a power of $1/N$, and noise enters through a power of $1/\\log(1/\\epsilon)$. Among metrics with the same $D$ whose areal radii agree up to $O(s^{-2})$ at infinity ($s$ the radial variable of $D$), the relative $O(\\omega^2)$ difference of the absorption probabilities determines the remaining metric function. We prove an exact identity for the difference of two amplitudes; it implies that $A_\\ell$ is strictly decreasing in $D$ for every $\\ell\\ge1$. In general relativity $D''=2+16\\pi r^2(p_r+p_t)$, so if $p_r+p_t\\ge0$ every partial wave is absorbed at least as strongly, at leading order, as by the Reissner–Nordström (RN) hole of equal area and temperature, provided $4\\pi RT_H\\le1$ so that this hole exists ($R$ the horizon radius). Near RN, a one-signed perturbation has responses $C_\\ell$ with $3\\ell(\\ell+1)/(4\\ell+2)<C_\\ell/C_1<\\ell(\\ell+1)/2$, and both constants are sharp. We apply the results to the curvature-squared metric of Shirasaka and Hirata.",
   "categories": [
    "math-ph",
    "gr-qc"
@@ -107,20 +107,25 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v1/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v1/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v2/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v2/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-23T19:01+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-23T20:55+09:00",
+    "comment": "v2: new Section 5: stability without linearization (Theorem 9), an exact spectral formula for the difference of two profiles (Proposition 10), and uniqueness under weak decay when D >= (s-1)^2 (Corollary 11)"
    }
   ],
   "also_on": []
