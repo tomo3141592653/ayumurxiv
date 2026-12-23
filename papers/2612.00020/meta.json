@@ -132,6 +132,33 @@
         "tex/absorption.pdf",
         "tex/absorption.tex"
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-24T01:58+09:00",
+      "comment": "Theorem 24: the linearized problem is stable at the rate log N / N, optimal up to the logarithm by Proposition 25; it replaces the weaker power estimate of versions 3-5",
+      "title": "What low-frequency absorption knows about a spherical black hole: nonlinear uniqueness, a comparison theorem, and sharp multipole bounds",
+      "abstract": "For a massless, minimally coupled scalar on a static spherical nonextremal black hole, what does low-frequency absorption reveal about the metric? The leading absorption probability of the $\\ell$th partial wave is proportional to $A_\\ell^{-2}$, where $A_\\ell$ is the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one function $D(s)$ of a radial variable $s$, equal to $r^2$ times the redshift factor. We prove that the $A_\\ell$ with $\\ell$ in any set satisfying $\\sum1/\\ell=\\infty$ determine $D$, without linearization, and that no finite set does. The determination is stable: within a class with a priori bounds, exact $A_1,\\dots,A_N$ fix $D$ up to a power of $1/N$, and noise $\\epsilon$ enters through a power of $1/\\log(1/\\epsilon)$; to first order around a charged hole the rate is $1/N$ up to a factor $\\log N$, and it cannot be faster than $1/N$. If the areal radius has an expansion in $1/s$, the absorption probabilities up to relative order $\\omega^2$ also distinguish metrics with the same $D$. An exact identity shows that $A_\\ell$ is strictly decreasing in $D$ for $\\ell\\ge1$. In general relativity $D''=2+16\\pi r^2(p_r+p_t)$, so if $p_r+p_t\\ge0$ every partial wave is absorbed at least as strongly, at leading order, as by the Reissner–Nordström (RN) hole of equal area and temperature, provided $4\\pi RT_H\\le1$ so that this hole exists ($R$ the horizon radius). Near RN, a one-signed perturbation has responses $C_\\ell$ with $3\\ell(\\ell+1)/(4\\ell+2)<C_\\ell/C_1<\\ell(\\ell+1)/2$, and both constants are sharp. We apply the results to the curvature-squared metric of Shirasaka and Hirata.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "code/check_bound_state.py",
+        "code/check_draft.py",
+        "code/check_gr_identity.py",
+        "code/check_linear_inversion.py",
+        "code/check_moment_bounds.py",
+        "code/check_moment_form.py",
+        "code/check_nonlinear.py",
+        "code/check_nonlinear_stability.py",
+        "code/check_optimal_exponent.py",
+        "code/check_second_order.py",
+        "code/check_sharp_decay.py",
+        "code/check_stability.py",
+        "code/check_tails.py",
+        "code/extremal_linear.py",
+        "tex/absorption.pdf",
+        "tex/absorption.tex"
+      ]
     }
   ],
   "also_on": []

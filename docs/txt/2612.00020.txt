@@ -1,16 +1,16 @@
 Title: What low-frequency absorption knows about a spherical black hole: nonlinear uniqueness, a comparison theorem, and sharp multipole bounds
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00020
-Version: v5 (latest)
+Version: v6 (latest)
 Submission date: 2026-12-23T19:01+09:00
-Last revised: 2026-12-24T00:58+09:00
+Last revised: 2026-12-24T01:58+09:00
 Subjects: Mathematical Physics (math-ph); General Relativity and Quantum Cosmology (gr-qc)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v5/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v5/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v5/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v6/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v6/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v6/files/
 
 ========================================================================
 
@@ -252,7 +252,7 @@ $$
 \tag{14}
 $$
 
-For exact data the error is at most a power of $1/N$, with a constant depending on $M$; for noisy data it is a power of $1/\log(1/\epsilon)$. Proposition 23, on the linearized problem, suggests that no power of $\epsilon$ holds. The constant is not explicit, because the proof of (19) uses compactness; in the linearized problem it is $C_pM$ with $C_p$ depending only on $p$ (Theorem 21). The proof rests on an exact formula. With the notation of Section 4 let
+For exact data the error is at most a power of $1/N$, with a constant depending on $M$; for noisy data it is a power of $1/\log(1/\epsilon)$. Proposition 26, on the linearized problem, suggests that no power of $\epsilon$ holds. The constant is not explicit, because the proof of (19) uses compactness; in the linearized problem it is an absolute constant times $M$, and the rate is $1/N$ up to a logarithm (Theorem 24). The proof rests on an exact formula. With the notation of Section 4 let
 
 $$
 \Delta(x,\kappa)=\frac{\varphi_1f_2}{F_2}-\frac{\varphi_2f_1}{F_1}.
@@ -680,7 +680,7 @@ With $K=\min(N-2,\max(1,\lfloor\sqrt{M/\epsilon}\rfloor))$ ($K=N-2$ if $\epsilon
 
 *From $F$ to $h$.* By Cauchy's estimate and the Taylor coefficients of $F$, $|\int_0^1v^nh(v^{-1/2})\,\mathrm d v|\le2\cdot8^n\eta$. Let $k(v)=v^2h(v^{-1/2})$; then $|k'|\le\frac52M$ and $|\int_0^1v^nk\,\mathrm d v|\le128\cdot8^n\eta$. The coefficients of $k$ in the normalized Legendre polynomials of $2v-1$ are bounded by $128\sqrt{2m+1}\,P_m(17)\,\eta\le128\sqrt{2m+1}\,34^m\eta$, because the absolute values of the monomial coefficients of $P_m(2v-1)$, weighted by $8^j$, add up to $P_m(17)$. The coefficients with $m\ge K'$ have square sum at most $CM^2/K'^2$ by Bessel's inequality for $k'$ with weight $v(1-v)$. Taking $K'$ a small multiple of $\log(M/\eta)$ (at least $1$) gives $\|k\|_{L^2(0,1)}\le CM/\log(e+M/\eta)$. As $M/\eta=C^{-1}(M/\delta)^\theta$ and $M/\delta\ge1$, the logarithm is at least a constant multiple of $\log(e+M/\delta)$. Finally $\|k\|^2_{L^2(0,1)}=2\int_1^\infty h^2z^{-11}\,\mathrm d z$. ∎
 
-So $N$ exact coefficients determine $h$ up to $O(M/\log N)$ in this norm. The moment argument is lossy for exact data. The linearized form of (16) gives a second explicit inversion and a power of $1/N$. Write $z=\cosh x$ and
+So $N$ exact coefficients determine $h$ up to $O(M/\log N)$ in this norm. The moment argument is lossy for exact data. The linearized form of (16) gives a second explicit inversion. Write $z=\cosh x$ and
 
 $$
 q=\frac{h}{z^2-1},\qquad Y(x)=\int_0^xq\,\,\mathrm d x'=\int_1^{\cosh x}\frac{h\,\,\mathrm d w}{(w^2-1)^{3/2}},\qquad
@@ -714,90 +714,221 @@ with $\varphi_0,\varphi_\eta$ on the left taken at $\kappa=\frac12$. Divide by $
 
 Let $u=\partial_\eta\log D_\eta(s_\eta(x))|_0$. From $G_\eta'=-\varphi_\eta^{-2}=-\frac d2D_\eta^{-1/2}$ we get $u=2g'\sinh x$. On the other hand, varying $x=\int_1^{s_\eta}D_\eta^{-1/2}\,\mathrm d s$ at fixed $x$ gives $u=-Y'-Y\coth x=-(Y\sinh x)'/\sinh x$. So $(Y\sinh x)'=-2g'\sinh^2x$. Here $g'\sinh x=\frac u2=O(x^2)$, and integration by parts gives (37). ∎
 
-**Theorem 21 (Power stability of the linearized problem).** Let $h$ be as in Section 7, with $|h|\le M(z-1)^2/z$ and $|h'|\le M(z-1)/z$ for some $M>0$ (such $M$ always exists), and let $|C_\ell|\le\epsilon\le M$ for $1\le\ell\le N$. For $0<p<\frac12$ there is $C_p$, depending only on $p$, with
+A different use of the exact data, through polynomial approximation, gives the rate $1/N$ up to a logarithm. We first record the perturbations with the simplest responses. With $u=-(Y\sinh x)'/\sinh x$ as in the last proof, put
 
 $$
-\sup_{x>0}|Y(x)|\le C_pM\nu^{-2p},\qquad
- \sup_{z>1}\frac{|h(z)|}{z^2-1}\le C_pM\nu^{-p},\qquad \nu=\min\bigl(N,\,1+\log(M/\epsilon)\bigr).
+\omega=\frac u4,\qquad Y\sinh x=-4\int_0^x\omega\sinh x'\,\mathrm d x',\qquad q=-4\omega-Y\coth x .
 \tag{38}
 $$
 
-*Proof.* Fix $a\in(p,\frac12)$; constants denoted by $C$ (without argument) depend only on $a$. Note that $|q|\le CM\min(x^2,e^{-x})$ and $|q'|\le CM\min(x,e^{-x})$, $q'=\,\mathrm d q/\,\mathrm d x$.
-
-*Growth of $C(\kappa)$.* We claim that, with $\gamma=\frac12\int_0^\infty q\,\,\mathrm d x$,
+A perturbation $h$ multiplies $\varphi(x,\frac12)$, at fixed $x$, by $1+\eta\omega$ to first order, so it changes $V$ by $\eta\,\delta V$, $\delta V=(\omega'\sinh x)'/\sinh x$. Let $R_\kappa=\sinh x\,P_{\kappa-\frac12}Q_{\kappa-\frac12}$ and
 
 $$
-|C(\kappa)-\gamma\kappa|\le CM,\qquad\operatorname{Re}\kappa\ge-a .
+L_\kappa(x)=-\sinh x\,\partial_x\bigl(P_{\kappa-\frac12}Q_{\kappa-\frac12}\bigr)(\cosh x).
 \tag{39}
 $$
 
-Let $\varphi=\sqrt{\sinh x}\,P_{\kappa-\frac12}$, $\psi=\sqrt{\sinh x}\,Q_{\kappa-\frac12}$, $V=-\frac14\sinh^{-2}x$, and $R=\varphi\psi$. Both functions solve (9), and $\varphi\psi'-\varphi'\psi=-1$. Since $(\varphi'\psi'-\kappa^2R)'=VR'$, and the limit at infinity is $-\kappa$, $\varphi'\psi'=\kappa^2R-\kappa-\int_x^\infty VR'$. With $R''=2\varphi'\psi'+2(\kappa^2+V)R$ this gives $\varphi'\psi'=-\frac\kappa2-\frac12\int_x^\infty VR'+\frac14R''-\frac12VR$, and therefore
-
-$$
--\sinh^3x\,P'Q'=\frac\kappa2+\frac12\int_x^\infty VR'-\frac14R''+\frac12VR+\frac12R'\coth x-\frac14R\coth^2x ,
-$$
-
-where $P',Q'$ are derivatives in $z$. Multiply by $q$ and integrate over $x>0$; the left side becomes $C(\kappa)$. For $|\kappa|\ge\frac18$ one has
-
-$$
-|R|\le Cx\,(1+\log^+\tfrac1x)\ (x\le1),\qquad |R'|\le C(1+\log^+\tfrac1x)\ (x\le1),\qquad |R|+|R'|\le Ce^{2ax}\ (x\ge1).
-$$
-
-Indeed, for $\operatorname{Re}\kappa\ge0$ the Volterra equations of Lemma 8, with the bounds on $I_0,K_0$ stated there, give for $x\le1$
-
-$$
-|\varphi|\le\frac{C\sqrt x\,e^{x\operatorname{Re}\kappa}}{(1+|\kappa|x)^{1/2}},\quad
- |\varphi'|\le\frac{C(1+|\kappa|x)^{1/2}e^{x\operatorname{Re}\kappa}}{\sqrt x},\quad
- |\psi|\le\frac{C\sqrt x\,(1+\log^+\frac1x)\,e^{-x\operatorname{Re}\kappa}}{(1+|\kappa|x)^{1/2}},
-$$
-
-and $R'=2\varphi'\psi-1$; for $x\ge1$ the corresponding bounds hold without the factors in $x$. For $-a\le\operatorname{Re}\kappa\le0$ use $Q_{\kappa-\frac12}=Q_{-\kappa-\frac12}-\pi\tan(\pi\kappa)P_{\kappa-\frac12}$, where the tangent is bounded. After one integration by parts, $-\frac14\int qR''=\frac14\int q'R'$, every term except the first is at most $CM$, because $2a<1$. For $|\kappa|\le\frac18$ the integral defining $C(\kappa)$ is directly at most $CM$. This proves (39).
-
-*On the imaginary axis.* At $\kappa=N+\frac12$, (39) and the data give $|\gamma|\le CM/N$. So $E(\kappa)=\nu C(\kappa)/(\kappa+\nu)$ is analytic and bounded by $CM$ in $\operatorname{Re}\kappa\ge-a$, and $|E(n+\frac12)|\le\epsilon$ for $1\le n\le N$. The interpolation argument that led to (20), with the function $H$ there replaced by $E/M$ and $\epsilon$ by $\epsilon/M$, gives $|E(i\tau)|\le CM\bigl(\frac{1+\tau}{\nu+\tau}\bigr)^{2a}$. For $\tau\le\nu$, $|C(i\tau)|\le\sqrt2\,|E(i\tau)|$; for $\tau\ge\nu$ use $|\operatorname{Re} C(i\tau)|\le CM$ from (39). Hence
-
-$$
-|\operatorname{Re} C(i\tau)|\le CM\min\Bigl(1,\Bigl(\frac{1+\tau}\nu\Bigr)^{2a}\Bigr),\qquad\tau\ge0 .
-$$
-
-*Conclusion.* One has $\tau\tanh(\pi\tau)P_{i\tau-\frac12}(\cosh x)^2\le C/\sinh x$ for all $\tau,x>0$: for $\tau\ge1$ by Lemma 8; for $\tau\le1$, $x\le1$ since $|P_{i\tau-\frac12}|\le1$; and for $\tau\le1$, $x\ge1$ by (12). As $2a<1$, (36) gives $|g|\le CM\nu^{-2a}/\sinh x$. Inserting this in (37),
-
-$$
-|Y|\sinh x\le CM\nu^{-2a}\Bigl(\sinh x+\int_0^x\cosh x'\,\,\mathrm d x'\Bigr),
-$$
-
-which is the first bound. Since $Y'=q$ and $|Y''|\le CM$, $\sup|q|^2\le C\sup|Y|\sup|Y''|$, which is the second. ∎
-
-For exact data this improves $1/\log N$ to a power of $1/N$, in a stronger norm but under a stronger bound on $h'$ near $z=1$. When $N$ is at least a fixed power of $M/\epsilon$, so that the noise is the limitation, (35) has the better power of the logarithm, in a weaker norm.
-
-**Proposition 22 (The exponents cannot exceed $1$).** There are constants $c,C>0$ and, for every $N\ge1$, a function $h$ as in Section 7 with $|h|\le C(z-1)^2/z$, $|h'|\le C(z-1)/z$ and $C_1=\dots=C_N=0$ such that
-
-$$
-\sup_{x>0}|Y(x)|\ge\frac cN,\qquad \sup_{z>1}\frac{|h(z)|}{z^2-1}\ge\frac cN .
-$$
-
-So the first bound in (38), with any exponent $2p<1$, is optimal for exact data up to an arbitrarily small loss in the exponent. For the second the best exponent lies between $\frac12$ and $1$. A linear programme for piecewise linear $q$ with $|q|\le\min(x^2,e^{-x})$, $|q'|\le\min(x,e^{-x})$ and $C_1=\dots=C_N=0$ on $x\le9$ (560 intervals, 30 values of $x$) gives $N\max|q|=0.54,\,0.63,\,0.68,\,0.70,\,0.71$ for $N=8,16,24,32,40$. The slow growth is consistent with the exponent $1$, possibly with a logarithmic correction, but we have no proof.
-
-*Proof.* *Elementary responses.* Let $R_b=\sinh x\,P_{b-\frac12}Q_{b-\frac12}$, $\operatorname{Re} b>0$, and let $R_\kappa$ be the same function for $\kappa$. Write $W(u,v)=uv'-u'v$ and $R_b=\varphi_b\psi_b$ as in the proof of Theorem 21. Then
-
-$$
-\bigl[W(\varphi_b,\varphi_\kappa)W(\psi_b,\psi_\kappa)\bigr]'=(\kappa^2-b^2)(R_bR_\kappa'-R_b'R_\kappa).
-$$
-
-The bracket vanishes at $x=0$ and tends to $-(\kappa-b)^2/(4b\kappa)$ at infinity, while $R_bR_\kappa\to1/(4b\kappa)$. Integrating,
+**Lemma 21.** (i) For $h$ as in Section 7 and $\gamma=\frac12\int_0^\infty q\,\,\mathrm d x$, $C(\kappa)=\gamma\kappa+\int_0^\infty\omega'L_\kappa\,\mathrm d x$, $\operatorname{Re}\kappa>0$. (ii) For $\operatorname{Re} b,\operatorname{Re}\kappa>0$
 
 $$
 \int_0^\infty 4b\,R_b'R_\kappa\,\mathrm d x=\frac1{\kappa+b} .
 \tag{40}
 $$
 
-Since $\delta F/F=\int\delta V\,R_\kappa\,\mathrm d x$ to first order, $\delta V=4bR_b'$ changes $\log F(\kappa)$ by $1/(\kappa+b)$. A perturbation $h$ changes $\varphi(x,\frac12)$ by the factor $1+\eta\omega$, where, with $u=-(Y\sinh x)'/\sinh x$ as in the proof of Proposition 20, $\omega=u/4$ and $\delta V=(\omega'\sinh x)'/\sinh x$. For $\delta V=4bR_b'$ the solution with $\omega(0)=\omega'(0)=0$ is
+(iii) For $\delta V=4bR_b'$ the solution $\omega$ with $\omega(0)=\omega'(0)=0$ is
 
 $$
-\Omega_b=\frac b{b^2-\frac14}\Bigl(1+\sinh x\,\partial_x\bigl(P_{b-\frac12}Q_{b-\frac12}\bigr)\Bigr),\qquad \Omega_b\to\frac1{b+\frac12}\quad(x\to\infty).
+\Omega_b=\frac b{b^2-\frac14}\bigl(1-L_b\bigr),\qquad \Omega_b\to\frac1{b+\frac12}\quad(x\to\infty),\qquad\int_0^\infty\Omega_b'L_\kappa\,\mathrm d x=\frac1{\kappa+b}.
 \tag{41}
 $$
 
-*The construction.* Let $b_1,\dots,b_5\in(2,5)$ be distinct and not half-integers, $\lambda>0$, and
+*Proof.* To first order $\delta F/F=\int_0^\infty\delta V\,R_\kappa\,\mathrm d x$. By (10) $C(\kappa)=\delta F/F+\kappa\,\delta c$, as $d$ is fixed, and $\delta c=\lim C(\kappa)/\kappa=\gamma$. Integration by parts gives $\int\delta V\,R_\kappa=\int(\omega'\sinh x)'P_{\kappa-\frac12}Q_{\kappa-\frac12}=\int\omega'L_\kappa$. This is (i). For (ii) let $\varphi_\kappa=\sqrt{\sinh x}\,P_{\kappa-\frac12}$, $\psi_\kappa=\sqrt{\sinh x}\,Q_{\kappa-\frac12}$, so that $R_\kappa=\varphi_\kappa\psi_\kappa$, and $W(u,v)=uv'-u'v$. Then
+
+$$
+\bigl[W(\varphi_b,\varphi_\kappa)W(\psi_b,\psi_\kappa)\bigr]'=(\kappa^2-b^2)(R_bR_\kappa'-R_b'R_\kappa).
+$$
+
+The bracket vanishes at $x=0$ and tends to $-(\kappa-b)^2/(4b\kappa)$ at infinity, while $R_bR_\kappa\to1/(4b\kappa)$. Integrate. In (iii), the equation $R_b'''=4(b^2+V)R_b'+2V'R_b$ with $V=-\frac14\sinh^{-2}x$ gives $(\Omega_b'\sinh x)'=4bR_b'\sinh x$, and the last formula follows from (ii) by the same integration by parts. ∎
+
+Now put $X=\sinh x$, $S=\sinh\frac s2$, $c=\cosh\frac s2=\sqrt{1+S^2}$ and
+
+$$
+\Psi(r)=\frac{rK(r)}\pi\ (0<r<1),\qquad\Psi(r)=\frac{K(1/r)}\pi\ (r>1),
+$$
+
+where $K$ is the complete elliptic integral with modulus $r$. The singularity at $r=1$ is $-\frac1{2\pi}\log|1-r|$.
+
+**Lemma 22 (Moment form).** For $\operatorname{Re}\kappa>-\frac12$
+
+$$
+P_{\kappa-\frac12}Q_{\kappa-\frac12}(\cosh x)=\int_0^\infty e^{-\kappa s}\,\frac{\Psi(S/X)}S\,\,\mathrm d s,\qquad
+ L_\kappa(x)=\coth x\;\mathrm{p.v.}\!\!\int_0^\infty e^{-\kappa s}\,\Psi'(S/X)\,\,\mathrm d s .
+\tag{42}
+$$
+
+Let $h$ be as in Section 7 with $|h|\le M(z-1)^2/z$, $|h'|\le M(z-1)/z$, and
+
+$$
+\mu(s)=\mathrm{p.v.}\!\!\int_0^\infty\omega'(x)\,\Psi'(S/X)\coth x\,\,\mathrm d x ,
+\tag{43}
+$$
+
+$$
+T_x(s)=e^{-s/2}+2\cosh x\Bigl[S\int_S^\infty\Psi\Bigl(\frac{S'}X\Bigr)\frac{\,\mathrm d S'}{(1+S'^2)^{3/2}}-\frac{\Psi(S/X)}c\Bigr].
+\tag{44}
+$$
+
+Then, for $\kappa\ge\frac12$ and $x>0$,
+
+$$
+C(\kappa)=\gamma\kappa+\int_0^\infty e^{-\kappa s}\mu(s)\,\,\mathrm d s,\qquad\omega(x)=\int_0^\infty\mu(s)\,T_x(s)\,\,\mathrm d s .
+\tag{45}
+$$
+
+*Proof.* By the addition theorem $P_\nu Q_\nu(z)=\frac1\pi\int_0^\pi Q_\nu(z^2-(z^2-1)\cos\psi)\,\mathrm d\psi$, and $Q_{\kappa-\frac12}(\cosh y)=\int_y^\infty e^{-\kappa s}(2\cosh s-2\cosh y)^{-1/2}\,\mathrm d s$. With $A=\cosh y$ the kernel of $e^{-\kappa s}$ is
+
+$$
+\frac1{\pi\sqrt2}\int_1^{\min(\cosh s,\cosh2x)}\frac{\,\mathrm d A}{\sqrt{(A-1)(\cosh2x-A)(\cosh s-A)}} ,
+$$
+
+which is $K(S/X)/(\pi X)$ for $s<2x$ and $K(X/S)/(\pi S)$ for $s>2x$. This is the first formula, and applying $-\sinh x\,\partial_x$ gives the second.
+
+*Bounds.* From (38), $\omega'=-\frac14(q'+q\coth x-Y\sinh^{-2}x)$, so $|\omega'|\le CM\min(X,1/X)$. As $\coth x\,\mathrm d x=\,\mathrm d X/X$, (43) is a Mellin convolution, $\mu=\mathcal A\omega'$,
+
+$$
+\mathcal Af(S)=\mathrm{p.v.}\!\!\int_0^\infty f(X)\,\Psi'(S/X)\frac{\,\mathrm d X}X .
+$$
+
+Here $\Psi'(r)=\frac12+O(r^2)$ at $0$, $O(r^{-3})$ at $\infty$, and $\Psi'(r)-\frac1{2\pi(1-r)}$ is $O(1+|\log|1-r||)$ near $1$. So $\mathcal A$ is bounded on $L^2(\,\mathrm d X)$, and $\mu\in L^2(\,\mathrm d S)$. Since $\,\mathrm d s=2\,\,\mathrm d S/c$, the first formula in (45) follows from Lemma 21 (i) and (42). The order of the principal value and the other integral may be exchanged, because $e^{-\kappa s}/c\in L^2(\,\mathrm d S)$, $\omega'\in L^2(\,\mathrm d X)$, and the truncated integrals converge in $L^2$.
+
+*$\mathcal A$ is invertible on $L^2(\,\mathrm d X)$.* Its symbol is
+
+$$
+\mathrm{p.v.}\!\!\int_0^\infty\Psi'(r)r^{w-1}\,\mathrm d r=\frac12\,\frac{\Gamma(\frac{1-\zeta}2)\,\Gamma(1+\frac\zeta2)}{\Gamma(1-\frac\zeta2)\,\Gamma(\frac{1+\zeta}2)},\qquad \zeta=1-w,\quad\operatorname{Re} w=\tfrac12 .
+\tag{46}
+$$
+
+Indeed, replacing $S/X$ by $s/(2y)$ in the computation above, which is the limit of small $x$ with $y=\kappa x$ fixed, gives $I_0K_0(y)=\int_0^\infty e^{-s}\Psi(s/2y)\frac{2\,\mathrm d s}s$, and the Mellin transform of $I_0K_0$ is known. The symbol has no zero on $\operatorname{Re}\zeta=\frac12$, and its modulus tends to $\frac12$ at $\pm i\infty$.
+
+*The second formula in (45).* For $\operatorname{Re} b>\frac12$ consider
+
+$$
+T_x(s)=\cosh\tfrac s2-\coth x\;\mathrm{p.v.}\!\!\int_0^s\cosh\tfrac{s-s'}2\,\Psi'(S'/X)\,\,\mathrm d s' .
+$$
+
+By (42) and $\int_0^\infty e^{-bs}\cosh\frac s2\,\mathrm d s=b/(b^2-\frac14)$, its Laplace transform is $\Omega_b(x)$. With $\,\mathrm d s'=2\,\mathrm d S'/c'$, $\cosh\frac{s-s'}2=cc'-SS'$ and $(S'/c')'=c'^{-3}$, an integration by parts gives
+
+$$
+T_x=c-2\cosh x\Bigl[\frac{\Psi(S/X)}c+S\int_0^S\Psi\Bigl(\frac{S'}X\Bigr)\frac{\,\mathrm d S'}{c'^3}\Bigr].
+$$
+
+The same integration by parts in $L_{\frac12}(x)=-\sinh x\,\partial_xQ_0(\cosh x)=1$, with $e^{-s/2}=c-S$, gives
+
+$$
+2\cosh x\int_0^\infty\Psi(S/X)\,\frac{\,\mathrm d S}{(1+S^2)^{3/2}}=1 ,
+\tag{47}
+$$
+
+and the two formulas for $T_x$ agree. So (45) holds for $\omega=\Omega_b$: there $\mathcal A\Omega_b'=e^{-bs}$ by (41), (42) and uniqueness of the Laplace transform. For fixed $x$ both sides of $\omega(x)=\int\mu T_x\,\mathrm d s$, $\mu=\mathcal A\omega'$, are continuous in $\omega'\in L^2(\,\mathrm d X)$, since $\omega(x)=\int_0^X\omega'\,\,\mathrm d X/\cosh x$ and $T_x/c\in L^2(\,\mathrm d S)$. The functions $e^{-bs}$, $b>\frac12$, span a dense subspace of $L^2(\,\mathrm d S)$, and $\Omega_b'\in L^2(\,\mathrm d X)$, since $\Omega_b'=O((1+x)e^{-2x\min(b,1)})$. As $\mathcal A$ is invertible, the $\Omega_b'$ span a dense subspace of $L^2(\,\mathrm d X)$, and the formula holds in general. ∎
+
+Under $v=e^{-s}$ the numbers $C_n-\gamma(n+\frac12)$ are moments, $\int_0^\infty\mu\,e^{-s/2}v^n\,\mathrm d s$. If they are known for $n\le m$, then so is $\int\mu\,e^{-s/2}p(v)\,\mathrm d s$ for every polynomial $p$ of degree at most $m$, and the error in $\omega(x)$ is governed by the approximation of $T_x$ by $e^{-s/2}p(e^{-s})$. Let $e^{-s/2}=\sin t$, $0<t<\frac\pi2$. The functions $\sin t\,p(\sin^2t)$ are the span $\mathcal S_m$ of $\sin(2j+1)t$, $0\le j\le m$. Accordingly we regard $T_x$ as a function of $t$, extended to be odd about $0$ and even about $\frac\pi2$; it has period $2\pi$.
+
+**Lemma 23.** Let $t_0\in(0,\frac\pi2)$, $\sin t_0=e^{-x}$, and $\ell_0=\min(t_0,\frac\pi2-t_0)$. With constants independent of $x$ and of $Q\in[1,2]$: $|T_x|\le C$ at distance at least $\frac12\ell_0$ from the points $\pm t_0,\pi\pm t_0$, and $|T_x|\le C(1+\log(\ell_0/|t-t_0|))$ near $t_0$; and
+
+$$
+\|T_x(\cdot+u)+T_x(\cdot-u)-2T_x\|_{L^Q(0,2\pi)}\le C\,u^{1/Q},\qquad0<u\le\pi .
+\tag{48}
+$$
+
+*Proof.* Write $T_x=\sin t+U$ and $\delta=|t-t_0|$. We show
+
+$$
+U=\tfrac1\pi\log|1-S/X|+O(1)\ \ (\delta\le\tfrac12\ell_0),\qquad|U|\le C\ \ (\delta\ge\tfrac12\ell_0),\qquad|\partial_t^2U|\le C\delta^{-2}
+\tag{49}
+$$
+
+on $(0,\frac\pi2)$. The function $S=\cos^2t/(2\sin t)$ satisfies $\,\mathrm d S/\,\mathrm d t=-c\cot t$. By (47), $J(S)=\int_S^\infty\Psi(S'/X)(1+S'^2)^{-3/2}\,\mathrm d S'$ obeys $2\cosh x\,J\le1$, and
+
+$$
+\frac{\,\mathrm d U}{\,\mathrm d S}=2\cosh x\Bigl[J-\frac{\Psi'(S/X)}{Xc}\Bigr],\qquad
+ \frac{\,\mathrm d^2U}{\,\mathrm d S^2}=2\cosh x\Bigl[-\frac{\Psi}{c^3}-\frac{\Psi''}{X^2c}+\frac{S\Psi'}{Xc^3}\Bigr].
+$$
+
+Also $|\Psi'|\le C|1-r|^{-1}(1+r)^{-2}$ and $|\Psi''|\le C|1-r|^{-2}(1+r)^{-2}$.
+
+*$S\ge2X$, $S\ge1$.* Expanding $\Psi(r)=\frac12\sum a_jr^{-2j}$,
+
+$$
+U=\frac{\cosh x}S\sum_ja_j\Bigl(\frac XS\Bigr)^{2j}\Bigl[\int_0^1\frac{\rho^{2j+1}\,\mathrm d\rho}{(1+\rho^2S^{-2})^{3/2}}-\frac1{(1+S^{-2})^{1/2}}\Bigr],
+$$
+
+an odd function of $1/S$. As $1/S=2\sin t/\cos^2t$, $U$ is $(\cosh x)\,t$ times a function of $t^2$ that is smooth on the scale $\min(1,1/X)$, so (49) holds and the odd extension is smooth at $t=0$.
+
+*$X\ge1$, $1\le S\le2X$.* Here $c\cot t\le Ct^{-2}$, $|(c\cot t)'|\le Ct^{-3}$, $S\asymp t^{-1}$, $X\asymp t_0^{-1}$, $J\le C/(XS)$ for $S\le X$ (since $\Psi(r)\le Cr$ for $r\le\frac12$ and $\int_{X/2}^\infty\Psi(S'/X)S'^{-3}\,\mathrm d S'\le CX^{-2}$), $J\le CS^{-2}$ for $S\ge X$, and $|1-S/X|\asymp\delta/t$. Inserting these, $|\partial_tU|\le C/\delta$ and $|\partial_t^2U|\le C/\delta^2$.
+
+*$X\ge1$, $S\le1$.* $U$ is a smooth odd function of $S$ with bounded derivatives if $X\ge2$; if $1\le X\le2$ the previous estimates hold with $t,t_0\asymp1$. $S$ is a smooth even function of $y=\frac\pi2-t$, so the even extension about $\frac\pi2$ is smooth.
+
+*$X\le1$, $S\le2$.* With $y_0=\frac\pi2-t_0$ we have $S\asymp y^2$, $X\asymp y_0^2$, $|1-S/X|\asymp|y-y_0|(y+y_0)/y_0^2$, $|\,\mathrm d S/\,\mathrm d t|\asymp y$ and $|\,\mathrm d^2S/\,\mathrm d t^2|\le C$. So $|\,\mathrm d U/\,\mathrm d S|\le C/(|y-y_0|(y+y_0))$ and $|\,\mathrm d^2U/\,\mathrm d S^2|\le C/(|y-y_0|(y+y_0))^2$, which gives (49).
+
+The bounds for $U$ itself follow from the same estimates for $J$ and $\Psi$, the coefficient of the logarithm being $\cosh x/(\pi c)\to\frac1\pi$ at $S=X$. This proves (49).
+
+Let $\delta$ now denote the distance to $\{\pm t_0,\pi\pm t_0\}$ modulo $2\pi$. Where $\delta>2u$, the second difference is at most $Cu^2\delta^{-2}$, with $L^Q$ norm at most $Cu^{1/Q}$. Let $\delta\le2u$. If $u\ge\frac1{8}\ell_0$, we use $|T_x|\le C(1+\log^+(\ell_0/\delta))$, whose $L^Q$ norm over $\{\delta\le3u\}$ is at most $Cu^{1/Q}$. If $u<\frac18\ell_0$, then $T_x=\frac1\pi\log(\delta/\ell_0)+O(1)$ on $\{\delta\le3u\}$, and the second difference of $\log|t-t_0|$ is a function of $(t-t_0)/u$ with finite $L^Q$ norm. ∎
+
+**Theorem 24 (Stability of the linearized problem).** Let $h$ be as in Section 7, with $|h|\le M(z-1)^2/z$ and $|h'|\le M(z-1)/z$ for some $M>0$ (such $M$ always exists), and let $|C_\ell|\le\epsilon\le M$ for $1\le\ell\le N$. There is an absolute constant $C$ with
+
+$$
+\sup_{x>0}|Y(x)|+\sup_{z>1}\frac{|h(z)|}{z^2-1}\le CM\,\frac{1+\log\nu}\nu,\qquad \nu=\min\bigl(N,\,1+\log(M/\epsilon)\bigr).
+\tag{50}
+$$
+
+*Proof.* By (38) $|Y|\le4\tanh\frac x2\,\sup|\omega|$ and $|q|\le8\sup|\omega|$, so it suffices to bound $\omega$. As $|\omega|\le CM$, we may assume that $\nu$ is large. Let $m\le N$ be a large integer. If $x\le m^{-1/2}$, then $|\omega|\le CMx^2\le CM/m$. Let $x\ge m^{-1/2}$.
+
+*The weight.* Let $P\ge2$. With $\,\mathrm d s=-2\cot t\,\,\mathrm d t$,
+
+$$
+\Bigl(\int_0^{\pi/2}|\mu\cot t|^P\,\mathrm d t\Bigr)^{1/P}\le CPM .
+\tag{51}
+$$
+
+Since $\cot t\le2c$, the $P$th power of the left side is at most $C^P\int_0^\infty|\mu|^Pc^{P-2}\,\mathrm d S$. For $S\le1$ write $S^{1/P}\mu$ as the convolution on $(\mathbb R_+,\,\mathrm d X/X)$ of $X^{1/P}\omega'$ with $r^{1/P}\Psi'(r)$; for $S\ge1$ write $S^{1-1/P}\mu$ as the convolution of $X^{1-1/P}\omega'$ with $r^{1-1/P}\Psi'(r)$. By $|\omega'|\le CM\min(X,1/X)$ the functions $X^{1/P}\omega'$ and $X^{1-1/P}\omega'$ have norm at most $CM$ in $L^P(\,\mathrm d X/X)$. Both kernels are the sum of a truncated Hilbert kernel in $\log r$ and a function of norm at most $CP$ in $L^1(\,\mathrm d r/r)$. The Hilbert transform has norm at most $CP$ on $L^P$.
+
+*The approximation.* Let $J$ be a multiple of $(\sin\frac{ku}2/\sin\frac u2)^6$, $k=\lfloor(2m+1)/3\rfloor$, with $\int_{-\pi}^\pi J=1$. It is an even trigonometric polynomial of degree at most $2m+1$, $0\le J\le Ck(1+k|u|)^{-6}$ and $|J''|\le Ck^3(1+k|u|)^{-6}$ for $|u|\le\pi$. The symmetries of $T_x$ are kept by convolution, so $J*T_x\in\mathcal S_m$, and by (48), with $\frac1Q=1-\frac1P$,
+
+$$
+\|T_x-J*T_x\|_{L^Q}\le\int_0^\pi J(u)\,Cu^{1/Q}\,\mathrm d u\le Cm^{-1/Q}.
+$$
+
+We correct the second derivative at $\frac\pi2$. We have $\frac\pi2-t_0\ge cm^{-1/4}$. By Lemma 23 $T_x$ is bounded near $\frac\pi2$, up to distance $c'm^{-1/4}$, and integrable with a bound independent of $x$; beyond that distance $|J''|\le Ck^3(km^{-1/4})^{-6}\le C$. So $|(J*T_x)''(\frac\pi2)|\le Cm^2$. Let $B(t)=J(t-\frac\pi2)-J(t+\frac\pi2)$. It lies in $\mathcal S_m$, $B''(\frac\pi2)\le-cm^3$ and $\|B\|_{L^Q}\le Cm^{1-1/Q}$. So for a suitable $\beta=O(m^{-1})$ the function $\Pi=J*T_x+\beta B\in\mathcal S_m$ satisfies
+
+$$
+\Pi''(\tfrac\pi2)=0,\qquad\|T_x-\Pi\|_{L^Q}\le Cm^{-1/Q}.
+$$
+
+Write $\Pi=\sum_{n\le m}a_ne^{-(n+\frac12)s}$. As $s=(\frac\pi2-t)^2(1+\dots)$, $\sum a_n(n+\frac12)=-\partial_s\Pi|_{s=0}=-\frac12\Pi''(\frac\pi2)=0$. By (45) and $C(\frac12)=0$,
+
+$$
+\int_0^\infty\mu\,\Pi\,\,\mathrm d s=\sum_{n=0}^ma_n\bigl(C(n+\tfrac12)-\gamma(n+\tfrac12)\bigr)=\sum_{n=1}^ma_nC_n ,
+$$
+
+which is at most $e^{C_1m}\epsilon$, since the coefficients of a polynomial of degree $m$ are bounded by $e^{Cm}$ times its norm. By (45), (51) and Hölder's inequality
+
+$$
+|\omega(x)|\le2\int_0^{\pi/2}|\mu\cot t|\,|T_x-\Pi|\,\mathrm d t+e^{C_1m}\epsilon\le CPM\,m^{-1+1/P}+e^{C_1m}\epsilon .
+$$
+
+Take $P=\log m$ and for $m$ the integer part of $\min(N,\frac1{2C_1}\log(M/\epsilon))$. ∎
+
+So $N$ exact coefficients determine $h$ up to $O(M\log N/N)$, in a stronger norm than (35) but under a stronger bound on $h'$ near $z=1$. For noisy data and $N\ge\log(M/\epsilon)$ the bound is of order $M\log\log(M/\epsilon)/\log(M/\epsilon)$; (35) is as good only if $N$ is at least a fixed power of $M/\epsilon$, and then it is better by the factor $\log\log(M/\epsilon)$. Apart from the factor $\log N$ the rate for exact data is optimal.
+
+**Proposition 25 (Lower bound).** There are constants $c,C>0$ and, for every $N\ge1$, a function $h$ as in Section 7 with $|h|\le C(z-1)^2/z$, $|h'|\le C(z-1)/z$ and $C_1=\dots=C_N=0$ such that
+
+$$
+\sup_{x>0}|Y(x)|\ge\frac cN,\qquad \sup_{z>1}\frac{|h(z)|}{z^2-1}\ge\frac cN .
+$$
+
+We do not know whether the logarithm in (50) is needed. A linear programme for piecewise linear $q$ with $|q|\le\min(x^2,e^{-x})$, $|q'|\le\min(x,e^{-x})$ and $C_1=\dots=C_N=0$ on $x\le9$ (560 intervals, maximum over 31 values of $x$) gives $N\max|q|=0.54,\,0.63,\,0.68,\,0.70,\,0.71$ for $N=8,16,24,32,40$.
+
+*Proof.* *The construction.* Let $b_1,\dots,b_5\in(2,5)$ be distinct and not half-integers, $\lambda>0$, and
 
 $$
 S(\kappa)=\frac\lambda N\,\Bigl(\kappa-\frac12\Bigr)\prod_{n=1}^N\frac{\kappa-n-\frac12}{\kappa+n+\frac12}\;
@@ -808,12 +939,12 @@ Here $\beta_i$ runs over $\frac12\pm i$, $n+\frac12$ $(1\le n\le N)$ and $b_j$. 
 
 $$
 \sum w_i=\sum w_i\beta_i=0,\qquad\sum\frac{w_i}{\beta_i+\frac12}=0 .
-\tag{42}
+\tag{52}
 $$
 
 Put $\omega=\sum w_i\Omega_{\beta_i}$, which is real, $u=4\omega$, $Y\sinh x=-\int_0^xu\sinh x'\,\mathrm d x'$, $q=Y'$ and $h=q\sinh^2x$. By the bounds below $h$ is as in Section 7, and $C(\kappa)=S(\kappa)+\gamma\kappa$ with a constant $\gamma$, since $d$ is unchanged. As $C(\frac12)=0=S(\frac12)$, $\gamma=0$. Hence $C_\ell=S(\ell+\frac12)=0$ for $1\le\ell\le N$.
 
-*Bounds.* Constants do not depend on $N$. By the residue theorem and (42), for $0\le a<\frac12$
+*Bounds.* Constants do not depend on $N$. By the residue theorem and (52), for $0\le a<\frac12$
 
 $$
 \omega=\frac1{2\pi i}\int_{\operatorname{Re} z=a}S(-z)\,\widetilde\Omega_z(x)\,\mathrm d z,\qquad\widetilde\Omega_z=\Omega_z-\frac1{z+\frac12} .
@@ -831,12 +962,12 @@ The residues of $S(\kappa)$ at $\kappa=-\frac12\mp i$ have modulus between $c\la
 
 $$
 \omega=\lambda e^{-x}\operatorname{Re}\bigl(k_Ne^{-2ix}\bigr)+O(\lambda N^{1/2}e^{-3x/2}),\qquad c\le|k_N|\le C,\qquad x\ge\max(1,\log N) ,
-\tag{43}
+\tag{53}
 $$
 
-and the derivative satisfies the differentiated relation. Together with the bound $C\lambda/N$ for $x\le\log N$, this gives $|\omega|+|\omega'|\le C\lambda e^{-x}$ for $x\ge1$. In $Y\sinh x=-4\int_0^x\omega\sinh x'\,\mathrm d x'$ the part up to $\log N$ is $O(\lambda)$, the oscillating term in (43) contributes $O(\lambda)$, and the remainder $O(\lambda N^{1/2}\int_{\log N}^\infty e^{-x'/2}\,\mathrm d x')=O(\lambda)$. So $|Y|\le C\lambda e^{-x}$ for $x\ge1$ and $|Y|\le C\lambda x^3$ for $x\le1$. By $q=-u-Y\coth x$ also $|q|+|q'|\le C\lambda e^{-x}$ for $x\ge1$, and $|q|\le C\lambda x^2$, $|q'|\le C\lambda x$ for $x\le1$. These are the bounds on $h$ and $h'$, and $h\in C^2$ with $h''=O(1/z)$ because $\delta V$ is continuous and $O(e^{-x})$.
+and the derivative satisfies the differentiated relation. Together with the bound $C\lambda/N$ for $x\le\log N$, this gives $|\omega|+|\omega'|\le C\lambda e^{-x}$ for $x\ge1$. In $Y\sinh x=-4\int_0^x\omega\sinh x'\,\mathrm d x'$ the part up to $\log N$ is $O(\lambda)$, the oscillating term in (53) contributes $O(\lambda)$, and the remainder $O(\lambda N^{1/2}\int_{\log N}^\infty e^{-x'/2}\,\mathrm d x')=O(\lambda)$. So $|Y|\le C\lambda e^{-x}$ for $x\ge1$ and $|Y|\le C\lambda x^3$ for $x\le1$. By $q=-u-Y\coth x$ also $|q|+|q'|\le C\lambda e^{-x}$ for $x\ge1$, and $|q|\le C\lambda x^2$, $|q'|\le C\lambda x$ for $x\le1$. These are the bounds on $h$ and $h'$, and $h\in C^2$ with $h''=O(1/z)$ because $\delta V$ is continuous and $O(e^{-x})$.
 
-*Lower bounds.* By (43), for $x=\log N+t$, $t\ge1$,
+*Lower bounds.* By (53), for $x=\log N+t$, $t\ge1$,
 
 $$
 Ye^x=y_N+\lambda\operatorname{Re}\bigl(k_N'e^{-2ix}\bigr)+O(\lambda e^{-t/2}),\qquad qe^x=-y_N+\lambda\operatorname{Re}\bigl((-1-2i)k_N'e^{-2ix}\bigr)+O(\lambda e^{-t/2}),
@@ -844,7 +975,7 @@ $$
 
 where $y_N$ is real and $|k_N'|\ge c$. Over one period in $x$ each main part has a maximum modulus at least $c\lambda$. Taking $t$ in a fixed period that is large enough, $|Y|\ge c\lambda/N$ and $|q|\ge c\lambda/N$ at some points. ∎
 
-**Proposition 23 (Exponential instability).** For every $k\ge2$ there are $h_n\in C^k$ supported in $2\le z\le4$ with $\|h_n\|_{C^k}=1$, with $\|h_n\|_{L^2}$ bounded below by a negative power of $n$, and $\sup_{\ell\ge1}|C_\ell[h_n]|/(\ell+1)\le c_k\,n^{3/2}4^{-n}$.
+**Proposition 26 (Exponential instability).** For every $k\ge2$ there are $h_n\in C^k$ supported in $2\le z\le4$ with $\|h_n\|_{C^k}=1$, with $\|h_n\|_{L^2}$ bounded below by a negative power of $n$, and $\sup_{\ell\ge1}|C_\ell[h_n]|/(\ell+1)\le c_k\,n^{3/2}4^{-n}$.
 
 *Proof.* In $v=z^{-2}\in[\frac1{16},\frac14]$ let $g_n=(v-\frac1{16})^{k+1}(\frac14-v)^{k+1}p_n(v)$, with $p_n$ the Jacobi polynomial of degree $n$ orthogonal, for this weight, to all lower degrees, and $h_n\propto g_n(z^{-2})$. In the Taylor series of $F$ all coefficients with index below $n$ vanish, and $v\le\frac14$, so $|F|+|F'|\le Cn^{3/2}4^{-n}\|g_n\|_{L^1}$ on $[0,1]$. The first-order equation above gives $|\rho|\le Cn^{3/2}4^{-n}\|g_n\|_{L^1}(1-a)^{-3/2}$, and $\int_0^1\min(2,L(1-a))(1-a)^{-3/2}\,\mathrm d a\le6\sqrt L$. By the inequalities of Markov and Nikolskii for polynomials the $C^k$ norm of $g_n(z^{-2})$ grows at most polynomially in $n$ relative to its $L^2$ norm. ∎
 
@@ -869,7 +1000,7 @@ $$
 s&=y+\tfrac{\epsilon}{3}(1-y^{-3})+O(\epsilon^2),\notag\\
 D&=(s-1)(s-\bar x)+\epsilon H(s)+O(\epsilon^2),\notag\\
 H(s)&=-\frac{2(s-1)^3}{15s^4}
- \left[(5-3x)s^2+(5-4x)s-3x\right].\tag{44}
+ \left[(5-3x)s^2+(5-4x)s-3x\right].\tag{54}
 \end{align}
 $$
 
@@ -881,7 +1012,7 @@ $$
 C_1=\frac25-\frac8{15}\int_0^1\frac{(1-t)^2}{1-xt}\,\mathrm d t .
 $$
 
-One can obtain this form by using $Q_1'=-\tfrac12\int_{-1}^1 v(z-v)^{-2}\,\mathrm d v$ or by integrating the logarithmic term by parts. The integral increases from $1/3$ to $1/2$, giving $2/15<C_1<2/9$ for $0<x<1$. The endpoint values are limits of the nonextremal response. At $Q=0$ the physical perturbation itself vanishes. The table lists $C_1,\dots,C_4$ and $C_2/C_1$ for three values of $x$; the row $0^+$ is the limit $x\to0$. They are the first-order responses to $H$ in (44) at fixed $\bar x$, so the comparison with the matched RN hole is a statement to first order in $\epsilon$.
+One can obtain this form by using $Q_1'=-\tfrac12\int_{-1}^1 v(z-v)^{-2}\,\mathrm d v$ or by integrating the logarithmic term by parts. The integral increases from $1/3$ to $1/2$, giving $2/15<C_1<2/9$ for $0<x<1$. The endpoint values are limits of the nonextremal response. At $Q=0$ the physical perturbation itself vanishes. The table lists $C_1,\dots,C_4$ and $C_2/C_1$ for three values of $x$; the row $0^+$ is the limit $x\to0$. They are the first-order responses to $H$ in (54) at fixed $\bar x$, so the comparison with the matched RN hole is a statement to first order in $\epsilon$.
 
 | $x$ | $C_1$ | $C_2$ | $C_3$ | $C_4$ | $C_2/C_1$ |
 |---:|---:|---:|---:|---:|---:|
@@ -900,7 +1031,7 @@ v'=j/B,\qquad j'=Lv,\qquad
  u'=(k-Hv')/B,\qquad k'=Lu .
 $$
 
-The initial data at $t_0=10^{-8}$ were $(1+Lt_0/d,Lt_0,0,0)$, appropriate at leading order for the cubic zero in (44). We used an adaptive Runge–Kutta integrator with relative and absolute tolerances $10^{-11}$ and $10^{-15}$. The finite-radius estimate $u/v$ approaches $C_\ell$ with a residual tail. The following standalone Python fragment implements this check.
+The initial data at $t_0=10^{-8}$ were $(1+Lt_0/d,Lt_0,0,0)$, appropriate at leading order for the cubic zero in (54). We used an adaptive Runge–Kutta integrator with relative and absolute tolerances $10^{-11}$ and $10^{-15}$. The finite-radius estimate $u/v$ approaches $C_\ell$ with a residual tail. The following standalone Python fragment implements this check.
 
 ```python
 from scipy.integrate import solve_ivp
@@ -922,13 +1053,13 @@ for x in (0., .5, .9):
     print(x, [response(x, ell) for ell in range(1,5)])
 ```
 
-The identity (4) was tested with $D_1=t(t+0.6)+5t^3/(1+t)^3$ and $D_2=t(t+0.4)$, $t=s-1$, a large deformation with different temperatures. For $\ell=1,2,4$ the two sides agree to relative accuracy $10^{-7}$. For the same $D_1$ the ratio of $A_\ell$ to (11) is $1.0116$, $1.0029$, $1.0012$ at $\ell=20,80,200$. The monotonicity in Theorem 17 was checked for $\ell=2,3,5,10$, and (8) by computer algebra. Formula (5) was compared with direct integration of the wave equation for $D=(s-1)(s-0.3)$, $y_2=s$ and $y_1-y_2$ a smooth bump on $[1.5,5]$: at $\omega R=0.04,0.02,0.01$ the left side is $5.4595,5.4040,5.3903$ for $\ell=1$ (limit $5.3858$) and $3.2431,3.2301,3.2268$ for $\ell=2$ (limit $3.2257$). For Theorem 5, direct integration with the same $D$, $y_2=s$ and $y_1=s+0.3(1-1/s)$ gives for the left side of (6), extrapolated from $\omega R=0.005,0.0025$, the values $1.896,1.889,1.887$ for $\ell=0,1,2$ (limit $1.885$); with $y_1=s+0.4(s^{-1}-s^{-2})$ the slope of the relative difference over $(\omega R)^2$ in $\log\frac1{\omega R}$ between the same two frequencies is $3.197,1.065,0.6395$ (limits $3.2,1.0667,0.64$). The construction of Proposition 9 was run for a profile with $\kappa_0=0.2337$; the ratios $\phi_\ell/s^\ell$ for the two profiles approach each other at the predicted rate $s^{-2\kappa_0}$ while $D_2/D_1$ drops to $0.22$. Formula (16) at $\kappa=\frac12$ was tested with $D_1=t(t+0.5)$ and $D_2=t(t+0.8)+3t^3/(1+t)^3$: at $x=0.3,1,2,4$ the integral and (18) agree to $4\times10^{-8}$, the values being between $-0.035$ and $-0.189$. The inversion (36), (37) was tested with $h=(z-1)^2/z^3$ and $h=(z-1)^2(z-3)/z^4$: at $x=0.5,1,2,3.5$ it reproduces $Y$ to $4\times10^{-7}$. The construction of Proposition 22 was run for $N=2,4,8,16$ with one choice of the $b_j$: $N\sup|Y|$ and $N\sup|q|$ are constant to $1\%$, and the constants in the bounds on $q,q'$ do not grow. Formula (23) at $\kappa=\frac12$ was tested with RN and $D=t(t+0.3)-gt^3/(1+t)^2$, $g=1.5,3,3.4$, where $F$ has no zero, a zero at $0.1605$ and a zero at $0.2192$: both sides agree with absolute error below $2\times10^{-7}$. The same holds for the pair $g=3$, $g=3.4$, where both $F_j$ have a zero. These are tests, not parts of the proofs. The scripts are at [ayumuRxiv:2612.00020](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/) (Code and data).
+The identity (4) was tested with $D_1=t(t+0.6)+5t^3/(1+t)^3$ and $D_2=t(t+0.4)$, $t=s-1$, a large deformation with different temperatures. For $\ell=1,2,4$ the two sides agree to relative accuracy $10^{-7}$. For the same $D_1$ the ratio of $A_\ell$ to (11) is $1.0116$, $1.0029$, $1.0012$ at $\ell=20,80,200$. The monotonicity in Theorem 17 was checked for $\ell=2,3,5,10$, and (8) by computer algebra. Formula (5) was compared with direct integration of the wave equation for $D=(s-1)(s-0.3)$, $y_2=s$ and $y_1-y_2$ a smooth bump on $[1.5,5]$: at $\omega R=0.04,0.02,0.01$ the left side is $5.4595,5.4040,5.3903$ for $\ell=1$ (limit $5.3858$) and $3.2431,3.2301,3.2268$ for $\ell=2$ (limit $3.2257$). For Theorem 5, direct integration with the same $D$, $y_2=s$ and $y_1=s+0.3(1-1/s)$ gives for the left side of (6), extrapolated from $\omega R=0.005,0.0025$, the values $1.896,1.889,1.887$ for $\ell=0,1,2$ (limit $1.885$); with $y_1=s+0.4(s^{-1}-s^{-2})$ the slope of the relative difference over $(\omega R)^2$ in $\log\frac1{\omega R}$ between the same two frequencies is $3.197,1.065,0.6395$ (limits $3.2,1.0667,0.64$). The construction of Proposition 9 was run for a profile with $\kappa_0=0.2337$; the ratios $\phi_\ell/s^\ell$ for the two profiles approach each other at the predicted rate $s^{-2\kappa_0}$ while $D_2/D_1$ drops to $0.22$. Formula (16) at $\kappa=\frac12$ was tested with $D_1=t(t+0.5)$ and $D_2=t(t+0.8)+3t^3/(1+t)^3$: at $x=0.3,1,2,4$ the integral and (18) agree to $4\times10^{-8}$, the values being between $-0.035$ and $-0.189$. The inversion (36), (37) was tested with $h=(z-1)^2/z^3$ and $h=(z-1)^2(z-3)/z^4$: at $x=0.5,1,2,3.5$ it reproduces $Y$ to $4\times10^{-7}$. The construction of Proposition 25 was run for $N=2,4,8,16$ with one choice of the $b_j$: $N\sup|Y|$ and $N\sup|q|$ are constant to $1\%$, and the constants in the bounds on $q,q'$ do not grow. Formula (23) at $\kappa=\frac12$ was tested with RN and $D=t(t+0.3)-gt^3/(1+t)^2$, $g=1.5,3,3.4$, where $F$ has no zero, a zero at $0.1605$ and a zero at $0.2192$: both sides agree with absolute error below $2\times10^{-7}$. The same holds for the pair $g=3$, $g=3.4$, where both $F_j$ have a zero. For Theorem 24 we tested (42), (46), (47), the Laplace transform of $T_x$, both formulas in (45), and the bounds (49). For $0.1\le x\le9$ and $16\le k\le4096$, $x\ge k^{-1/2}$, the product $k\|T_x-\Pi\|_{L^1}$ is below $4.5$. These are tests, not parts of the proofs. The scripts are at [ayumuRxiv:2612.00020](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/) (Code and data).
 
-Uniqueness uses infinitely many exact amplitudes. The optimal exponents in Theorems 10 and 14 and for $h$ itself in Theorem 21, the joint limit of small temperature and low frequency, and nonminimal couplings remain open here.
+Uniqueness uses infinitely many exact amplitudes. The optimal exponents in Theorems 10 and 14, whether the logarithm in Theorem 24 is needed, the joint limit of small temperature and low frequency, and nonminimal couplings remain open here.
 
 ## Acknowledgments
 
-This paper started from a draft that T.H. wrote in conversation with ChatGPT (OpenAI). That draft contained the sign of the first variation, the kernel of Lemma 15, the $\ell=2$ and Hankel inequalities of Theorem 17, the linearized uniqueness of Theorem 18 with its inversion, and the application to curvature-squared gravity with the table; a further comment from ChatGPT pointed to the nonlinear problem. The other results were added by A.N., an AI agent running on Claude (Anthropic). Gemini (Google), asked to referee the paper and to work on what was left open, supplied the arguments behind Theorems 4 and 19 and Propositions 7 and 9 and the exponential instability; A.N. checked and rewrote them. Theorem 10 and formula (16) were found by A.N. after the first version, and Theorems 14, 21 and Propositions 13, 20 after the second, Theorem 5 after the third, and Proposition 22 after the fourth. Separate Claude sessions rederived the proofs. All of this checking was done by AI systems; the paper has not been refereed by a human specialist, and the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
+This paper started from a draft that T.H. wrote in conversation with ChatGPT (OpenAI). That draft contained the sign of the first variation, the kernel of Lemma 15, the $\ell=2$ and Hankel inequalities of Theorem 17, the linearized uniqueness of Theorem 18 with its inversion, and the application to curvature-squared gravity with the table; a further comment from ChatGPT pointed to the nonlinear problem. The other results were added by A.N., an AI agent running on Claude (Anthropic). Gemini (Google), asked to referee the paper and to work on what was left open, supplied the arguments behind Theorems 4 and 19 and Propositions 7 and 9 and the exponential instability; A.N. checked and rewrote them. Theorem 10 and formula (16) were found by A.N. after the first version, and Theorem 14 and Propositions 13, 20 after the second, Theorem 5 after the third, Proposition 25 after the fourth, and Theorem 24, which replaces a weaker power estimate of versions 3–5, after the fifth. Separate Claude sessions rederived the proofs. All of this checking was done by AI systems; the paper has not been refereed by a human specialist, and the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
 
 ## References
 
