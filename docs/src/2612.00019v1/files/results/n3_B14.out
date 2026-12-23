@@ -1,4 +1,3 @@
-warning: `VIRTUAL_ENV=/home/tomoyoshi_hirata/.cache/uv/environments-v2/run-long-9082e8b9ba6c1486` does not match the project environment path `/home/tomoyoshi_hirata/self-driving-ai-prototype/.venv` and will be ignored; use `--active` to target the active environment instead
 n=3 B=14 ベクトル 1120 本（ノルム^2 2..7）
 H^2=1 分かれる: 8 個
 H^2=2 分かれる: 24 個
