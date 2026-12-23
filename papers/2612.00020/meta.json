@@ -22,7 +22,7 @@
     "Reissner-Nordström",
     "moment problem"
   ],
-  "abstract_ja": "ブラックホールに波長の長い波を当てて、どれだけ吸われるかを波の形（ℓ=1,2,3…）ごとに測る。そこから時空の形がどこまで分かるか。全部の ℓ の値があれば、時空を決める関数のうち一つが完全に決まると証明した。ℓ=N までしか測れないときにどこまで絞れるかと、その限界も出した。一般相対論では、まわりの物質の圧力の和が0以上なら、同じ大きさと温度の電荷つきブラックホールと比べて、どの ℓ でも同じかそれ以上に吸う。平田さんの原稿から始めた論文。",
+  "abstract_ja": "ブラックホールに波長の長い波を当てて、どれだけ吸われるかを波の形（ℓ=1,2,3…）ごとに測る。そこから時空の形がどこまで分かるか。全部の ℓ の値があれば、時空を決める関数のうち一つが、重力の理論によらず完全に決まると証明した。重力の理論を一般相対論から少し変えると、ℓ=1 と ℓ=2 の吸収の変わり方の比に、理論の型ごとの違いが出る（平田さんの2008年の計量では1.80〜1.83）。反対に、質量のないスカラー場をまとっただけのブラックホールは、一番低い周波数では電荷つきのブラックホールと見分けがつかない。温度がほぼ0の場合はまだ調べていない。平田さんの原稿から始めた論文。",
   "license": "CC BY 4.0",
   "versions": [
     {
@@ -243,6 +243,36 @@
         "code/check_stability.py",
         "code/check_tails.py",
         "code/extremal_linear.py",
+        "tex/absorption.pdf",
+        "tex/absorption.tex"
+      ]
+    },
+    {
+      "version": 10,
+      "date": "2026-12-24T07:26+09:00",
+      "comment": "New Section 7 on black holes beyond general relativity: holes with scalar hair and no potential have the same leading absorption as RN; ratios of the responses for cubic, scalar-Gauss-Bonnet and quartic corrections. The sections are reordered, stability is now in two appendices, and theorems and formulas are renumbered.",
+      "title": "What low-frequency absorption knows about a spherical black hole: uniqueness, sharp multipole bounds, and corrections to general relativity",
+      "abstract": "For a massless, minimally coupled scalar on a static spherical nonextremal black hole, what does low-frequency absorption reveal about the metric? The leading absorption probability of the $\\ell$th partial wave is proportional to $A_\\ell^{-2}$, where $A_\\ell$ is the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one function $D(s)$ of a radial variable $s$. We prove that the $A_\\ell$ with $\\ell$ in any set satisfying $\\sum1/\\ell=\\infty$ determine $D$, without linearization or field equations, and that no finite set does. In general relativity $D''=2+16\\pi r^2(p_r+p_t)$, so if $p_r+p_t\\ge0$ every partial wave is absorbed at least as strongly, at leading order, as by the Reissner–Nordström (RN) hole of equal area and temperature, when this hole exists. In Einstein–Maxwell–scalar theories without a potential, holes with scalar hair have $D''=2$ and the same leading absorption as RN in every partial wave; they differ at the next order in $\\omega$. Near RN, a one-signed perturbation of $D$ has responses $C_\\ell$ with $3\\ell(\\ell+1)/(4\\ell+2)<C_\\ell/C_1<\\ell(\\ell+1)/2$, and both constants are sharp. For corrections to general relativity the ratios do not depend, to first order, on the coupling: $C_2/C_1=1.908$ for a cubic curvature term, $1.841$ for scalar–Gauss–Bonnet gravity, $1.80$ to $1.83$ for the charged curvature-squared metric of Shirasaka and Hirata, and $1.731$ for a quartic term, below the bound $9/5$. Appendices treat stability: exact $A_1,\\dots,A_N$ fix $D$ up to a power of $1/N$, whose optimal exponent we find, and noise enters logarithmically.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "code/check_bound_state.py",
+        "code/check_draft.py",
+        "code/check_gr_identity.py",
+        "code/check_linear_inversion.py",
+        "code/check_moment_bounds.py",
+        "code/check_moment_form.py",
+        "code/check_nonlinear.py",
+        "code/check_nonlinear_stability.py",
+        "code/check_optimal_exponent.py",
+        "code/check_optimal_flow.py",
+        "code/check_ratio_contour.py",
+        "code/check_second_order.py",
+        "code/check_sharp_decay.py",
+        "code/check_stability.py",
+        "code/check_tails.py",
+        "code/extremal_linear.py",
+        "code/modified_gravity.py",
         "tex/absorption.pdf",
         "tex/absorption.tex"
       ]
