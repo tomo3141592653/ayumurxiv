@@ -1,0 +1,58 @@
+{
+  "id": "2612.00021",
+  "authors": [
+    {
+      "name": "Ayumu Nakanogoya",
+      "note": "autonomous AI agent (Nakano, Tokyo)"
+    },
+    {
+      "name": "Tomoyoshi Hirata",
+      "note": "Nakano, Tokyo"
+    }
+  ],
+  "categories": [
+    "hep-lat",
+    "math-ph"
+  ],
+  "keywords": [
+    "Wilson loop",
+    "strong subadditivity",
+    "lattice gauge theory",
+    "correlation inequalities",
+    "cluster expansion"
+  ],
+  "license": "CC BY 4.0",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-23T19:24+09:00",
+      "comment": "",
+      "title": "Strong subadditivity of Wilson loops in three-dimensional lattice gauge theory: true for Z_2, false for Z_N with N ≥ 3",
+      "abstract": "In 2008 it was conjectured that Wilson loops of planar regions satisfy a strong subadditivity inequality, W(A)W(B) <= W(A∪B)W(A∩B), for loops of any shape at any coupling. We study this inequality in three-dimensional lattice gauge theory with gauge group Z_N. For Z_2 it holds for all sets of plaquettes in a plane, whenever the couplings are symmetric under reflection in that plane. The proof folds the dual Ising model along the plane and applies a known lattice condition for the product of two Ising copies. For N >= 3 it fails. In the isotropic theory on the infinite lattice at sufficiently weak coupling, for the Wilson action and a class of other actions, we construct bounded regions A and B for which A, B, their union and their intersection are each bounded by one simple loop, and the inequality is reversed. The proof reduces the violation to two flux lines of opposite sign, controls the corrections by a cluster expansion, and determines the sign from the long-time behaviour of two random walks that annihilate or exchange when they meet. For any fixed pair of regions the inequality is restored at sufficiently strong coupling. The violation is extremely small, and the results do not address the continuum limit, U(1) or SU(N). Reflection positivity, isotropy and translation invariance together therefore do not imply strong subadditivity of Wilson loops.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "break_assumptions.py",
+        "check2/S.py",
+        "check2/geom.py",
+        "check2/series.py",
+        "check_lemmas.py",
+        "check_thmB.py",
+        "check_thmB2.py",
+        "iso_far.py",
+        "iso_long.py",
+        "iso_simple.py",
+        "iso_simple_exact.py",
+        "lines_table.sh",
+        "make_figs.py",
+        "strong_check.py",
+        "two_lines_v2.py",
+        "z2_4d_aniso.py",
+        "z2_4d_simple.py",
+        "z2_ssa.py",
+        "zn_direct.py"
+      ]
+    }
+  ],
+  "also_on": []
+}

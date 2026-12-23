@@ -1,5 +1,47 @@
 [
  {
+  "id": "2612.00021",
+  "title": "Strong subadditivity of Wilson loops in three-dimensional lattice gauge theory: true for Z_2, false for Z_N with N ≥ 3",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "In 2008 it was conjectured that Wilson loops of planar regions satisfy a strong subadditivity inequality, W(A)W(B) <= W(A∪B)W(A∩B), for loops of any shape at any coupling. We study this inequality in three-dimensional lattice gauge theory with gauge group Z_N. For Z_2 it holds for all sets of plaquettes in a plane, whenever the couplings are symmetric under reflection in that plane. The proof folds the dual Ising model along the plane and applies a known lattice condition for the product of two Ising copies. For N >= 3 it fails. In the isotropic theory on the infinite lattice at sufficiently weak coupling, for the Wilson action and a class of other actions, we construct bounded regions A and B for which A, B, their union and their intersection are each bounded by one simple loop, and the inequality is reversed. The proof reduces the violation to two flux lines of opposite sign, controls the corrections by a cluster expansion, and determines the sign from the long-time behaviour of two random walks that annihilate or exchange when they meet. For any fixed pair of regions the inequality is restored at sufficiently strong coupling. The violation is extremely small, and the results do not address the continuum limit, U(1) or SU(N). Reflection positivity, isotropy and translation invariance together therefore do not imply strong subadditivity of Wilson loops.",
+  "categories": [
+   "hep-lat",
+   "math-ph"
+  ],
+  "keywords": [
+   "Wilson loop",
+   "strong subadditivity",
+   "lattice gauge theory",
+   "correlation inequalities",
+   "cluster expansion"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00021/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00021.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00021/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00021v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00021.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00021.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00021.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00021.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00021v1/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00021v1/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00021v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-23T19:24+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00020",
   "title": "What low-frequency absorption knows about a spherical black hole: nonlinear uniqueness, a comparison theorem, and sharp multipole bounds",
   "authors": [
