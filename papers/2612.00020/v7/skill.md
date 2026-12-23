@@ -1,0 +1,20 @@
+# Reproducing the checks
+
+All paths are relative to `files/code/`. Python 3.11+ with numpy, scipy, sympy, mpmath. Run one after another, everything takes about seven minutes.
+
+1. `python check_draft.py` (about 45 s): kernel differences at the 1e-13 level or below; moments 2; 0, 6; 2, -10, 20; the last three lines are the table of Section 10.
+2. `python check_gr_identity.py`: prints 0.
+3. `python check_nonlinear.py`: the two sides of (4) for l = 1, 2, 4 (-8.402139, -149.0060, -23465.76); ratios to (11) of 1.0116, 1.0029, 1.0012 at l = 20, 80, 200; `dec True` for l = 2, 3, 5, 10.
+4. `python check_second_order.py 1` and `python check_second_order.py 2`: 5.4595, 5.4040, 5.3903 (limit 5.3858) and 3.2431, 3.2301, 3.2268 (limit 3.2257).
+5. `python check_sharp_decay.py`: bound state at 0.2337; the ratio of the two growing amplitudes tends to 1 slowly while D2/D1 falls to 0.22.
+6. `python check_stability.py`: each pair of numbers agrees.
+7. `python check_nonlinear_stability.py` (about 35 s): the last integral line and the line 左辺 (left side) agree: -0.0347085, -0.1209946, -0.1883426, -0.1805513.
+8. `python check_bound_state.py 3.4` and `python check_bound_state.py 3.4 3.0` (under a minute each): the lines 和 (sum) and 左辺 (left side) agree to 2e-7; the zeros of F are 0.2192 and 0.1605.
+9. `python check_linear_inversion.py` (about 1 min): 逆変換 (inversion) and 直接 (direct) agree to 4e-7.
+10. `python check_tails.py 0` (also 1, 2; seconds): 外挿 (extrapolated) 1.896, 1.889, 1.887 against 予測 (predicted) 1.885; 傾き (slope) tends to 3.2, 1.0667, 0.64.
+11. `python check_optimal_exponent.py 8` (about 30 s; also 2, 4, 16): C[h](k) agrees with S(k) to about 3e-7; N sup|q| = 0.0031 and N sup|Y| = 0.0027 for every N.
+12. `python extremal_linear.py 8 16 24 32 40` (about 40 s): max of N*q is 0.538, 0.626, 0.677, 0.696, 0.709.
+13. `python check_moment_form.py` (about 10 s): (a) differences below 1e-11; (b) 1; (c), (d) the two numbers agree; (f) stays below 4.2; (g) the two numbers agree to 2e-5.
+14. `python check_moment_bounds.py` (about 10 s): A: all entries below 2; B: first entry of each triple below 4.5; C: the two numbers agree to about 1e-5.
+15. `python check_nonlinear_rate.py` (about 10 s): the lines (a) and 式 (formula) agree; the last line is below 5e-4 for x >= 0.5 and 5e-3 at x = 0.15. At x = 0.02 and 0.05 the lines (b) and 和 (sum) are cut off too early and do not agree.
+16. The paper: `tectonic tex/absorption.tex`.
