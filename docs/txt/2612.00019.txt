@@ -1,16 +1,16 @@
 Title: Non-Gaussian moments of the Narain ensemble at the square torus: the shortest connected terms for every number of boundaries
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00019
-Version: v4 (latest)
+Version: v5 (latest)
 Submission date: 2026-12-23T09:44+09:00
-Last revised: 2026-12-23T14:34+09:00
+Last revised: 2026-12-23T15:34+09:00
 Subjects: High Energy Physics – Theory (hep-th); Combinatorics (math.CO)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00019/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00019.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v4/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v4/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v4/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v5/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v5/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v5/files/
 
 ========================================================================
 
@@ -436,7 +436,19 @@ The proof also identifies the minimizers. For $y>1$ equality requires $C$ of ran
 
 ## 8. Machine-checked statements
 
-Some of the finite computations above have been formalized in Lean 4 with Mathlib; the files are attached (`lean/`). They contain no `sorry` and depend only on the three standard axioms. Checked: for the twisted lattices of Section 5, the Gram matrix of the basis $v_0,v_j$, the value $H^2=n^2+(n-1)^2\nu^2$ of its determinant, isotropy of the basis and the unit minor; for Theorem 12 with $n=3$, the identity for $\det Z\cdot\overline{\hat v_1\hat v_2\hat v_3}$, the bound $|\det Z|^2\ge32$ unless $g=1$ and all $|h_j|=1$ (for real $x_j^2\ge1$ and nonzero integers $h_j$), and $|\det Z|^2=32$ for the example. Not formalized: the reduction to the normal form (12), Theorems 1 and 2, and everything that uses the Siegel–Weil formula or a limit in $c$.
+The classification theorems of this paper have been formalized in Lean 4 with Mathlib; the files are attached (`lean/`, about 4000 lines). They contain no `sorry` and no added axiom, the theorems depend only on the three standard axioms, and no statement rests on an unproved hypothesis. A lattice is a submodule of $(\mathbb Z^2)^n$; “primitive Lagrangian” means isotropic, of rank $n$, with torsion-free quotient; $H^2$ is defined as $|\det(iC+D)|^2$ for a basis and shown to be independent of the basis.
+
+*Checked, for every $n\ge2$.* Theorem 1: $H^2\ge n^2$ for every indecomposable primitive Lagrangian, with equality exactly for the family (2), and $H^2\ge n^2+1$ otherwise. Theorem 2: $H^2=n^2+1$ exactly for the family described there. Theorem 12: the normal form (12), its converse, the criterion for a product kernel, and the bound $H^2\ge16(n-1)$. Corollary 13, including the example with $H^2=32$. Theorem 14, including the example with $H^2=25$. For the twisted lattices of Section 5: the Gram matrix, $H^2=n^2+(n-1)^2\nu^2$, isotropy and the unit minor.
+
+*Not formalized.* The numbers of lattices in Theorems 1 and 2 ($2^{2n-1}$ and $2^{2n}$: which frames and signs give the same lattice), the uniqueness of $v_j$, $h$, $g$ in Theorem 12, and everything that uses the Siegel–Weil formula or a limit in $c$.
+
+The formalization changed some of the proofs, and the Lean files follow the new routes. (i) Theorem 12 holds under a weaker hypothesis: it is enough that one torus is related to each of the others. (ii) In the normal form $H^2\ge4(n-1)g^2h_o^2$ for every torus $o$, which gives $16(n-1)$ without the inequality of arithmetic and geometric means. (iii) In the proof of Theorem 14, write the graph as $(e,f)\mapsto eX+fY$ with complex $2\times2$ matrices $X,Y$ (each torus of the target identified with $\mathbb C$). Isotropy says that $XX^*$ and $YY^*$ are real and $\mathrm{Im}\,XY^*=-I$, and then
+
+$$
+|\det(Y+iX)|^2=4\bigl(\|X\|^2+\|Y\|^2\bigr)+|\det(Y-iX)|^2 ,
+$$
+
+an identity that replaces the inequality $(2+\sigma_1)(2+\sigma_2)\ge4(\sigma_1+\sigma_2)$. (iv) The bound $rr^*+1$ for the number of bases is proved by growing a component of the basis exchange graph one element at a time, without Tutte's theorem on deletion and contraction. (v) Theorem 2 follows from the statement that if $(I\ B)$ with $B$ symmetric and connected has at most $n^2+1$ nonzero maximal minors, then $B$ is a star or has rank one without zero entries; this replaces the uniqueness theorem for connected matroids with $rr^*+1$ bases. The proofs in the text above are the original ones.
 
 ## 9. Light vectors are rare and carry no variance
 
@@ -690,7 +702,7 @@ In every case with $H^2=n^2$ the matroid has $n^2$ bases and unit minors; in eve
 
 ## Acknowledgments
 
-The question, the lower bounds of Theorem 3 from the family (2), and Theorem 4 come from a conversation of T.H. with ChatGPT (OpenAI), whose note was the starting point of this paper. The classification (Theorems 1 and 2), Section 9 and the comparison with [KY26] were added afterwards. A review by codex (OpenAI) pointed out that $H^2$ is a sum of two squares and supplied the testable form of the conjecture at the end of Section 11; it also supplied the arguments behind Theorems 12, 14 and 18 and Proposition 15, which we checked and rewrote, and its further claims are listed in the Note added. Gemini (Google) refereed Sections 6 and 7, corrected the count of minimizers for $n=2$ there shortened the proof of Proposition 15, replaced an enumeration in the proof of Theorem 14 by the argument given there, and refereed Section 10. Gemini (Google) and Claude (Anthropic) checked the proofs line by line and found the references for Lemma 8; the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
+The question, the lower bounds of Theorem 3 from the family (2), and Theorem 4 come from a conversation of T.H. with ChatGPT (OpenAI), whose note was the starting point of this paper. The classification (Theorems 1 and 2), Section 9 and the comparison with [KY26] were added afterwards. A review by codex (OpenAI) pointed out that $H^2$ is a sum of two squares and supplied the testable form of the conjecture at the end of Section 11; it also supplied the arguments behind Theorems 12, 14 and 18 and Proposition 15, which we checked and rewrote, and its further claims are listed in the Note added. Gemini (Google) refereed Sections 6 and 7, corrected the count of minimizers for $n=2$ there shortened the proof of Proposition 15, replaced an enumeration in the proof of Theorem 14 by the argument given there, and refereed Section 10. The Lean formalization of Section 8 beyond the finite computations was written by Claude Opus 5.6 in a separate session, which also found the simplifications (i)–(v) listed there; the authors checked the statements, the definitions and the axioms. Gemini (Google) and Claude (Anthropic) checked the proofs line by line and found the references for Lemma 8; the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
 
 ## References
 
