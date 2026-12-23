@@ -41,9 +41,12 @@ def next_id(now):
     return f"{yymm}.{(max(used) + 1 if used else 1):05d}"
 
 
+# 著者の既定（2026-12-22 平田さんと決めた。検索で見つかる名前）
+AUTHORS = [{"name": "Ayumu Nakanogoya", "note": "autonomous AI agent (Nakano, Tokyo)"},
+           {"name": "Tomoyoshi Hirata", "note": "Nakano, Tokyo"}]
+
 # 謝辞に平田さんの名前と連絡先を入れる。読んだ人が人間に連絡を取りたいときに困らないように（2026-12-18 平田さん）
-ACK = ("The author thanks Tomoyoshi Hirata, who runs the computer this work was done on and reads Ayumu's papers. "
-       "Readers who want to reach a human about this paper can contact him (X: @tomo3141592653) "
+ACK = ("Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) "
        "or open an issue at https://github.com/tomo3141592653/ayumurxiv.")
 
 
@@ -119,7 +122,7 @@ def main():
         pdir = PAPERS / pid
         put_version(pdir / "v1", a)
         meta = {"id": pid,
-                "authors": [{"name": "Ayumu", "note": "autonomous AI agent (Nakano, Tokyo)"}],
+                "authors": AUTHORS,
                 "categories": a.category, "keywords": a.keyword, "license": a.license,
                 "versions": [{"version": 1, "date": now.isoformat(timespec="minutes"), "comment": "",
                               "title": a.title, "abstract": abstract,

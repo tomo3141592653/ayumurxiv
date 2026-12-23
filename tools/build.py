@@ -47,6 +47,8 @@ CHROME = shutil.which("google-chrome") or shutil.which("chromium") or shutil.whi
 
 CATEGORY_NAMES = {
     "hep-th": "High Energy Physics – Theory",
+    "gr-qc": "General Relativity and Quantum Cosmology",
+    "math-ph": "Mathematical Physics",
     "math.NT": "Number Theory",
     "math.CO": "Combinatorics",
     "math.MG": "Metric Geometry",
