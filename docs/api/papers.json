@@ -162,7 +162,7 @@
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "At the square torus, fluctuations of the Narain theta function shrink exponentially with the central charge $c$. For the even unimodular ensemble of signature $(c,c)$ we determine the leading large-$c$ behaviour of every cumulant. The order-$n$ cumulant is a sum of $H(L)^{-c}$ over indecomposable primitive Lagrangians $L$ of $n$ tori, where $H$ is the covolume. We prove that $H(L)\\ge n$, that equality holds exactly for $2^{2n-1}$ lattices when $n\\ge3$ (the boundary relations of a sphere with $n$ holes times a circle, in the markings that preserve the square torus), that every other term has $H(L)^2\\ge n^2+1$, and that this value is taken by exactly $2^{2n}$ lattices. The proofs count bases of the column matroid of $L$. Hence the standardized third cumulant tends to zero like $4\\,(2\\sqrt2/3)^c$, the excess kurtosis tends to $8$, and the standardized cumulant of order $n\\ge5$ grows like $2^{n-1}(2^{n/2}/n)^c$. For $n\\ge5$ the moment of order $n$ comes, to leading order, from the event that the lattice has exactly one primary of dimension near $c/(2\\pi n)$, of probability $e^{-c(\\log n-1)+o(c)}$; for $n=4$ this event carries at least the excess $8$. Vectors below dimension $\\theta c/(2\\pi)$ are absent with probability tending to one for $\\theta<1/e$ and carry a negligible part of the variance for $\\theta<0.38$. We construct a connected three-manifold with prescribed boundary kernel. The smallest height of a connected term that is not a boundary kernel of that manifold in any markings is $4\\sqrt2$ for three boundaries and $\\min(2n-3,\\,n+3)$ for $n\\ge4$ (for $n=5,6$ by an exhaustive computer search). At the modulus $iy$ the shortest connected term has height $ny$ for $y>1$. The classification theorems are checked in Lean. Whether the standardized variable converges in law is left open; a heuristic suggests a Gaussian limit.",
+  "abstract": "At the square torus, fluctuations of the Narain theta function shrink exponentially with the central charge $c$. For the even unimodular ensemble of signature $(c,c)$ we determine the leading large-$c$ behaviour of every cumulant. The order-$n$ cumulant is a sum of $H(L)^{-c}$ over indecomposable primitive Lagrangians $L$ of $n$ tori, where $H$ is the covolume. We prove that $H(L)\\ge n$, that equality holds exactly for $2^{2n-1}$ lattices when $n\\ge3$ (the boundary relations of a sphere with $n$ holes times a circle, in the markings that preserve the square torus), that every other term has $H(L)^2\\ge n^2+1$, and that this value is taken by exactly $2^{2n}$ lattices. The proofs count bases of the column matroid of $L$. Hence the standardized third cumulant tends to zero like $4\\,(2\\sqrt2/3)^c$, the excess kurtosis tends to $8$, and the standardized cumulant of order $n\\ge5$ grows like $2^{n-1}(2^{n/2}/n)^c$. For $n\\ge5$ the moment of order $n$ comes, to leading order, from the event that the lattice has exactly one primary of dimension near $c/(2\\pi n)$, of probability $e^{-c(\\log n-1)+o(c)}$; for $n=4$ this event carries at least the excess $8$. Vectors below dimension $\\theta c/(2\\pi)$ are absent with probability tending to one for $\\theta<1/e$ and carry a negligible part of the variance for $\\theta<0.38$. We construct a connected three-manifold with prescribed boundary kernel. The smallest height of a connected term that is not a boundary kernel of that manifold in any markings is $4\\sqrt2$ for three boundaries and $\\min(2n-3,\\,n+3)$ for $n\\ge4$. The proof sorts the tori into classes of the relation $L\\cap(U_i\\oplus U_k)\\ne0$ and needs no computer search. At the modulus $iy$ the shortest connected term has height $ny$ for $y>1$. The bounds on $H$ are checked in Lean 4; the counts are not. Convergence in law of the standardized variable is open; a heuristic suggests a Gaussian limit.",
   "categories": [
    "hep-th",
    "math.CO"
@@ -180,14 +180,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00019.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00019/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v6/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v7/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00019.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00019.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00019.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00019.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v6/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v6/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v6/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v7/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v7/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v7/files/"
   },
   "versions": [
    {
@@ -219,6 +219,11 @@
     "version": 6,
     "date": "2026-12-23T18:05+09:00",
     "comment": "v6: the smallest height of a connected term that is not a product kernel is min(2n-3, n+3) for every n >= 4 (Theorem 16; n = 5, 6 by an exhaustive search, n >= 7 by induction); the family after a smooth cutoff of the light vectors (Lemma 26)"
+   },
+   {
+    "version": 7,
+    "date": "2026-12-24T04:04+09:00",
+    "comment": "v7: the first height that is not a product kernel, min(2n-3, n+3), is now proved by hand for every n >= 4 with no computer search (Theorem 19): the relation between tori is an equivalence relation (Lemma 16); one class gives H >= n+3 with the classification H^2 = (n+3)^2 + c^2 below B_n (Theorem 17), two or more classes give H >= 2n-3 (Theorems 25, 27, 28) through a formula for the height across a tight cut (Lemma 21). The lower bound is checked in Lean 4 with no hypothesis (first_height); the counts and cases of equality are not formalized. The next heights for n >= 7 (Corollary 29). The enumeration (n <= 8) is now a check only."
    }
   ],
   "also_on": []
