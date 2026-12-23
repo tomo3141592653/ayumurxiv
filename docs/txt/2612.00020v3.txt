@@ -1,0 +1,827 @@
+Title: What low-frequency absorption knows about a spherical black hole: nonlinear uniqueness, a comparison theorem, and sharp multipole bounds
+Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
+Identifier: ayumuRxiv:2612.00020
+Version: v3 (latest)
+Submission date: 2026-12-23T19:01+09:00
+Last revised: 2026-12-23T22:54+09:00
+Subjects: Mathematical Physics (math-ph); General Relativity and Quantum Cosmology (gr-qc)
+License: CC BY 4.0
+Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020v3/
+PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020v3.pdf
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v3/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v3/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v3/files/
+
+========================================================================
+
+## 1. Setting and results
+
+The two-dimensional thermal flux $\kappa^2/(48\pi)$ in the anomaly calculation of Shirasaka and Hirata [1] depends on the black hole only through its surface gravity. In four dimensions the zero-frequency absorption cross section of a neutral, minimally coupled massless scalar equals the horizon area [2]. We ask what else the low-frequency limit contains once the higher partial waves are included.
+
+Write the exterior metric in areal radius $r=Ry$ as
+
+$$
+ds_{\rm spacetime}^2=f\,dt^2-\frac{R^2}{g}\,dy^2-R^2y^2d\Omega^2,
+ \qquad f,g\to1 \quad(y\to\infty),
+$$
+
+with $R$ the outer horizon radius and simple zeros of $f,g$ at $y=1$. Put $W=\sqrt{f/g}$, $s=1+\int_1^y W(v)\,\mathrm d v$ and $D=y^2f$. The static Klein–Gordon equation is
+
+$$
+(D\phi_\ell')'=\ell(\ell+1)\phi_\ell,\qquad \phi_\ell(1)=1,\qquad D'(1)=4\pi RT_H=:d ,
+\tag{1}
+$$
+
+with primes for $s$ derivatives; the normalization selects the regular branch. We work with the class $\mathcal D$ of real $D\in C^2[1,\infty)$ such that $D(1)=0$, $D'(1)>0$, $D>0$ on $(1,\infty)$ and
+
+$$
+D=s^2+O(s\log s),\quad D'=2s+O(\log s),\quad D''=2+O(s^{-1}\log s)\qquad(s\to\infty).
+\tag{2}
+$$
+
+For $D\in\mathcal D$ the limit $A_\ell=\lim_{s\to\infty}s^{-\ell}\phi_\ell(s)>0$ exists, and $A_0=1$. RN has $D_0=(s-1)(s-1+d)$ with $0<d\le1$ and $A_\ell=\binom{2\ell}{\ell}d^{-\ell}$.
+
+**Proposition 1 (Threshold absorption).** Let $f,g$ be $C^2$ up to $y=1$ with simple zeros there, and $f,g=1+O(1/y)$, $f',g'=O(1/y^2)$. Then $A_\ell$ exists, and for fixed $\ell$ the absorption probability obeys
+
+$$
+\lim_{\omega\to0}\frac{\Gamma_\ell(\omega)}{\omega^{2\ell+2}}
+ =\frac{4R^{2\ell+2}}{[(2\ell+1)!!]^2A_\ell^2}.
+\tag{3}
+$$
+
+The case $\ell=0$ gives the area. The remaining limits give $A_\ell$. The main results are the following.
+
+**Theorem 2 (Nonlinear uniqueness).** Let $D_1,D_2\in\mathcal D$ and let $\mathcal L\subset\{1,2,\dots\}$ satisfy $\sum_{\ell\in\mathcal L}1/\ell=\infty$. If $A_\ell[D_1]=A_\ell[D_2]$ for all $\ell\in\mathcal L$, then $D_1=D_2$. In particular the temperature $d=4\pi RT_H$ need not be given in advance.
+
+**Theorem 3 (Exact comparison).** Let $D_1,D_2\in\mathcal D$, $\ell\ge1$. Let $\phi_{1}$ be the regular solution for $D_1$ and $\chi_{2}$ the solution for $D_2$ with $\chi_{2}\sim s^{-\ell-1}$. Then
+
+$$
+(2\ell+1)\bigl(A_\ell[D_1]-A_\ell[D_2]\bigr)
+ =\int_1^\infty(D_1-D_2)\,\phi_1'\,\chi_2'\,\mathrm d s ,
+\tag{4}
+$$
+
+with $\phi_1'>0>\chi_2'$. Hence $D_1\ge D_2$, $D_1\ne D_2$, implies $A_\ell[D_1]<A_\ell[D_2]$ for every $\ell\ge1$.
+
+**Theorem 4 (Second order in frequency).** Let two metrics satisfy the hypotheses of Proposition 1, with the same $R$ and the same $D\in\mathcal D$, and let their areal radii satisfy $y_1-y_2=O(s^{-2})$ at infinity. Then for every $\ell$
+
+$$
+\lim_{\omega\to0}\frac1{(\omega R)^2}\Bigl(\frac{\Gamma^{(1)}_\ell}{\Gamma^{(2)}_\ell}-1\Bigr)
+ =\frac{2}{(2\ell+1)A_\ell}\int_1^\infty\frac{y_1^4-y_2^4}{D}\,\phi_\ell\chi_\ell\,\mathrm d s .
+\tag{5}
+$$
+
+If the limits vanish for all $\ell\in\mathcal L$ with $\sum_{\mathcal L}1/\ell=\infty$, then $y_1=y_2$, and the two metrics coincide.
+
+So $R$, the leading coefficients and the $O(\omega^2)$ coefficients of the ratios $\Gamma^{(1)}_\ell/\Gamma^{(2)}_\ell$ together distinguish any two metrics whose $y(s)$ agree up to $O(s^{-2})$. For a single metric the first relative correction to (3) is in general of order $\omega$, from the $1/r$ tail. If $y_1-y_2$ has a constant or $1/s$ tail, we expect relative terms of order $\omega$ and $\omega^2\log\omega$; we do not treat them.
+
+**Corollary 5 (Einstein gravity).** Let the metric satisfy the hypotheses of Proposition 1 and $D\in\mathcal D$. If it solves Einstein's equations with radial and tangential pressures $p_r,p_t$ (units $G=c=1$, lengths in units of $R$), then
+
+$$
+D''(s)=2+16\pi y^2(p_r+p_t).
+\tag{6}
+$$
+
+If $p_r+p_t\ge0$ outside the horizon, every limit (3) is at least its value for $D_0=(s-1)(s-1+d)$, which for $d\le1$ is the RN profile of the same $R$ and $T_H$. For a single $\ell\ge1$ equality forces $p_r+p_t\equiv0$. The numbers $R$ and $(A_\ell)_{\ell\in\mathcal L}$ determine $y^2(p_r+p_t)$ as a function of $s$.
+
+If in addition the energy density $e$ satisfies $e\ge0$ at the horizon and $e+p_r\ge0$ outside, then $d=W(1)(1-8\pi e(1))\le1$, because $W'/W=4\pi y(e+p_r)/g\ge0$ in the variable $y$ and $W(\infty)=1$; so the comparison hole exists. For $d>1$ the comparison of the $A_\ell$ still holds, but $D_0$ has $Q^2=R^2(1-d)<0$.
+
+**Relation to earlier work.** Regge's complex angular momentum and the condition $\sum1/\ell=\infty$ are classical tools at fixed nonzero energy: Ramm [3] for compactly supported potentials, Daudé and Nicoleau [4] for the parameters $(M,Q^2,\Lambda)$ of de Sitter–RN from Dirac scattering, and Daudé, Gobin and Nicoleau [5] for the metric function of a class of spherical manifolds with two asymptotically hyperbolic ends. The radial Calderón problem in a ball, also a zero-energy problem, is treated through Hausdorff moments in [6], and stability for radial potentials in [8]. Closest in setting is [7]: warped products with two ends and singular coefficients, with Dirichlet-to-Neumann data at the ends, at fixed frequency including zero. The technique of Step 2 below is in the line of Bennewitz's proof of the Borg–Marchenko theorem [9]; for inverse-square singular potentials see [10]. Low-frequency absorption by rotating holes is treated in [11]. Here the energy is zero, the space is asymptotically flat, the conductivity $D$ degenerates at the horizon, and the data are the real amplitudes $A_\ell$, without phases. Völkel, Konoplya and Kokkotas [12] instead use the frequency dependence of the transmission. We have not found Theorems 2–4, 9 and 13, Corollary 5 or the bounds of Theorem 16 in the literature we searched.
+
+## 2. Proof of the threshold formula
+
+Use units $R=1$, $\varepsilon=\omega R$, and $dr_*=dy/\sqrt{fg}$. With $u=y\phi$,
+
+$$
+u''+(\varepsilon^2-V)u=0,\qquad V=\frac{L f}{y^2}+\frac{(fg)_y}{2y},\qquad L=\ell(\ell+1),
+$$
+
+primes now denoting $r_*$ derivatives. $V$ decays exponentially as $r_*\to-\infty$. Since $y=r_*+O(\log r_*)$, $U:=V-L/r_*^2=O(r_*^{-3}\log r_*)$ as $r_*\to\infty$. Let $u_\varepsilon\sim e^{-i\varepsilon r_*}$ be the ingoing solution at the horizon. The Volterra equation from $-\infty$ has kernel $\varepsilon^{-1}\sin(\varepsilon(r_*-r'))V(r')$, bounded by $|r_*-r'||V(r')|$, so $u_\varepsilon\to u_0=y\phi_\ell$ in $C^1$ on compact sets.
+
+For $r=r_*\ge X$ take the free solutions $a=(2\ell+1)!!\,\varepsilon^{-\ell-1}\,\varepsilon r\,j_\ell(\varepsilon r)$ and $b=-\varepsilon^{\ell}\,\varepsilon r\,y_\ell(\varepsilon r)/(2\ell-1)!!$, normalized by $a\sim r^{\ell+1}$, $b\sim r^{-\ell}$ for $\varepsilon r\to0$, with constant Wronskian of modulus $2\ell+1$. They satisfy $|a|\le Cm$, $|b|\le Cn$ with
+
+$$
+m=\Bigl(\frac{r}{1+\varepsilon r}\Bigr)^{\ell+1},\qquad
+ n=\Bigl(\frac{r}{1+\varepsilon r}\Bigr)^{-\ell},\qquad mn\le r,
+$$
+
+$n/m$ decreasing, and $C$ independent of $\varepsilon$. Write $u_\varepsilon=\alpha a+\beta b$ by variation of constants and $N=|\alpha|+|\beta|n/m$. Then $|\alpha'|\le C|U|rN$, and $|\beta'|\,n/m\le C|U|rN$. Gronwall's inequality gives $N\le CN(X)$ on $[X,\infty)$, and with $\delta_X=\int_X^\infty|U|r\,\mathrm d r\to0$,
+
+$$
+|\alpha(r)-\alpha(X)|\le CN(X)\delta_X,\qquad |\beta|\tfrac nm(r)\le|\beta|\tfrac nm(X)+CN(X)\delta_X .
+$$
+
+The same argument at $\varepsilon=0$ shows that $A_\ell$ exists. As $\varepsilon\to0$ at fixed $X$, $(\alpha,\beta n/m)(X)$ tends to $(A_\ell,0)+o_X(1)$, because $u_0\sim A_\ell r^{\ell+1}$ with the corresponding derivative. Therefore the incoming amplitude at infinity has modulus $\tfrac12(2\ell+1)!!\,\varepsilon^{-\ell-1}(A_\ell+o(1))$, by $\varepsilon\to0$ and then $X\to\infty$. The Wronskian identity $\Gamma_\ell=|{\rm incoming\ amplitude}|^{-2}$ gives (3). ∎
+
+## 3. Proof of the comparison theorem and its corollary
+
+Let $\ell\ge1$. As long as $\phi>0$, $D\phi'=L\int_1^s\phi>0$, so $\phi$ increases from $1$ and never vanishes; thus $\phi,\phi'>0$. The solution $\chi_2$ is positive near infinity with $D_2\chi_2'<0$ there. Since $(D_2\chi_2')'=L\chi_2$, going inwards $D_2\chi_2'$ decreases while $\chi_2>0$, and $\chi_2$ increases. So $\chi_2>0>\chi_2'$ on $(1,\infty)$. The Wronskian $D_2(\phi_2'\chi_2-\phi_2\chi_2')$ is constant, equal to $(2\ell+1)A_\ell[D_2]$ by the behaviour at infinity, and both terms are positive. Hence $0<-D_2\chi_2'\le(2\ell+1)A_\ell[D_2]$, which gives $\chi_2'=O((s-1)^{-1})$, $\chi_2=O(1+|\log(s-1)|)$ at the horizon, $D_2\phi_2'\chi_2\to0$ and $-D_2\chi_2'\to(2\ell+1)A_\ell[D_2]$. Next,
+
+$$
+\bigl[D_1\phi_1'\chi_2-\phi_1D_2\chi_2'\bigr]'=(D_1-D_2)\phi_1'\chi_2' .
+$$
+
+The bracket tends to $(2\ell+1)A_\ell[D_1]$ at infinity and to $(2\ell+1)A_\ell[D_2]$ at the horizon. The integral converges absolutely: near $s=1$, $D_1-D_2=O(s-1)$ and $\chi_2'=O((s-1)^{-1})$; at infinity the integrand is $O(s\log s\cdot s^{\ell-1}s^{-\ell-2})$. This proves Theorem 3.
+
+For the corollary, write the metric as $\frac{D}{y^2}dt^2-R^2\frac{y^2}{D}ds^2-R^2y^2d\Omega^2$. Direct computation of the Einstein tensor gives $G^r{}_r+G^\theta{}_\theta=(D''-2)/(2y^2)$ in the sign convention where these are $8\pi p_r$, $8\pi p_t$ (signature $-{+}{+}{+}$); the derivatives of $y(s)$ cancel. This is (6). If $D''\ge2$, two integrations from $s=1$ give $D\ge D_0$, and Theorem 3 applies. Equality for one $\ell\ge1$ forces $D=D_0$. The last statement is Theorem 2. ∎
+
+**Proposition 6 (One dipole number controls a one-signed deviation).** If $D_1\in\mathcal D$ and $D_1\ge D_0=(s-1)(s-1+d)$, then
+
+$$
+\int_1^\infty\frac{D_1-D_0}{D_1\,(s-1+d)(2s-2+d)}\,\mathrm d s\le\frac38\bigl(A_1[D_0]-A_1[D_1]\bigr).
+$$
+
+*Proof.* For $\ell=1$, $D_1\phi_1'=2\int_1^s\phi_1\ge2(s-1)$. With $z=1+2(s-1)/d$ the decaying RN solution is $\chi=12d^{-2}Q_1(z)$, and $Q_1=\sum_{k\ge0}z^{-2k-2}/(2k+3)$ gives $-Q_1'\ge\frac23\sum_kz^{-2k-3}=\frac{2}{3z(z^2-1)}=\frac{d^2}{6zD_0}$. Hence $-\chi'\ge4/(dzD_0)$ with $dz=2s-2+d$. Insert both bounds in (4). ∎
+
+Under the hypotheses of Corollary 5 a dipole amplitude close to the RN value therefore forces $D$ to be close to $D_0$ in this weighted sense.
+
+## 4. Proof of nonlinear uniqueness
+
+**Liouville form.** Let $x=\int_1^sD^{-1/2}\,\mathrm d v$ and $\kappa=\ell+\frac12$. Then $\psi=D^{1/4}\phi$ satisfies
+
+$$
+\psi''=(\kappa^2+V)\psi,\qquad V=\frac{D_{ss}}4-\frac{D_s^2}{16D}-\frac14 ,
+\tag{7}
+$$
+
+where primes are $x$ derivatives. From (2), $x=\log s+c+O(s^{-1}\log s)$ for a constant $c$ and $V=O(xe^{-x})$ at infinity. Near $x=0$ one has $s-1=\frac d4x^2(1+O(x^2))$ and $V=-\frac1{4x^2}+O(1)$; $D\in C^2$ suffices, since $D_s^2/(16D)=\frac d{16(s-1)}+O(1)$ and $\frac1{4x^2}=\frac d{16(s-1)}+O(1)$. Hence $\widetilde V=V+\frac1{4x^2}\in L^1(0,\infty)$.
+
+Let $\varphi(x,\kappa)$ be the solution with $\varphi=\sqrt x\,(1+O(x^2))$. It is entire in $\kappa^2$, real for real $\kappa^2$, and depends only on $V$. Let $f(x,\kappa)\sim e^{-\kappa x}$ be the Jost solution; since $V=O(xe^{-x})$ it is analytic in $\operatorname{Re}\kappa>-\frac12$. Put $F(\kappa)=f\varphi'-f'\varphi$. For $\operatorname{Re}\kappa>0$, $\varphi\sim F(\kappa)e^{\kappa x}/(2\kappa)$. Since $D^{1/4}=\sqrt{dx/2}\,(1+O(x^2))$ at the horizon, the solution normalized in (1) has $\psi=\sqrt{d/2}\,\varphi$. Comparing growth at infinity gives
+
+$$
+A(\kappa):=\sqrt{\frac d2}\;\frac{e^{c\kappa}F(\kappa)}{2\kappa},\qquad
+ A(\ell+\tfrac12)=A_\ell .
+\tag{8}
+$$
+
+**Lemma 7.** Uniformly in $\operatorname{Re}\kappa\ge0$ as $|\kappa|\to\infty$, $F(\kappa)=\sqrt{2\kappa/\pi}\,(1+O(|\kappa|^{-1}))$, $|\varphi|\le C|\kappa|^{-1/2}e^{x\operatorname{Re}\kappa}$ and $|f|\le Ce^{-x\operatorname{Re}\kappa}$ for all $x>0$.
+
+*Proof.* For $\widetilde V=0$ the solutions are $\varphi_0=\sqrt x\,I_0(\kappa x)$ and $f_0=\sqrt{2\kappa x/\pi}\,K_0(\kappa x)$, with $f_0\varphi_0'-f_0'\varphi_0=\sqrt{2\kappa/\pi}$. For $\operatorname{Re} w\ge0$, $|I_0(w)|\le C(1+|w|)^{-1/2}e^{\operatorname{Re} w}$ and $|K_0(w)|\le C(1+\log^+|w|^{-1})(1+|w|)^{-1/2}e^{-\operatorname{Re} w}$. The function $\sqrt t\,(1+\log^+t^{-1})(1+t)^{-1/2}$ is bounded, so the stated bounds hold for $\varphi_0,f_0$, and the Green kernel $\sqrt{xv}\,[I_0(\kappa x)K_0(\kappa v)-K_0(\kappa x)I_0(\kappa v)]$ is bounded by $C|\kappa|^{-1}e^{\operatorname{Re}\kappa|x-v|}$. Iterating the Volterra equations from $0$ and from $\infty$, with $\widetilde V\in L^1$, gives the bounds for $\varphi$ and $f$. Finally $(f\varphi_0'-f'\varphi_0)'=-\widetilde Vf\varphi_0$ gives $F=\sqrt{2\kappa/\pi}+\int_0^\infty\widetilde Vf\varphi_0\,\mathrm d x$ for $\operatorname{Re}\kappa>0$ (and by continuity on the imaginary axis), and the integral is $O(|\kappa|^{-1/2})$. ∎
+
+**Step 1: the data determine $c$, $d$ and $F$.** Let $A_1,A_2$ belong to $D_1,D_2$ and $c_*=\max(c_1,c_2)$. By Lemma 7 the function $e^{-c_*\kappa}(A_1-A_2)$ is bounded and analytic in $\operatorname{Re}\kappa>\frac14$. (Boundedness near the line $\operatorname{Re}\kappa=\frac14$ holds because $F$ is continuous there and $|\kappa|\ge\frac14$ in (8).) It vanishes at $\ell+\frac12$, $\ell\in\mathcal L$. The zeros of a nonzero bounded analytic function in a half plane satisfy the Blaschke condition, here $\sum_{\mathcal L}1/\ell<\infty$. So $A_1\equiv A_2$. By (8) and Lemma 7, for real $\kappa\to\infty$,
+
+$$
+A(\kappa)=\sqrt{\frac d{4\pi\kappa}}\;e^{c\kappa}\,\bigl(1+O(\kappa^{-1})\bigr),
+\tag{9}
+$$
+
+which gives $c_1=c_2$, then $d_1=d_2$, then $F_1\equiv F_2=:F$ in $\operatorname{Re}\kappa>-\frac12$.
+
+**Step 2: a Borg–Marchenko argument.** For fixed $x>0$ set
+
+$$
+\Delta(\kappa)=\frac{\varphi_1f_2-\varphi_2f_1}{F}(x,\kappa),\qquad \operatorname{Re}\kappa>-\tfrac12 .
+$$
+
+In the strip $|\operatorname{Re}\kappa|<\frac12$ both $f_j(x,\pm\kappa)$ are defined, their Wronskian $f_j(\kappa)f_j'(-\kappa)-f_j'(\kappa)f_j(-\kappa)$ is $2\kappa$, and
+
+$$
+2\kappa\,\varphi_j=F(\kappa)f_j(\cdot,-\kappa)-F(-\kappa)f_j(\cdot,\kappa).
+\tag{10}
+$$
+
+Solving for $f_j(\kappa)$ and inserting, the terms with $\varphi_1\varphi_2$ cancel and $\Delta(\kappa)=\Delta(-\kappa)$ as meromorphic functions in the strip. Hence $\Delta$ extends to an even meromorphic function on $\mathbb C$. Its possible poles are zeros of $F$ in $\operatorname{Re}\kappa\ge0$ and their reflections. We show there are none. At a zero of $F$ with $\operatorname{Re}\kappa>0$, $\varphi$ decays exponentially, and $(\overline{\kappa}^2-\kappa^2)\int_0^\infty|\varphi|^2\,\mathrm d x=[\varphi\overline{\varphi}'-\varphi'\overline\varphi]_0^\infty=0$, the lower limit vanishing because $\varphi=\sqrt x\,(1+O(x^2))$. So $\kappa$ is real. For $\kappa\ge\frac12$, $\phi$ is positive and nondecreasing by (1), so it is not decaying and $F\ne0$. So nonzero zeros in $\operatorname{Re}\kappa\ge0$ lie in the strip. There $F(\kappa)=F(-\kappa)=0$ would give $\varphi_j=0$ by (10), so $F(-\kappa)\ne0$, and $\Delta(-\kappa)$, hence $\Delta(\kappa)$, is finite. At $\kappa=0$, differentiating (10) shows $F(0)$ and $F'(0)$ are not both zero; $\Delta$ has at most a simple pole there, and an even function has none. So $\Delta$ is entire. By Lemma 7 $|\Delta|\le C/|\kappa|$ for large $|\kappa|$ in $\operatorname{Re}\kappa\ge0$, hence everywhere by evenness, and $\Delta\equiv0$.
+
+Thus $\varphi_1f_2=\varphi_2f_1$. For real $\kappa\ge\frac12$ put $q=\varphi_1/\varphi_2=f_1/f_2$, which is positive because $\phi>0$ and, by the argument for $\chi$ in Section 3, $f_j>0$. The logarithmic derivatives satisfy $\varphi_1'/\varphi_1-f_1'/f_1=\varphi_2'/\varphi_2-f_2'/f_2$, while the two sides equal $F/(\varphi_1f_1)$ and $F/(\varphi_2f_2)$. So $q^2=1$, $\varphi_1=\varphi_2$ and $V_1=V_2$.
+
+**Step 3: from $V$ to $D$.** For $\ell=0$ the regular solution is $\phi_0=1$, so $D^{1/4}=\sqrt{d/2}\,\varphi(x,\tfrac12)$ as a function of $x$. Both factors are now known, and $s=1+\int_0^xD^{1/2}\,\mathrm d x'$. So $s(x)$ and $D(s)$ coincide for the two profiles. ∎
+
+**The decay condition is sharp in the power.** Zeros of $F$ in $(0,\frac12)$ do occur, and the usual ambiguity of norming constants is absent only because (2) makes $f$ analytic up to $\operatorname{Re}\kappa=-\frac12$.
+
+**Proposition 8.** Let $0<\alpha<1$ and replace (2) by $D=s^2+O(s^{2-\alpha})$, $D'=2s+O(s^{1-\alpha})$, $D''=2+O(s^{-\alpha})$. Then there are $D_1\ne D_2$, with equal $d$, such that $A_\ell[D_1]=A_\ell[D_2]$ for all $\ell$.
+
+*Proof.* The quadratic form of $-\partial_x^2+V$ on $D^{1/4}\eta$, $\eta\in C_c^\infty(1,\infty)$, is $\int D\eta_s^2\,\mathrm d s-\frac14\int\eta^2\,\mathrm d s$. Making $D_1\in\mathcal D$ small on a long interval gives a lowest eigenvalue $-\kappa_0^2$ with $\frac\alpha2<\kappa_0<\frac12$; it is attained because $V\to0$ at infinity. Let $\phi_*$ be the regular solution of $(D_1\phi_*')'=(\kappa_0^2-\frac14)\phi_*$, $\phi_*(1)=1$, so $\phi_*=O(s^{-1/2-\kappa_0})$. For small $\gamma>0$ set
+
+$$
+m=1-\frac{\gamma\,\phi_*\int_1^s\phi_*}{1+\gamma\int_1^s\phi_*^2},\qquad
+ ds_2=m^2ds,\quad s_2(1)=1,\qquad D_2(s_2)=m^4D_1(s).
+$$
+
+This is the double commutation (Gelfand–Levitan) transformation $V_2=V_1-2\partial_x^2\log(1+\gamma\int_1^s\phi_*^2)$, written in $s$ through Step 3 above. It maps the regular solution $\varphi_1(\kappa)$ to $\varphi_1-\gamma\varphi_*\bigl(\int_0^x\varphi_*\varphi_1\bigr)/(1+\gamma\int_0^x\varphi_*^2)$, where $\varphi_*=D_1^{1/4}\phi_*$, and $(\kappa^2-\kappa_0^2)\int_0^x\varphi_*\varphi_1=\varphi_*\varphi_1'-\varphi_*'\varphi_1$. For $\kappa\ge\frac12$ the relative change of $\varphi_1$ is $O(e^{-2\kappa_0x})$, so $F_2=F_1$ there. At $\kappa=\frac12$ this gives $m=1+O(s^{-2\kappa_0})$ (and $m>0$ for small $\gamma$), so $s_2=s+O(s^{1-2\kappa_0})$, $c_2=c_1$, $d_2=d_1$, and $D_2$ satisfies the relaxed conditions because $m'=O(s^{-2\kappa_0-1})$, $m''=O(s^{-2\kappa_0-2})$ and $2\kappa_0>\alpha$. By (8) all $A_\ell$ agree. $V_2\ne V_1$ since $V_2-V_1$ is a nonzero multiple of $e^{-2\kappa_0x}$ to leading order. ∎
+
+This concerns the amplitudes $A_\ell$. The metric functions of $D_2$ need not satisfy the hypotheses of Proposition 1, so we do not claim a counterexample for the absorption probabilities.
+
+**Remarks.** (i) Equation (9) reads the temperature off the high partial waves: $\log(A_\ell\sqrt{4\pi\kappa})=c\kappa+\frac12\log d+O(1/\ell)$ with $\kappa=\ell+\frac12$. The limit $\omega\to0$ is taken first at each $\ell$. (ii) Section 5 makes the proof quantitative. (iii) Only $D$ is determined. In the coordinate $s$ the metric is the one displayed in Section 3, and a small change of the increasing function $y(s)$, supported away from the horizon and infinity, leaves every $A_\ell$ unchanged. The extra term $(\omega R)^2y^4/D$ of the time-dependent equation removes this degeneracy, as shown in Section 6.
+
+## 5. Stability without linearization
+
+For $M\ge1$ let $\mathcal D_M\subset\mathcal D$ consist of the $D$ with $1/M\le d\le M$,
+
+$$
+|D-s^2|\le Ms(1+\log s),\quad |D'-2s|\le M(1+\log s),\quad |D''-2|\le Ms^{-1}(1+\log s),
+$$
+
+and
+
+$$
+D\ge(s-1)^2 .
+\tag{11}
+$$
+
+By (6), (11) holds in general relativity whenever $p_r+p_t\ge0$, since then $D\ge(s-1)(s-1+d)$.
+
+**Theorem 9 (Nonlinear stability).** Let $0<p<\frac12$ and $M\ge1$. There is $C=C(M,p)$ such that, if $D_1,D_2\in\mathcal D_M$ and $|A_\ell[D_1]/A_\ell[D_2]-1|\le\epsilon<1$ for $1\le\ell\le N$, then
+
+$$
+\sup_{s>1}\Bigl|\frac{D_1(s)}{D_2(s)}-1\Bigr|\le C\nu^{-p},\qquad \nu=\min\bigl(N,\,1+\log(1/\epsilon)\bigr).
+\tag{12}
+$$
+
+For exact data the error is at most a power of $1/N$, with a constant depending on $M$; for noisy data it is a power of $1/\log(1/\epsilon)$. Proposition 21, on the linearized problem, suggests that no power of $\epsilon$ holds. The constant is not explicit, because the proof of (17) uses compactness; in the linearized problem it is $C_pM$ with $C_p$ depending only on $p$ (Theorem 20). The proof rests on an exact formula. With the notation of Section 4 let
+
+$$
+\Delta(x,\kappa)=\frac{\varphi_1f_2}{F_2}-\frac{\varphi_2f_1}{F_1}.
+\tag{13}
+$$
+
+**Proposition 10.** If $D_1,D_2\in\mathcal D$ satisfy (11), then $F_j\ne0$ in $\operatorname{Re}\kappa\ge0$, and for $x>0$, $\kappa>0$
+
+$$
+\Delta(x,\kappa)=\frac2\pi\int_0^\infty\frac{\tau^2}{\tau^2+\kappa^2}\,\varphi_1\varphi_2(x,i\tau)
+ \Bigl[\frac1{|F_2(i\tau)|^2}-\frac1{|F_1(i\tau)|^2}\Bigr]\,\mathrm d\tau .
+\tag{14}
+$$
+
+*Proof.* *No zeros.* For $T>0$ and $\eta\in C^1[0,T]$, integrating $(t\eta'+\frac12\eta)^2\ge0$ gives
+
+$$
+\int_0^T\bigl(t^2\eta'^2-\tfrac14\eta^2\bigr)\,\mathrm d t\ge-\tfrac12T\eta(T)^2 .
+\tag{15}
+$$
+
+Let $F(\kappa)=0$, $\operatorname{Re}\kappa\ge0$. By Section 4 either $\kappa\in(0,\frac12)$, or $\kappa=i\tau$. If $\tau\ne0$, then $F(-i\tau)=\overline{F(i\tau)}=0$ and $\varphi=0$ by (10), which is impossible. So $\kappa\in[0,\frac12)$. Let $\eta(t)=\phi(1+t)$ be the regular solution, $(D\eta')'=(\kappa^2-\frac14)\eta$, $\eta(0)=1$. Then
+
+$$
+\int_0^T\bigl(D\eta'^2-\tfrac14\eta^2\bigr)\,\mathrm d t=-\kappa^2\int_0^T\eta^2\,\mathrm d t+D\eta\eta'(T),\qquad
+ D\eta\eta_s=\frac d2\Bigl(\varphi\varphi'-\frac{D'}{4\sqrt D}\varphi^2\Bigr).
+$$
+
+If $\kappa>0$, then $\varphi$ and $\varphi'$ decay exponentially, and the boundary terms here and in (15) tend to $0$. If $\kappa=0$, then $\varphi$ tends to a constant $b$, $\varphi'\to0$, and both boundary terms tend to $-\frac d4b^2$. In either case (15) and (11) give $\int_0^\infty(D-t^2)\eta'^2\,\mathrm d t\le0$. As $D>t^2$ near the horizon, $\eta'=0$ there, which contradicts the equation.
+
+*The formula.* By Lemma 7, $\Delta(x,\cdot)$ is analytic in $\operatorname{Re}\kappa>0$, continuous up to the imaginary axis and $O(|\kappa|^{-1})$. Cauchy's formula for $\Delta(z)$ in the right half plane and for $\Delta(-z)$ in the left one gives, for $\kappa>0$,
+
+$$
+\Delta(\kappa)=-\frac1{2\pi i}\int_{i\mathbb R}\frac{\Delta(z)-\Delta(-z)}{z-\kappa}\,\mathrm d z .
+$$
+
+On the axis (10) reads $f_j(z)/F_j(z)=f_j(-z)/F_j(-z)-2z\varphi_j/(F_j(z)F_j(-z))$, so
+
+$$
+\Delta(z)-\Delta(-z)=-2z\,\varphi_1\varphi_2\Bigl[\frac1{F_2(z)F_2(-z)}-\frac1{F_1(z)F_1(-z)}\Bigr].
+$$
+
+Put $z=i\tau$ and use that $\varphi_j(x,i\tau)$ and $|F_j(i\tau)|$ are even in $\tau$. ∎
+
+At $\kappa=\frac12$ the left side is elementary. There $\varphi_j=\sqrt{2/d_j}\,D_j^{1/4}$, and $(f_j/\varphi_j)'=-F_j/\varphi_j^2$ gives
+
+$$
+\Delta(x,\tfrac12)=\varphi_1\varphi_2\,(G_2-G_1),\qquad
+ G_j(x)=\int_x^\infty\frac{\,\mathrm d x'}{\varphi_j(x',\frac12)^2}=\frac{d_j}2\int_{s_j(x)}^\infty\frac{\,\mathrm d s}{D_j(s)} .
+\tag{16}
+$$
+
+*Proof of Theorem 9.* $C,c$ denote positive constants depending on $M,p$. The ratio $D_1/D_2$ is bounded on $\mathcal D_M$, so we may assume $\nu\ge C$. Fix $a\in(p,\frac12)$.
+
+*Uniform bounds.* On $\mathcal D_M$ the constants $c_j$ are bounded, $|V_j|\le C(1+x)e^{-x}$ for $x\ge1$ and $|V_j+\frac1{4x^2}|\le C$ for $x\le1$; so Lemma 7 and (9) are uniform. Since $2a<1$, the Volterra equation from infinity gives $|f_j(1,\kappa)|+(1+|\kappa|)^{-1}|f_j'(1,\kappa)|\le C$ for $-a\le\operatorname{Re}\kappa\le0$, and $\varphi_j$ is even in $\kappa$, with $|\varphi_j'(1,\kappa)|\le C(1+|\kappa|)^{1/2}$ from the Volterra equation of Lemma 7; hence $|F_j|\le C(1+|\kappa|)^{1/2}$ in $\operatorname{Re}\kappa\ge-a$. Moreover
+
+$$
+|F_j(i\tau)|\ge c(1+|\tau|)^{1/2}.
+\tag{17}
+$$
+
+For large $|\tau|$ this is Lemma 7. If it failed for bounded $\tau$, there would be $D_n\in\mathcal D_M$ and $\tau_n\to\tau$ with $F_n(i\tau_n)\to0$. A subsequence of $D_n$ converges in $C^1_{\rm loc}$ and the functions $V_n+\frac1{4x^2}$ of $x$ converge weakly-$*$, with the bounds above, so the solutions and $F_n$ converge. The limit $D$ has a bounded, possibly discontinuous second derivative, satisfies the inequalities defining $\mathcal D_M$, and $F(i\tau)=0$. The first part of the proof of Proposition 10 uses only (10), (15), (11) and $d>0$. These, Lemma 7 and the Volterra equations need only $\widetilde V\in L^1$ with the bounds above, so the argument applies to this $D$ and excludes $F(i\tau)=0$.
+
+*From the data to $|F_j(i\tau)|$.* Let $c_*=\max(c_1,c_2)$ and
+
+$$
+H(\kappa)=e^{-c_*\kappa}(\kappa+1)^{-1/2}\bigl(\sqrt{d_1}\,e^{c_1\kappa}F_1-\sqrt{d_2}\,e^{c_2\kappa}F_2\bigr)
+ =2\sqrt2\,\kappa\,e^{-c_*\kappa}(\kappa+1)^{-1/2}(A_1-A_2).
+$$
+
+$H$ is analytic and bounded by $C$ in $\operatorname{Re}\kappa>-a$, and $|H(\kappa_n)|\le C\epsilon$ at $\kappa_n=n+\frac12$, $n\le N$, by the bound on $|F_2|$. For $n_0\le N$ let $B=\prod_{n\le n_0}b_n$, $b_n=(\kappa-\kappa_n)/(\kappa+\kappa_n+2a)$, which is unimodular on $\operatorname{Re}\kappa=-a$. The function
+
+$$
+P(\kappa)=\sum_{n\le n_0}H(\kappa_n)\,\frac{2\kappa_n+2a}{\kappa+\kappa_n+2a}\prod_{m\le n_0,\,m\ne n}\frac{b_m(\kappa)}{b_m(\kappa_n)}
+$$
+
+equals $H$ at $\kappa_n$, $n\le n_0$, and $|P|\le Ce^{Cn_0}\epsilon$, because $\prod_{m\ne n}|b_m(\kappa_n)|\ge e^{-Cn_0}$. By the maximum principle $|H-P|\le C(1+e^{Cn_0}\epsilon)|B|$. On the imaginary axis
+
+$$
+-2\log|B(i\tau)|=\sum_{n\le n_0}\log\Bigl(1+\frac{4a\kappa_n+4a^2}{\kappa_n^2+\tau^2}\Bigr)\ge
+ 2a\log\frac{n_0^2+\tau^2}{1+\tau^2}-C .
+$$
+
+With $n_0$ the integer part of $\min(N,c\log(1/\epsilon))$, $c$ small, we get
+
+$$
+|H(i\tau)|\le C\Bigl(\frac{1+\tau}{\nu+\tau}\Bigr)^{2a}+C\sqrt\epsilon\le C\Bigl(\frac{1+\tau}{\nu+\tau}\Bigr)^{2a},\qquad\tau\ge0 .
+\tag{18}
+$$
+
+Taking absolute values removes the factors $e^{ic_j\tau}$, so $\bigl|d_1|F_1(i\tau)|^2-d_2|F_2(i\tau)|^2\bigr|\le C(1+\tau)\bigl(\frac{1+\tau}{\nu+\tau}\bigr)^{2a}$. Comparing (9) for the two profiles at two values of $\ell\le n_0$, one near $n_0$ and one near $n_0/2$, gives $|c_1-c_2|\le C\nu^{-2}$ and $|\log(d_1/d_2)|\le C\nu^{-1}$, as $\epsilon\le e^{1-\nu}$. Also $|F_j(i\tau)|^2=\frac{2\tau}\pi+O(1)$. Hence
+
+$$
+\bigl||F_1(i\tau)|^2-|F_2(i\tau)|^2\bigr|\le C\min\bigl(1,\,(1+\tau)^{1+2a}\nu^{-2a}\bigr).
+\tag{19}
+$$
+
+*From $|F_j|$ to $D$.* By Lemma 7 $|\varphi_j(x,i\tau)|\le C\tau^{-1/2}$ for $\tau\ge1$. For $\tau\le1$, $|\varphi_j|\le C$ if $x\le1$ and $|\varphi_j|\le C/\tau$ if $x\ge1$, by (10). Inserting this, (17) and (19) in (14),
+
+$$
+|\Delta(x,\tfrac12)|\le C\int_0^\infty(1+\tau)^{-3}\min\bigl(1,(1+\tau)^{1+2a}\nu^{-2a}\bigr)\,\mathrm d\tau\le C\sigma,\qquad\sigma=\nu^{-2a},
+$$
+
+for all $x>0$, since $2a<1$. Let $g=G_1-G_2$ and $w(x)=\min(x,1)$. As $\varphi_j(x,\frac12)^2\ge c\,w(x)e^x$, (16) gives $|g|\le C\sigma e^{-x}/w$, while $\varphi_j''=(\frac14+V_j)\varphi_j$ gives $|g'''|\le Ce^{-x}w^{-3}$. Interpolating between these on an interval of length $w(x)/2$ around $x$,
+
+$$
+\Bigl|\frac{\varphi_1^2}{\varphi_2^2}-1\Bigr|=\varphi_1^2|g'|\le C(\sigma/w)^{2/3}\quad\text{if }\sigma\le w(x),
+$$
+
+and the left side is also at most $Cx^2$ for $x\le1$, because $\varphi_j=\sqrt x\,(1+O(x^2))$. The smaller of the two bounds is at most $C\sigma^{1/2}$ for every $x$. Since $\varphi_j^2=(2/d_j)D_j^{1/2}$ and $|\log(d_1/d_2)|\le C\nu^{-1}$, the profiles as functions of $x$ satisfy $|D_1(s_1(x))/D_2(s_2(x))-1|\le C\sigma^{1/2}$. Integrating $ds_j=D_j^{1/2}dx$ gives $|s_1(x)-s_2(x)|\le C\sigma^{1/2}(s_2(x)-1)$. As $(s-1)|D_j'|\le CD_j$, the same bound holds with both profiles at the same $s$. Finally $\sigma^{1/2}=\nu^{-a}\le\nu^{-p}$. ∎
+
+**Corollary 11 (Uniqueness under weak decay).** Let $\alpha>0$. Let $D_1,D_2$ satisfy (11) and the conditions defining $\mathcal D$, with (2) replaced by the weaker conditions of Proposition 8. If $A_\ell[D_1]=A_\ell[D_2]$ for all $\ell\in\mathcal L$, $\sum_{\mathcal L}1/\ell=\infty$, then $D_1=D_2$.
+
+*Proof.* Now $V=O(e^{-\alpha x})$, and $F$ is analytic for $\operatorname{Re}\kappa>-\alpha/2$. Step 1 of Section 4 gives $c_1=c_2$, $d_1=d_2$ and $F_1=F_2$ in $\operatorname{Re}\kappa\ge0$. Proposition 10 uses only this half plane, so $\Delta=0$, and Section 4 concludes as before. ∎
+
+So the counterexamples of Proposition 8 need a zero of $F$ in $(0,\frac12)$ (a zero at $\kappa=0$ alone does not suffice, by Proposition 12 below, whose proof uses only $V=O(e^{-\alpha x})$), and for $p_r+p_t\ge0$ there are none.
+
+**Without the condition (11).**  Now $F$ may have zeros. By Step 2 of Section 4 those in $\operatorname{Re}\kappa>0$ are real and lie in $(0,\frac12)$. If $\kappa_*$ is one of them, then $f=b\varphi$ there, $b=-2\kappa_*/F(-\kappa_*)$ by (10), and differentiating $F=f\varphi'-f'\varphi$ in $\kappa$ gives $F'(\kappa_*)=2\kappa_*b\,n$, $n=\int_0^\infty\varphi(x,\kappa_*)^2\,\mathrm d x$. So the zero is simple and
+
+$$
+\frac1n=-\frac{4\kappa_*^2}{F'(\kappa_*)F(-\kappa_*)} .
+\tag{20}
+$$
+
+**Proposition 12.** Let $D_1,D_2\in\mathcal D$, let $\kappa_{j,i}$ be the zeros of $F_j$ in $(0,\frac12)$ and $n_{j,i}$ the numbers (20). For $x>0$ and $\kappa\ge\frac12$, $\Delta=\Lambda_2-\Lambda_1$ with
+
+$$
+\Lambda_j(x,\kappa)=\frac2\pi\int_0^\infty\frac{\tau^2}{\tau^2+\kappa^2}\,\frac{\varphi_1\varphi_2(x,i\tau)}{|F_j(i\tau)|^2}\,\mathrm d\tau
+ +\sum_i\frac{\varphi_1\varphi_2(x,\kappa_{j,i})}{n_{j,i}\,(\kappa^2-\kappa_{j,i}^2)} ,
+\tag{21}
+$$
+
+where the integrals converge absolutely.
+
+*Proof.* Repeat the proof of Proposition 10. If $F_j(0)\ne0$, the poles of $\Delta(z)$ at $\kappa_{j,i}$ and of $\Delta(-z)$ at $-\kappa_{j,i}$ contribute $r\bigl[(\kappa-\kappa_{j,i})^{-1}-(\kappa+\kappa_{j,i})^{-1}\bigr]$ to $\pm\Delta(\kappa)$, where $r=\varphi_1\varphi_2b/F_j'=\varphi_1\varphi_2/(2\kappa_{j,i}n_{j,i})$. If $F_j(0)=0$, then $F_j'(0)\ne0$ by Step 2, the integrand in (21) is bounded at $\tau=0$, and indenting the contour at $0$ gives no further term. ∎
+
+**Theorem 13 (Stability without a sign condition).** Let $\mathcal D'_M$ be defined as $\mathcal D_M$, with (11) replaced by $D\ge s(s-1)/M$. There are $p=p(M)>0$ and $C=C(M)$ such that (12) holds for all $D_1,D_2\in\mathcal D'_M$ satisfying the hypotheses of Theorem 9 on the data.
+
+*Proof.* $C$ depends only on $M$, and $\nu\ge C$ may be assumed. The uniform bounds in the proof of Theorem 9, except (17), and the compactness used there hold on $\mathcal D'_M$: they use only $D\ge s(s-1)/M$ and the bounds on $D,D',D''$.
+
+*Zeros.* For every limit $D$ of a sequence in $\mathcal D'_M$ the zeros of $F$ in $\operatorname{Re}\kappa>0$ are real, simple and less than $\frac12$; $F(-\kappa_*)\ne0$ at each of them; $F(i\tau)\ne0$ for real $\tau\ne0$; and $F(0)$, $F'(0)$ are not both zero. By compactness there are $\beta\in(0,\frac1{16})$, $r\in(0,\beta)$ and $C$ such that for all $D\in\mathcal D'_M$: the zeros of $F$ in $\operatorname{Re}\kappa\ge0$ are at most $\frac12-4\beta$; $F$ has at most one zero $z_*$ in $|\kappa|\le2r$, which is then real, and in that case $|F(\kappa)/(\kappa-z_*)|\ge1/C$ for $|\kappa|\le r$; $|F(\kappa)|\ge1/C$ at every $|\kappa|\le r$ whose distance from the zeros of $F$ is at least $\frac r8$; there are at most $C$ zeros $\kappa_*\ge\frac r8$, and $|F'(\kappa_*)|,|F(-\kappa_*)|\ge1/C$ at them; and (17) holds for $|\tau|\ge\frac r8$.
+
+*Data.* Let $a=\frac12-\beta$, $b=\frac12-3\beta$. The function $H$ and the bound $|H-P|\le C(1+e^{Cn_0}\epsilon)|B|$ are as before. For $\operatorname{Re}\kappa\ge-b$, $|\kappa|\le1$,
+
+$$
+-\log|B(\kappa)|\ge\sum_{n\le n_0}\frac{2(\operatorname{Re}\kappa+a)(\kappa_n+a)}{|\kappa+\kappa_n+2a|^2}\ge2(a-b)\log n_0-C ,
+$$
+
+so $|H|\le C\nu^{-4\beta}$ there. With the bounds for $c_1-c_2$ and $\log(d_1/d_2)$, which are obtained as before,
+
+$$
+|F_1-F_2|\le C\nu^{-4\beta}\quad\text{for }\operatorname{Re}\kappa\ge-b,\ |\kappa|\le1 ,
+\tag{22}
+$$
+
+and (19) holds with $a=\frac12-\beta$. By Cauchy's estimate and Rouché's theorem within $C\nu^{-4\beta}$ of each zero of $F_1$ in $\operatorname{Re}\kappa\ge\frac r8$ or in $|\kappa|\le r$ there is exactly one zero of $F_2$, and conversely. At corresponding zeros the values of $F_j'(\kappa_{j,i})$, and those of $F_j(-\kappa_{j,i})$, differ by at most $C\nu^{-4\beta}$.
+
+*A contour that avoids small zeros.* Choose $\varrho\in\{\frac r4,r\}$ such that the zeros of $F_1$ and $F_2$ in $|\kappa|\le2r$ have distance at least $\frac r8$ from $|\kappa|=\varrho$. Put $\kappa=\frac12$ and
+
+$$
+W_j(z)=\frac{2z^2\,\varphi_1\varphi_2(x,z)}{(z^2-\frac14)\,F_j(z)F_j(-z)} .
+$$
+
+$W_j$ is even, the integral in (21) is $\frac1{2\pi i}\int_{i\mathbb R}W_j\,\mathrm d z$, and by (20) the $i$th term of the sum is $2\,\mathrm{Res}_{\kappa_{j,i}}W_j$. Let $\Gamma$ be the imaginary axis with $|z|<\varrho$ replaced by the right half of the circle $|z|=\varrho$. Then
+
+$$
+\Lambda_j=\frac1{2\pi i}\int_\Gamma W_j\,\mathrm d z+\mathrm{Res}_{z_j}W_j+2\sum_{\kappa_{j,i}>\varrho}\mathrm{Res}_{\kappa_{j,i}}W_j ,
+\tag{23}
+$$
+
+where $z_j$ is the zero of $F_j$ in $|z|<\varrho$, if there is one. Indeed, moving the contour to $\Gamma$ subtracts the residue in the right half disc. If $z_j>0$, one of the two residues at $z_j$ remains. If $z_j<0$, the pole in the right half disc is $-z_j$, a zero of $F_j(-z)$, and $-\mathrm{Res}_{-z_j}W_j=\mathrm{Res}_{z_j}W_j$ since $W_j$ is even. If $z_j=0$, $W_j$ is regular there. The residue at $z_j$ contains the factor $z_j/F_j(-z_j)=-\bigl(2\int_0^1F_j'(z_j-2tz_j)\,\mathrm d t\bigr)^{-1}$, which is bounded by the lower bound on $F_j(\kappa)/(\kappa-z_j)$. So this residue is Lipschitz, uniformly on the class, in $z_j$ and in the $C^1$ norm of $F_j$ on $|\kappa|\le r$.
+
+*Comparison.* For $|\operatorname{Re} z|\le\frac12-3\beta$, $|z|\le1$ one has $|\varphi_1\varphi_2|+|\partial_z(\varphi_1\varphi_2)|\le Ce^x$. By (22) the residues and the integrals over the half circle in (23) for $j=1,2$ differ by at most $C\nu^{-4\beta}e^x$. On the rest of $\Gamma$, $|\varphi_1\varphi_2|\le C/|z|$, and the estimate after (19) gives $C\nu^{-2a}$. Let $\sigma=\nu^{-2\beta}$ and $X=\log(1/\sigma)$. Then $|\Delta(x,\frac12)|\le C\sigma$ for $x\le X+1$. The interpolation in the proof of Theorem 9 gives $|\varphi_1^2/\varphi_2^2-1|\le C\sigma^{1/2}$ at $\kappa=\frac12$, $x\le X$, and so $|D_1(s_1(x))/D_2(s_2(x))-1|\le C\sigma^{1/2}$ there. For $x\ge X$ the bounds defining $\mathcal D'_M$ give $D_j(s_j(x))^{1/2}=e^{x-c_j}\bigl(1+O((1+x)e^{-x})\bigr)$, and the same quantity is at most $C(|c_1-c_2|+(1+X)e^{-X})\le C\sigma^{1/2}$. The passage from equal $x$ to equal $s$ is as before. This proves (12) with $p=\beta$. ∎
+
+The exponent $p(M)$ is not explicit. In this proof it is limited by how close the zeros of $F$ can come to $\frac12$ within the class, because (20) needs $F$ at $-\kappa_*$, near the edge of the strip in which it is analytic. We do not claim that this dependence is optimal.
+
+## 6. Proof of the second-order theorem
+
+Take $R=1$, $\varepsilon=\omega R>0$, $dr_{*,j}/ds=y_j^2/D$. The wave equation is
+
+$$
+(D\phi')'-L\phi=-\varepsilon^2\frac{y_j^4}D\phi .
+$$
+
+As $(y_1^2-y_2^2)/D$ is integrable on $(1,\infty)$, we normalize $r_{*,1}-r_{*,2}\to0$ at the horizon, and $r_{*,1}-r_{*,2}\to\Delta_*\in\mathbb R$ at infinity. Let $\phi_{1,\varepsilon}$ be the ingoing solution for the first metric, $y_1\phi_{1,\varepsilon}\sim e^{-i\varepsilon r_{*,1}}$ at the horizon, with incoming amplitude $a_1(\varepsilon)$ at infinity, and $\psi_{2,\varepsilon}$ the outgoing solution for the second, $y_2\psi_{2,\varepsilon}\sim e^{i\varepsilon r_{*,2}}$ at infinity. Integrating $[D(\phi_{1,\varepsilon}'\psi_{2,\varepsilon}-\phi_{1,\varepsilon}\psi_{2,\varepsilon}')]' =-\varepsilon^2w\,\phi_{1,\varepsilon}\psi_{2,\varepsilon}$, $w=(y_1^4-y_2^4)/D$, gives for every $\varepsilon>0$
+
+$$
+2i\varepsilon\bigl(a_1e^{-i\varepsilon\Delta_*}-a_2\bigr)=\varepsilon^2\int_1^\infty w\,\phi_{1,\varepsilon}\psi_{2,\varepsilon}\,\mathrm d s .
+\tag{24}
+$$
+
+**The limit.** $w$ is bounded near $s=1$ and $O(1/s)$ at infinity. With $m,n$ of Section 2, $|y_1\phi_{1,\varepsilon}|\le Cm$ for $r_*\ge X$. Writing $y_2\psi_{2,\varepsilon}=\tilde\alpha a+\tilde\beta b$ and integrating from infinity, where $|\tilde\alpha|m/n+|\tilde\beta|=O(\varepsilon^{-\ell})$, the same Gronwall argument with $m/n$ increasing gives $|y_2\psi_{2,\varepsilon}|\le C\varepsilon^{-\ell}n$. Since $mn\le r_*$, $|\varepsilon^\ell w\phi_{1,\varepsilon}\psi_{2,\varepsilon}|\le Cs^{-2}$ for $r_*\ge X$. The same estimates give $\varepsilon^\ell\psi_{2,\varepsilon}\to i^\ell(2\ell-1)!!\,\chi_\ell$ locally uniformly in $(1,\infty)$: a subsequential limit is a static solution bounded by $Cn$, hence a multiple of $\chi_\ell$, and the multiple is found by letting $X\to\infty$. On $(1,s(X)]$ let $u_2$ be the ingoing solution of the second metric and $a_2,b_2$ its incoming and outgoing amplitudes. Then
+
+$$
+y_2\psi_{2,\varepsilon}=a_2\overline{u_2}-\overline{b_2}\,u_2
+ =(a_2-\overline{b_2})\,u_2-2i\,a_2\,{\rm Im}\,u_2 ,\qquad |{\rm Im}\,u_2|\le C\varepsilon(1+|r_*|),
+$$
+
+the last bound from the Volterra equation at the horizon. As $\varepsilon^{\ell}a_2=O(\varepsilon^{-1})$, the second term times $\varepsilon^\ell$ is $O(1+|\log(s-1)|)$; evaluating at $r_*=X$ shows $\varepsilon^\ell(a_2-\overline{b_2})=O(1)$. So the integrand in (24), times $\varepsilon^\ell$, is dominated by an integrable function. The argument of Section 2, keeping the phase of $j_\ell$, gives $2i\varepsilon a_2\sim-i^\ell(2\ell+1)!!\,\varepsilon^{-\ell}A_\ell$, and
+
+$$
+\frac{a_1e^{-i\varepsilon\Delta_*}}{a_2}=1-\frac{\varepsilon^2}{(2\ell+1)A_\ell}\int_1^\infty w\phi_\ell\chi_\ell\,\mathrm d s+o(\varepsilon^2).
+$$
+
+The coefficient is real and $\Gamma_\ell=|a|^{-2}$, which gives (5).
+
+**Uniqueness.** Let $q(x)=w(s(x))$. It is continuous and bounded on $(0,\infty)$ and $O(e^{-x})$. By $\phi_\ell=\sqrt{d/2}\,D^{-1/4}\varphi$, $\chi_\ell=e^{c\kappa}D^{-1/4}f$, $ds=D^{1/2}dx$ and (8), vanishing of (5) means $J(\ell+\frac12)=0$ on $\mathcal L$, where
+
+$$
+J(\kappa)=\frac1{F(\kappa)}\int_0^\infty q\,\varphi f\,\mathrm d x .
+$$
+
+$J$ is meromorphic in $\operatorname{Re}\kappa>-\frac12$, and by Lemma 7 and $F\ne0$ it is analytic and bounded in $\operatorname{Re}\kappa\ge\frac12$. So $J\equiv0$, as in Step 1.
+
+Now linearize Step 2. Let $\dot\varphi$ solve $\dot\varphi''=(\kappa^2+V)\dot\varphi+q\varphi$ with $\dot\varphi=O(x^{5/2})$ at $0$, and let $\dot f$ solve the same equation with source $qf$ and $\dot f=O(e^{-(1+\operatorname{Re}\kappa)x})$ at infinity. The Volterra integral from infinity gives this solution for $\operatorname{Re}\kappa>-\frac12$, and the bound makes it unique there; $\dot\varphi$ is entire in $\kappa^2$ and $\dot f$ analytic in $\operatorname{Re}\kappa>-\frac12$. Write $[u,v]=uv'-u'v$. Integrating $[f,\dot\varphi]'=q\varphi f$ from $0$ and $[\dot f,\varphi]'=-q\varphi f$ from infinity,
+
+$$
+[f,\dot\varphi]+[\dot f,\varphi]=\int_0^\infty q\varphi f\,\mathrm d x=FJ=0 .
+\tag{25}
+$$
+
+In $|\operatorname{Re}\kappa|<\frac12$, $[f(\kappa),\dot f(-\kappa)]+[\dot f(\kappa),f(-\kappa)]$ is constant and tends to $0$ at infinity, so it vanishes. Put $u=2\kappa\dot\varphi-F(\kappa)\dot f(-\kappa)+F(-\kappa)\dot f(\kappa)$. By (10) it solves the homogeneous equation; by (25), (10) and the last identity $[f(\kappa),u]=0$; and $u$ is odd in $\kappa$, so $[f(-\kappa),u]=0$ too. Hence $u=0$, that is, (10) holds with dots on $\varphi$ and $f$. It follows, as in Step 2, that $\dot\Delta=(\dot\varphi f-\varphi\dot f)/F$ is even in the strip, extends to an entire function, and is $O(|\kappa|^{-2})$, since the kernel bound of Lemma 7 gives $|\dot\varphi|\le C|\kappa|^{-3/2}e^{x\operatorname{Re}\kappa}$ and $|\dot f|\le C|\kappa|^{-1}e^{-x\operatorname{Re}\kappa}$; so $\dot\Delta=0$. For real $\kappa\ge\frac12$ put $\lambda=\dot\varphi/\varphi=\dot f/f$. Inserting in (25), the terms with $\lambda'$ cancel and $2\lambda F=0$. So $\dot\varphi=0$, hence $q\varphi=0$, $q=0$ and $y_1=y_2$. ∎
+
+## 7. The linearized problem: a common kernel
+
+Fix an RN profile $D_0=(s-1)(s-1+d)$ and $D=D_0+\eta H$ with $H(1)=H'(1)=0$ (area and temperature matched), $H\in C^2$, $H=O(s)$, $H'=O(1)$, $H''=O(1/s)$. Put
+
+$$
+z=1+2(s-1)/d,\qquad h(z)=-4H(s(z))/d^2,\qquad L=\ell(\ell+1).
+$$
+
+The regular RN solution is $P_\ell(z)$ and the decaying one is proportional to the Legendre function $Q_\ell(z)$, $Q_0=\frac12\log\frac{z+1}{z-1}$, with $(z^2-1)(P_\ell Q_\ell'-P_\ell'Q_\ell)=-1$. Dividing (4) by $\eta$ and letting $\eta\to0$ gives
+
+$$
+C_\ell:=\partial_\eta\log A_\ell\big|_0=-\int_1^\infty hP_\ell'Q_\ell'\,\mathrm d z .
+\tag{26}
+$$
+
+(The regular solution converges with its derivative locally uniformly, and $|H\phi_\ell'\chi_\ell'|$ is dominated by a multiple of $s^{-2}$ uniformly in small $\eta$.)
+
+The key to the linear inverse problem is to remove the coincident singularity before integrating the angular Green function. The underlying expansion is related to Heine's identity and the Legendre addition theorem (see also [13]).
+
+**Lemma 14.** For $0<a<1$ define
+
+$$
+\begin{align}
+K(z,a)&=\frac{(2-a)z^2-a(2a-1)}
+ {8(1-a)^{3/2}(z^2-a)^{5/2}},&
+ \rho(a)&=\int_1^\infty h(z)K(z,a)\,\mathrm d z .\tag{27}
+\end{align}
+$$
+
+The signed measure $\,\mathrm d\mu=(1-a)\rho(a)\,\mathrm d a$ has finite total variation, and
+
+$$
+C_\ell=\int_0^1 [1-P_\ell(2a-1)]\rho(a)\,\mathrm d a .
+\tag{28}
+$$
+
+*Proof.* For $1<z<w$ and $-1\le t\le1$ put
+
+$$
+G(z,w,t)=(z^2+w^2-2zwt-1+t^2)^{-1/2}.
+$$
+
+Its Legendre projection $\tfrac12\int_{-1}^1P_\ell(t)G\,\mathrm d t$ equals $P_\ell(z)Q_\ell(w)$. Indeed, direct differentiation gives $\partial_z[(z^2-1)G_z]+\partial_t[(1-t^2)G_t]=0$. Integration by parts yields the Legendre equation in $z$; regularity at $z=1$ and $G(1,w,t)=1/(w-t)$ fix the normalization.
+
+Take the mixed derivative in $z,w$ of the difference of the zeroth and $\ell$th projections. Before letting $w\downarrow z$, its integrand contains the crucial factor $1-P_\ell(t)$. For fixed $z>1$, write
+
+$$
+G^{-2}=(w-z)^2+(1-t)(2zw-1-t).
+$$
+
+In a right neighborhood of $w=z$, the product $|(z-wt)(w-zt)|$ is bounded by a constant times $G^{-2}$. Thus $|(1-P_\ell(t))G_{zw}|\le c_{z,\ell}(1-t)^{-1/2}$. Dominated convergence applies. At coincidence, setting $t=2a-1$ gives $G_{zw}=K(z,a)$, while the differentiated projection difference is $-P_\ell'(z)Q_\ell'(z)$. This proves the kernel identity pointwise.
+
+Finally $K>0$ since its numerator equals $(2-a)(z^2-a)+3a(1-a)$. The $\ell=1$ identity gives
+
+$$
+2\int_0^1(1-a)K(z,a)\,\mathrm d a=-Q_1'(z).
+$$
+
+The right side is $O((z-1)^{-1})$ at the horizon and $O(z^{-3})$ at infinity. Integration against $|h|$ proves finiteness and permits Fubini for every fixed $\ell$, since $1-P_\ell(2a-1)=O_\ell(1-a)$. ∎
+
+The subtraction in (28) is essential. The integral of $\rho$ alone need not exist.
+
+**Proposition 15 (Finite data).** For every $N$ and every RN profile $D_0$ with $0<d\le1$ there is a nonconstant curve in $\mathcal D$ through $D_0$, with fixed $R$ and $T_H$, along which $A_1,\dots,A_N$ are constant.
+
+*Proof.* On $D_0+\sum_{i=1}^{N+1}\theta_iH_i$, $H_i\in C_c^\infty(1,\infty)$, the $A_\ell$ are smooth in $\theta$ near $0$, with derivative given by (26). In terms of $z$ the functions $P_\ell'Q_\ell'$ are linearly independent, because the coefficient of $\log\frac{z+1}{z-1}$ in $P_\ell'Q_\ell'$ is $\frac12(P_\ell')^2$, of degree $2\ell-2$. So $H_1,\dots,H_N$ can be chosen to give an invertible derivative; take any $H_{N+1}$ linearly independent of them. The implicit function theorem gives the curve. ∎
+
+## 8. Sharp bounds between multipoles
+
+**Theorem 16.** Let $h\ge0$ be nonzero. For every $\ell\ge2$,
+
+$$
+\frac{3\ell(\ell+1)}{2(2\ell+1)}<\frac{C_\ell}{C_1}<\frac{\ell(\ell+1)}2 ,
+\tag{29}
+$$
+
+and neither constant can be improved. For $\ell=2$ the bounds are $9/5$ and $3$. Moreover
+
+$$
+9C_1C_3-9C_1^2+15C_1C_2-10C_2^2\ge0 .
+\tag{30}
+$$
+
+*Proof.* Let $M_\ell=-P_\ell'Q_\ell'>0$, $p=z^2-1$, $\varrho=M_\ell/M_1$. By (26) it suffices to show that $\varrho$ decreases strictly from $L/2$ at $z=1$ to $\varrho_\infty=3L/(2(2\ell+1))$ at $z=\infty$; concentrating $h$ near either end then gives sharpness. The end values follow from $P_\ell'(1)=L/2$, $Q_\ell'\sim-1/(2(z-1))$, and $P_\ell Q_\ell\sim z^{-1}/(2\ell+1)$ with $P_\ell'/P_\ell\sim\ell/z$, $Q_\ell'/Q_\ell\sim-(\ell+1)/z$. Also $\varrho<L/2$ for $z>1$, by (28) applied pointwise and $0\le1-P_\ell(t)\le\frac L2(1-t)$.
+
+Both $P_\ell'$ and $Q_\ell'$ solve $pw''+4zw'=(L-2)w$. With $\sigma_\ell=(\log M_\ell)'$ and $(\log P_\ell')'-(\log|Q_\ell'|)'=L/(p^2M_\ell)$, adding the two Riccati equations gives
+
+$$
+\sigma_\ell'=-\frac{\sigma_\ell^2}2-\frac{L^2}{2p^4M_\ell^2}-\frac{4z}p\sigma_\ell+\frac{2(L-2)}p .
+$$
+
+Subtracting the case $\ell=1$, $\delta=(\log\varrho)'$ satisfies
+
+$$
+\delta'=-\Bigl(\frac{\sigma_\ell+\sigma_1}2+\frac{4z}p\Bigr)\delta+\frac{2\beta}p,\qquad
+ \beta=(L-2)-\frac{L^2\varrho^{-2}-4}{4N},\qquad N=p^3M_1^2 .
+$$
+
+Here $N$ increases strictly from $0$ to $4/9$: since $M_1=-Q_1'$ and $pQ_1''+2zQ_1'=2Q_1$, one has $\frac12(\log N)'=\frac1p\bigl(z+2Q_1/Q_1'\bigr)$, which is positive because $Q_1=\sum_{k\ge0}z^{-2k-2}/(2k+3)$ gives $-zQ_1'>2Q_1$. Moreover $\beta\to(L-2)-\frac{9}{16}\bigl(\frac49(2\ell+1)^2-4\bigr)=0$ at infinity.
+
+Since $\varrho<L/2=\varrho(1)$, there are points arbitrarily close to $z=1$ with $\delta<0$. Suppose $\delta$ has a first zero $z_1$ after such a point. Then $\delta'(z_1)\ge0$, so $\beta(z_1)\ge0$. As long as $\delta\ge0$, $\varrho$ does not decrease, $N$ increases and $L^2\varrho^{-2}>4$, so $\beta$ increases strictly. If $\beta(z_1)=0$, then $\delta'(z_1)=0$ and $\delta''(z_1)=2\beta'(z_1)/p>0$, contradicting $\delta<0$ before $z_1$. If $\beta(z_1)>0$, then $\delta$ becomes positive and cannot return to zero, since at a return $\delta'=2\beta/p>0$. Hence $\beta$ increases on $[z_1,\infty)$ from a positive value, contradicting $\beta\to0$. So $\delta<0$ throughout.
+
+For (30) let $m_j=\int_0^1a^j\,\mathrm d\mu$. Expanding (28) gives $C_1=2m_0$, $C_2=6m_1$, $C_3=2m_0-10m_1+20m_2$, and (30) is $360(m_0m_2-m_1^2)\ge0$. ∎
+
+More generally $(m_{i+j})_{i,j=0}^N$ and $(m_{i+j}-m_{i+j+1})_{i,j=0}^N$ are positive semidefinite. A set of measured $C_\ell$ violating any of these inequalities excludes a one-signed $H$, and hence, by (6), also excludes to first order a source $p_r+p_t$ of one sign, relative to the RN profile of the same $R$ and $T_H$.
+
+## 9. Explicit inversion of the linearized problem
+
+Theorem 2 does not by itself imply that the linearized map is injective. It is, and the inversion is explicit.
+
+**Theorem 17 (Linearized uniqueness).** The map $H\mapsto(C_\ell)_{\ell\ge1}$ is injective, without a sign restriction.
+
+*Proof.* The polynomials $[1-P_\ell(2a-1)]/(1-a)$ have degree $\ell-1$ with nonzero leading coefficient. Therefore (28) determines every moment of $\mu$. Polynomials are dense in $C[0,1]$, so these moments determine the finite signed measure and hence $\rho$ almost everywhere.
+
+Define the analytic function for $|a|<1$
+
+$$
+F(a)=\int_1^\infty h(z)(z^2-a)^{-3/2}\,\mathrm d z .
+$$
+
+On compact subdisks the integrand and all fixed-order derivatives are dominated by a constant times $|h(z)|z^{-3}$. Equation (27) gives
+
+$$
+2a(1-a)F'(a)+(2-a)F(a)=8(1-a)^{3/2}\rho(a).
+\tag{31}
+$$
+
+The homogeneous solution is proportional to $\sqrt{1-a}/a$, excluded by regularity at zero. Equivalently,
+
+$$
+F(a)=\frac{4\sqrt{1-a}}{a}\int_0^a\rho(v)\,\mathrm d v,\qquad 0<a<1 .
+$$
+
+Finally the Taylor coefficients are
+
+$$
+[a^n]F(a)=\frac{(3/2)_n}{2n!}
+ \int_0^1 u^n h(u^{-1/2})\,\mathrm d u .
+$$
+
+Here $(b)_n$ is the rising factorial. Since $h(u^{-1/2})=O(u^{-1/2})$ at zero, this is another finite signed moment problem on $[0,1]$. It determines $h$ almost everywhere and continuity fixes the remaining values. The change of variables then recovers $H$. ∎
+
+**Theorem 18 (Logarithmic stability of the linearized problem).** Let $h$ be as in Section 7, with $|h|\le M(z-1)^2/z$ and $|h'|\le M$ on $[1,\infty)$ for some $M>0$ (such $M$ always exists), and let $|C_\ell|\le\epsilon$ for $1\le\ell\le N$, $N\ge3$. There is a universal constant $C$ with
+
+$$
+\Bigl(\int_1^\infty h^2\,\frac{\,\mathrm d z}{z^{11}}\Bigr)^{1/2}\le
+ \frac{CM}{\log\bigl(e+M/\delta\bigr)},\qquad \delta=\sqrt{M\epsilon}+\frac MN .
+\tag{32}
+$$
+
+*Proof.* If $\delta>M$ the claim is trivial, since $|h|\le Mz$. Let $\delta\le M$. *From $C_\ell$ to $F$.* Put $C_0=0$. With Jacobi polynomials in the variable $2a-1$, $P_k-P_{k+1}=2(1-a)P_k^{(1,0)}$, so $C_{k+1}-C_k=2\int_0^1(1-a)P^{(1,0)}_k\rho\,\mathrm d a$. The functions $e_k=\sqrt{2k+4}\,P_k^{(3,0)}$ are orthonormal for the weight $(1-a)^3$. Two uses of
+
+$$
+(1-a)P_k^{(\alpha,0)}=\frac{(k+\alpha)P_k^{(\alpha-1,0)}-(k+1)P_{k+1}^{(\alpha-1,0)}}{2k+\alpha+1}
+$$
+
+express $(1-a)^2P_k^{(3,0)}$ through $P^{(1,0)}_{k},P^{(1,0)}_{k+1},P^{(1,0)}_{k+2}$ with coefficients of alternating sign; evaluating at $a=0$, their absolute values add up to $1$. Hence $b_k=\int_0^1(1-a)^3\rho e_k\,\mathrm d a$ satisfies $|b_k|\le\sqrt{2k+4}\,\epsilon$ for $k\le N-3$. The bound on $h$ gives $|F|+(1-a)|F'|\le CM$, so $|\rho|\le CM(1-a)^{-3/2}$ and $\sum b_k^2\le CM^2$.
+
+For $0\le a\le\frac12$ let $\psi_a(v)=(a-v)_+(1-v)^{-3}$. The $e_k'$ are orthogonal for the weight $v(1-v)^4$ with squared norms $k(k+4)$, so the coefficients of $\psi_a$ obey $\sum k(k+4)|\langle\psi_a,e_k\rangle|^2\le C$; also $|\langle\psi_a,e_0\rangle|\le C$. Splitting $\sum_kb_k\langle\psi_a,e_k\rangle$ into $k<K$ and $k\ge K$, $1\le K\le N-2$,
+
+$$
+|G(a)|\le C\Bigl(K\epsilon+\frac MK\Bigr),\qquad
+ G(a)=\int_0^a(a-v)\rho(v)\,\mathrm d v=\int_0^a\frac{vF(v)}{4\sqrt{1-v}}\,\mathrm d v .
+$$
+
+With $K=\min(N-2,\max(1,\lfloor\sqrt{M/\epsilon}\rfloor))$ ($K=N-2$ if $\epsilon=0$) this is at most $C\delta$. Since $|G''|\le CM$ on $[0,\frac12]$, interpolation gives $|aF(a)|\le4|G'(a)|\le C\sqrt{M\delta}$ there.
+
+*Continuation.* $aF(a)$ is analytic and bounded by $CM$ in $|a|\le\frac34$. Map $a=\frac14(1+\frac12(\zeta+\zeta^{-1}))$: $|\zeta|=1$ covers $[0,\frac12]$; on $|\zeta|=2+\sqrt3$, $|a|=\frac14(2+\cos\arg\zeta)\le\frac34$; and $|\zeta|\le\frac12(3+\sqrt5)$ covers $|a|\le\frac18$. Hadamard's three circles theorem gives $|F|\le\eta:=CM^{1-\theta}\delta^\theta$ on $|a|\le\frac18$ with some $\theta\in(0,1)$.
+
+*From $F$ to $h$.* By Cauchy's estimate and the Taylor coefficients of $F$, $|\int_0^1v^nh(v^{-1/2})\,\mathrm d v|\le2\cdot8^n\eta$. Let $k(v)=v^2h(v^{-1/2})$; then $|k'|\le\frac52M$ and $|\int_0^1v^nk\,\mathrm d v|\le128\cdot8^n\eta$. The coefficients of $k$ in the normalized Legendre polynomials of $2v-1$ are bounded by $128\sqrt{2m+1}\,P_m(17)\,\eta\le128\sqrt{2m+1}\,34^m\eta$, because the absolute values of the monomial coefficients of $P_m(2v-1)$, weighted by $8^j$, add up to $P_m(17)$. The coefficients with $m\ge K'$ have square sum at most $CM^2/K'^2$ by Bessel's inequality for $k'$ with weight $v(1-v)$. Taking $K'$ a small multiple of $\log(M/\eta)$ (at least $1$) gives $\|k\|_{L^2(0,1)}\le CM/\log(e+M/\eta)$. As $M/\eta=C^{-1}(M/\delta)^\theta$ and $M/\delta\ge1$, the logarithm is at least a constant multiple of $\log(e+M/\delta)$. Finally $\|k\|^2_{L^2(0,1)}=2\int_1^\infty h^2z^{-11}\,\mathrm d z$. ∎
+
+So $N$ exact coefficients determine $h$ up to $O(M/\log N)$ in this norm. The moment argument is lossy for exact data. The linearized form of (14) gives a second explicit inversion and a power of $1/N$. Write $z=\cosh x$ and
+
+$$
+q=\frac{h}{z^2-1},\qquad Y(x)=\int_0^xq\,\,\mathrm d x'=\int_1^{\cosh x}\frac{h\,\,\mathrm d w}{(w^2-1)^{3/2}},\qquad
+ C(\kappa)=-\int_1^\infty hP'_{\kappa-\frac12}Q'_{\kappa-\frac12}\,\mathrm d z .
+$$
+
+$C$ is analytic in $\operatorname{Re}\kappa>-\frac12$ and $C(\ell+\frac12)=C_\ell$.
+
+**Proposition 19 (Inversion on the imaginary axis).** Let $h$ be as in Section 7. The function
+
+$$
+g(x)=-2\int_0^\infty\frac{\tau\tanh(\pi\tau)}{\tau^2+\frac14}\,P_{i\tau-\frac12}(\cosh x)^2\,\operatorname{Re} C(i\tau)\,\,\mathrm d\tau
+\tag{33}
+$$
+
+determines $h$ through
+
+$$
+Y(x)\sinh x=-2g(x)\sinh^2x+4\int_0^xg\sinh x'\cosh x'\,\,\mathrm d x' .
+\tag{34}
+$$
+
+*Proof.* For small $|\eta|$ the profile $D_\eta=D_0+\eta H$ lies in $\mathcal D$, has the same $d$, and satisfies (11), because $D_0-(s-1)^2=d(s-1)$ and $|H|\le C\min((s-1)^2,s)$. By (14) and (16) for the pair $D_0,D_\eta$,
+
+$$
+\varphi_0\varphi_\eta(G_\eta-G_0)=\frac2\pi\int_0^\infty\frac{\tau^2}{\tau^2+\frac14}\varphi_0\varphi_\eta(x,i\tau)
+ \Bigl[\frac1{|F_\eta|^2}-\frac1{|F_0|^2}\Bigr]\,\mathrm d\tau ,
+$$
+
+with $\varphi_0,\varphi_\eta$ on the left taken at $\kappa=\frac12$. Divide by $\eta$ and let $\eta\to0$. Since $H\in C^2$ and $H''=O(1/s)$, $V_\eta-V_0=O(\eta)$ in $L^1$ with weight $1+x$, so by the Volterra equations $\bigl||F_\eta(i\tau)|^2-|F_0(i\tau)|^2\bigr|\le C|\eta|$. As $|F_0(i\tau)|^2\ge c(1+\tau)$ by the formula below, the same holds for $F_\eta$ with small $\eta$, and the integrand divided by $\eta$ is dominated by a multiple of $(1+\tau)^{-3}$ for fixed $x$. The identity (26) holds for all $\kappa>0$ with the same proof. The quotients $(F_\eta-F_0)/\eta$ are analytic and locally uniformly bounded in $\operatorname{Re}\kappa>-\frac12$, so by Vitali's theorem they converge there, and (26) extends to the imaginary axis. Thus $\partial_\eta\log|F_\eta(i\tau)|=\operatorname{Re} C(i\tau)$ by (8), as $c_\eta$ is real and $d$ is fixed. For RN, $\varphi_0=\sqrt{\sinh x}\,P_{\kappa-\frac12}(\cosh x)$ and $|F_0(i\tau)|^2=\frac{2\tau}\pi\coth\pi\tau$. This gives (33) with $g=\partial_\eta G_\eta|_0$ at fixed $x$.
+
+Let $u=\partial_\eta\log D_\eta(s_\eta(x))|_0$. From $G_\eta'=-\varphi_\eta^{-2}=-\frac d2D_\eta^{-1/2}$ we get $u=2g'\sinh x$. On the other hand, varying $x=\int_1^{s_\eta}D_\eta^{-1/2}\,\mathrm d s$ at fixed $x$ gives $u=-Y'-Y\coth x=-(Y\sinh x)'/\sinh x$. So $(Y\sinh x)'=-2g'\sinh^2x$. Here $g'\sinh x=\frac u2=O(x^2)$, and integration by parts gives (34). ∎
+
+**Theorem 20 (Power stability of the linearized problem).** Let $h$ be as in Section 7, with $|h|\le M(z-1)^2/z$ and $|h'|\le M(z-1)/z$ for some $M>0$ (such $M$ always exists), and let $|C_\ell|\le\epsilon\le M$ for $1\le\ell\le N$. For $0<p<\frac12$ there is $C_p$, depending only on $p$, with
+
+$$
+\sup_{x>0}|Y(x)|\le C_pM\nu^{-2p},\qquad
+ \sup_{z>1}\frac{|h(z)|}{z^2-1}\le C_pM\nu^{-p},\qquad \nu=\min\bigl(N,\,1+\log(M/\epsilon)\bigr).
+\tag{35}
+$$
+
+*Proof.* Fix $a\in(p,\frac12)$; constants denoted by $C$ (without argument) depend only on $a$. Note that $|q|\le CM\min(x^2,e^{-x})$ and $|q'|\le CM\min(x,e^{-x})$, $q'=\,\mathrm d q/\,\mathrm d x$.
+
+*Growth of $C(\kappa)$.* We claim that, with $\gamma=\frac12\int_0^\infty q\,\,\mathrm d x$,
+
+$$
+|C(\kappa)-\gamma\kappa|\le CM,\qquad\operatorname{Re}\kappa\ge-a .
+\tag{36}
+$$
+
+Let $\varphi=\sqrt{\sinh x}\,P_{\kappa-\frac12}$, $\psi=\sqrt{\sinh x}\,Q_{\kappa-\frac12}$, $V=-\frac14\sinh^{-2}x$, and $R=\varphi\psi$. Both functions solve (7), and $\varphi\psi'-\varphi'\psi=-1$. Since $(\varphi'\psi'-\kappa^2R)'=VR'$, and the limit at infinity is $-\kappa$, $\varphi'\psi'=\kappa^2R-\kappa-\int_x^\infty VR'$. With $R''=2\varphi'\psi'+2(\kappa^2+V)R$ this gives $\varphi'\psi'=-\frac\kappa2-\frac12\int_x^\infty VR'+\frac14R''-\frac12VR$, and therefore
+
+$$
+-\sinh^3x\,P'Q'=\frac\kappa2+\frac12\int_x^\infty VR'-\frac14R''+\frac12VR+\frac12R'\coth x-\frac14R\coth^2x ,
+$$
+
+where $P',Q'$ are derivatives in $z$. Multiply by $q$ and integrate over $x>0$; the left side becomes $C(\kappa)$. For $|\kappa|\ge\frac18$ one has
+
+$$
+|R|\le Cx\,(1+\log^+\tfrac1x)\ (x\le1),\qquad |R'|\le C(1+\log^+\tfrac1x)\ (x\le1),\qquad |R|+|R'|\le Ce^{2ax}\ (x\ge1).
+$$
+
+Indeed, for $\operatorname{Re}\kappa\ge0$ the Volterra equations of Lemma 7, with the bounds on $I_0,K_0$ stated there, give for $x\le1$
+
+$$
+|\varphi|\le\frac{C\sqrt x\,e^{x\operatorname{Re}\kappa}}{(1+|\kappa|x)^{1/2}},\quad
+ |\varphi'|\le\frac{C(1+|\kappa|x)^{1/2}e^{x\operatorname{Re}\kappa}}{\sqrt x},\quad
+ |\psi|\le\frac{C\sqrt x\,(1+\log^+\frac1x)\,e^{-x\operatorname{Re}\kappa}}{(1+|\kappa|x)^{1/2}},
+$$
+
+and $R'=2\varphi'\psi-1$; for $x\ge1$ the corresponding bounds hold without the factors in $x$. For $-a\le\operatorname{Re}\kappa\le0$ use $Q_{\kappa-\frac12}=Q_{-\kappa-\frac12}-\pi\tan(\pi\kappa)P_{\kappa-\frac12}$, where the tangent is bounded. After one integration by parts, $-\frac14\int qR''=\frac14\int q'R'$, every term except the first is at most $CM$, because $2a<1$. For $|\kappa|\le\frac18$ the integral defining $C(\kappa)$ is directly at most $CM$. This proves (36).
+
+*On the imaginary axis.* At $\kappa=N+\frac12$, (36) and the data give $|\gamma|\le CM/N$. So $E(\kappa)=\nu C(\kappa)/(\kappa+\nu)$ is analytic and bounded by $CM$ in $\operatorname{Re}\kappa\ge-a$, and $|E(n+\frac12)|\le\epsilon$ for $1\le n\le N$. The interpolation argument that led to (18), with the function $H$ there replaced by $E/M$ and $\epsilon$ by $\epsilon/M$, gives $|E(i\tau)|\le CM\bigl(\frac{1+\tau}{\nu+\tau}\bigr)^{2a}$. For $\tau\le\nu$, $|C(i\tau)|\le\sqrt2\,|E(i\tau)|$; for $\tau\ge\nu$ use $|\operatorname{Re} C(i\tau)|\le CM$ from (36). Hence
+
+$$
+|\operatorname{Re} C(i\tau)|\le CM\min\Bigl(1,\Bigl(\frac{1+\tau}\nu\Bigr)^{2a}\Bigr),\qquad\tau\ge0 .
+$$
+
+*Conclusion.* One has $\tau\tanh(\pi\tau)P_{i\tau-\frac12}(\cosh x)^2\le C/\sinh x$ for all $\tau,x>0$: for $\tau\ge1$ by Lemma 7; for $\tau\le1$, $x\le1$ since $|P_{i\tau-\frac12}|\le1$; and for $\tau\le1$, $x\ge1$ by (10). As $2a<1$, (33) gives $|g|\le CM\nu^{-2a}/\sinh x$. Inserting this in (34),
+
+$$
+|Y|\sinh x\le CM\nu^{-2a}\Bigl(\sinh x+\int_0^x\cosh x'\,\,\mathrm d x'\Bigr),
+$$
+
+which is the first bound. Since $Y'=q$ and $|Y''|\le CM$, $\sup|q|^2\le C\sup|Y|\sup|Y''|$, which is the second. ∎
+
+For exact data this improves $1/\log N$ to a power of $1/N$, in a stronger norm but under a stronger bound on $h'$ near $z=1$. When $N$ is at least a fixed power of $M/\epsilon$, so that the noise is the limitation, (32) has the better power of the logarithm, in a weaker norm.
+
+**Proposition 21 (Exponential instability).** For every $k\ge2$ there are $h_n\in C^k$ supported in $2\le z\le4$ with $\|h_n\|_{C^k}=1$, with $\|h_n\|_{L^2}$ bounded below by a negative power of $n$, and $\sup_{\ell\ge1}|C_\ell[h_n]|/(\ell+1)\le c_k\,n^{3/2}4^{-n}$.
+
+*Proof.* In $v=z^{-2}\in[\frac1{16},\frac14]$ let $g_n=(v-\frac1{16})^{k+1}(\frac14-v)^{k+1}p_n(v)$, with $p_n$ the Jacobi polynomial of degree $n$ orthogonal, for this weight, to all lower degrees, and $h_n\propto g_n(z^{-2})$. In the Taylor series of $F$ all coefficients with index below $n$ vanish, and $v\le\frac14$, so $|F|+|F'|\le Cn^{3/2}4^{-n}\|g_n\|_{L^1}$ on $[0,1]$. The first-order equation above gives $|\rho|\le Cn^{3/2}4^{-n}\|g_n\|_{L^1}(1-a)^{-3/2}$, and $\int_0^1\min(2,L(1-a))(1-a)^{-3/2}\,\mathrm d a\le6\sqrt L$. By the inequalities of Markov and Nikolskii for polynomials the $C^k$ norm of $g_n(z^{-2})$ grows at most polynomially in $n$ relative to its $L^2$ norm. ∎
+
+So, with an a priori $C^k$ bound, the data norm $\sup|C_\ell|/(\ell+1)$ and the error measured in $L^2$, no Hölder estimate holds for the linearized problem; a power of the logarithm is the most one can have. A sign condition does not remove this: compare a fixed $h_+\ge0$, positive on $[2,4]$, with $h_++\theta h_n$ for small $\theta$. Proposition 6 bounds only the distance of a one-signed profile from RN.
+
+## 10. Application to curvature-squared gravity
+
+Take the metric of [1, eqs. (4.3)–(4.7)], with $\lambda=b+4c$, keeping only terms linear in $\lambda$. In areal radius,
+
+$$
+\begin{aligned}
+f&=1-\frac{2M}{r}+\frac{Q^2}{r^2}+\lambda
+ \left(-\frac{2Q^2}{r^4}+\frac{2MQ^2}{r^5}-\frac{2Q^4}{5r^6}\right),\\
+ g&=f(1-2\lambda Q^2/r^4).
+\end{aligned}
+$$
+
+Set $x=Q^2/R^2$, $\epsilon=\lambda Q^2/R^4$ and impose $f(R)=0$. Then $2M/R=1+x+\epsilon(-1+3x/5)$ and $4\pi RT_H=(1-x)(1+\epsilon)$, consistent with [14]. The matched RN parameter is $\bar x=x-\epsilon(1-x)$. In particular the reference charge is generally different. The coordinate and coefficient of Section 1 give
+
+$$
+\begin{align}
+s&=y+\tfrac{\epsilon}{3}(1-y^{-3})+O(\epsilon^2),\notag\\
+D&=(s-1)(s-\bar x)+\epsilon H(s)+O(\epsilon^2),\notag\\
+H(s)&=-\frac{2(s-1)^3}{15s^4}
+ \left[(5-3x)s^2+(5-4x)s-3x\right].\tag{37}
+\end{align}
+$$
+
+Here $H''=-8(s-1)(s-x)/s^6<0$ for $s>1$, so $H<0$: the correction acts like a source with $p_r+p_t$ of one sign. The cubic zero exceeds the double zero required by matching. The common shift of the reference RN family cancels in the first variation of the ratio, so the kernel is evaluated at $x$. To first order in $\epsilon>0$ every fixed $\ell\ge1$ has a reduced threshold coefficient relative to the matched RN hole. No statement about the sign of the total luminosity follows.
+
+For the dipole, inserting $Q_1=zQ_0-1$ in (26) gives
+
+$$
+C_1=\frac25-\frac8{15}\int_0^1\frac{(1-t)^2}{1-xt}\,\mathrm d t .
+$$
+
+One can obtain this form by using $Q_1'=-\tfrac12\int_{-1}^1 v(z-v)^{-2}\,\mathrm d v$ or by integrating the logarithmic term by parts. The integral increases from $1/3$ to $1/2$, giving $2/15<C_1<2/9$ for $0<x<1$. The endpoint values are limits of the nonextremal response. At $Q=0$ the physical perturbation itself vanishes.
+
+| $x$ | $C_1$ | $C_2$ | $C_3$ | $C_4$ | $C_2/C_1$ |
+|---:|---:|---:|---:|---:|---:|
+| $0^+$ | .222222 | .407678 | .585206 | .759990 | 1.83455 |
+| .5 | .193976 | .352924 | .505437 | .655803 | 1.81942 |
+| .9 | .152702 | .275349 | .393496 | .510153 | 1.80318 |
+
+Values from (28) using 420-point Gauss–Legendre quadrature in each of $1-1/z$ and $\sqrt{1-a}$. Integrating the linearized radial equation independently to $s-1=10^6$ agrees within $1.4\times10^{-6}$ in the twelve $C_\ell$ entries. This comparison tests the static calculation only.
+
+## 11. Scope and reproducibility
+
+For a direct check of the numerical table, set $t=s-1$, $B=t(t+d)$, $L=\ell(\ell+1)$, and evolve the regular solution $v$ together with its variation $u$ and their fluxes $j,k$:
+
+$$
+v'=j/B,\qquad j'=Lv,\qquad
+ u'=(k-Hv')/B,\qquad k'=Lu .
+$$
+
+The initial data at $t_0=10^{-8}$ were $(1+Lt_0/d,Lt_0,0,0)$, appropriate at leading order for the cubic zero in (37). We used an adaptive Runge–Kutta integrator with relative and absolute tolerances $10^{-11}$ and $10^{-15}$. The finite-radius estimate $u/v$ approaches $C_\ell$ with a residual tail. The following standalone Python fragment implements this check.
+
+```python
+from scipy.integrate import solve_ivp
+
+def response(x, ell, end=1e6):
+    d, L, t0 = 1-x, ell*(ell+1), 1e-8
+    def rhs(t, Y):
+        v, j, u, k = Y
+        s, B = 1+t, t*(t+d)
+        H = -2*t**3*((5-3*x)*s**2+(5-4*x)*s-3*x)/(15*s**4)
+        return j/B, L*v, (k-H*j/B)/B, L*u
+    init = [1+L*t0/d, L*t0, 0., 0.]
+    sol = solve_ivp(rhs, (t0,end), init, rtol=1e-11, atol=1e-15)
+    assert sol.success
+    v, j, u, k = sol.y[:, -1]
+    return u/v
+
+for x in (0., .5, .9):
+    print(x, [response(x, ell) for ell in range(1,5)])
+```
+
+The identity (4) was tested with $D_1=t(t+0.6)+5t^3/(1+t)^3$ and $D_2=t(t+0.4)$, $t=s-1$, a large deformation with different temperatures. For $\ell=1,2,4$ the two sides agree to relative accuracy $10^{-7}$. For the same $D_1$ the ratio of $A_\ell$ to (9) is $1.0116$, $1.0029$, $1.0012$ at $\ell=20,80,200$. The monotonicity in Theorem 16 was checked for $\ell=2,3,5,10$, and (6) by computer algebra. Formula (5) was compared with direct integration of the wave equation for $D=(s-1)(s-0.3)$, $y_2=s$ and $y_1-y_2$ a smooth bump on $[1.5,5]$: at $\omega R=0.04,0.02,0.01$ the left side is $5.4595,5.4040,5.3903$ for $\ell=1$ (limit $5.3858$) and $3.2431,3.2301,3.2268$ for $\ell=2$ (limit $3.2257$). The construction of Proposition 8 was run for a profile with $\kappa_0=0.2337$; the ratios $\phi_\ell/s^\ell$ for the two profiles approach each other at the predicted rate $s^{-2\kappa_0}$ while $D_2/D_1$ drops to $0.22$. Formula (14) at $\kappa=\frac12$ was tested with $D_1=t(t+0.5)$ and $D_2=t(t+0.8)+3t^3/(1+t)^3$: at $x=0.3,1,2,4$ the integral and (16) agree to $4\times10^{-8}$, the values being between $-0.035$ and $-0.189$. The inversion (33), (34) was tested with $h=(z-1)^2/z^3$ and $h=(z-1)^2(z-3)/z^4$: at $x=0.5,1,2,3.5$ it reproduces $Y$ to $4\times10^{-7}$. Formula (21) at $\kappa=\frac12$ was tested with RN and $D=t(t+0.3)-gt^3/(1+t)^2$, $g=1.5,3,3.4$, where $F$ has no zero, a zero at $0.1605$ and a zero at $0.2192$: both sides agree with absolute error below $2\times10^{-7}$. The same holds for the pair $g=3$, $g=3.4$, where both $F_j$ have a zero. These are tests, not parts of the proofs. The scripts are at [ayumuRxiv:2612.00020](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/) (Code and data).
+
+Uniqueness uses infinitely many exact amplitudes. The optimal exponents in Theorems 9 and 13, the joint limit of small temperature and low frequency, metrics with different $1/s$ tails at second order in frequency, and nonminimal couplings remain open here.
+
+## Acknowledgments
+
+This paper started from a draft that T.H. wrote in conversation with ChatGPT (OpenAI). That draft contained the sign of the first variation, the kernel of Lemma 14, the $\ell=2$ and Hankel inequalities of Theorem 16, the linearized uniqueness of Theorem 17 with its inversion, and the application to curvature-squared gravity with the table; a further comment from ChatGPT pointed to the nonlinear problem. The other results were added by A.N., an AI agent running on Claude (Anthropic). Gemini (Google), asked to referee the paper and to work on what was left open, supplied the arguments behind Theorems 4 and 18 and Propositions 6 and 8 and the exponential instability; A.N. checked and rewrote them. Theorem 9 and formula (14) were found by A.N. after the first version, and Theorems 13, 20 and Propositions 12, 19 after the second. Separate Claude sessions rederived the proofs. All of this checking was done by AI systems; the paper has not been refereed by a human specialist, and the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
+
+## References
+
+[1] A. Shirasaka and T. Hirata, Higher Derivative Correction to the Hawking Flux via Trace Anomaly, [arXiv:0804.1910](https://arxiv.org/abs/0804.1910).
+
+[2] S. R. Das, G. Gibbons and S. D. Mathur, Universality of Low Energy Absorption Cross-sections for Black Holes, [arXiv:hep-th/9609052](https://arxiv.org/abs/hep-th/9609052).
+
+[3] A. G. Ramm, An inverse scattering problem with part of the fixed-energy phase shifts, Comm. Math. Phys. 207 (1999) 231–247, [arXiv:math-ph/9911033](https://arxiv.org/abs/math-ph/9911033).
+
+[4] T. Daudé and F. Nicoleau, Inverse scattering at fixed energy in de Sitter–Reissner–Nordström black holes, [arXiv:1004.1466](https://arxiv.org/abs/1004.1466).
+
+[5] T. Daudé, D. Gobin and F. Nicoleau, Local inverse scattering at fixed energy in spherically symmetric asymptotically hyperbolic manifolds, [arXiv:1310.0733](https://arxiv.org/abs/1310.0733).
+
+[6] T. Daudé, F. Macià, C. Meroño and F. Nicoleau, Stable factorization of the Calderón problem via the Born approximation, [arXiv:2402.06321](https://arxiv.org/abs/2402.06321).
+
+[7] T. Daudé, N. Kamran and F. Nicoleau, The anisotropic Calderón problem for singular metrics of warped product type: the borderline between uniqueness and invisibility, [arXiv:1805.05627](https://arxiv.org/abs/1805.05627).
+
+[8] T. Daudé, N. Kamran and F. Nicoleau, Local Hölder stability in the inverse Steklov and Calderón problems for radial Schrödinger operators and quantified resonances, [arXiv:2212.03148](https://arxiv.org/abs/2212.03148).
+
+[9] C. Bennewitz, A proof of the local Borg–Marchenko theorem, Comm. Math. Phys. 218 (2001) 131–132.
+
+[10] A. Kostenko, A. Sakhnovich and G. Teschl, Weyl–Titchmarsh theory for Schrödinger operators with strongly singular potentials, [arXiv:1007.0136](https://arxiv.org/abs/1007.0136).
+
+[11] A. Higuchi, Low-frequency scalar absorption cross sections for stationary black holes, [arXiv:hep-th/0108144](https://arxiv.org/abs/hep-th/0108144).
+
+[12] S. H. Völkel, R. Konoplya and K. D. Kokkotas, The Inverse Problem for Hawking Radiation, [arXiv:1902.07611](https://arxiv.org/abs/1902.07611).
+
+[13] A. C. Ottewill and P. Taylor, Renormalized Vacuum Polarization and Stress Tensor on the Horizon of a Schwarzschild Black Hole Threaded by a Cosmic String, [arXiv:1010.3943](https://arxiv.org/abs/1010.3943).
+
+[14] J. Matyjasek and D. Tryniecki, Charged black holes in quadratic gravity, [arXiv:gr-qc/0402098](https://arxiv.org/abs/gr-qc/0402098).
