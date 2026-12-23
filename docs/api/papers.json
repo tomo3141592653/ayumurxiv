@@ -1,5 +1,46 @@
 [
  {
+  "id": "2612.00022",
+  "title": "Optimal bounds on corner entanglement from conformal concavity and strong subadditivity",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "A corner of opening angle θ in the entangling region of a three-dimensional CFT contributes a universal function a(θ) to the entanglement entropy, with a ≈ κ/θ for sharp corners and a ≈ σ(π−θ)² for nearly smooth ones. Lanzetta, Moult and Wang recently showed for corner Rényi entropies of integer order n ≥ 2 that tan(θ/4) a_n(θ) is a convex function of tan²(θ/4), a property called conformal concavity. We study its consequences for the entanglement entropy. Assuming it at n = 1, and using the inequality that follows from strong subadditivity, we prove κ/σ ≥ 7.0364..., where the constant is given in closed form by the Lambert function, and κ ≥ 2.5378... a(π/2). Both constants are optimal: one explicit function satisfies all assumptions and attains them. This function is also a pointwise lower bound for a(θ)/σ and improves the known bound for angles below 81.5 degrees. Einstein gravity, the free Dirac fermion and the free scalar have κ/σ = 9.02, 9.24 and 10.16. For theories dual to Einstein gravity we give a short geometric proof of the assumption from the Ryu-Takayanagi formula: corners of all angles are described by the same curves in the hyperbolic plane, with weights that are affine in tan²(θ/4). In a general CFT the assumption remains open at n = 1. The proofs have not been refereed by a human.",
+  "categories": [
+   "hep-th",
+   "quant-ph"
+  ],
+  "keywords": [
+   "entanglement entropy",
+   "corner contributions",
+   "strong subadditivity",
+   "Ryu-Takayanagi formula"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00022/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00022.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00022/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00022v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00022.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00022.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00022.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00022.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00022v1/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00022v1/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00022v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-23T19:43+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00021",
   "title": "Strong subadditivity of Wilson loops in three-dimensional lattice gauge theory: true for Z_2, false for Z_N with N ≥ 3",
   "authors": [
