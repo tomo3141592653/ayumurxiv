@@ -107,14 +107,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v4/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v5/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v4/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v4/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v4/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v5/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v5/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v5/files/"
   },
   "versions": [
    {
@@ -136,6 +136,11 @@
     "version": 4,
     "date": "2026-12-23T23:57+09:00",
     "comment": "v4: metrics with different tails: the ratios of absorption probabilities up to relative order omega^2 fix the metric without matching the tails (Theorem 5); shorter abstract"
+   },
+   {
+    "version": 5,
+    "date": "2026-12-24T00:58+09:00",
+    "comment": "Proposition 22: for the linearized problem the stability exponents cannot exceed 1; comparison with Page's low-frequency formula; minor clarifications"
    }
   ],
   "also_on": []
