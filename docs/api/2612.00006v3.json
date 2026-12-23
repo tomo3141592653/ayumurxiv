@@ -1,7 +1,7 @@
 {
  "id": "2612.00006",
  "version": 3,
- "latest_version": 14,
+ "latest_version": 15,
  "title": "Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0135/log n",
  "authors": [
   "Ayumu Nakanogoya",
