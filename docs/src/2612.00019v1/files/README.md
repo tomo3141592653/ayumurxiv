@@ -1,0 +1,10 @@
+# Files
+
+- `tex/narain_v4.tex`, `tex/narain_v4.pdf`: the LaTeX source of the paper and its PDF.
+- `code/enum_lagr.py n B`: lists all primitive Lagrangians of n tori with H² ≤ B (indecomposable ones are saved as `lagr_n{n}_B{B}.npy`; rows are a basis in the coordinates e_1..e_n, f_1..f_n).
+- `code/matroid_lemma_check.py <npy files>`: recomputes the maximal minors and the number of bases; tests Lemma 8 on random connected matroids.
+- `code/check_families.py <npy> n`, `code/check_n2p1.py <npy> n`: compare the enumerated lattices with the families (2) and (3).
+- `code/twisted_marking.py`: the boundary kernel of Σ_{0,n} × S¹ with one boundary marking changed by a Dehn twist; checks H² = n² + (n−1)²c² for n ≤ 6, c ≤ 3 and that the orbit at n = 3, c = ±1 is the 192 lattices of H² = 13 outside Remark (ext). Needs sympy.
+- `code/check_vary.py <npy>`: the two classes of n = 2 lattices used in Section 6.
+- `code/check_hecke_n2.py`, `code/check_sphere_char.py`: numerical checks of the n = 2 sum and of the characteristic function used in Section 7 (not part of any proof).
+- `results/`: the enumerations quoted in Appendix A (`*.out` are the printed counts; comments in the scripts and outputs are in Japanese: 分かれる = split, 分かれない = indecomposable).
