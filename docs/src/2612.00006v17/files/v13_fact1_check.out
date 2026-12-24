@@ -1,0 +1,34 @@
+== Part 1: exponent inequalities (exact, affine in theta) ==
+OK   p1 > p2  : e1 - e2                 = e/2  (in eps)   value at theta=0: 1/60, at theta=1/3: 0
+OK   p2 > p3  : e2 - e3                 = 4*e  (in eps)   value at theta=0: 2/15, at theta=1/3: 0
+OK   p3 > n^theta : e3 - theta          = 7*e  (in eps)   value at theta=0: 7/30, at theta=1/3: 0
+OK   p1 <= sqrt n : 1/2 - e1            = 1/6 - 3*e/2  (in eps)   value at theta=0: 7/60, at theta=1/3: 1/6
+OK   p1p2p3 <= n : 1 - (e1+e2+e3)       = e/2  (in eps)   value at theta=0: 1/60, at theta=1/3: 0
+OK   p1 p2^2 > n : e1 + 2e2 - 1         = 7*e/2  (in eps)   value at theta=0: 7/60, at theta=1/3: 0
+OK   p1p2 > sqrt n : e1+e2-1/2          = 5*e/2 + 1/6  (in eps)   value at theta=0: 1/4, at theta=1/3: 1/6
+OK   p1p3 > sqrt n : e1+e3-1/2          = 1/6 - 3*e/2  (in eps)   value at theta=0: 7/60, at theta=1/3: 1/6
+OK   p2p3 > sqrt n : e2+e3-1/2          = 1/6 - 2*e  (in eps)   value at theta=0: 1/10, at theta=1/3: 1/6
+OK   p1 p3^2 <= n : 1 - e1 - 2e3        = 9*e/2  (in eps)   value at theta=0: 3/20, at theta=1/3: 0
+OK   p2 p3^2 <= n : 1 - e2 - 2e3        = 5*e  (in eps)   value at theta=0: 1/6, at theta=1/3: 0
+  smallest margins: eps/2 (p1 > p2 and p1p2p3 <= n); every other margin is >= 7eps/2 or >= 1/6 - 2eps
+
+== Part 2: concrete primes, n = 10^600 ==
+OK   theta=3/10   eps=0.00333  p_i ~ 10^(203.00, 202.00, 194.00); frakd(m)=p1p2: True; D-rows dividing m: 3 -> Psi(m) >= 3
+OK   theta=1/4    eps=0.00833  p_i ~ 10^(207.50, 205.00, 185.00); frakd(m)=p1p2: True; D-rows dividing m: 3 -> Psi(m) >= 3
+OK   theta=1/5    eps=0.01333  p_i ~ 10^(212.00, 208.00, 176.00); frakd(m)=p1p2: True; D-rows dividing m: 3 -> Psi(m) >= 3
+OK   theta=1/10   eps=0.02333  p_i ~ 10^(221.00, 214.00, 158.00); frakd(m)=p1p2: True; D-rows dividing m: 3 -> Psi(m) >= 3
+OK   theta=33/100 eps=0.00033  p_i ~ 10^(200.30, 200.20, 199.40); frakd(m)=p1p2: True; D-rows dividing m: 3 -> Psi(m) >= 3
+
+== Part 3: brute force for small n ==
+OK   n=1000000, theta=1/3: |T| = 72225, members failing (ii) or iota=2: 0
+OK   n=3000000, theta=1/3: |T| = 218094, members failing (ii) or iota=2: 0
+OK   n=3000000, theta=2/5: |T| = 61771, members failing (ii) or iota=2: 0
+OK   n=3000000, theta=9/20: |T| = 12489, members failing (ii) or iota=2: 0
+INFO n=3000000, theta=3/10: |T| = 342194, members NOT in (ii): 38139  (expected > 0 for theta < 1/3)
+INFO n=3000000, theta=1/4: |T| = 543600, members NOT in (ii): 197740  (expected > 0 for theta < 1/3)
+
+INFO n=1e+07, theta=13/50: obstruction triples found: 20402; example (p1,p2,p3)=(1987, 71, 67), frakd(m)=141077==p1p2: True, pairwise products > sqrt n: True
+INFO n=1e+09, theta=3/10: obstruction triples found: 198182; example (p1,p2,p3)=(3863, 509, 503), frakd(m)=1966267==p1p2: True, pairwise products > sqrt n: True
+INFO n=1e+12, theta=3/10: obstruction triples found: 1305616+; example (p1,p2,p3)=(62473, 4001, 3989), frakd(m)=249954473==p1p2: True, pairwise products > sqrt n: True
+
+ALL CHECKS PASSED

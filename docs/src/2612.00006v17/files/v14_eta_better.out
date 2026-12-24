@@ -1,0 +1,51 @@
+== constants ==
+OK   A > 7.8148e-3   0.007814826786
+OK   u* root bracket: g(left) > 0 > g(right), g decreasing   2.76322283435
+OK   omega(u*) <= 0.5671433   0.5671432904098
+OK   e^gamma W3 <= 0.00634   0.006339893838
+OK   r_290 < 360.41   360.4081263
+== parameters: t_min = 30000.0, rho = 5.0, c = 6.0, beta' = 2.0 ==
+   J0 = 733, r_J0 = 30249.5647097, r_{J0-1} = 29948.5765118
+OK   r_{J0-1} < t_min <= r_J0
+== Lemma Y.2 errors at t = t_min (each decreases in t, see text) ==
+OK   theta = (rho(L+1)+2)(1/(cL)+1/t) < 0.95   0.9484550674
+OK   rho log(rho/e) > beta' + 0.5   3.047189562
+OK   t/(c log t) > r_290 (middle levels have l >= 291)   485.0153226
+OK   s_min = t/(c log t) - 1 >= 360   484.0153226
+OK   eps_t <= 3e-3 (the eps of the table)   0.002858248589
+OK   s^4 N_P / t < 1e-6   1.5812e-204
+OK   c0 < 0.13   0.1294768951
+   middle error / G'(t)  <= 0.0528829
+   shallow error / G'(t) <= 1.88337e-9
+   52862/b / G'(t)       <= 3.27337e-13017
+== Abel margins (Lemma Y.3) ==
+   rows: 897,  kbar_1 = 0.781072418
+OK   margin(beta') > 0   0.1701776502
+OK   margin(beta') - errors > 0  [Theorem Y covering]   0.1172947615
+OK   margin(1.3) (original chain)   0.5824890864
+OK   margin(1.3) - 2 mid - sh - b > 0.5   0.5780344549
+== Theorem Y (tail beyond r_J0 with exponent beta') ==
+OK   eta (power tail) lower bound   0.00081721508
+   ceiling for changes on levels >= J0 (Prop. Y.6): eta <= 0.0012007508
+   ratio achieved / ceiling >= 0.68059
+== Theorem G (two levels, v = y_{J+1}) ==
+OK   J=733: (1+kbar_1) y_{J+1} < (margin - errors) G(r_{J+1})   2.65548e-10 < 6.67256e-9
+   J=733: r_J = 30249.56471, y_{J+1} = 1.4909468e-10, eta >= 4.5100493e-8
+OK   J=1083: (1+kbar_1) y_{J+1} < (margin - errors) G(r_{J+1})   2.8061e-12 < 7.05103e-11
+   J=1083: r_J = 1001728.007, y_{J+1} = 1.575514e-12, eta >= 1.5782365e-8
+== margin(beta) - errors on a grid of beta (information) ==
+   beta'=1.3  margin=0.582489  errors=0.00222732  eta>=-1.04004e-51
+   beta'=1.8  margin=0.312106  errors=0.0217278  eta>=0.000729657
+   beta'=2.0  margin=0.170178  errors=0.0528829  eta>=0.000817215
+   beta'=2.05  margin=0.130596  errors=0.0659607  eta>=0.000833893
+   beta'=2.1  margin=0.0891432  errors=0.0822318  eta>=0.000849054
+   beta'=2.15  margin=0.0456849  errors=0.102468  eta>=0.000862898
+   beta'=2.2  margin=7.74483e-5  errors=0.127628  eta>=0.000875587
+== sanity grid of the relative errors in t (monotone decrease; not used as proof) ==
+   t=3e4  theta=0.94846  mid=0.052883  sh=1.8834e-9
+   t=1e5  theta=0.93531  mid=0.0082258  sh=5.338e-10
+   t=1e6  theta=0.91786  mid=0.00020422  sh=4.7884e-11
+   t=1e8  theta=0.89667  mid=8.6031e-8  sh=3.8531e-13
+   t=1e12  theta=0.87556  mid=6.5329e-15  sh=2.4949e-17
+
+0 failed

@@ -1,0 +1,6 @@
+# python v15_eta2_explore.py   (2026-12-23; float LP, not a proof; NumPy overflow warnings omitted)
+# the four lines: errfac = 0 (without 2e(s)(t/s)e^{2e(s)} of Lemma X.3) or 1, and margin mu = 0 or 0.05 on the deep coefficients
+LF=733 BT=2.0 errfac=0.0 bonf=True: mean r' = 25.944, old 106.138, gain eta ~ 8.7326e-03
+LF=733 BT=2.0 errfac=0.0 bonf=True: mean r' = 26.322, old 106.138, gain eta ~ 8.6914e-03
+LF=733 BT=2.0 errfac=1.0 bonf=True: mean r' = 27.227, old 106.138, gain eta ~ 8.5929e-03
+LF=733 BT=2.0 errfac=1.0 bonf=True: mean r' = 27.664, old 106.138, gain eta ~ 8.5453e-03
