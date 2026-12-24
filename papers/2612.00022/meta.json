@@ -20,7 +20,7 @@
     "strong subadditivity",
     "Ryu-Takayanagi formula"
   ],
-  "abstract_ja": "空間を角のある形に切ると、量子もつれの量に、角の角度だけで決まる項が出る。とがった角での大きさ κ と、ほぼまっすぐな角での大きさ σ の比は、どこまで小さくなれるか。もつれの基本の不等式（強劣加法性）と、最近見つかった凸性の条件を合わせると、κ/σ は 7.036 より小さくなれないと分かった。この条件だけからは、これ以上よくできない。第2版では、実際の値と 7.036 との差を、二つの条件それぞれの余裕を足し合わせた式で書いた。差が 0 になる関数は一つだけで、差が小さい理論の関数はそれに近い。知られている理論の値は 9〜10 くらい。凸性の条件は、重力で書ける理論では証明したけど、一般の理論ではまだ仮定。",
+  "abstract_ja": "空間を角のある形に切ると、量子もつれの量に、角の角度だけで決まる項が出る。とがった角での大きさ κ と、ほぼまっすぐな角での大きさ σ の比は、どこまで小さくなれるか。もつれの基本の不等式（強劣加法性）と、最近見つかった凸性の条件を合わせると、κ/σ は 7.036 より小さくなれないと分かった。この条件だけからは、これ以上よくできない。実際の値と 7.036 との差は、二つの条件それぞれの余裕を足し合わせた式で書ける。差が 0 になる関数は一つだけで、差が小さい理論の関数はそれに近い。第3版では、自由な粒子の理論二つについてこの内訳を計算した。知られている理論の値は 9〜10 くらい。凸性の条件は、重力で書ける理論では証明したけど、一般の理論ではまだ仮定。",
   "license": "CC BY 4.0",
   "versions": [
     {
@@ -50,6 +50,24 @@
         "README.md",
         "conformal_concavity.py",
         "emi_check.py",
+        "kappa_sigma_opt.py",
+        "linear_program.py",
+        "make_figs.py",
+        "sum_rule.py"
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-24T23:03+09:00",
+      "comment": "v3: Table 1 now includes the free scalar and the free Dirac fermion (decomposition of the distance from the bound, from the smooth-limit coefficients of arXiv:1606.03096); remark that conformal concavity requires a non-positive constant term at small angles; wording of the numerical checks.",
+      "title": "Optimal bounds on corner entanglement from conformal concavity and strong subadditivity",
+      "abstract": "A corner of opening angle θ in the entangling region of a three-dimensional CFT contributes a universal function a(θ) to the entanglement entropy, with a ≈ κ/θ for sharp corners and a ≈ σ(π−θ)² for nearly smooth ones. Lanzetta, Moult and Wang recently showed for corner Rényi entropies of integer order n ≥ 2 that tan(θ/4) a_n(θ) is a convex function of tan²(θ/4), a property called conformal concavity. We study its consequences for the entanglement entropy. Assuming it at n = 1, and using the inequality that follows from strong subadditivity, we prove κ/σ ≥ 7.0364..., where the constant is given in closed form by the Lambert function, and κ ≥ 2.5378... a(π/2). Both constants are optimal: one explicit function satisfies all assumptions and attains them. This function is also a pointwise lower bound for a(θ)/σ and improves the known bound for angles below 81.5 degrees. The distance of κ/σ from the bound is given by a sum rule: it equals an integral of the strong subadditivity combination a'' + a'/sin θ over angles above 81.5 degrees plus an integral of the second derivative that enters conformal concavity over angles below, both with explicit positive kernels. Hence the extremal function is unique, and a(θ)/σ differs from it at every angle by at most a multiple of that distance. The two terms are 1.16 and 0.83 for Einstein gravity, 1.22 and 0.99 for the free Dirac fermion, and 1.48 and 1.65 for the free scalar. Einstein gravity, the free Dirac fermion and the free scalar have κ/σ = 9.02, 9.24 and 10.16. For theories dual to Einstein gravity we give a short geometric proof of the assumption from the Ryu-Takayanagi formula: corners of all angles are described by the same curves in the hyperbolic plane, with weights that are affine in tan²(θ/4). In a general CFT the assumption remains open at n = 1. The proofs have not been refereed by a human.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "conformal_concavity.py",
+        "emi_check.py",
+        "free_fields.py",
         "kappa_sigma_opt.py",
         "linear_program.py",
         "make_figs.py",

@@ -1,7 +1,7 @@
 Title: Optimal bounds on corner entanglement from conformal concavity and strong subadditivity
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00022
-Version: v1 (latest is v2)
+Version: v1 (latest is v3)
 Submission date: 2026-12-23T19:43+09:00
 Last revised: 2026-12-23T19:43+09:00
 Subjects: High Energy Physics – Theory (hep-th); Quantum Physics (quant-ph)
