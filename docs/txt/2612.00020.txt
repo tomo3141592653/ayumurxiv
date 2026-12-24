@@ -1,16 +1,16 @@
 Title: What low-frequency absorption knows about a spherical black hole: uniqueness, sharp multipole bounds, and corrections to general relativity
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00020
-Version: v13 (latest)
+Version: v14 (latest)
 Submission date: 2026-12-23T19:01+09:00
-Last revised: 2026-12-24T21:01+09:00
+Last revised: 2026-12-25T08:15+09:00
 Subjects: Mathematical Physics (math-ph); General Relativity and Quantum Cosmology (gr-qc)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v13/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v13/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v13/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v14/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v14/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v14/files/
 
 ========================================================================
 
@@ -373,7 +373,7 @@ $$
 \alpha=\frac{1-\gamma m}{(1-m)^{\gamma}}-1>0,\qquad m=\frac{\rho_-}{\rho_+},\quad 0<\gamma<1 .
 $$
 
-The equation $D''=2$ has another meaning. Charalambous, Dubovsky and Ivanov [17] ask when the static scalar equation of a spherical black hole $f_t,f_r$ has an $SL(2,\mathbb R)$ symmetry in their near zone, for a minimally coupled scalar, which forces the static Love numbers to vanish. With $\Delta_t=r^2f_t$, $\Delta_r=r^2f_r$ their condition is $\frac{\Delta_r}{\Delta_t}\Delta_t''+\frac12\Delta_t'(\Delta_r/\Delta_t)'=2$ (primes for $\,\mathrm d/\,\mathrm d r$). In the variable $s$ this is $D''(s)=2$; that $\Delta_t$ is then a quadratic polynomial in such a variable, and that the STU black holes of supergravity satisfy the condition, is noted in [18]. So in Einstein gravity the symmetry is present exactly when $p_r+p_t=0$, and it is then present for all the holes of Proposition 13.
+The equation $D''=2$ has another meaning. Charalambous, Dubovsky and Ivanov [17] ask when the static scalar equation of a spherical black hole $f_t,f_r$ has an $SL(2,\mathbb R)$ symmetry in their near zone, for a minimally coupled scalar, which forces the static Love numbers to vanish. With $\Delta_t=r^2f_t$, $\Delta_r=r^2f_r$ their condition is $\frac{\Delta_r}{\Delta_t}\Delta_t''+\frac12\Delta_t'(\Delta_r/\Delta_t)'=2$ (primes for $\,\mathrm d/\,\mathrm d r$). In the variable $s$ this is $D''(s)=2$; that $\Delta_t$ is then a quadratic polynomial in such a variable, and that the STU black holes of supergravity satisfy the condition, is noted in [18, Sections 5.8 and 7.10, eqs. (5.8.13), (7.10.27)]. So in Einstein gravity the symmetry is present exactly when $p_r+p_t=0$, and it is then present for all the holes of Proposition 13.
 
 **Corrections of the Schwarzschild metric.** Terms quadratic in the Ricci tensor do not change a vacuum metric to first order, and the Gauss–Bonnet term is a total derivative. Terms linear in the Ricci tensor, which start at cubic order, can be removed by a field redefinition, but this changes the metric to which the test scalar couples; we set them to zero. (The term $\lambda\mathcal RR_{abcd}R^{abcd}$ alone would give $C_2/C_1=1.9136$.) We take the actions $\int\!\sqrt{-g}\,(\mathcal R+\mathcal L)$ (signature $-{+}{+}{+}$, $\mathcal R$ the Ricci scalar) with
 
@@ -836,7 +836,7 @@ for x in (0., .5, .9):
     print(x, [response(x, ell) for ell in range(1,5)])
 ```
 
-The identity (4) was tested with $D_1=t(t+0.6)+5t^3/(1+t)^3$ and $D_2=t(t+0.4)$, $t=s-1$, a large deformation with different temperatures. For $\ell=1,2,4$ the two sides agree to relative accuracy $10^{-7}$. For the same $D_1$ the ratio of $A_\ell$ to (30) is $1.0116$, $1.0029$, $1.0012$ at $\ell=20,80,200$. The monotonicity in Theorem 10 was checked for $\ell=2,3,5,10$, and (8) by computer algebra. Formula (5) was compared with direct integration of the wave equation for $D=(s-1)(s-0.3)$, $y_2=s$ and $y_1-y_2$ a smooth bump on $[1.5,5]$: at $\omega R=0.04,0.02,0.01$ the left side is $5.4595,5.4040,5.3903$ for $\ell=1$ (limit $5.3858$) and $3.2431,3.2301,3.2268$ for $\ell=2$ (limit $3.2257$). For Theorem 5, direct integration with the same $D$, $y_2=s$ and $y_1=s+0.3(1-1/s)$ gives for the left side of (6), extrapolated from $\omega R=0.005,0.0025$, the values $1.896,1.889,1.887$ for $\ell=0,1,2$ (limit $1.885$); with $y_1=s+0.4(s^{-1}-s^{-2})$ the slope of the relative difference over $(\omega R)^2$ in $\log\frac1{\omega R}$ between the same two frequencies is $3.197,1.065,0.6395$ (limits $3.2,1.0667,0.64$). The construction of Proposition 21 was run for a profile with $\kappa_0=0.2337$; the ratios $\phi_\ell/s^\ell$ for the two profiles approach each other at the predicted rate $s^{-2\kappa_0}$ while $D_2/D_1$ drops to $0.22$. Formula (38) at $\kappa=\frac12$ was tested with $D_1=t(t+0.5)$ and $D_2=t(t+0.8)+3t^3/(1+t)^3$: at $x=0.3,1,2,4$ the integral and (40) agree to $4\times10^{-8}$, the values being between $-0.035$ and $-0.189$. The inversion (61), (62) was tested with $h=(z-1)^2/z^3$ and $h=(z-1)^2(z-3)/z^4$: at $x=0.5,1,2,3.5$ it reproduces $Y$ to $4\times10^{-7}$. The construction of Proposition 33 was run for $N=2,4,8,16$ with one choice of the $b_j$: $N\sup|Y|$ and $N\sup|q|$ are constant to $1\%$, and the constants in the bounds on $q,q'$ do not grow. Formula (42) at $\kappa=\frac12$ was tested with RN and $D=t(t+0.3)-gt^3/(1+t)^2$, $g=1.5,3,3.4$, where $F$ has no zero, a zero at $0.1605$ and a zero at $0.2192$: both sides agree with absolute error below $2\times10^{-7}$. The same holds for the pair $g=3$, $g=3.4$, where both $F_j$ have a zero. For Theorem 32 we tested (67), (71), (72), the Laplace transform of $T_x$, both formulas in (70), and the bounds (74). For $0.1\le x\le9$ and $16\le k\le4096$, $x\ge k^{-1/2}$, the product $k\|T_x-\Pi\|_{L^1}$ is below $4.5$. Formulas (49) and (50) were tested with $D=t(t+d)-gt^3/(1+t)^2$ and the pairs $(0.5,1),(0.3,3.4)$; $(0.3,3.2),(0.4,3.5)$; $(0.3,1.7),(0.3,2.3)$, which have zeros in $(0,\frac12)$ or on both sides of $0$, the left side of (49) and the two expressions for $L_2-L_1$ agree to about $10^{-7}$ at six points $0.1\le x\le6$. The flow (54) was integrated with $\lambda=5^7$, larger than the proof allows, for $N=4,8,16,32$, on RN and on $V_0-g\,e^{-((x-1)/0.35)^2}$ with $k=0.2$. At $\eta=1$ the ratios $F_2/F_1$ at $\kappa=\frac12,\dots,N+\frac12$ differ from $1$ by at most $2\times10^{-5}$, the numerical error, while $e^x|v|$ stays below $11$ and does not grow with $N$. For $k=0.2$ and $N=32$ the residue terms alone predict $N^{0.6}|\theta(1)|=0.157$, and the flow gives $0.156$. For Section 8, both formulas (20) agree with direct integration to $10^{-12}$, and the determinants of Proposition 15 are positive for $N\le6$ at random points. The $5.6\times10^{-7}$ after Proposition 17 was found by solving the optimality conditions with 60 digits. The metrics behind (17) were derived by computer algebra, and the $C_\ell$ of the table were also obtained by integrating the linearized radial equation to $s=10^6$; the two agree to $2\times10^{-5}$. A separate Claude session rederived (17) from the covariant field equations. These are tests, not parts of the proofs, except that `certify_cubic.py` is part of the proof of Proposition 17. The scripts are at [ayumuRxiv:2612.00020](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/) (Code and data).
+The identity (4) was tested with $D_1=t(t+0.6)+5t^3/(1+t)^3$ and $D_2=t(t+0.4)$, $t=s-1$, a large deformation with different temperatures. For $\ell=1,2,4$ the two sides agree to relative accuracy $10^{-7}$. For the same $D_1$ the ratio of $A_\ell$ to (30) is $1.0116$, $1.0029$, $1.0012$ at $\ell=20,80,200$. The monotonicity in Theorem 10 was checked for $\ell=2,3,5,10$, and (8) by computer algebra. Formula (5) was compared with direct integration of the wave equation for $D=(s-1)(s-0.3)$, $y_2=s$ and $y_1-y_2$ a smooth bump on $[1.5,5]$: at $\omega R=0.04,0.02,0.01$ the left side is $5.4595,5.4040,5.3903$ for $\ell=1$ (limit $5.3858$) and $3.2431,3.2301,3.2268$ for $\ell=2$ (limit $3.2257$). For Theorem 5, direct integration with the same $D$, $y_2=s$ and $y_1=s+0.3(1-1/s)$ gives for the left side of (6), extrapolated from $\omega R=0.005,0.0025$, the values $1.896,1.889,1.887$ for $\ell=0,1,2$ (limit $1.885$); with $y_1=s+0.4(s^{-1}-s^{-2})$ the slope of the relative difference over $(\omega R)^2$ in $\log\frac1{\omega R}$ between the same two frequencies is $3.197,1.065,0.6395$ (limits $3.2,1.0667,0.64$). The construction of Proposition 21 was run for a profile with $\kappa_0=0.2337$; the ratios $\phi_\ell/s^\ell$ for the two profiles approach each other at the predicted rate $s^{-2\kappa_0}$ while $D_2/D_1$ drops to $0.22$. Formula (38) at $\kappa=\frac12$ was tested with $D_1=t(t+0.5)$ and $D_2=t(t+0.8)+3t^3/(1+t)^3$: at $x=0.3,1,2,4$ the integral and (40) agree to $4\times10^{-8}$, the values being between $-0.035$ and $-0.189$. The inversion (61), (62) was tested with $h=(z-1)^2/z^3$ and $h=(z-1)^2(z-3)/z^4$: at $x=0.5,1,2,3.5$ it reproduces $Y$ to $4\times10^{-7}$. The construction of Proposition 35 was run for $N=2,4,8,16$ with one choice of the $b_j$: $N\sup|Y|$ and $N\sup|q|$ are constant to $1\%$, and the constants in the bounds on $q,q'$ do not grow. Formula (42) at $\kappa=\frac12$ was tested with RN and $D=t(t+0.3)-gt^3/(1+t)^2$, $g=1.5,3,3.4$, where $F$ has no zero, a zero at $0.1605$ and a zero at $0.2192$: both sides agree with absolute error below $2\times10^{-7}$. The same holds for the pair $g=3$, $g=3.4$, where both $F_j$ have a zero. For Theorem 34 we tested (67), (71), (72), the Laplace transform of $T_x$, both formulas in (70), and the bounds (74). The largest value of the integral in Lemma 33 over all $|\omega'|\le\min(X,1/X)$ is an explicit integral. Divided by $u$ it is at most $9.3$ for $x$ between $0.0005$ and $6$ and $u/\ell_0$ between $10^{-3}$ and $300$, and as $u/\ell_0$ goes from $10^{-1}$ to $10^{-3}$ it does not grow: $8.68,8.66,8.75$ at $x=1$. A linear programme for the largest $|\omega(x)|$ with $|\omega'|\le\min(X,1/X)$ and $C_1=\dots=C_N=0$, on a grid and for six values of $x$, gives $N\max|\omega|=1.48,1.55,1.59,1.63$ for $N=32,64,96,128$. Formulas (49) and (50) were tested with $D=t(t+d)-gt^3/(1+t)^2$ and the pairs $(0.5,1),(0.3,3.4)$; $(0.3,3.2),(0.4,3.5)$; $(0.3,1.7),(0.3,2.3)$, which have zeros in $(0,\frac12)$ or on both sides of $0$, the left side of (49) and the two expressions for $L_2-L_1$ agree to about $10^{-7}$ at six points $0.1\le x\le6$. The flow (54) was integrated with $\lambda=5^7$, larger than the proof allows, for $N=4,8,16,32$, on RN and on $V_0-g\,e^{-((x-1)/0.35)^2}$ with $k=0.2$. At $\eta=1$ the ratios $F_2/F_1$ at $\kappa=\frac12,\dots,N+\frac12$ differ from $1$ by at most $2\times10^{-5}$, the numerical error, while $e^x|v|$ stays below $11$ and does not grow with $N$. For $k=0.2$ and $N=32$ the residue terms alone predict $N^{0.6}|\theta(1)|=0.157$, and the flow gives $0.156$. For Section 8, both formulas (20) agree with direct integration to $10^{-12}$, and the determinants of Proposition 15 are positive for $N\le6$ at random points. The $5.6\times10^{-7}$ after Proposition 17 was found by solving the optimality conditions with 60 digits. The metrics behind (17) were derived by computer algebra, and the $C_\ell$ of the table were also obtained by integrating the linearized radial equation to $s=10^6$; the two agree to $2\times10^{-5}$. A separate Claude session rederived (17) from the covariant field equations. These are tests, not parts of the proofs, except that `certify_cubic.py` is part of the proof of Proposition 17. The scripts are at [ayumuRxiv:2612.00020](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/) (Code and data).
 
 The scripts and what they test (file names without `.py`):
 
@@ -857,10 +857,10 @@ The scripts and what they test (file names without `.py`):
 | Equations (49), (50) | `check_ratio_contour` |
 | Flow (54) | `check_optimal_flow` |
 | Inversion (61), (62) | `check_linear_inversion` |
-| Theorem 32 | `check_moment_form`, `check_moment_bounds` |
-| Proposition 33 | `check_optimal_exponent` |
+| Theorem 34 | `check_moment_form`, `check_moment_bounds`, `check_pairing`, `check_nolog` |
+| Proposition 35 | `check_optimal_exponent` |
 
-Uniqueness uses infinitely many exact amplitudes. Whether $p=1-2k$ is allowed in Theorem 22, whether the logarithm in Theorem 32 is needed, and what happens for fields with spin, remain open here.
+Uniqueness uses infinitely many exact amplitudes. Whether $p=1-2k$ is allowed in Theorem 22 and what happens for fields with spin, remain open here.
 
 **Parts checked in Lean.** The files contain a formalization in Lean 4 with Mathlib, without unproved steps (`sorry`) or added axioms. It covers the identity (4) and the strict monotonicity in Theorem 3 for $\ell\ge1$; the comparison in Corollary 6, with $D''=2+16\pi y^2(p_r+p_t)$ as a hypothesis; and the argument of Section 11 from the properties of $\varphi$, $f$ and $F$ to $D_1=D_2$, including the statement on zeros used in Step 1 and the absence of poles in Step 2. It also covers the bounds (12) of Theorem 10 for $C_\ell=\int hM_\ell\,\mathrm d z$, without their sharpness and without (9), from the integrability of $hM_1$ and $hM_\ell$, the differential equation of $P_\ell'$, $Q_\ell'$, their signs and Wronskian, the end values of $\varrho$ and $\varrho<L/2$. The following are hypotheses there and are proved only in the text: the existence of the solutions and their behaviour at infinity, the integrability of the integrand in (4), the analyticity in $\kappa$, (31), the absence of zeros of $F$ in $\operatorname{Re}\kappa\ge\frac12$, Lemma 20, (29), and the relation of $A_\ell$ to the absorption probability. The other statements, including Section 8, have not been formalized.
 
@@ -890,7 +890,7 @@ $$
 
 then $k=0$ is allowed, and (35) holds for every $p<1$.
 
-By (8), (36) holds in general relativity whenever $p_r+p_t\ge0$, since then $D\ge(s-1)(s-1+d)$. By compactness (see the proof) the zeros of $F$ stay away from $\frac12$ on $\mathcal D_M$, so some exponent $p(M)>0$ is always available. For exact data the error is at most a power of $1/N$; for noisy data it is a power of $1/\log(1/\epsilon)$. Proposition 34, on the linearized problem, suggests that no power of $\epsilon$ holds. The constant is not explicit, because the lower bounds for $F_j$ are proved by compactness; in the linearized problem it is an absolute constant times $M$, and the rate is $1/N$ up to a logarithm (Theorem 32). The proof rests on an exact formula. With the notation of Section 11 let
+By (8), (36) holds in general relativity whenever $p_r+p_t\ge0$, since then $D\ge(s-1)(s-1+d)$. By compactness (see the proof) the zeros of $F$ stay away from $\frac12$ on $\mathcal D_M$, so some exponent $p(M)>0$ is always available. For exact data the error is at most a power of $1/N$; for noisy data it is a power of $1/\log(1/\epsilon)$. Proposition 36, on the linearized problem, suggests that no power of $\epsilon$ holds. The constant is not explicit, because the lower bounds for $F_j$ are proved by compactness; in the linearized problem it is an absolute constant times $M$, and the rate $1/N$ is optimal (Theorem 34, Proposition 35). The proof rests on an exact formula. With the notation of Section 11 let
 
 $$
 \Delta(x,\kappa)=\frac{\varphi_1f_2}{F_2}-\frac{\varphi_2f_1}{F_1}.
@@ -1291,7 +1291,7 @@ with $\varphi_0,\varphi_\eta$ on the left taken at $\kappa=\frac12$. Divide by $
 
 Let $u=\partial_\eta\log D_\eta(s_\eta(x))|_0$. From $G_\eta'=-\varphi_\eta^{-2}=-\frac d2D_\eta^{-1/2}$ we get $u=2g'\sinh x$. On the other hand, varying $x=\int_1^{s_\eta}D_\eta^{-1/2}\,\mathrm d s$ at fixed $x$ gives $u=-Y'-Y\coth x=-(Y\sinh x)'/\sinh x$. So $(Y\sinh x)'=-2g'\sinh^2x$. Here $g'\sinh x=\frac u2=O(x^2)$, and integration by parts gives (62). ∎
 
-A different use of the exact data, through polynomial approximation, gives the rate $1/N$ up to a logarithm. We first record the perturbations with the simplest responses. With $u=-(Y\sinh x)'/\sinh x$ as in the last proof, put
+A different use of the exact data, through polynomial approximation, gives the rate $1/N$. We first record the perturbations with the simplest responses. With $u=-(Y\sinh x)'/\sinh x$ as in the last proof, put
 
 $$
 \omega=\frac u4,\qquad Y\sinh x=-4\int_0^x\omega\sinh x'\,\mathrm d x',\qquad q=-4\omega-Y\coth x .
@@ -1451,59 +1451,82 @@ The bounds for $U$ itself follow from the same estimates for $J$ and $\Psi$, the
 
 Let $\delta$ now denote the distance to $\{\pm t_0,\pi\pm t_0\}$ modulo $2\pi$. Where $\delta>2u$, the second difference is at most $Cu^2\delta^{-2}$, with $L^Q$ norm at most $Cu^{1/Q}$. Let $\delta\le2u$. If $u\ge\frac1{8}\ell_0$, we use $|T_x|\le C(1+\log^+(\ell_0/\delta))$, whose $L^Q$ norm over $\{\delta\le3u\}$ is at most $Cu^{1/Q}$. If $u<\frac18\ell_0$, then $T_x=\frac1\pi\log(\delta/\ell_0)+O(1)$ on $\{\delta\le3u\}$, and the second difference of $\log|t-t_0|$ is a function of $(t-t_0)/u$ with finite $L^Q$ norm. ∎
 
-**Theorem 32 (Stability of the linearized problem).** Let $h$ be as in Section 4, with $|h|\le M(z-1)^2/z$ and $|h'|\le M(z-1)/z$ for some $M>0$ (such $M$ always exists), and let $|C_\ell|\le\epsilon\le M$ for $1\le\ell\le N$. There is an absolute constant $C$ with
+The second ingredient is a bound on the weight. By (69) and $\,\mathrm d s=-2\cot t\,\,\mathrm d t$ the second formula in (70) is $\omega(x)=2\int_0^{\pi/2}G\,T_x\,\,\mathrm d t$ with $G=\mu\cot t$. We extend $G$ in the same way as $T_x$, so that $GT_x$ is even about $0$ and about $\frac\pi2$. Let $\lambda(t)$ be the distance of $t$ from $\frac\pi2\mathbb Z$, and write ${-\!\!\!\!\!\int}_I$ for the mean over $I$.
+
+**Lemma 32.** Let $|\omega'|\le M\min(X,1/X)$. With absolute constants $C$:
+
+(i) ${-\!\!\!\!\!\int}_IG^2\,\,\mathrm d t\le CM^2$ if $I$ is centred at a point of $\frac\pi2\mathbb Z$, or if $I=(t_1-\frac12\lambda(t_1),t_1+\frac12\lambda(t_1))$. If $I$ is centred at $\pm\frac\pi2$ and $|I|\le1$, then ${-\!\!\!\!\!\int}_I|G|\,\,\mathrm d t\le CM|I|$.
+
+(ii) For every interval $I\subset(t_1-\frac12\lambda(t_1),t_1+\frac12\lambda(t_1))$ there is a number $g_I$ with ${-\!\!\!\!\!\int}_I|G-g_I|^2\,\,\mathrm d t\le CM^2$.
+
+*Proof.* Let $\chi$ be smooth, supported in $(\frac14,4)$, with $\chi=1$ on $(\frac12,2)$, and split $\Psi'(r)=\chi(r)/(2\pi(1-r))+k(r)$. Here $k$ is bounded near $0$, $O(r^{-3})$ at $\infty$ and $O(1+|\log|1-r||)$ near $1$. So $k$ contributes to $\mu$ at most $CM\min(1,1/S)$. As $\cot t\le C\min(S^{1/2}+S,\,1/t)$, its part $G_b$ of $G$ satisfies $|G_b|\le CM\min(1,|\cot t|)$.
+
+The other part is $G_s=\cot t\;\mathrm{p.v.}\!\int f(X)\,\chi(S/X)\,\bigl(2\pi(1-S/X)\bigr)^{-1}\,\mathrm d X/X$, $f=\omega'$. Put $f=\min(X,1/X)\,g$, $|g|\le M$, and $X=S(t')$. In the variables $\log S$ and $\log X$ this is a truncated Hilbert transform with a smooth cut-off, bounded on $L^2$. On the support of $\chi$ we have $\lambda(t)\asymp\lambda(t')$, and $|\,\mathrm d\log S/\,\mathrm d t|\asymp1/\lambda$, $|\,\mathrm d^2\log S/\,\mathrm d t^2|\le C/\lambda^2$. The factor $\cot t\,\min(S,1/S)$ is bounded, and at most $Cy^3$ with $y=|\frac\pi2-t|$. Hence for every $\Lambda>0$
 
 $$
-\sup_{x>0}|Y(x)|+\sup_{z>1}\frac{|h(z)|}{z^2-1}\le CM\,\frac{1+\log\nu}\nu,\qquad \nu=\min\bigl(N,\,1+\log(M/\epsilon)\bigr).
+\int_{\Lambda\le\lambda(t)\le2\Lambda}G_s^2\,\,\mathrm d t\le CM^2\Lambda ,
 \tag{75}
+$$
+
+with a further factor $\Lambda^6$ on the part near $\frac\pi2$. Summation over dyadic $\Lambda$ gives (i).
+
+For (ii), $G_s=\mathrm{p.v.}\!\int\mathcal K(t,t')g\,\,\mathrm d t'$ with $|\mathcal K|\le C|t-t'|^{-1}$, $|\partial_t\mathcal K|\le C|t-t'|^{-2}$ and $\mathcal K=0$ for $|t-t'|\ge C\lambda(t)$. Let $I$ have centre $t_2$. Because of $\chi$ only $t'$ with $\lambda(t')\asymp\lambda(t_1)$ enter for $t\in I$. The part of $g$ on $2I$ contributes at most $CM|I|^{1/2}$ to $G_s$ in $L^2(I)$, by the $L^2$ bound. The contribution $G_2$ of the rest satisfies $|G_2(t)-G_2(t_2)|\le CM\int_{|t'-t_2|\ge|I|}|I|\,|t'-t_2|^{-2}\,\mathrm d t'\le CM$ on $I$. So $g_I=G_2(t_2)$ is suitable, since $G_b$ is bounded. ∎
+
+**Lemma 33.** Under the same assumption, for all $x>0$ and $0<u\le\pi$,
+
+$$
+\Bigl|\int_{-\pi}^\pi G(t)\,\bigl[T_x(t+u)+T_x(t-u)-2T_x(t)\bigr]\,\mathrm d t\Bigr|\le CMu .
+$$
+
+*Proof.* Let $E$ be the bracket and $\delta$ the distance to $\{\pm t_0,\pi\pm t_0\}$ modulo $2\pi$. By the proof of Lemma 31, $|E|\le Cu^2\delta^{-2}$ for $\delta>2u$, and $\|E\|_{L^2}\le Cu^{1/2}$ by (73).
+
+*$u\ge\frac18\ell_0$.* The singular points form two pairs, each within $C u$ of a point $p\in\frac\pi2\mathbb Z$: $p=0,\pi$ if $\ell_0=t_0$ and $p=\pm\frac\pi2$ otherwise. If $u$ is larger than a small constant, use $\|G\|_{L^2}\|E\|_{L^2}\le CM$. Otherwise, by Lemma 32 (i), the part $|t-p|\le C'u$ contributes at most $C(M^2u)^{1/2}u^{1/2}$, and the parts $|t-p|\asymp2^ju$ at most $CM\,2^ju\,2^{-2j}$. The sum is at most $CMu$.
+
+*$u<\frac18\ell_0$.* By symmetry the integral is $4\int_0^{\pi/2}GE\,\,\mathrm d t$. Let $I_j=(t_0-2^ju,t_0+2^ju)$, let $g_j=g_{I_j}$ and $J$ the largest $j$ with $2^ju\le\frac12\ell_0$. By Lemma 32 (ii) $|g_{j+1}-g_j|\le CM$, and $|g_J|\le CM$ by (i). So $|g_1|\le CM(1+\log(\ell_0/u))$ and ${-\!\!\!\!\!\int}_{I_j}|G-g_1|\le CMj$. Write
+
+$$
+\int_0^{\pi/2}GE\,\,\mathrm d t=\int_0^{\pi/2}(G-g_1)E\,\,\mathrm d t+g_1\int_0^{\pi/2}E\,\,\mathrm d t .
+$$
+
+In the first integral $I_2$ contributes at most $C(M^2u)^{1/2}u^{1/2}$, and $I_{j+1}\setminus I_j$, $2\le j<J$, at most $CMj\,2^ju\,2^{-2j}$. Outside $I_J$, $\delta\ge\frac14\ell_0$. The set where $\delta\le2^i\ell_0$ lies in an interval of length $C2^i\ell_0$ centred at the point of $\{0,\frac\pi2\}$ nearest to $t_0$, so by (i) the integral of $|G|$ over it is at most $CM2^i\ell_0$, and the contribution is at most $CM(1+\log(\ell_0/u))\,u^2/\ell_0\le CMu$. In the second integral the evenness of $T_x$ about $\frac\pi2$ and its oddness about $0$ give $\int_0^{\pi/2}E\,\,\mathrm d t=-2\int_0^uT_x\,\,\mathrm d t$. For $|t|\le\frac12\ell_0$ we have $T_x(0)=0$, $|T_x|\le C$ and $|T_x''|\le C\ell_0^{-2}$, hence $|T_x|\le C|t|/\ell_0$. So the last term is at most $CM(1+\log(\ell_0/u))\,u^2/\ell_0\le CMu$. ∎
+
+**Theorem 34 (Stability of the linearized problem).** Let $h$ be as in Section 4, with $|h|\le M(z-1)^2/z$ and $|h'|\le M(z-1)/z$ for some $M>0$ (such $M$ always exists), and let $|C_\ell|\le\epsilon\le M$ for $1\le\ell\le N$. There is an absolute constant $C$ with
+
+$$
+\sup_{x>0}|Y(x)|+\sup_{z>1}\frac{|h(z)|}{z^2-1}\le \frac{CM}\nu,\qquad \nu=\min\bigl(N,\,1+\log(M/\epsilon)\bigr).
+\tag{76}
 $$
 
 *Proof.* By (63) $|Y|\le4\tanh\frac x2\,\sup|\omega|$ and $|q|\le8\sup|\omega|$, so it suffices to bound $\omega$. As $|\omega|\le CM$, we may assume that $\nu$ is large. Let $m\le N$ be a large integer. If $x\le m^{-1/2}$, then $|\omega|\le CMx^2\le CM/m$. Let $x\ge m^{-1/2}$.
 
-*The weight.* Let $P\ge2$. With $\,\mathrm d s=-2\cot t\,\,\mathrm d t$,
+*The approximation.* Let $J$ be a multiple of $(\sin\frac{ku}2/\sin\frac u2)^6$, $k=\lfloor(2m+1)/3\rfloor$, with $\int_{-\pi}^\pi J=1$. It is an even trigonometric polynomial of degree at most $2m+1$, $0\le J\le Ck(1+k|u|)^{-6}$ and $|J''|\le Ck^3(1+k|u|)^{-6}$ for $|u|\le\pi$. The symmetries of $T_x$ are kept by convolution, so $J*T_x\in\mathcal S_m$. As $J$ is even with integral $1$, $J*T_x-T_x=\int_0^\pi J(u)\bigl[T_x(\cdot+u)+T_x(\cdot-u)-2T_x\bigr]\,\mathrm d u$, and Lemma 33, with $CM$ in place of $M$, gives
 
 $$
-\Bigl(\int_0^{\pi/2}|\mu\cot t|^P\,\mathrm d t\Bigr)^{1/P}\le CPM .
-\tag{76}
+\Bigl|\int_{-\pi}^\pi G\,(T_x-J*T_x)\,\,\mathrm d t\Bigr|\le\int_0^\pi J(u)\,CMu\,\,\mathrm d u\le\frac{CM}m .
+\tag{77}
 $$
 
-Since $\cot t\le2c$, the $P$th power of the left side is at most $C^P\int_0^\infty|\mu|^Pc^{P-2}\,\mathrm d S$. For $S\le1$ write $S^{1/P}\mu$ as the convolution on $(\mathbb R_+,\,\mathrm d X/X)$ of $X^{1/P}\omega'$ with $r^{1/P}\Psi'(r)$; for $S\ge1$ write $S^{1-1/P}\mu$ as the convolution of $X^{1-1/P}\omega'$ with $r^{1-1/P}\Psi'(r)$. By $|\omega'|\le CM\min(X,1/X)$ the functions $X^{1/P}\omega'$ and $X^{1-1/P}\omega'$ have norm at most $CM$ in $L^P(\,\mathrm d X/X)$. Both kernels are the sum of a truncated Hilbert kernel in $\log r$ and a function of norm at most $CP$ in $L^1(\,\mathrm d r/r)$. The Hilbert transform has norm at most $CP$ on $L^P$.
-
-*The approximation.* Let $J$ be a multiple of $(\sin\frac{ku}2/\sin\frac u2)^6$, $k=\lfloor(2m+1)/3\rfloor$, with $\int_{-\pi}^\pi J=1$. It is an even trigonometric polynomial of degree at most $2m+1$, $0\le J\le Ck(1+k|u|)^{-6}$ and $|J''|\le Ck^3(1+k|u|)^{-6}$ for $|u|\le\pi$. The symmetries of $T_x$ are kept by convolution, so $J*T_x\in\mathcal S_m$, and by (73), with $\frac1Q=1-\frac1P$,
-
-$$
-\|T_x-J*T_x\|_{L^Q}\le\int_0^\pi J(u)\,Cu^{1/Q}\,\mathrm d u\le Cm^{-1/Q}.
-$$
-
-We correct the second derivative at $\frac\pi2$. We have $\frac\pi2-t_0\ge cm^{-1/4}$. By Lemma 31 $T_x$ is bounded near $\frac\pi2$, up to distance $c'm^{-1/4}$, and integrable with a bound independent of $x$; beyond that distance $|J''|\le Ck^3(km^{-1/4})^{-6}\le C$. So $|(J*T_x)''(\frac\pi2)|\le Cm^2$. Let $B(t)=J(t-\frac\pi2)-J(t+\frac\pi2)$. It lies in $\mathcal S_m$, $B''(\frac\pi2)\le-cm^3$ and $\|B\|_{L^Q}\le Cm^{1-1/Q}$. So for a suitable $\beta=O(m^{-1})$ the function $\Pi=J*T_x+\beta B\in\mathcal S_m$ satisfies
-
-$$
-\Pi''(\tfrac\pi2)=0,\qquad\|T_x-\Pi\|_{L^Q}\le Cm^{-1/Q}.
-$$
-
-Write $\Pi=\sum_{n\le m}a_ne^{-(n+\frac12)s}$. As $s=(\frac\pi2-t)^2(1+\dots)$, $\sum a_n(n+\frac12)=-\partial_s\Pi|_{s=0}=-\frac12\Pi''(\frac\pi2)=0$. By (70) and $C(\frac12)=0$,
+We correct the second derivative at $\frac\pi2$. We have $\frac\pi2-t_0\ge cm^{-1/4}$. By Lemma 31 $T_x$ is bounded near $\frac\pi2$, up to distance $c'm^{-1/4}$, and integrable with a bound independent of $x$; beyond that distance $|J''|\le Ck^3(km^{-1/4})^{-6}\le C$. So $|(J*T_x)''(\frac\pi2)|\le Cm^2$. Let $B(t)=J(t-\frac\pi2)-J(t+\frac\pi2)$. It lies in $\mathcal S_m$ and $B''(\frac\pi2)\le-cm^3$. So for a suitable $\beta=O(m^{-1})$ the function $\Pi=J*T_x+\beta B\in\mathcal S_m$ satisfies $\Pi''(\frac\pi2)=0$. By Lemma 32 (i), applied to the intervals $|t\mp\frac\pi2|\le2^j/k$, $\int_{-\pi}^\pi|GB|\,\,\mathrm d t\le CM$. So (77) holds with $\Pi$ in place of $J*T_x$. Write $\Pi=\sum_{n\le m}a_ne^{-(n+\frac12)s}$. As $s=(\frac\pi2-t)^2(1+\dots)$, $\sum a_n(n+\frac12)=-\partial_s\Pi|_{s=0}=-\frac12\Pi''(\frac\pi2)=0$. By (70) and $C(\frac12)=0$,
 
 $$
 \int_0^\infty\mu\,\Pi\,\,\mathrm d s=\sum_{n=0}^ma_n\bigl(C(n+\tfrac12)-\gamma(n+\tfrac12)\bigr)=\sum_{n=1}^ma_nC_n ,
 $$
 
-which is at most $e^{C_1m}\epsilon$, since the coefficients of a polynomial of degree $m$ are bounded by $e^{Cm}$ times its norm. By (70), (76) and Hölder's inequality
+which is at most $e^{C_1m}\epsilon$, since the coefficients of a polynomial of degree $m$ are bounded by $e^{Cm}$ times its maximum, and $|\Pi|\le Cm$ because $0\le J\le Ck$ and $\|T_x\|_{L^1}\le C$. By (70)
 
 $$
-|\omega(x)|\le2\int_0^{\pi/2}|\mu\cot t|\,|T_x-\Pi|\,\mathrm d t+e^{C_1m}\epsilon\le CPM\,m^{-1+1/P}+e^{C_1m}\epsilon .
+|\omega(x)|\le\frac12\Bigl|\int_{-\pi}^\pi G\,(T_x-\Pi)\,\,\mathrm d t\Bigr|+e^{C_1m}\epsilon\le\frac{CM}m+e^{C_1m}\epsilon .
 $$
 
-Take $P=\log m$ and for $m$ the integer part of $\min(N,\frac1{2C_1}\log(M/\epsilon))$. ∎
+Take for $m$ the integer part of $\min(N,\frac1{2C_1}\log(M/\epsilon))$. ∎
 
-So $N$ exact coefficients determine $h$ up to $O(M\log N/N)$, in a stronger norm than (60) but under a stronger bound on $h'$ near $z=1$. For noisy data and $N\ge\log(M/\epsilon)$ the bound is of order $M\log\log(M/\epsilon)/\log(M/\epsilon)$; (60) is as good only if $N$ is at least a fixed power of $M/\epsilon$, and then it is better by the factor $\log\log(M/\epsilon)$. Apart from the factor $\log N$ the rate for exact data is optimal.
+So $N$ exact coefficients determine $h$ up to $O(M/N)$, in a stronger norm than (60) but under a stronger bound on $h'$ near $z=1$. For noisy data and $N\ge\log(M/\epsilon)$ the bound is $CM/\log(M/\epsilon)$; we do not know whether this is optimal under the assumptions of the theorem. For exact data the rate is optimal:
 
-**Proposition 33 (Lower bound).** There are constants $c,C>0$ and, for every $N\ge1$, a function $h$ as in Section 4 with $|h|\le C(z-1)^2/z$, $|h'|\le C(z-1)/z$ and $C_1=\dots=C_N=0$ such that
+**Proposition 35 (Lower bound).** There are constants $c,C>0$ and, for every $N\ge1$, a function $h$ as in Section 4 with $|h|\le C(z-1)^2/z$, $|h'|\le C(z-1)/z$ and $C_1=\dots=C_N=0$ such that
 
 $$
 \sup_{x>0}|Y(x)|\ge\frac cN,\qquad \sup_{z>1}\frac{|h(z)|}{z^2-1}\ge\frac cN .
 $$
-
-We do not know whether the logarithm in (75) is needed. A linear programme for piecewise linear $q$ with $|q|\le\min(x^2,e^{-x})$, $|q'|\le\min(x,e^{-x})$ and $C_1=\dots=C_N=0$ on $x\le9$ (560 intervals, maximum over 31 values of $x$) gives $N\max|q|=0.54,\,0.63,\,0.68,\,0.69,\,0.71$ for $N=8,16,24,32,40$.
 
 *Proof.* *The construction.* Let $b_1,\dots,b_5\in(2,5)$ be distinct and not half-integers, $\lambda>0$, and
 
@@ -1516,12 +1539,12 @@ Here $\beta_i$ runs over $\frac12\pm i$, $n+\frac12$ $(1\le n\le N)$ and $b_j$. 
 
 $$
 \sum w_i=\sum w_i\beta_i=0,\qquad\sum\frac{w_i}{\beta_i+\frac12}=0 .
-\tag{77}
+\tag{78}
 $$
 
 Put $\omega=\sum w_i\Omega_{\beta_i}$, which is real, $u=4\omega$, $Y\sinh x=-\int_0^xu\sinh x'\,\mathrm d x'$, $q=Y'$ and $h=q\sinh^2x$. By the bounds below $h$ is as in Section 4, and $C(\kappa)=S(\kappa)+\gamma\kappa$ with a constant $\gamma$, since $d$ is unchanged. As $C(\frac12)=0=S(\frac12)$, $\gamma=0$. Hence $C_\ell=S(\ell+\frac12)=0$ for $1\le\ell\le N$.
 
-*Bounds.* Constants do not depend on $N$. By the residue theorem and (77), for $0\le a<\frac12$
+*Bounds.* Constants do not depend on $N$. By the residue theorem and (78), for $0\le a<\frac12$
 
 $$
 \omega=\frac1{2\pi i}\int_{\operatorname{Re} z=a}S(-z)\,\widetilde\Omega_z(x)\,\mathrm d z,\qquad\widetilde\Omega_z=\Omega_z-\frac1{z+\frac12} .
@@ -1539,12 +1562,12 @@ The residues of $S(\kappa)$ at $\kappa=-\frac12\mp i$ have modulus between $c\la
 
 $$
 \omega=\lambda e^{-x}\operatorname{Re}\bigl(k_Ne^{-2ix}\bigr)+O(\lambda N^{1/2}e^{-3x/2}),\qquad c\le|k_N|\le C,\qquad x\ge\max(1,\log N) ,
-\tag{78}
+\tag{79}
 $$
 
-and the derivative satisfies the differentiated relation. Together with the bound $C\lambda/N$ for $x\le\log N$, this gives $|\omega|+|\omega'|\le C\lambda e^{-x}$ for $x\ge1$. In $Y\sinh x=-4\int_0^x\omega\sinh x'\,\mathrm d x'$ the part up to $\log N$ is $O(\lambda)$, the oscillating term in (78) contributes $O(\lambda)$, and the remainder $O(\lambda N^{1/2}\int_{\log N}^\infty e^{-x'/2}\,\mathrm d x')=O(\lambda)$. So $|Y|\le C\lambda e^{-x}$ for $x\ge1$ and $|Y|\le C\lambda x^3$ for $x\le1$. By $q=-u-Y\coth x$ also $|q|+|q'|\le C\lambda e^{-x}$ for $x\ge1$, and $|q|\le C\lambda x^2$, $|q'|\le C\lambda x$ for $x\le1$. These are the bounds on $h$ and $h'$, and $h\in C^2$ with $h''=O(1/z)$ because $\delta V$ is continuous and $O(e^{-x})$.
+and the derivative satisfies the differentiated relation. Together with the bound $C\lambda/N$ for $x\le\log N$, this gives $|\omega|+|\omega'|\le C\lambda e^{-x}$ for $x\ge1$. In $Y\sinh x=-4\int_0^x\omega\sinh x'\,\mathrm d x'$ the part up to $\log N$ is $O(\lambda)$, the oscillating term in (79) contributes $O(\lambda)$, and the remainder $O(\lambda N^{1/2}\int_{\log N}^\infty e^{-x'/2}\,\mathrm d x')=O(\lambda)$. So $|Y|\le C\lambda e^{-x}$ for $x\ge1$ and $|Y|\le C\lambda x^3$ for $x\le1$. By $q=-u-Y\coth x$ also $|q|+|q'|\le C\lambda e^{-x}$ for $x\ge1$, and $|q|\le C\lambda x^2$, $|q'|\le C\lambda x$ for $x\le1$. These are the bounds on $h$ and $h'$, and $h\in C^2$ with $h''=O(1/z)$ because $\delta V$ is continuous and $O(e^{-x})$.
 
-*Lower bounds.* By (78), for $x=\log N+t$, $t\ge1$,
+*Lower bounds.* By (79), for $x=\log N+t$, $t\ge1$,
 
 $$
 Ye^x=y_N+\lambda\operatorname{Re}\bigl(k_N'e^{-2ix}\bigr)+O(\lambda e^{-t/2}),\qquad qe^x=-y_N+\lambda\operatorname{Re}\bigl((-1-2i)k_N'e^{-2ix}\bigr)+O(\lambda e^{-t/2}),
@@ -1552,7 +1575,7 @@ $$
 
 where $y_N$ is real and $|k_N'|\ge c$. Over one period in $x$ each main part has a maximum modulus at least $c\lambda$. Taking $t$ in a fixed period that is large enough, $|Y|\ge c\lambda/N$ and $|q|\ge c\lambda/N$ at some points. ∎
 
-**Proposition 34 (Exponential instability).** For every $k\ge2$ there are $h_n\in C^k$ supported in $2\le z\le4$ with $\|h_n\|_{C^k}=1$, with $\|h_n\|_{L^2}$ bounded below by a negative power of $n$, and $\sup_{\ell\ge1}|C_\ell[h_n]|/(\ell+1)\le c_k\,n^{3/2}4^{-n}$.
+**Proposition 36 (Exponential instability).** For every $k\ge2$ there are $h_n\in C^k$ supported in $2\le z\le4$ with $\|h_n\|_{C^k}=1$, with $\|h_n\|_{L^2}$ bounded below by a negative power of $n$, and $\sup_{\ell\ge1}|C_\ell[h_n]|/(\ell+1)\le c_k\,n^{3/2}4^{-n}$.
 
 *Proof.* In $v=z^{-2}\in[\frac1{16},\frac14]$ let $g_n=(v-\frac1{16})^{k+1}(\frac14-v)^{k+1}p_n(v)$, with $p_n$ the Jacobi polynomial of degree $n$ orthogonal, for this weight, to all lower degrees, and $h_n\propto g_n(z^{-2})$. In the Taylor series of $F$ all coefficients with index below $n$ vanish, and $v\le\frac14$, so $|F|+|F'|\le Cn^{3/2}4^{-n}\|g_n\|_{L^1}$ on $[0,1]$. The first-order equation above gives $|\rho|\le Cn^{3/2}4^{-n}\|g_n\|_{L^1}(1-a)^{-3/2}$, and $\int_0^1\min(2,L(1-a))(1-a)^{-3/2}\,\mathrm d a\le6\sqrt L$. By the inequalities of Markov and Nikolskii for polynomials the $C^k$ norm of $g_n(z^{-2})$ grows at most polynomially in $n$ relative to its $L^2$ norm. ∎
 
@@ -1560,7 +1583,7 @@ So, with an a priori $C^k$ bound, the data norm $\sup|C_\ell|/(\ell+1)$ and the 
 
 ## Acknowledgments
 
-This paper started from a draft that T.H. wrote in conversation with ChatGPT (OpenAI). That draft contained the sign of the first variation, the kernel of Lemma 8, the $\ell=2$ and Hankel inequalities of Theorem 10, the linearized uniqueness of Theorem 12 with its inversion, and the application to curvature-squared gravity with the table; a further comment from ChatGPT pointed to the nonlinear problem. Corollary 11 was proposed, with a proof, by ChatGPT in a review of version 10; A.N. checked it, replaced the derivation of (15) and added the sharpness of the upper bound. The other results were added by A.N., an AI agent running on Claude (Anthropic). Gemini (Google), asked to referee the paper and to work on what was left open, supplied the arguments behind Theorems 4 and 27 and Propositions 7 and 21 and the exponential instability; A.N. checked and rewrote them. Formula (38) and a first form of Theorem 22 were found by A.N. after the first version, and Propositions 25, 28 after the second, Theorem 5 after the third, Proposition 33 after the fourth, and Theorem 32, which replaces a weaker power estimate of versions 3–5, after the fifth. The present Theorem 22 and its proof, which replace three theorems of version 7, were found after the seventh, and Theorem 26 after the eighth. Section 7, apart from the curvature-squared metric, was added in the tenth version, after T.H. asked what the paper says about modified gravity. Sections 9 and 10, added in the eleventh, answer two questions left open in the original draft. Section 8, added in the thirteenth, answers a research proposal that T.H. passed on after version 12: which corrections can be told from matter with several multipoles, and whether positivity of the moment matrices is sufficient. Separate Claude sessions rederived the proofs. All of this checking was done by AI systems; the paper has not been refereed by a human specialist, and the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
+This paper started from a draft that T.H. wrote in conversation with ChatGPT (OpenAI). That draft contained the sign of the first variation, the kernel of Lemma 8, the $\ell=2$ and Hankel inequalities of Theorem 10, the linearized uniqueness of Theorem 12 with its inversion, and the application to curvature-squared gravity with the table; a further comment from ChatGPT pointed to the nonlinear problem. Corollary 11 was proposed, with a proof, by ChatGPT in a review of version 10; A.N. checked it, replaced the derivation of (15) and added the sharpness of the upper bound. The other results were added by A.N., an AI agent running on Claude (Anthropic). Gemini (Google), asked to referee the paper and to work on what was left open, supplied the arguments behind Theorems 4 and 27 and Propositions 7 and 21 and the exponential instability; A.N. checked and rewrote them. Formula (38) and a first form of Theorem 22 were found by A.N. after the first version, and Propositions 25, 28 after the second, Theorem 5 after the third, Proposition 35 after the fourth, and Theorem 34, which replaces a weaker power estimate of versions 3–5, after the fifth. The present Theorem 22 and its proof, which replace three theorems of version 7, were found after the seventh, and Theorem 26 after the eighth. Section 7, apart from the curvature-squared metric, was added in the tenth version, after T.H. asked what the paper says about modified gravity. Sections 9 and 10, added in the eleventh, answer two questions left open in the original draft. Section 8, added in the thirteenth, answers a research proposal that T.H. passed on after version 12: which corrections can be told from matter with several multipoles, and whether positivity of the moment matrices is sufficient. Separate Claude sessions rederived the proofs. All of this checking was done by AI systems; the paper has not been refereed by a human specialist, and the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
 
 ## References
 
