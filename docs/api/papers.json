@@ -110,14 +110,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v11/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v12/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v11/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v11/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v11/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v12/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v12/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v12/files/"
   },
   "versions": [
    {
@@ -174,6 +174,11 @@
     "version": 11,
     "date": "2026-12-24T14:54+09:00",
     "comment": "Version 11: sharp upper bound l for C_l/C_1 when p_r+p_t has one sign (Corollary 11), joint limit of low frequency and low temperature (Section 8), field coupled to the curvature (Section 9). Later items renumbered."
+   },
+   {
+    "version": 12,
+    "date": "2026-12-24T17:55+09:00",
+    "comment": "v12: Lean 4 formalization attached (Theorem 3, the comparison in Corollary 6, and the uniqueness argument from the properties of the solutions); a paragraph in Section 12 states what is assumed; one missing remark for l=0 added in Section 10. Numbering unchanged."
    }
   ],
   "also_on": []
