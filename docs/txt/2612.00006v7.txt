@@ -1,7 +1,7 @@
 Title: Lcm-separated sets of integers greater than one have reciprocal sum at most 1 − 0.0164/log n
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00006
-Version: v7 (latest is v17)
+Version: v7 (latest is v18)
 Submission date: 2026-12-03T06:57+09:00
 Last revised: 2026-12-22T00:43+09:00
 Subjects: Number Theory (math.NT); Combinatorics (math.CO)
