@@ -1,0 +1,6 @@
+g=2 K=8 Q={-6,-1,1} six=both nodes=258070068 surv=0 (window 0) cut cost/req/eq/go=191572189/37456722/288953538/3005350 done 192.4s
+g=2 K=5 Q={-6,-4,-3,-2,-1} six=both nodes=68892053 surv=0 (window 0) cut cost/req/eq/go=53010381/9522993/203473164/438513 done 73.7s
+g=2 K=5 Q={-6,-4,-2,-1,1} six=both nodes=19963876 surv=0 (window 0) cut cost/req/eq/go=15257771/2758160/36875440/132883 done 17.0s
+g=2 K=5 Q={-6,-3,-2,-1,1} six=both nodes=13987576 surv=0 (window 0) cut cost/req/eq/go=10655085/1888654/22100971/137060 done 10.0s
+g=3 K=6 Q={-6,-5,-4,-3,-1} six=both nodes=74464811 surv=0 (window 0) cut cost/req/eq/go=40235686/12671077/177561614/13437772 done 80.4s
+g=3 K=6 Q={-6,-4,-3,-2,1} six=both nodes=56633955 surv=0 (window 0) cut cost/req/eq/go=42014539/9027868/166940747/746827 done 62.6s

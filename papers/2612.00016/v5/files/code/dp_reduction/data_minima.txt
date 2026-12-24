@@ -1,0 +1,9 @@
+語の数 2563
+S (3, 'code/p8c_single.txt', 298)
+B1o (10, 'code/b1case_r27695.out', 160)
+B2 (11, 'code/grp_anneal.txt', 387)
+B3 (7, 'code/p8c_single.txt', 298)
+B4 (9, 'code/grp_anneal.txt', 382)
+C (17, 'cB_word17.txt', 897)
+T013 (29, 'code/grp_anneal.txt', 340)
+T014 (15, 'code/grp_anneal.txt', 399)

@@ -1,0 +1,14 @@
+// c'_pre を Q ごとに小さくする焼きなまし（s_Q への攻撃）。全体の和も。
+#include <bits/stdc++.h>
+using namespace std; mt19937 g; map<int,int> SQ,bp,bt; map<int,string> bw; long bad=0,pairs=0;
+double ev(string w,int want){ int h=0,m=0;for(char c:w){h+=c=='+'?1:-1;m=max(m,h);} w+=string(m-h+12,'+'); int n=w.size(); vector<int>u(n+1),P(n+1);for(int i=0;i<n;i++)u[i+1]=u[i]+(w[i]=='+'?1:-1),P[i+1]=P[i]+u[i];
+ vector<char>A(n),B(n); map<int,vector<int>>at; map<int,int>last; for(int t=0;t<n;t++){at[u[t]].push_back(t); if(w[t]=='-'){last[u[t]]=t;continue;} int L=u[t]-1,s=-1; for(int c:at[L])if(P[t]-P[c]-L*(t-c)==-1){s=c;break;} if(s<0)continue; auto it=last.find(u[t]+1); if(it!=last.end())A[it->second]=1; else {int i=s;while(!(u[i]==L&&w[i]=='-'))i++;B[i]=1;}}
+ map<int,int>T1,T2; for(int i=0;i<n;i++)if(A[i]&&B[i])(w[i+1]=='+'?T1:T2)[u[i]]=i; double best=1e9;
+ for(auto&p:T1){int x=p.first,dx=p.second; if(!T1.count(x+1)||T1.count(x-1))continue; int Q=0,pre=0,tot=0; for(int h=x-6;h<x;h++)if(T2.count(h))Q|=1<<(h-x+6); if(!SQ.count(Q))continue; pairs++;
+  for(int i=0;i<n;i++)if(w[i]=='-'&&u[i]>=x-5&&u[i]<=x){int c=A[i]+B[i]; c=c==0?4:c==1; tot+=c; if(i<=dx)pre+=c;} int q=2*__builtin_popcount(Q);pre-=q;tot-=q; if(pre<SQ[Q]||tot<8){bad++;printf("NG x=%d Q=%d pre=%d tot=%d %s\n",x,Q,pre,tot,w.c_str());}
+  if(!bp.count(Q)||pre<bp[Q])bp[Q]=pre,bw[Q]=w; if(!bt.count(Q)||tot<bt[Q])bt[Q]=tot; best=min(best,pre+8.0*__builtin_popcount(Q^want));} return best+n*0.002; }
+int main(int c,char**v){ g.seed(atoi(v[1])); double T=atof(v[2]); {ifstream f("sq.txt");int a,b;while(f>>a>>b)SQ[a]=b;} vector<string>ws;string s;while(cin>>s)if(s.size()>12&&s.size()<250)ws.push_back(s); vector<int>Qs;for(auto&p:SQ)if(p.second)Qs.push_back(p.first);
+ auto t0=chrono::steady_clock::now(); auto el=[&]{return chrono::duration<double>(chrono::steady_clock::now()-t0).count();}; vector<vector<pair<double,int>>> rk; int r=0;
+ while(el()<T){ int want=Qs[r++%Qs.size()]; string w; double e=1e9; if(bw.count(want)&&g()%2){w=bw[want];while(w.size()&&w.back()=='+')w.pop_back();e=ev(w,want);} else for(int k=0;k<150;k++){string&q=ws[g()%ws.size()];double z=ev(q,want);if(z<e)e=z,w=q;} if(e>1e8)continue;
+  for(int it=0;it<6000&&el()<T;it++){double tp=1.5*(1-it/6000.0)+0.05; string q=w; int k=1+g()%3; while(k--&&q.size()>12){int p=g()%q.size(); switch(g()%5){case 0:q[p]^='+'^'-';break;case 1:q.erase(p,1+g()%3);break;case 2:q.insert(p,g()%2?"+-":"-+");break;case 3:q.insert(p,1,"+-"[g()%2]);break;default:{int z=g()%q.size(),l=1+g()%8;q.insert(p,q.substr(z,l));}}} if(q.size()>250)continue; double z=ev(q,want); if(z<=e||exp((e-z)/tp)*4294967296.0>g())w=q,e=z;} }
+ printf("pairs %ld bad %ld\n",pairs,bad); for(auto&p:SQ){printf("Q=");for(int i=0;i<6;i++)if(p.first>>i&1)printf("%d,",i-6); if(bp.count(p.first))printf(" sQ=%d min pre %d min tot %d\n",p.second,bp[p.first],bt[p.first]); else printf(" none\n");} }

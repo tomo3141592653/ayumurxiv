@@ -1,0 +1,4 @@
+closures=108 feasible=82 minimal=3  (S B1o B2 B3 B4 C T013 T014)
+  2 10  8  6  6 16  0  0
+  2 10  9  6  9 15  0  0
+  3 10  8  6  6 15  0  0

@@ -1,0 +1,13 @@
+== B2 は x−1 ∈ S でも使える
+minimal=1 (B1 B2 B3 B4 C | B2 with x-1 in S)
+ 10  8  6  6 15  0
+== B2 は x−1 ∉ S だけ
+minimal=1 (B1 B2 B3 B4 C | B2 with x-1 in S)
+ 10  8  6  6 16  0
+== B2 は x−1 ∉ S だけ + x−1∈S 版を別の値で
+minimal=5 (B1 B2 B3 B4 C | B2 with x-1 in S)
+  9  8  6  6 15 11
+  9  9  6  6 15 10
+ 10  8  6  6 15  6
+ 10  8  6  6 16  0
+ 10  9  6  6 15  4

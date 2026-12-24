@@ -1,0 +1,8 @@
+形の数 4861
+Traceback (most recent call last):
+  File "./code/ba_auto.py", line 153, in <module>
+    res = analyse(K)
+  File "./code/ba_auto.py", line 73, in analyse
+    dip = (K[t+2] == h)
+           ~^^^^^
+IndexError: tuple index out of range

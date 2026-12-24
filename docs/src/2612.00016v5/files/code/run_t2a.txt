@@ -1,0 +1,10 @@
+env FRESH=1 T2X=1 T2J=2 python3 ba_auto.py 8 9 x --dprime --gap > t2a_ba_2.out 2>&1
+env FRESH=1 T2X=1 T2J=2 python3 ba_auto.py 8 9 x --rev > t2a_rev_2.out 2>&1
+env FRESH=1 T2X=1 T2J=3 python3 ba_auto.py 8 9 x --dprime --gap > t2a_ba_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 python3 ba_auto.py 8 9 x --rev > t2a_rev_3.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 ba_auto.py 8 9 x --dprime --gap > t2a_ba_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 ba_auto.py 8 9 x --rev > t2a_rev_4.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 ba_auto.py 8 9 x --dprime --gap > t2a_ba_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 ba_auto.py 8 9 x --rev > t2a_rev_5.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 ba_auto.py 8 9 x --dprime --gap > t2a_ba_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 ba_auto.py 8 9 x --rev > t2a_rev_6.out 2>&1

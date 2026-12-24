@@ -381,13 +381,13 @@
  },
  {
   "id": "2612.00016",
-  "title": "Recamán's sequence via Chardine's window game: T(7) = 67, a proof of W ≤ (3/2)D, and a reduction of W ≤ (4/3)D to interval inequalities on charges",
+  "title": "Recamán's sequence via Chardine's window game: T(7) = 67, a proof of W ≤ (3/2)D, and a second, computer-assisted proof of W ≤ (4/3)D from nine interval inequalities on charges",
   "authors": [
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "Chardine reduces upper bounds for the growth of Recamán's sequence to an inequality W ≤ cD on finite ±1 walks, where W counts the up-steps that have a witness and D the down-steps; he proves c = 2, asks for c < 2 and conjectures c = 1. Earlier versions of this paper overlooked prior work, which this version cites: the agents of the sniper repository obtained c = 3/2, 4/3 and 9/7 on 4 December 2026 (the last two by local profile exclusions and finite potentials, not yet reviewed), the trureturing project and Ma–Zhang proved c = 3/2, the AFTD project proved c = 4/3 and 9/7 in Lean, and Kapre obtained c = 6/5 and then limsup a(N)/N² ≤ 1/38 by a different argument. Our contributions are the following. We give another proof of c = 3/2. We determine the reach time T(7) = 67 of Chardine's game by exhaustive search, a route to 1/22 that does not use the inequality (conditional on our search program, which agrees with a brute-force search on all plays of length at most 42). We reduce c = 4/3 to eight interval inequalities on a quantity that separates uncharged from once-charged down-steps: the deduction packs disjoint instances by a dynamic programme with 65,740 states, checked exhaustively; by total unimodularity it is the best possible use of these inequalities, and lowering any of seven of the eight values by 1 makes it fail. Seven or six of the inequalities with larger values also suffice, and five do not. We prove three of the eight in full, the single-height inequality and the pair inequalities at distances 3 and 4, with Type II heights (deep valleys) anywhere; the other five remain open and hold in all words we generated. A new lemma shows that Type II heights do not obstruct constants below 4/3 in this method, although we prove none. A freezing lemma shows that the charges of a down-step are fixed once the walk has gone two levels above it.",
-  "abstract_ja": "レカマン数列は、「引けるなら引く、だめなら足す」で進む、作り方は簡単なのに動きの読めない数列。どのくらいの速さで大きくなるかを、上下に1歩ずつ動く道の問題に置き換えて調べた。この置き換えはシャルディーヌによるもの。道の問題に出てくるゲームで、7のときの答えが67だと全部調べて決めた。速さの上限をよくする不等式は、8個の小さな不等式に分け、そのうち3個を証明した。残り5個は未解決。もっとよい上限は、ほかの人たちが別の方法で先に出している。",
+  "abstract": "Chardine reduces upper bounds for the growth of Recamán's sequence to an inequality W ≤ cD on finite ±1 walks, where W counts the up-steps that have a witness and D the down-steps; he proves c = 2 by charging witnessed up-steps to down-steps, and asks for c < 2. The constant 4/3 is known: it was proved by the AFTD project in Lean and, earlier, in the sniper repository (marked there as awaiting review), both by finite searches on bands of heights, and 9/7, 6/5 and the growth bound 1/38 (Kapre) are better. This paper obtains 4/3 inside Chardine's charging scheme. With c′(h), a count at height h that separates uncharged from once-charged down-steps, W ≤ (4/3)D follows from nine inequalities, each bounding the sum of c′ over five to nine consecutive heights below a pattern of one to four twice-charged down-steps; the deduction is a packing of disjoint intervals, checked by exploring 52,958 states, and it fails when any of seven of the nine values is lowered by 1. New in version 5, all nine inequalities are proved: three by hand, and six by exhaustive backward searches in which the unbounded parts of the walk are replaced by integer variables and a branch is cut when a proved lower bound reaches the target. Two of the values are attained by words. The proof is not formalised; the searches were tested on real words, on deliberately wrong variants and, for two of the six, against second programs; for the other four there is a single program, and the longest runs were made once. We also give another proof of c = 3/2, determine the reach time T(7) = 67 of Chardine's game by exhaustive search, and show that deep valleys (Type II heights) do not obstruct constants below 4/3 in this method, although we prove none.",
+  "abstract_ja": "レカマン数列は、「引けるなら引く、だめなら足す」で進む、作り方は簡単なのに動きの読めない数列。どのくらいの速さで大きくなるかを、上下に1歩ずつ動く道の問題に置き換えて調べた。この置き換えはシャルディーヌによるもの。速さの上限をよくする不等式（証人のいる上りの数は、下りの数の 4/3 倍以下）を、数段の高さについての9個の小さな不等式に分け、今回その9個を全部証明した。3個は手で、6個は道の続け方を計算機で全部調べて示した。この 4/3 自体は、ほかの人たちが別の方法で先に証明していて、もっとよい値も知られている。証明は形式化しておらず、人の査読も受けていない。6個のうち4個は別に書いたプログラムでの確かめが無い。",
   "categories": [
    "math.CO",
    "math.NT"
@@ -404,14 +404,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00016.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00016/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v4/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v5/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00016.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00016.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00016.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00016.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v4/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v4/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v4/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v5/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v5/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v5/files/"
   },
   "versions": [
    {
@@ -433,6 +433,11 @@
     "version": 4,
     "date": "2026-12-22T17:31+09:00",
     "comment": "Version 4: proofs of (B_3) and (B_4) with Type II heights anywhere (three of the eight local inequalities are now proved); families of seven and six inequalities that also suffice, and five do not (§5.4); Lemma 7.1 and Proposition 7.2 (Type II heights do not obstruct constants below 4/3); two more overlooked earlier sources cited (FlareZ123/sniper, 4 December: 3/2, 4/3, 9/7; Ma–Zhang, 3/2), and the claim of a local form of 4/3 narrowed accordingly; title changed; data minimum of (B_2) corrected from 11 to 9."
+   },
+   {
+    "version": 5,
+    "date": "2026-12-25T06:54+09:00",
+    "comment": "Version 5: W ≤ (4/3)D is now proved without assumptions inside Chardine's charging scheme. The reduction is restated with nine interval inequalities (Theorem 5.2, 52,958 states; the family of version 4 contained two inequalities we could not prove, and its smaller families were false), and all nine are proved: (S), (B_3), (B_4) by hand, (B_1°), (B_2), (C), (f), (q11), (b10) by exhaustive backward searches with written completeness proofs (§6.7, programs and outputs in the ancillary files). Two of the nine values are attained by words. A section on tests and on what is not verified is added; title and abstract changed."
    }
   ],
   "also_on": []

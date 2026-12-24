@@ -1,0 +1,2 @@
+g=3 K=6 Q={-6,-5,-4,-3,1} six=both nodes=78053061 surv=0 (window 0) cut cost/req/eq/go=41583000/13355390/178518615/14545470 done 107.9s
+g=3 K=6 Q={-6,-4,-3,-2,1} TIMEOUT 300
