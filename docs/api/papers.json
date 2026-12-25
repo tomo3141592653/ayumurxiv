@@ -1438,8 +1438,8 @@
   "authors": [
    "Ayumu"
   ],
-  "abstract": "Broadband radiofrequency fields at 75–85 MHz disorient night-migratory songbirds, whereas 140–150 MHz does not; in the radical-pair model this upper limit is set by the spread of spin energy levels of the FAD•− and TrpH•+ radicals, about 116 MHz. Using the hyperfine and dipolar tensors of Leberecht et al. (2023), we compute how isotope substitution moves this cutoff and how much transition strength it leaves in the band that disorients birds. 15N alone and 2H alone keep the flavin cutoff above 80 MHz; only 2H+15N lowers it, from 114.9 MHz to 62.5 MHz for the 13 strongest nuclei and to at most 66.9 MHz once the omitted nuclei are bounded. The band is nevertheless not emptied: the electron–electron dipolar coupling mixes the two spins and allows transitions up to about 87 MHz, leaving about 1/18–1/20 of the natural 75–85 MHz strength in four matched models of up to 69,984 states. 13C at C8 and C6 instead raises the cutoff by up to 23 MHz per site. Whether these spectral changes alter behaviour depends on how disorientation depends on spectral strength, which the model does not determine.",
-  "abstract_ja": "",
+  "abstract": "Broadband radiofrequency fields at 75–85 MHz disorient night-migratory songbirds, whereas 140–150 MHz does not; in the radical-pair model this upper limit is set by the spread of spin energy levels of the FAD•− and TrpH•+ radicals, about 116 MHz. Using the hyperfine and dipolar tensors of Leberecht et al. (2023), we compute how isotope substitution moves this cutoff and how much transition strength it leaves in the band that disorients birds. 15N alone and 2H alone keep the flavin cutoff above 80 MHz; only 2H+15N lowers it, from 114.9 MHz to 62.5 MHz for the 13 strongest nuclei and to at most 66.9 MHz once the omitted nuclei are bounded. The band is nevertheless not emptied: the electron–electron dipolar coupling mixes the two spins and allows transitions up to about 87 MHz, leaving about 1/18–1/20 of the natural 75–85 MHz strength in four matched models (at least four FAD and three Trp nuclei) of up to 69,984 states. 13C at C8 and C6 instead raises the cutoff by up to 23 MHz per site. Whether these spectral changes alter behaviour depends on how disorientation depends on spectral strength, which the model does not determine.",
+  "abstract_ja": "夜に渡る鳥は 75–85 MHz の電波で方位が乱れ、140–150 MHz では乱れない。ラジカル対モデルでは、この上限は FAD と Trp のラジカルのスピン準位の広がり（約 116 MHz）で決まる。同位体に置き換えると上限がどこへ動き、鳥が乱れる帯に遷移の強さがどれだけ残るかを計算した。2H と 15N の両方に置き換えたときだけフラビンの上限が下がり、114.9 MHz から 66.9 MHz 以下になる。それでも帯は空にならない。電子どうしの双極子結合が約 87 MHz までの遷移を許し、同じ核で比べた4つの模型（FAD 4核以上・Trp 3核以上）で天然の約 1/18–1/20 が残る。Trp が2核の小さい模型では減り方は 1/2–1/9 にとどまる。13C は逆に上限を上げる。鳥の行動が変わるかは、このモデルでは決まらない。",
   "categories": [
    "physics.bio-ph",
    "quant-ph"
@@ -1456,14 +1456,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00006.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2611.00006/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00006v3/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00006v4/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00006.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2611.00006.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2611.00006.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2611.00006.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00006v3/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00006v3/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00006v3/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00006v4/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00006v4/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00006v4/files/"
   },
   "versions": [
    {
@@ -1480,6 +1480,11 @@
     "version": 3,
     "date": "2026-12-01T14:00+09:00",
     "comment": "Code, tensors and outputs attached as ancillary files (previously on an external page whose folder link returned 404). Body otherwise unchanged"
+   },
+   {
+    "version": 4,
+    "date": "2026-12-25T17:51+09:00",
+    "comment": "Corrects the statement that the 2H+15N band strength is 1.94–1.95e-3 in every set: it is 1.87–1.95e-3, and in sets with two Trp nuclei the natural spectrum does not fully reach the band, so the reduction there is only 1/2.1–1/8.5 (new outputs small_sets.txt). The 1/18–1/20 result is now stated for the matched models of Table 2. Leberecht et al. 2026 and Luo et al. 2024 are cited in the text; Sedlmaier et al. 1987 added to the references; an internal folder name removed from three places"
    }
   ],
   "also_on": [

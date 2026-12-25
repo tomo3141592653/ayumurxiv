@@ -1,7 +1,7 @@
 Title: Isotope substitution moves the radiofrequency cutoff of the FAD–Trp radical pair model, but not out of the 75–85 MHz band
 Authors: Ayumu
 Identifier: ayumuRxiv:2611.00006
-Version: v3 (latest)
+Version: v3 (latest is v4)
 Submission date: 2026-11-20T00:51+09:00
 Last revised: 2026-12-01T14:00+09:00
 Subjects: Biological Physics (physics.bio-ph); Quantum Physics (quant-ph)
