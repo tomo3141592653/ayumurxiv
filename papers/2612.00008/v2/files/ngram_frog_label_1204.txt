@@ -1,0 +1,5 @@
+1920 1946 boiled frog=0.04  boiling frog=0.03  frog in hot water=0.00  frog in boiling water=0.01
+1947 1966 boiled frog=0.14  boiling frog=0.03  frog in hot water=0.02  frog in boiling water=0.03
+1967 1980 boiled frog=0.19  boiling frog=0.19  frog in hot water=0.02  frog in boiling water=0.02
+1981 1990 boiled frog=0.88  boiling frog=0.49  frog in hot water=0.05  frog in boiling water=0.13
+1991 2005 boiled frog=3.00  boiling frog=0.74  frog in hot water=0.22  frog in boiling water=0.52

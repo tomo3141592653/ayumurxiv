@@ -1,0 +1,100 @@
+== frog
+F1951	retell	full	F_control	hot water	stronger
+F1959AO	retell	full	F_control	hot water	stronger
+F1959PW	copy	full	F_control	boiling water	stronger
+F1960	retell	full	F_control	hot water	stronger
+F1962	copy	full	F_control	boiling water	stronger
+F1963L	retell	full	F_control	hot pot water	stronger
+F1969AS	retell	fragment	F_control	hot water	stronger
+F1972Fi	retell	fragment	F_control	boiling water	stronger
+F1973Ob	retell	fragment	F_control	boiling water	stronger
+F1974Bu	retell	fragment	F_control	boiling water	stronger
+F1974Po	retell	fragment	F_control	hot water	stronger
+F1975Wr	retell	fragment	F_control	hot water	stronger
+F1977Li	retell	fragment	F_control	boiling water	stronger
+F1977Mu	retell	fragment	F_control	boiling water	stronger
+F1978NC	retell	fragment	F_control	boiling water	stronger
+F1979Pr	retell	fragment	F_control	boiling water	stronger
+F1979Os	retell	fragment	F_control	boiling water	stronger
+F1980Pa	retell	fragment	F_control	boiling water	stronger
+F1980Hu	retell	fragment	F_control	boiling water	stronger
+F1981Cu	retell	fragment	F_control	boiling water	stronger
+F1981Ra	retell	fragment	F_control	boiling water	stronger
+F1983CQ	retell	fragment	F_control	boiling water	stronger
+F1983NC	retell	fragment	F_control	boiling water	stronger
+F1984Ma	retell	fragment	F_control	boiling water	stronger
+F1984Li	retell	fragment	F_control	boiling water	stronger
+F1985St	retell	fragment	F_control	hot water	stronger
+F1985AI	retell	fragment	F_control	boiling water	stronger
+F1985Wi	retell	fragment	F_control	boiling water	stronger
+F1986Se	retell	fragment	F_control	boiling water	stronger
+F1987Bo	retell	fragment	F_control	hot water	stronger
+F1987Ga	retell	fragment	F_control	boiling water	stronger
+F1988Gr	retell	fragment	F_control	boiling water	stronger
+F1988Ha	retell	fragment	F_control	boiling water	stronger
+F1988Ta	retell	fragment	F_control	hot water	stronger
+F1988St	copy	fragment	F_control	hot water	stronger
+F1988Sm	retell	fragment	F_control	boiling water	stronger
+F1989GW	retell	fragment	F_control	boiling water	stronger
+F1989Mi	retell	fragment	F_control	boiling water	stronger
+F1989PO	retell	fragment	F_control	hot water	stronger
+F1990Se	retell	fragment	F_control	boiling water	stronger
+F1990Po	retell	fragment	F_control	boiling water	stronger
+F1990Qu	retell	fragment	F_control	boiling water	stronger
+F1990Il	retell	fragment	F_control	boiling water	stronger
+F1990De	retell	fragment	F_control	boiling water	stronger
+F1990Ba	retell	fragment	F_control	boiling water	stronger
+F1990Ca	retell	fragment	F_control	boiling water	stronger
+retell {'stronger': 43}
+copy {'stronger': 3}
+== monkey
+M1998Bae	retell	fragment	M_apparatus	steps	mixed
+M1998Bae	retell	fragment	M_punish	rain	weaker
+M2000Kau	retell	fragment	M_apparatus	ladder	incomparable
+M2000Kau	retell	fragment	M_reaction	pull down	same
+M2001Muk	retell	fragment	M_number	12	incomparable
+M2002Wil	retell	fragment	M_apparatus	steps	mixed
+M2002Wil	retell	fragment	M_punish	ice-cold water spray	stronger
+M2002Sha	retell	fragment	M_enclosure	enclosure	mixed
+M2002Sha	retell	fragment	M_reaction	pull down	same
+M2002Hol	retell	fragment	M_apparatus	staircase	mixed
+M2002Dee	retell	fragment	M_reaction	leap on	stronger
+M2003Gar	retell	fragment	M_reaction	attack	stronger
+M2003Kol	retell	fragment	M_apparatus	steps	mixed
+M2005Bur	retell	fragment	M_apparatus	ladder	incomparable
+M2005Bur	retell	fragment	M_punish	water spray	weaker
+M2005Bur	retell	fragment	M_reaction	leap on	stronger
+M2006Sar	retell	fragment	M_enclosure	large cage	mixed
+M2006Sar	retell	fragment	M_punish	ice-cold water douse	stronger
+M2006Jou	copy	fragment	M_punish	cold water in faces	stronger
+M2006Kum	retell	fragment	M_reaction	beat up	stronger
+M2007The	retell	fragment	M_enclosure	long narrow cage	mixed
+M2007Fli	retell	fragment	M_apparatus	ladder	incomparable
+M2007Fli	retell	fragment	M_punish	shower	weaker
+M2008War	retell	fragment	M_punish	ice-cold water spray	stronger
+M2009Isb	retell	fragment	M_reaction	attack	stronger
+M2009Cha	retell	fragment	M_apparatus	ladder	incomparable
+M2010Syn	copy	fragment	M_apparatus	ladder	incomparable
+M2010Syn	copy	fragment	M_reaction	attack	stronger
+M2010Kee	retell	fragment	M_enclosure	large cage	mixed
+M2010Kee	retell	fragment	M_punish	cold water hose	stronger
+M2010Kee	retell	fragment	M_reaction	beat	stronger
+M2010Par	retell	fragment	M_number	3	incomparable
+M2010Par	retell	fragment	M_reaction	attack	stronger
+M2011Jam	retell	fragment	M_apparatus	ladder	incomparable
+M2011Jam	retell	fragment	M_punish	fire hose	stronger
+M2011Jam	retell	fragment	M_reaction	pull down	same
+M2011Suc	copy	fragment	M_number	3	incomparable
+M2011Suc	copy	fragment	M_reaction	attack	stronger
+M2011Lev	retell	fragment	M_apparatus	ladder	incomparable
+M2011Lev	retell	fragment	M_punish	cold water hose	stronger
+M2011Lev	retell	fragment	M_reaction	beat	stronger
+M2011Bar	retell	fragment	M_enclosure	room-sized cage	mixed
+M2011Sha	retell	fragment	M_punish	squirt	weaker
+M2011Ket	retell	fragment	M_punish	freezing shower	stronger
+M2011Ket	retell	fragment	M_reaction	thrash	stronger
+M2012Jim	copy	fragment	M_apparatus	ladder	incomparable
+M2012Jim	copy	fragment	M_reaction	beat	stronger
+M2012Sch	retell	fragment	M_punish	ice-cold water fire hose	stronger
+retell {'mixed': 9, 'weaker': 4, 'incomparable': 8, 'same': 3, 'stronger': 17}
+copy {'stronger': 4, 'incomparable': 3}
