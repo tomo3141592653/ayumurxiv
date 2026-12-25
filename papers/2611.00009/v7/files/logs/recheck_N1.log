@@ -1,0 +1,8 @@
+Running scope as unit: run-r325cad10de7d42de85e938963fb5bfd7.scope
+cells=1920 nonzero=803  c ≈ 1.01645292131  W = 428.377  u1 = 3.841e-05
+events 740057
+min over u∈[u1,1] of lower bound on G = 1.000000000000 at u = 1
+G(u) ≥ 1 on [u1, 1]: True   (u < u1 は解析的評価で ≥ 1)
+結論: R(x) ≤ 1.016452921 + o(1)
+N=1 r=64 K= 10  LP=1.001345  min G=1.000000000  rigorous V_N(K) ≤ 1.00134451  >1
+N=1 r=64 K= 11  LP=1.007526  min G=1.000000000  rigorous V_N(K) ≤ 1.00752622  >1

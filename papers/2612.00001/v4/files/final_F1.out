@@ -1,0 +1,28 @@
+precompute 11079045 primes: 96s
+y=6: h width 2.64e-04  M=1587919
+y=6.05: h width 2.63e-04  M=1584079
+y=6.1: h width 2.63e-04  M=1580223
+y=6.15: h width 2.62e-04  M=1576418
+y=6.2: h width 2.61e-04  M=1572712
+y=6.25: h width 2.61e-04  M=1568904
+y=6.3: h width 2.60e-04  M=1565137
+y=6.35: h width 2.60e-04  M=1561433
+y=6.4: h width 2.59e-04  M=1557768
+y=6.45: h width 2.58e-04  M=1554170
+y=6.5: h width 2.58e-04  M=1550637
+y=6.55: h width 2.57e-04  M=1547099
+y=6.6: h width 2.57e-04  M=1543634
+y=6.65: h width 2.56e-04  M=1540221
+y=6.7: h width 2.56e-04  M=1536857
+y=6.75: h width 2.55e-04  M=1533524
+y=6.8: h width 2.55e-04  M=1530147
+y=6.85: h width 2.54e-04  M=1526890
+y=6.9: h width 2.54e-04  M=1523641
+y=6.95: h width 2.53e-04  M=1520493
+y=7: h width 2.53e-04  M=1517303
+family z=3 y in [6,7] coef=13/60: lower bound [0.0081945497 +/- 3.54e-11] (arb endpoint)
+total time 314s
+
+real	5m14.429s
+user	3m27.987s
+sys	1m46.260s

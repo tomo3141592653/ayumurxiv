@@ -1,0 +1,8 @@
+Running scope as unit: run-r01b04d12d85e4457b994c01026399a23.scope
+N=6: bound B ≈ 1.00377370967  min L_d − 1 = 0.00377371  W = 1748.5
+u1 = 2.158e-06
+  d=1: events 6211184, min lower bound of G on [u1,1] = 1.000004198981 at u=0.001079  OK
+  d=2: events 5712959, min lower bound of G on [u1,1] = 1.000370000000 at u=0.625  OK
+  d=3: events 6595220, min lower bound of G on [u1,1] = 1.000370000000 at u=1  OK
+  d=6: events 4724259, min lower bound of G on [u1,1] = 1.000370000000 at u=0.5625  OK
+結論: R(x) ≤ 1.00377371 + o(1)

@@ -1,0 +1,13 @@
+precompute 11079045 primes: 89s
+b=2: certified lower bound [0.0085774926 +/- 1.16e-11]
+b=3: certified lower bound [0.0057896818 +/- 3.39e-11]
+b=4: certified lower bound [0.0037054689 +/- 1.56e-12]
+b=5: certified lower bound [0.0022561956 +/- 2.73e-11]
+b=6: certified lower bound [0.0013344071 +/- 2.49e-11]
+b=7: certified lower bound [0.00077037179 +/- 1.04e-12]
+b=8: certified lower bound [0.00043721736 +/- 4.87e-12]
+Geven >= [0.022870835 +/- 1.65e-10]  (arb endpoint, not rounded)
+
+real	17m9.773s
+user	8m46.458s
+sys	8m22.365s

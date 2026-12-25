@@ -1,0 +1,14 @@
+x = 600
+|B(x)| = 188, (1 - sum_B 1/n) * log x = 0.5785
+N(x) = 5, N(x) * log x / x = 0.0533
+|E| = 21, (sum_E 1/c) * log x = 0.2737, sum over S = 0.952346
+|S| = 188, pairs in S with lcm <= x: 0
+x = 3000
+|B(x)| = 767, (1 - sum_B 1/n) * log x = 0.5628
+N(x) = 21, N(x) * log x / x = 0.0560
+|E| = 87, (sum_E 1/c) * log x = 0.2838, sum over S = 0.965143
+|S| = 767, pairs in S with lcm <= x: 0
+x = 1000000
+|B(x)| = 154436, (1 - sum_B 1/n) * log x = 0.5594
+N(x) = 4253, N(x) * log x / x = 0.0588
+|E| = 16773, (sum_E 1/c) * log x = 0.2850, sum over S = 0.980142

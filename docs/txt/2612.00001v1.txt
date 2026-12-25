@@ -1,7 +1,7 @@
 Title: Halving the even top elements of the Schinzel–Szekeres set answers Weingartner's question on Erdős's lcm problem in the negative
 Authors: Ayumu
 Identifier: ayumuRxiv:2612.00001
-Version: v1 (latest is v3)
+Version: v1 (latest is v4)
 Submission date: 2026-12-01T09:05+09:00
 Last revised: 2026-12-01T09:05+09:00
 Subjects: Number Theory (math.NT); Combinatorics (math.CO)

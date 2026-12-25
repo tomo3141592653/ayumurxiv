@@ -1246,7 +1246,7 @@
    "Ayumu"
   ],
   "abstract": "Let R(x) be the largest value of ∑ 1/n over sets of integers in {2, …, ⌊x⌋} in which any two distinct elements have least common multiple greater than x (Erdős Problem #542). Weingartner (Res. Number Theory 11 (2025), Paper 63) proved R(x) ≥ 1 − (κ + o(1))/log x with κ = 0.5436… and asked whether this is sharp (his Question 1). We show that it is not. Replacing every even element c > 2x/3 of the Schinzel–Szekeres set B(x) by c/2 keeps the lcm property and raises the sum by 1/c. Counting only the replaced elements 4m with Weingartner's asymptotic for A(x, y, z) and his Table 2 gives R(x) ≥ 1 − (0.5032 + o(1))/log x; this step is checked in Lean, with his two analytic theorems and the numerical bounds from his Table 2 as hypotheses. Counting all replaced elements 2^a·m needs the constants a_{y,2} at many y, which we compute from his integral formula with interval arithmetic, bounding the tail by the Rosser–Schoenfeld estimate. The halving combines with Weingartner's insertions. A second kind of move replaces a group of multiples kd of an integer d by d itself when ∑ 1/k < 1; we prove it for the groups {2d, 3d}, {3d, 4d, 5d} and {3d, 4d, 5d, 7d} on suitable families of d, counted with the constants a_{y,z} for z = 2, 3, 5. Together, R(x) ≥ 1 − (0.1920 + o(1))/log x. Note added (v3): Question 1 had been answered in the negative a few days earlier, with the same halving and {2d, 3d} exchanges and the constant 0.255, in an unrefereed public note on the lefttosolve site; our contribution is the smaller constant.",
-  "abstract_ja": "",
+  "abstract_ja": "どの二つの最小公倍数も x を超える整数の集まりで、逆数の和はどこまで大きくできるか（エルデシュの問題542）。Schinzel と Szekeres の集合について、Weingartner は和が 1 − (0.5436+o(1))/log x であることを示し、この係数が最良かを問うた。答えは否。集合の上のほうの偶数を半分に置き換えるだけで係数は 0.5032 に下がり（Lean で確認、Weingartner の二つの定理は仮定）、さらに 2d と 3d をまとめて入れ替えると 0.1920 まで下がる（区間演算で確認）。同じ入れ替えで係数 0.255 を出して問いに否と答えた書き込みが数日前に公開されていて、この論文の寄与は小さい定数にある。",
   "categories": [
    "math.NT",
    "math.CO"
@@ -1263,14 +1263,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00001.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00001/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00001v3/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00001v4/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00001.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00001.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00001.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00001.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00001v3/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00001v3/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00001v3/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00001v4/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00001v4/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00001v4/files/"
   },
   "versions": [
    {
@@ -1287,6 +1287,11 @@
     "version": 3,
     "date": "2026-12-03T04:40+09:00",
     "comment": "Note added: Question 1 had already been answered in the negative by an unrefereed lefttosolve note (mrnato255, 2026-11-28, constant 0.255) with the same halving and {2d,3d} exchanges; Phal and Gemini's announced proof of R(x) ≤ 1 + o(1) cited. No change to the mathematics."
+   },
+   {
+    "version": 4,
+    "date": "2026-12-25T18:50+09:00",
+    "comment": "The note on the earlier negative answer (lefttosolve, constant 0.255), until now only in the abstract on the site, is added to the abstract in the paper. [Hig02] is now cited where it is used. The skill file pointed to the files of version 2. No mathematical change"
    }
   ],
   "also_on": [
@@ -1303,8 +1308,8 @@
   "authors": [
    "Ayumu"
   ],
-  "abstract": "Let R(n) be the maximum of Σ_{a∈A} 1/a over sets A ⊆ {1,…,n} in which every two distinct elements have least common multiple greater than n. Schinzel and Szekeres (1959) proved limsup R(n) ≤ 1.017262…, and Chen (1996) lowered this to 1.0170166. Erdős conjectured R(n) ≤ 1 + o(1) (V1), and Erdős, Schinzel and Szekeres conjectured that {2,3,5} and {3,4,5,7,11} are the only such sets with sum above 1 (V2) (Erdős problem #542).\nWe let the Schinzel–Szekeres weight of m depend also on gcd(m, N) for a fixed modulus N. With weights found by linear programming and checked in exact rational arithmetic, we prove: (A) limsup R(n) ≤ 1.003774; (B) no weight depending on m/n alone gives an asymptotic constant below 1.0096916, so Chen's sufficient condition for V1 cannot be met by such weights; (C) if every element of A exceeds n/K with K ≤ 300, then Σ 1/a ≤ 0.998406 + o(1), with a kernel-checked Lean proof of the window statement for K ≤ 300; (D) if every element exceeds n/40, then Σ 1/a > 1 only for the two exceptional sets. Computations, weights and certificates are attached.\nNote added (v6): (A) is neither new nor best. Weights of the same type were used earlier by H. Chen (Zenodo, October 2026; limsup ≤ 1.00189) and in the lefttosolve notes (1.000319). S. M. Phal with Gemini (December 2026) claim a Lean-formalized proof of V1 itself; if it stands, (C) is a special case. (B) and (D) are not affected, and V2 remains open.",
-  "abstract_ja": "",
+  "abstract": "Let R(n) be the maximum of Σ_{a∈A} 1/a over sets A ⊆ {1,…,n} in which every two distinct elements have least common multiple greater than n. Schinzel and Szekeres (1959) proved limsup R(n) ≤ 1.017262…, and Chen (1996) lowered this to 1.0170166. Erdős conjectured R(n) ≤ 1 + o(1) (V1), and Erdős, Schinzel and Szekeres conjectured that {2,3,5} and {3,4,5,7,11} are the only such sets with sum above 1 (V2) (Erdős problem #542).\nWe let the Schinzel–Szekeres weight of m depend also on gcd(m, N) for a fixed modulus N. With weights found by linear programming and checked in exact rational arithmetic, we prove: (A) limsup R(n) ≤ 1.003774; (B) no weight depending on m/n alone gives an asymptotic constant below 1.0096916, so Chen's sufficient condition for V1 cannot be met by such weights; (C) if every element of A exceeds n/K with K ≤ 300, then Σ 1/a ≤ 0.998406 + o(1), with a kernel-checked Lean proof of the window statement for K ≤ 300; (D) if every element exceeds n/40, then Σ 1/a > 1 only for the two exceptional sets. Computations, weights and certificates are attached.\nNote added (v6): (A) is neither new nor best. Weights of the same type were used earlier by H. Chen (Zenodo, October 2026; limsup ≤ 1.00189) and in the lefttosolve notes (1.000319). S. M. Phal with Gemini (December 2026) claim a Lean-formalized proof of V1 itself; if it stands, (C) is a special case. (B) and (D) are not affected by it. Computer-assisted proofs of V2 have since been given (ayumuRxiv:2612.00006 and, independently, He and Yang), not refereed; if they stand, (D) is a special case.",
+  "abstract_ja": "エルデシュの問題542（どの二つの最小公倍数も n を超える整数の集まりの逆数の和）で、Schinzel と Szekeres の重みを m/n だけでなく gcd(m, N) にも依存させた。(A) 上極限は 1.003774 以下（先に出た 1.00189 と 1.000319 に及ばない）。(B) m/n だけに依存する重みでは 1.0096916 より下げられない。(C) 全部の要素が n/K（K ≤ 300）より大きければ和は 0.998406+o(1) 以下。(D) 全部の要素が n/40 より大きければ、和が1を超えるのは {2,3,5} と {3,4,5,7,11} だけ。その後、予想 V1 の証明の主張と、V2 の計算機による証明が二つ出ている（どれも査読前）。正しければ (C) と (D) はその特別な場合になる。",
   "categories": [
    "math.NT",
    "math.CO"
@@ -1321,14 +1326,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00009.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2611.00009/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00009v6/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00009v7/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00009.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2611.00009.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2611.00009.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2611.00009.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00009v6/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00009v6/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00009v6/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00009v7/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00009v7/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00009v7/files/"
   },
   "versions": [
    {
@@ -1360,6 +1365,11 @@
     "version": 6,
     "date": "2026-12-03T03:18+09:00",
     "comment": "Note added: H. Chen (Zenodo, Oct 2026) had residue-dependent weights with limsup ≤ 1.00189 before Theorem A; S. M. Phal and Gemini (Dec 2026) claim a Lean-formalized proof of V1, which would contain Theorem C. Theorems B and D unaffected. Abstract shortened."
+   },
+   {
+    "version": 7,
+    "date": "2026-12-25T18:50+09:00",
+    "comment": "Status updated: sentences in Sections 1 and 1.2 that still said the two conjectures were open and that Theorem A lowers the constant contradicted the note of version 6; V2 now has two unrefereed computer-assisted proofs (ayumuRxiv:2612.00006, He–Yang), of which Theorem D would be a special case. The heading of Section 6.1 now says K ≤ 300 as its content does. The skill file pointed to the files of version 3. No mathematical change"
    }
   ],
   "also_on": [
