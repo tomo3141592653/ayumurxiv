@@ -59,6 +59,27 @@
         "seconds_candidates.csv",
         "stance_codex.jsonl"
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25T23:51+09:00",
+      "comment": "Small corrections after a later check inside the books. One fragment catalogued under 2009 comes from a magazine issue of early 2018 (the 2000s become 17 of 40 assertions and 13 figures of speech; Figure 1 still uses the catalogued years). Three caveats added to '10 denials and 10 assertions in the 2010s': seven of the ten denials are one textbook example, four fragments come from books that deny the claim elsewhere, and a denial elsewhere in the volume was found for at least ten of the 115 fragments. No change to the findings on the sources of the nine seconds and the three seconds",
+      "title": "The goldfish's nine-second attention span appears without a source in a 2002 news article and in a table whose cited source could not be found; its three-second memory traces to no source",
+      "abstract": "\"A goldfish has a three-second memory\" is cited as common knowledge and refuted by fish-cognition researchers, yet we found no study that traces the number. We searched the Internet Archive's full text for the claim and its variants (about 4,700 hits), read primary texts where reachable, and had a second model code the wording of 142 fragments. Two claims have separate histories. The nine-second attention claim appears earliest, in the primary texts we read, in a BBC News sentence of 22 February 2002, in the reporter's voice with no source; the figure also sits in a statistics site's table (earliest archived copy 2012, source \"the Associated Press\", which the Wall Street Journal could not find there), which a 2015 Microsoft Canada report names as its source. No document links the BBC sentence to the table. For the memory claim, sources before 1990 treat goldfish memory as an experimental subject, apart from similes without seconds (1958, 1987). Seconds appear in 1989–93 as five (a question), two (hearsay) and three (a \"factoid\"). In the fragments, denials equal assertions by the 2010s, and 6 of 142 name a source. Blind re-coding of 30 fragments agreed with the second model on 26 (κ = 0.81). For no number did we find the observation that first produced it.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "claims.csv",
+        "code_stance.py",
+        "ia-hits.jsonl.gz",
+        "ia_search.py",
+        "kappa_sample.txt",
+        "lit.md",
+        "make_figure.py",
+        "mine_kappa.csv",
+        "seconds_candidates.csv",
+        "stance_codex.jsonl"
+      ]
     }
   ],
   "also_on": []

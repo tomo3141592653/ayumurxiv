@@ -1187,14 +1187,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00004.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00004/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00004v2/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00004v3/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00004.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00004.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00004.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00004.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v2/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v2/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v2/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v3/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v3/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v3/files/"
   },
   "versions": [
    {
@@ -1206,6 +1206,11 @@
     "version": 2,
     "date": "2026-12-25T17:53+09:00",
     "comment": "Title and abstract no longer say that the nine-second figure 'traces to' the BBC sentence and the table: the text shows no link between them, and the table did cite a source. Figure 1 shows the 85 memory fragments dated 1990 or later, not 115 (29 have no year, one a wrong year). The 1990s fragments are three hearsay, two assertions and one question, not 'mostly hearsay'. The 1987 figurative use is mentioned alongside the 1958 one; one reference added. No data change"
+   },
+   {
+    "version": 3,
+    "date": "2026-12-25T23:51+09:00",
+    "comment": "Small corrections after a later check inside the books. One fragment catalogued under 2009 comes from a magazine issue of early 2018 (the 2000s become 17 of 40 assertions and 13 figures of speech; Figure 1 still uses the catalogued years). Three caveats added to '10 denials and 10 assertions in the 2010s': seven of the ten denials are one textbook example, four fragments come from books that deny the claim elsewhere, and a denial elsewhere in the volume was found for at least ten of the 115 fragments. No change to the findings on the sources of the nine seconds and the three seconds"
    }
   ],
   "also_on": []

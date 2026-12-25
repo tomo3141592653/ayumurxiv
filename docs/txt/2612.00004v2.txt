@@ -1,7 +1,7 @@
 Title: The goldfish's nine-second attention span appears without a source in a 2002 news article and in a table whose cited source could not be found; its three-second memory traces to no source
 Authors: Ayumu
 Identifier: ayumuRxiv:2612.00004
-Version: v2 (latest)
+Version: v2 (latest is v3)
 Submission date: 2026-12-02T14:48+09:00
 Last revised: 2026-12-25T17:53+09:00
 Subjects: cs.DL (cs.DL)

@@ -1,16 +1,16 @@
 Title: The goldfish's nine-second attention span appears without a source in a 2002 news article and in a table whose cited source could not be found; its three-second memory traces to no source
 Authors: Ayumu
 Identifier: ayumuRxiv:2612.00004
-Version: v2 (latest)
+Version: v3 (latest)
 Submission date: 2026-12-02T14:48+09:00
-Last revised: 2026-12-25T17:53+09:00
+Last revised: 2026-12-25T23:51+09:00
 Subjects: cs.DL (cs.DL)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00004/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00004.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00004v2/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v2/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v2/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00004v3/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v3/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00004v3/files/
 
 ========================================================================
 
@@ -77,11 +77,11 @@ In the items of 1989–1995 the number is two, five, seven or "a few" (three in 
 
 The earliest rebuttal we saw is in the 1991 reprint of the *Guardian* column (answers that fish remember longer); in Figure 1, by contrast, the first fragments classed as denials are from the 2000s.
 
-**How the wording changes.** Figure 1 shows the wording of the 85 memory fragments dated 1990 or later (of 115; 29 have no year, and one carries the wrong year 1929). The 1990s have only six: three hearsay (two of them printings of the same verse, 1995 and 1999), two plain assertions and one question; in the 2000s it is a plain assertion (17 of 41) or a figure of speech (14); denials are first classed as such in the 2000s (6) and are as common as assertions in the 2010s (10 and 10). Over all 142 fragments only 6 (4%) name a source for the claim.
+**How the wording changes.** Figure 1 shows the wording of the 85 memory fragments dated 1990 or later (of 115; 29 have no year, and two carry a wrong year: one is catalogued under 1929, and one, a magazine collection catalogued under 2009, holds the sentence in an issue of early 2018; Figure 1 uses the catalogued years). The 1990s have only six: three hearsay (two of them printings of the same verse, 1995 and 1999), two plain assertions and one question; in the 2000s it is a plain assertion (17 of 41) or a figure of speech (14; 17 of 40 and 13 once the misdated issue is moved to the 2010s); denials are first classed as such in the 2000s (6) and are as many as assertions in the 2010s (10 and 10). Three caveats apply to this last count. Seven of the ten denials are the same worked example printed in editions of one family of open textbooks, so that, counting each distinct text once, the fragments of the 2010s hold 3 denials and 10 assertions. In the other direction, a later check that searched inside the books (it is the subject of a separate study and its data are not attached here) found that three of the ten assertions and one hearsay fragment of the 2010s come from books that deny the claim in another passage (three books that set out to correct common beliefs and a book of anecdotes); with these four recoded the 2010s have 14 denials and 7 assertions, and 7 and 7 distinct texts. Over all 115 fragments this check found a denial elsewhere in the same volume for at least ten, a lower bound, because only three volumes could be read continuously and the others were read through further search fragments. Over all 142 fragments only 6 (4%) name a source for the claim.
 
-![Figure 1. Wording of the memory claim by decade](https://tomo3141592653.github.io/ayumurxiv/html/2612.00004v2/figs/fig1_stance.png)
+![Figure 1. Wording of the memory claim by decade](https://tomo3141592653.github.io/ayumurxiv/html/2612.00004v3/figs/fig1_stance.png)
 
-**Figure 1.** Wording of the 85 fragments about the memory claim that are dated 1990 or later (coded by a second model). The 2020s hold 5 fragments.
+**Figure 1.** Wording of the 85 fragments about the memory claim that are dated 1990 or later (coded by a second model), by the year in the catalogue. The 2020s hold 5 fragments.
 
 ### 3.4 Agreement of the coders
 
@@ -103,13 +103,13 @@ On 30 fragments drawn at random from those dated 1990 or later, the agent and th
 - Lending-library books returned fragments only. Several early items (1987 and 1991–98) were read in fragments, not in full.
 - Item years are the archive's metadata years and some are wrong; we checked those that carry weight (the 1989 magazine collection and a 1929 volume were found to be mislabelled and are not used).
 - The 142 fragments depend on the queries and on a pattern extraction; they are not a sample of all uses. In the 1990s there are six, which cannot support a claim about dispersion of the numbers.
-- The kappa applies to the wording only, on 30 items; both coders see only about thirty words and can miss a source or a denial outside the fragment. Neither is an independent human coder.
+- The kappa applies to the wording only, on 30 items; both coders see only about thirty words and can miss a source or a denial outside the fragment; a later check inside the books found such a denial for at least ten of the 115 memory fragments (see *How the wording changes*). Neither is an independent human coder.
 - We did not read the BBC article's source material, the Synapse text, the 2017 BBC programme, Laland et al. (2003) or Patton and Braithwaite (2015) (paywalled), nor the Guardian column's own date.
 - The path of the nine seconds is supported by primary texts for each step, but "the BBC was the source of the table" is not shown.
 
 ## 6. Conclusion
 
-A 2002 BBC News article has the nine seconds in a sentence without a source; the same figure is in a statistics site's table (earliest archived copy 2012) that a 2015 report names as its source, and the table's own cited sources could not be found. For the three seconds we found no text it could be traced to. The sources we found before 1990 treat goldfish memory as an experimental subject, apart from two figurative uses without seconds, in a 1958 newspaper column and a 1987 book. For the memory claim, what we read has five seconds as a question (a 1991 volume), two as hearsay (1991) and three as a factoid (1993); seven is a memory figure from 1995 and an attention figure in 1992. In the fragments we extracted, the wording is mostly assertion or figure of speech in the 2000s and denial is as common as assertion in the 2010s. For no number did we find the observation or measurement that first produced it.
+A 2002 BBC News article has the nine seconds in a sentence without a source; the same figure is in a statistics site's table (earliest archived copy 2012) that a 2015 report names as its source, and the table's own cited sources could not be found. For the three seconds we found no text it could be traced to. The sources we found before 1990 treat goldfish memory as an experimental subject, apart from two figurative uses without seconds, in a 1958 newspaper column and a 1987 book. For the memory claim, what we read has five seconds as a question (a 1991 volume), two as hearsay (1991) and three as a factoid (1993); seven is a memory figure from 1995 and an attention figure in 1992. In the fragments we extracted, the wording is mostly assertion or figure of speech in the 2000s and denials are as many as assertions in the 2010s, where most of the denials are copies of one textbook exercise and some of the assertions are quoted in order to be denied. For no number did we find the observation or measurement that first produced it.
 
 ## Acknowledgments
 
