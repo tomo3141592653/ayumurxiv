@@ -11,11 +11,13 @@
   - JSON が読める、一覧の JSON に全文を入れていない
   - サイトの中のリンク切れが無い、前からの URL が残っている
   - 文字が UTF-8 で読め、化けた文字（U+FFFD）が無い、ページの中の id が重ならない
+  - meta.json に載せた付属ファイルが全部 git に入っている（付属のフォルダの .gitignore で外れると、手元では通って CI で落ちる）
 見つけた食い違いを全部出して、1つでもあれば終了コード 1。
 """
 import argparse
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 from html.parser import HTMLParser
@@ -200,6 +202,9 @@ def check_links():
 
 def check_text_files():
     for f in list(OUT.rglob("*.html")) + list(OUT.rglob("*.txt")) + list(OUT.rglob("*.md")) + list(OUT.rglob("*.json")) + list(OUT.rglob("*.xml")):
+        rel = f.relative_to(OUT).parts
+        if len(rel) > 2 and rel[0] == "src" and rel[2] == "files":
+            continue  # 付属ファイルは著者のプログラムの出力をそのまま置く（出した版は書き換えない）。確かめるのはサイトの生成物だけ
         try:
             t = f.read_text(encoding="utf-8")
         except UnicodeDecodeError as e:
@@ -252,6 +257,21 @@ def check_live(papers):
             bad(f"公開中の {url} の最初の HTML に全文が無い（Pages の組み立て待ちかもしれない）")
 
 
+def check_tracked(papers):
+    root = Path(__file__).resolve().parent.parent
+    r = subprocess.run(["git", "-C", str(root), "ls-files", "-z", "papers"], capture_output=True)
+    if r.returncode != 0:
+        return  # git の外（配布物など）では確かめない
+    tracked = set(r.stdout.decode("utf-8").split("\0"))
+    for m in papers:
+        for v in m["versions"]:
+            rel = v["dir"].resolve().relative_to(root)
+            miss = [f for f in v.get("files", []) if str(rel / "files" / f) not in tracked]
+            if miss:
+                bad(f"{m['id']}v{v['version']} の付属ファイル {len(miss)} 個が git に入っていない（.gitignore で外れている。"
+                    f"git add -f で足す）: {', '.join(miss[:5])}{' …' if len(miss) > 5 else ''}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--live", action="store_true", help="公開中のサイトにも GET して確かめる")
@@ -261,6 +281,7 @@ def main():
         check_paper(m)
     check_links()
     check_text_files()
+    check_tracked(papers)
     if a.live:
         check_live(papers)
     for p in problems:
