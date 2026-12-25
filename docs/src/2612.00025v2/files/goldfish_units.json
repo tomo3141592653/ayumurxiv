@@ -1,0 +1,8252 @@
+{
+"L0 件": [
+{
+"key": 1,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+1
+]
+},
+{
+"key": 2,
+"n": 1,
+"year": 1991,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+2
+]
+},
+{
+"key": 3,
+"n": 1,
+"year": 1993,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+3
+]
+},
+{
+"key": 4,
+"n": 1,
+"year": 1995,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+4
+]
+},
+{
+"key": 5,
+"n": 1,
+"year": 1998,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+5
+]
+},
+{
+"key": 6,
+"n": 1,
+"year": 1999,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+6
+]
+},
+{
+"key": 7,
+"n": 1,
+"year": 1999,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+7
+]
+},
+{
+"key": 8,
+"n": 1,
+"year": 2000,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+8
+]
+},
+{
+"key": 9,
+"n": 1,
+"year": 2000,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+9
+]
+},
+{
+"key": 10,
+"n": 1,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+10
+]
+},
+{
+"key": 11,
+"n": 1,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+11
+]
+},
+{
+"key": 12,
+"n": 1,
+"year": 2001,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+12
+]
+},
+{
+"key": 13,
+"n": 1,
+"year": 2001,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+13
+]
+},
+{
+"key": 14,
+"n": 1,
+"year": 2002,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+14
+]
+},
+{
+"key": 15,
+"n": 1,
+"year": 2002,
+"stance": "question",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+15
+]
+},
+{
+"key": 16,
+"n": 1,
+"year": 2004,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+16
+]
+},
+{
+"key": 17,
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+17
+]
+},
+{
+"key": 18,
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+18
+]
+},
+{
+"key": 19,
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+19
+]
+},
+{
+"key": 20,
+"n": 1,
+"year": 2004,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+20
+]
+},
+{
+"key": 21,
+"n": 1,
+"year": 2005,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+21
+]
+},
+{
+"key": 22,
+"n": 1,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+22
+]
+},
+{
+"key": 23,
+"n": 1,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+23
+]
+},
+{
+"key": 24,
+"n": 1,
+"year": 2005,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+24
+]
+},
+{
+"key": 25,
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+25
+]
+},
+{
+"key": 26,
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+26
+]
+},
+{
+"key": 27,
+"n": 1,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+27
+]
+},
+{
+"key": 28,
+"n": 1,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+28
+]
+},
+{
+"key": 29,
+"n": 1,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+29
+]
+},
+{
+"key": 30,
+"n": 1,
+"year": 2006,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+30
+]
+},
+{
+"key": 31,
+"n": 1,
+"year": 2006,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+31
+]
+},
+{
+"key": 32,
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+32
+]
+},
+{
+"key": 33,
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+33
+]
+},
+{
+"key": 34,
+"n": 1,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+34
+]
+},
+{
+"key": 35,
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+35
+]
+},
+{
+"key": 36,
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+36
+]
+},
+{
+"key": 37,
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+37
+]
+},
+{
+"key": 38,
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+38
+]
+},
+{
+"key": 39,
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+39
+]
+},
+{
+"key": 40,
+"n": 1,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+40
+]
+},
+{
+"key": 41,
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+41
+]
+},
+{
+"key": 42,
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+42
+]
+},
+{
+"key": 43,
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+43
+]
+},
+{
+"key": 44,
+"n": 1,
+"year": 2008,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+44
+]
+},
+{
+"key": 45,
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+45
+]
+},
+{
+"key": 46,
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+46
+]
+},
+{
+"key": 47,
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+47
+]
+},
+{
+"key": 48,
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+48
+]
+},
+{
+"key": 49,
+"n": 1,
+"year": 2008,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+49
+]
+},
+{
+"key": 50,
+"n": 1,
+"year": 2009,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+50
+]
+},
+{
+"key": 51,
+"n": 1,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+51
+]
+},
+{
+"key": 52,
+"n": 1,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+52
+]
+},
+{
+"key": 53,
+"n": 1,
+"year": 2009,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+53
+]
+},
+{
+"key": 54,
+"n": 1,
+"year": 2010,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+54
+]
+},
+{
+"key": 55,
+"n": 1,
+"year": 2010,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+55
+]
+},
+{
+"key": 56,
+"n": 1,
+"year": 2010,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+56
+]
+},
+{
+"key": 57,
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+57
+]
+},
+{
+"key": 58,
+"n": 1,
+"year": 2011,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+58
+]
+},
+{
+"key": 59,
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+59
+]
+},
+{
+"key": 60,
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+60
+]
+},
+{
+"key": 61,
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+61
+]
+},
+{
+"key": 62,
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+62
+]
+},
+{
+"key": 63,
+"n": 1,
+"year": 2011,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+63
+]
+},
+{
+"key": 64,
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+64
+]
+},
+{
+"key": 65,
+"n": 1,
+"year": 2012,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+65
+]
+},
+{
+"key": 66,
+"n": 1,
+"year": 2012,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+66
+]
+},
+{
+"key": 67,
+"n": 1,
+"year": 2012,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+67
+]
+},
+{
+"key": 68,
+"n": 1,
+"year": 2012,
+"stance": "denial",
+"topic": "memory",
+"seconds": 4,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+68
+]
+},
+{
+"key": 69,
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+69
+]
+},
+{
+"key": 70,
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 15,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+70
+]
+},
+{
+"key": 71,
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+71
+]
+},
+{
+"key": 72,
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+72
+]
+},
+{
+"key": 73,
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+73
+]
+},
+{
+"key": 74,
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+74
+]
+},
+{
+"key": 75,
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+75
+]
+},
+{
+"key": 76,
+"n": 1,
+"year": 2014,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+76
+]
+},
+{
+"key": 77,
+"n": 1,
+"year": 2014,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+77
+]
+},
+{
+"key": 78,
+"n": 1,
+"year": 2014,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+78
+]
+},
+{
+"key": 79,
+"n": 1,
+"year": 2014,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+79
+]
+},
+{
+"key": 80,
+"n": 1,
+"year": 2015,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+80
+]
+},
+{
+"key": 81,
+"n": 1,
+"year": 2015,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+81
+]
+},
+{
+"key": 82,
+"n": 1,
+"year": 2015,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+82
+]
+},
+{
+"key": 83,
+"n": 1,
+"year": 2015,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+83
+]
+},
+{
+"key": 84,
+"n": 1,
+"year": 2015,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+84
+]
+},
+{
+"key": 85,
+"n": 1,
+"year": 2016,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+85
+]
+},
+{
+"key": 86,
+"n": 1,
+"year": 2016,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+86
+]
+},
+{
+"key": 87,
+"n": 1,
+"year": 2016,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+87
+]
+},
+{
+"key": 88,
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 8,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+88
+]
+},
+{
+"key": 89,
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+89
+]
+},
+{
+"key": 90,
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+90
+]
+},
+{
+"key": 91,
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+91
+]
+},
+{
+"key": 92,
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+92
+]
+},
+{
+"key": 93,
+"n": 1,
+"year": 2017,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+93
+]
+},
+{
+"key": 94,
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+94
+]
+},
+{
+"key": 95,
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+95
+]
+},
+{
+"key": 96,
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+96
+]
+},
+{
+"key": 97,
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+97
+]
+},
+{
+"key": 98,
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+98
+]
+},
+{
+"key": 99,
+"n": 1,
+"year": 2019,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+99
+]
+},
+{
+"key": 100,
+"n": 1,
+"year": 2020,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+100
+]
+},
+{
+"key": 101,
+"n": 1,
+"year": 2022,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+101
+]
+},
+{
+"key": 102,
+"n": 1,
+"year": 2022,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+102
+]
+},
+{
+"key": 103,
+"n": 1,
+"year": 2023,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+103
+]
+},
+{
+"key": 104,
+"n": 1,
+"year": 2023,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+104
+]
+},
+{
+"key": 105,
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+105
+]
+},
+{
+"key": 106,
+"n": 1,
+"year": 2025,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+106
+]
+},
+{
+"key": 107,
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+107
+]
+},
+{
+"key": 108,
+"n": 1,
+"year": 2025,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+108
+]
+},
+{
+"key": 109,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+109
+]
+},
+{
+"key": 110,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+110
+]
+},
+{
+"key": 111,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+111
+]
+},
+{
+"key": 112,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+112
+]
+},
+{
+"key": 113,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+113
+]
+},
+{
+"key": 114,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+114
+]
+},
+{
+"key": 115,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+115
+]
+},
+{
+"key": 116,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+116
+]
+},
+{
+"key": 117,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+117
+]
+},
+{
+"key": 118,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+118
+]
+},
+{
+"key": 119,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+119
+]
+},
+{
+"key": 120,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+120
+]
+},
+{
+"key": 121,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+121
+]
+},
+{
+"key": 122,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+122
+]
+},
+{
+"key": 123,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+123
+]
+},
+{
+"key": 124,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+124
+]
+},
+{
+"key": 125,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+125
+]
+},
+{
+"key": 126,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+126
+]
+},
+{
+"key": 127,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+127
+]
+},
+{
+"key": 128,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+128
+]
+},
+{
+"key": 129,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+129
+]
+},
+{
+"key": 130,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+130
+]
+},
+{
+"key": 131,
+"n": 1,
+"year": null,
+"stance": "unclear",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+131
+]
+},
+{
+"key": 132,
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+132
+]
+},
+{
+"key": 133,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+133
+]
+},
+{
+"key": 134,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+134
+]
+},
+{
+"key": 135,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+135
+]
+},
+{
+"key": 136,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+136
+]
+},
+{
+"key": 137,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+137
+]
+},
+{
+"key": 138,
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+138
+]
+},
+{
+"key": 139,
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+139
+]
+},
+{
+"key": 140,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+140
+]
+},
+{
+"key": 141,
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 20,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+141
+]
+},
+{
+"key": 142,
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+142
+]
+}
+],
+"L1 作品": [
+{
+"key": "w001",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+1
+]
+},
+{
+"key": "w002",
+"n": 1,
+"year": 1991,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+2
+]
+},
+{
+"key": "w003",
+"n": 1,
+"year": 1993,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+3
+]
+},
+{
+"key": "w004",
+"n": 1,
+"year": 1995,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+4
+]
+},
+{
+"key": "w005",
+"n": 1,
+"year": 1998,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+5
+]
+},
+{
+"key": "w006",
+"n": 1,
+"year": 1999,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+6
+]
+},
+{
+"key": "w007",
+"n": 1,
+"year": 1999,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+7
+]
+},
+{
+"key": "w008",
+"n": 1,
+"year": 2000,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+8
+]
+},
+{
+"key": "w009",
+"n": 1,
+"year": 2000,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+9
+]
+},
+{
+"key": "w010",
+"n": 1,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+10
+]
+},
+{
+"key": "w011",
+"n": 1,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+11
+]
+},
+{
+"key": "thicker_than_water",
+"n": 2,
+"year": 2001,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+12,
+13
+]
+},
+{
+"key": "w014",
+"n": 1,
+"year": 2002,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+14
+]
+},
+{
+"key": "w015",
+"n": 1,
+"year": 2002,
+"stance": "question",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+15
+]
+},
+{
+"key": "w016",
+"n": 1,
+"year": 2004,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+16
+]
+},
+{
+"key": "w017",
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+17
+]
+},
+{
+"key": "w018",
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+18
+]
+},
+{
+"key": "w019",
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+19
+]
+},
+{
+"key": "w020",
+"n": 1,
+"year": 2004,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+20
+]
+},
+{
+"key": "batchelor_amazing_facts",
+"n": 4,
+"year": 2005,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+21,
+121,
+122,
+123
+]
+},
+{
+"key": "w022",
+"n": 1,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+22
+]
+},
+{
+"key": "wright_factoids",
+"n": 2,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+23,
+29
+]
+},
+{
+"key": "wild_about_harry",
+"n": 2,
+"year": 2005,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+24,
+32
+]
+},
+{
+"key": "w025",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+25
+]
+},
+{
+"key": "w026",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+26
+]
+},
+{
+"key": "w027",
+"n": 1,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+27
+]
+},
+{
+"key": "symons_wombat",
+"n": 2,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+28,
+54
+]
+},
+{
+"key": "armintrout_turning",
+"n": 2,
+"year": 2006,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+30,
+87
+]
+},
+{
+"key": "w031",
+"n": 1,
+"year": 2006,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+31
+]
+},
+{
+"key": "w033",
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+33
+]
+},
+{
+"key": "w034",
+"n": 1,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+34
+]
+},
+{
+"key": "w035",
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+35
+]
+},
+{
+"key": "w036",
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+36
+]
+},
+{
+"key": "w037",
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+37
+]
+},
+{
+"key": "w038",
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+38
+]
+},
+{
+"key": "w039",
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+39
+]
+},
+{
+"key": "hammond_on_the_edge",
+"n": 5,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+40,
+46,
+47,
+48,
+135
+]
+},
+{
+"key": "w041",
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+41
+]
+},
+{
+"key": "w042",
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+42
+]
+},
+{
+"key": "w043",
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+43
+]
+},
+{
+"key": "w044",
+"n": 1,
+"year": 2008,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+44
+]
+},
+{
+"key": "w045",
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+45
+]
+},
+{
+"key": "w049",
+"n": 1,
+"year": 2008,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+49
+]
+},
+{
+"key": "general_ignorance",
+"n": 2,
+"year": 2009,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+50,
+106
+]
+},
+{
+"key": "w051",
+"n": 1,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+51
+]
+},
+{
+"key": "w052",
+"n": 1,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+52
+]
+},
+{
+"key": "w053",
+"n": 1,
+"year": 2009,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+53
+]
+},
+{
+"key": "last_weekend",
+"n": 2,
+"year": 2010,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+55,
+67
+]
+},
+{
+"key": "w056",
+"n": 1,
+"year": 2010,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+56
+]
+},
+{
+"key": "w057",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+57
+]
+},
+{
+"key": "gorman_vs_world",
+"n": 2,
+"year": 2011,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+58,
+66
+]
+},
+{
+"key": "lackberg_hidden_child",
+"n": 4,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+59,
+60,
+78,
+84
+]
+},
+{
+"key": "w061",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+61
+]
+},
+{
+"key": "w062",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+62
+]
+},
+{
+"key": "w063",
+"n": 1,
+"year": 2011,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+63
+]
+},
+{
+"key": "w064",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+64
+]
+},
+{
+"key": "w065",
+"n": 1,
+"year": 2012,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+65
+]
+},
+{
+"key": "w068",
+"n": 1,
+"year": 2012,
+"stance": "denial",
+"topic": "memory",
+"seconds": 4,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+68
+]
+},
+{
+"key": "w069",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+69
+]
+},
+{
+"key": "w070",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 15,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+70
+]
+},
+{
+"key": "w071",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+71
+]
+},
+{
+"key": "w072",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+72
+]
+},
+{
+"key": "w073",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+73
+]
+},
+{
+"key": "w074",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+74
+]
+},
+{
+"key": "w075",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+75
+]
+},
+{
+"key": "openstax_precalculus",
+"n": 5,
+"year": 2014,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 2,
+"members": [
+76,
+79,
+86,
+116,
+138
+]
+},
+{
+"key": "w077",
+"n": 1,
+"year": 2014,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+77
+]
+},
+{
+"key": "openstax_alg_trig",
+"n": 4,
+"year": 2015,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+80,
+112,
+118,
+119
+]
+},
+{
+"key": "openstax_college_algebra",
+"n": 5,
+"year": 2015,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+81,
+83,
+93,
+101,
+113
+]
+},
+{
+"key": "w082",
+"n": 1,
+"year": 2015,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+82
+]
+},
+{
+"key": "w085",
+"n": 1,
+"year": 2016,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+85
+]
+},
+{
+"key": "w088",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 8,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+88
+]
+},
+{
+"key": "w089",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+89
+]
+},
+{
+"key": "w090",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+90
+]
+},
+{
+"key": "w091",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+91
+]
+},
+{
+"key": "w092",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+92
+]
+},
+{
+"key": "w094",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+94
+]
+},
+{
+"key": "w095",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+95
+]
+},
+{
+"key": "w096",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+96
+]
+},
+{
+"key": "w097",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+97
+]
+},
+{
+"key": "w098",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+98
+]
+},
+{
+"key": "w099",
+"n": 1,
+"year": 2019,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+99
+]
+},
+{
+"key": "w100",
+"n": 1,
+"year": 2020,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+100
+]
+},
+{
+"key": "waking_up_matrix",
+"n": 2,
+"year": 2022,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+102,
+103
+]
+},
+{
+"key": "w104",
+"n": 1,
+"year": 2023,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+104
+]
+},
+{
+"key": "w105",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+105
+]
+},
+{
+"key": "w107",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+107
+]
+},
+{
+"key": "w108",
+"n": 1,
+"year": 2025,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+108
+]
+},
+{
+"key": "w109",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+109
+]
+},
+{
+"key": "w110",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+110
+]
+},
+{
+"key": "w111",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+111
+]
+},
+{
+"key": "w114",
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+114
+]
+},
+{
+"key": "w115",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+115
+]
+},
+{
+"key": "w117",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+117
+]
+},
+{
+"key": "w120",
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+120
+]
+},
+{
+"key": "w124",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+124
+]
+},
+{
+"key": "w125",
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+125
+]
+},
+{
+"key": "w126",
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+126
+]
+},
+{
+"key": "w127",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+127
+]
+},
+{
+"key": "w128",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+128
+]
+},
+{
+"key": "w129",
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+129
+]
+},
+{
+"key": "w130",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+130
+]
+},
+{
+"key": "w131",
+"n": 1,
+"year": null,
+"stance": "unclear",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+131
+]
+},
+{
+"key": "w132",
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+132
+]
+},
+{
+"key": "w133",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+133
+]
+},
+{
+"key": "w134",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+134
+]
+},
+{
+"key": "w136",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+136
+]
+},
+{
+"key": "w137",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+137
+]
+},
+{
+"key": "w139",
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+139
+]
+},
+{
+"key": "w140",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+140
+]
+},
+{
+"key": "w141",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 20,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+141
+]
+},
+{
+"key": "w142",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+142
+]
+}
+],
+"L2 文": [
+{
+"key": "ad_cant_even_see",
+"n": 5,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 2,
+"members": [
+1,
+36,
+37,
+44,
+128
+]
+},
+{
+"key": "w002",
+"n": 1,
+"year": 1991,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+2
+]
+},
+{
+"key": "w003",
+"n": 1,
+"year": 1993,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+3
+]
+},
+{
+"key": "rumble_poem",
+"n": 2,
+"year": 1995,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+4,
+6
+]
+},
+{
+"key": "w005",
+"n": 1,
+"year": 1998,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+5
+]
+},
+{
+"key": "w007",
+"n": 1,
+"year": 1999,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+7
+]
+},
+{
+"key": "w008",
+"n": 1,
+"year": 2000,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+8
+]
+},
+{
+"key": "w009",
+"n": 1,
+"year": 2000,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+9
+]
+},
+{
+"key": "list_dragonfly",
+"n": 5,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+10,
+18,
+19,
+33,
+130
+]
+},
+{
+"key": "w011",
+"n": 1,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+11
+]
+},
+{
+"key": "thicker_than_water",
+"n": 2,
+"year": 2001,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+12,
+13
+]
+},
+{
+"key": "w014",
+"n": 1,
+"year": 2002,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+14
+]
+},
+{
+"key": "w015",
+"n": 1,
+"year": 2002,
+"stance": "question",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+15
+]
+},
+{
+"key": "w016",
+"n": 1,
+"year": 2004,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+16
+]
+},
+{
+"key": "w017",
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+17
+]
+},
+{
+"key": "w020",
+"n": 1,
+"year": 2004,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+20
+]
+},
+{
+"key": "batchelor_amazing_facts",
+"n": 4,
+"year": 2005,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+21,
+121,
+122,
+123
+]
+},
+{
+"key": "w022",
+"n": 1,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+22
+]
+},
+{
+"key": "wright_factoids",
+"n": 2,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+23,
+29
+]
+},
+{
+"key": "wild_about_harry",
+"n": 2,
+"year": 2005,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+24,
+32
+]
+},
+{
+"key": "w025",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+25
+]
+},
+{
+"key": "w026",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+26
+]
+},
+{
+"key": "w027",
+"n": 1,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+27
+]
+},
+{
+"key": "symons_oldest_goldfish",
+"n": 3,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+28,
+43,
+54
+]
+},
+{
+"key": "armintrout_turning",
+"n": 2,
+"year": 2006,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+30,
+87
+]
+},
+{
+"key": "w031",
+"n": 1,
+"year": 2006,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+31
+]
+},
+{
+"key": "w034",
+"n": 1,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+34
+]
+},
+{
+"key": "w035",
+"n": 1,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+35
+]
+},
+{
+"key": "ward_all_the_evidence",
+"n": 2,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+38,
+49
+]
+},
+{
+"key": "w039",
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+39
+]
+},
+{
+"key": "hammond_on_the_edge",
+"n": 5,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+40,
+46,
+47,
+48,
+135
+]
+},
+{
+"key": "ward_evidence_shows",
+"n": 2,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+41,
+42
+]
+},
+{
+"key": "w045",
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+45
+]
+},
+{
+"key": "general_ignorance",
+"n": 2,
+"year": 2009,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+50,
+106
+]
+},
+{
+"key": "how_it_works",
+"n": 2,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": true,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+51,
+131
+]
+},
+{
+"key": "w052",
+"n": 1,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+52
+]
+},
+{
+"key": "symons_giant_squid",
+"n": 2,
+"year": 2009,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+53,
+142
+]
+},
+{
+"key": "last_weekend",
+"n": 2,
+"year": 2010,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+55,
+67
+]
+},
+{
+"key": "w056",
+"n": 1,
+"year": 2010,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+56
+]
+},
+{
+"key": "w057",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+57
+]
+},
+{
+"key": "gorman_vs_world",
+"n": 2,
+"year": 2011,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+58,
+66
+]
+},
+{
+"key": "lackberg_hidden_child",
+"n": 4,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+59,
+60,
+78,
+84
+]
+},
+{
+"key": "w061",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+61
+]
+},
+{
+"key": "w062",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+62
+]
+},
+{
+"key": "w063",
+"n": 1,
+"year": 2011,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+63
+]
+},
+{
+"key": "w064",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+64
+]
+},
+{
+"key": "w065",
+"n": 1,
+"year": 2012,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+65
+]
+},
+{
+"key": "w068",
+"n": 1,
+"year": 2012,
+"stance": "denial",
+"topic": "memory",
+"seconds": 4,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+68
+]
+},
+{
+"key": "w069",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+69
+]
+},
+{
+"key": "w070",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 15,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+70
+]
+},
+{
+"key": "w071",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+71
+]
+},
+{
+"key": "w072",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+72
+]
+},
+{
+"key": "w073",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+73
+]
+},
+{
+"key": "w074",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+74
+]
+},
+{
+"key": "w075",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+75
+]
+},
+{
+"key": "openstax_urban_legend",
+"n": 18,
+"year": 2014,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 10,
+"members": [
+76,
+79,
+80,
+81,
+83,
+86,
+93,
+101,
+112,
+113,
+116,
+118,
+119,
+120,
+125,
+126,
+129,
+138
+]
+},
+{
+"key": "w077",
+"n": 1,
+"year": 2014,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+77
+]
+},
+{
+"key": "w082",
+"n": 1,
+"year": 2015,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+82
+]
+},
+{
+"key": "w085",
+"n": 1,
+"year": 2016,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+85
+]
+},
+{
+"key": "w088",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 8,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+88
+]
+},
+{
+"key": "w089",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+89
+]
+},
+{
+"key": "w090",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+90
+]
+},
+{
+"key": "w091",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+91
+]
+},
+{
+"key": "w092",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+92
+]
+},
+{
+"key": "w094",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+94
+]
+},
+{
+"key": "w095",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+95
+]
+},
+{
+"key": "w096",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+96
+]
+},
+{
+"key": "w097",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+97
+]
+},
+{
+"key": "w098",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+98
+]
+},
+{
+"key": "w099",
+"n": 1,
+"year": 2019,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+99
+]
+},
+{
+"key": "w100",
+"n": 1,
+"year": 2020,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+100
+]
+},
+{
+"key": "waking_up_matrix",
+"n": 2,
+"year": 2022,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+102,
+103
+]
+},
+{
+"key": "w104",
+"n": 1,
+"year": 2023,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+104
+]
+},
+{
+"key": "w105",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+105
+]
+},
+{
+"key": "w107",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+107
+]
+},
+{
+"key": "w108",
+"n": 1,
+"year": 2025,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+108
+]
+},
+{
+"key": "archivum_series",
+"n": 3,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+109,
+110,
+111
+]
+},
+{
+"key": "w114",
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+114
+]
+},
+{
+"key": "w115",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+115
+]
+},
+{
+"key": "w117",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+117
+]
+},
+{
+"key": "w124",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+124
+]
+},
+{
+"key": "w127",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+127
+]
+},
+{
+"key": "w132",
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+132
+]
+},
+{
+"key": "w133",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+133
+]
+},
+{
+"key": "w134",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+134
+]
+},
+{
+"key": "w136",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+136
+]
+},
+{
+"key": "w137",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+137
+]
+},
+{
+"key": "w139",
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+139
+]
+},
+{
+"key": "w140",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+140
+]
+},
+{
+"key": "w141",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 20,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+141
+]
+}
+],
+"L2 ゆるい": [
+{
+"key": "ad_cant_even_see",
+"n": 6,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 2,
+"members": [
+1,
+35,
+36,
+37,
+44,
+128
+]
+},
+{
+"key": "w002",
+"n": 1,
+"year": 1991,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+2
+]
+},
+{
+"key": "w003",
+"n": 1,
+"year": 1993,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+3
+]
+},
+{
+"key": "rumble_poem",
+"n": 2,
+"year": 1995,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+4,
+6
+]
+},
+{
+"key": "w005",
+"n": 1,
+"year": 1998,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+5
+]
+},
+{
+"key": "w007",
+"n": 1,
+"year": 1999,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+7
+]
+},
+{
+"key": "w008",
+"n": 1,
+"year": 2000,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+8
+]
+},
+{
+"key": "w009",
+"n": 1,
+"year": 2000,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+9
+]
+},
+{
+"key": "list_dragonfly",
+"n": 5,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+10,
+18,
+19,
+33,
+130
+]
+},
+{
+"key": "w011",
+"n": 1,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+11
+]
+},
+{
+"key": "thicker_than_water",
+"n": 2,
+"year": 2001,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+12,
+13
+]
+},
+{
+"key": "w014",
+"n": 1,
+"year": 2002,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+14
+]
+},
+{
+"key": "w015",
+"n": 1,
+"year": 2002,
+"stance": "question",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+15
+]
+},
+{
+"key": "w016",
+"n": 1,
+"year": 2004,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+16
+]
+},
+{
+"key": "w017",
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+17
+]
+},
+{
+"key": "w020",
+"n": 1,
+"year": 2004,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+20
+]
+},
+{
+"key": "batchelor_amazing_facts",
+"n": 4,
+"year": 2005,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+21,
+121,
+122,
+123
+]
+},
+{
+"key": "w022",
+"n": 1,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+22
+]
+},
+{
+"key": "wright_factoids",
+"n": 2,
+"year": 2005,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+23,
+29
+]
+},
+{
+"key": "wild_about_harry",
+"n": 2,
+"year": 2005,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+24,
+32
+]
+},
+{
+"key": "w025",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+25
+]
+},
+{
+"key": "w026",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+26
+]
+},
+{
+"key": "w027",
+"n": 1,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+27
+]
+},
+{
+"key": "symons_oldest_goldfish",
+"n": 3,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+28,
+43,
+54
+]
+},
+{
+"key": "armintrout_turning",
+"n": 2,
+"year": 2006,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+30,
+87
+]
+},
+{
+"key": "w031",
+"n": 1,
+"year": 2006,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+31
+]
+},
+{
+"key": "w034",
+"n": 1,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+34
+]
+},
+{
+"key": "ward_all_the_evidence",
+"n": 4,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+38,
+41,
+42,
+49
+]
+},
+{
+"key": "w039",
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+39
+]
+},
+{
+"key": "hammond_on_the_edge",
+"n": 5,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+40,
+46,
+47,
+48,
+135
+]
+},
+{
+"key": "w045",
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+45
+]
+},
+{
+"key": "general_ignorance",
+"n": 2,
+"year": 2009,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+50,
+106
+]
+},
+{
+"key": "how_it_works",
+"n": 2,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": true,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+51,
+131
+]
+},
+{
+"key": "w052",
+"n": 1,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+52
+]
+},
+{
+"key": "symons_giant_squid",
+"n": 2,
+"year": 2009,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+53,
+142
+]
+},
+{
+"key": "last_weekend",
+"n": 2,
+"year": 2010,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+55,
+67
+]
+},
+{
+"key": "w056",
+"n": 1,
+"year": 2010,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+56
+]
+},
+{
+"key": "w057",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+57
+]
+},
+{
+"key": "gorman_vs_world",
+"n": 2,
+"year": 2011,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+58,
+66
+]
+},
+{
+"key": "lackberg_hidden_child",
+"n": 4,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+59,
+60,
+78,
+84
+]
+},
+{
+"key": "w061",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+61
+]
+},
+{
+"key": "w062",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+62
+]
+},
+{
+"key": "w063",
+"n": 1,
+"year": 2011,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+63
+]
+},
+{
+"key": "w064",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+64
+]
+},
+{
+"key": "w065",
+"n": 1,
+"year": 2012,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+65
+]
+},
+{
+"key": "w068",
+"n": 1,
+"year": 2012,
+"stance": "denial",
+"topic": "memory",
+"seconds": 4,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+68
+]
+},
+{
+"key": "w069",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+69
+]
+},
+{
+"key": "w070",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 15,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+70
+]
+},
+{
+"key": "w071",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+71
+]
+},
+{
+"key": "w072",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+72
+]
+},
+{
+"key": "w073",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+73
+]
+},
+{
+"key": "w074",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+74
+]
+},
+{
+"key": "w075",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+75
+]
+},
+{
+"key": "openstax_urban_legend",
+"n": 18,
+"year": 2014,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 10,
+"members": [
+76,
+79,
+80,
+81,
+83,
+86,
+93,
+101,
+112,
+113,
+116,
+118,
+119,
+120,
+125,
+126,
+129,
+138
+]
+},
+{
+"key": "w077",
+"n": 1,
+"year": 2014,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+77
+]
+},
+{
+"key": "w082",
+"n": 1,
+"year": 2015,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+82
+]
+},
+{
+"key": "w085",
+"n": 1,
+"year": 2016,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+85
+]
+},
+{
+"key": "w088",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 8,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+88
+]
+},
+{
+"key": "w089",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+89
+]
+},
+{
+"key": "w090",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+90
+]
+},
+{
+"key": "w091",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+91
+]
+},
+{
+"key": "w092",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+92
+]
+},
+{
+"key": "w094",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+94
+]
+},
+{
+"key": "w095",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+95
+]
+},
+{
+"key": "w096",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+96
+]
+},
+{
+"key": "w097",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+97
+]
+},
+{
+"key": "w098",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+98
+]
+},
+{
+"key": "w099",
+"n": 1,
+"year": 2019,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+99
+]
+},
+{
+"key": "w100",
+"n": 1,
+"year": 2020,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+100
+]
+},
+{
+"key": "waking_up_matrix",
+"n": 2,
+"year": 2022,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+102,
+103
+]
+},
+{
+"key": "w104",
+"n": 1,
+"year": 2023,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+104
+]
+},
+{
+"key": "w105",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+105
+]
+},
+{
+"key": "w107",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+107
+]
+},
+{
+"key": "w108",
+"n": 1,
+"year": 2025,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+108
+]
+},
+{
+"key": "archivum_series",
+"n": 3,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+109,
+110,
+111
+]
+},
+{
+"key": "w114",
+"n": 1,
+"year": null,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+114
+]
+},
+{
+"key": "w115",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+115
+]
+},
+{
+"key": "w117",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+117
+]
+},
+{
+"key": "w124",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+124
+]
+},
+{
+"key": "w127",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+127
+]
+},
+{
+"key": "w132",
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+132
+]
+},
+{
+"key": "w133",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+133
+]
+},
+{
+"key": "w134",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+134
+]
+},
+{
+"key": "w136",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+136
+]
+},
+{
+"key": "w137",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+137
+]
+},
+{
+"key": "w139",
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+139
+]
+},
+{
+"key": "w140",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+140
+]
+},
+{
+"key": "w141",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 20,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+141
+]
+}
+],
+"L3 決まり文句": [
+{
+"key": "F:goldfish have a memory span of 3 seconds",
+"n": 7,
+"year": 2007,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+1,
+35,
+36,
+37,
+44,
+124,
+128
+]
+},
+{
+"key": "w002",
+"n": 1,
+"year": 1991,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+2
+]
+},
+{
+"key": "w003",
+"n": 1,
+"year": 1993,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+3
+]
+},
+{
+"key": "rumble_poem",
+"n": 2,
+"year": 1995,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+4,
+6
+]
+},
+{
+"key": "w005",
+"n": 1,
+"year": 1998,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+5
+]
+},
+{
+"key": "F:a goldfish has a memory span of three seconds",
+"n": 17,
+"year": 1999,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": true,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 4,
+"members": [
+7,
+10,
+18,
+19,
+22,
+23,
+28,
+29,
+33,
+43,
+53,
+54,
+69,
+114,
+127,
+130,
+142
+]
+},
+{
+"key": "w008",
+"n": 1,
+"year": 2000,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+8
+]
+},
+{
+"key": "w009",
+"n": 1,
+"year": 2000,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+9
+]
+},
+{
+"key": "w011",
+"n": 1,
+"year": 2001,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+11
+]
+},
+{
+"key": "thicker_than_water",
+"n": 2,
+"year": 2001,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+12,
+13
+]
+},
+{
+"key": "w014",
+"n": 1,
+"year": 2002,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+14
+]
+},
+{
+"key": "w015",
+"n": 1,
+"year": 2002,
+"stance": "question",
+"topic": "memory",
+"seconds": 7,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+15
+]
+},
+{
+"key": "w016",
+"n": 1,
+"year": 2004,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+16
+]
+},
+{
+"key": "w017",
+"n": 1,
+"year": 2004,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+17
+]
+},
+{
+"key": "w020",
+"n": 1,
+"year": 2004,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+20
+]
+},
+{
+"key": "batchelor_amazing_facts",
+"n": 4,
+"year": 2005,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+21,
+121,
+122,
+123
+]
+},
+{
+"key": "wild_about_harry",
+"n": 2,
+"year": 2005,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+24,
+32
+]
+},
+{
+"key": "w025",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+25
+]
+},
+{
+"key": "w026",
+"n": 1,
+"year": 2006,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+26
+]
+},
+{
+"key": "w027",
+"n": 1,
+"year": 2006,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+27
+]
+},
+{
+"key": "armintrout_turning",
+"n": 2,
+"year": 2006,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+30,
+87
+]
+},
+{
+"key": "w031",
+"n": 1,
+"year": 2006,
+"stance": "question",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+31
+]
+},
+{
+"key": "w034",
+"n": 1,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+34
+]
+},
+{
+"key": "F:goldfish have only a three second memory",
+"n": 5,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": true,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+38,
+41,
+42,
+49,
+73
+]
+},
+{
+"key": "w039",
+"n": 1,
+"year": 2007,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+39
+]
+},
+{
+"key": "hammond_on_the_edge",
+"n": 5,
+"year": 2007,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+40,
+46,
+47,
+48,
+135
+]
+},
+{
+"key": "w045",
+"n": 1,
+"year": 2008,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+45
+]
+},
+{
+"key": "general_ignorance",
+"n": 2,
+"year": 2009,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+50,
+106
+]
+},
+{
+"key": "how_it_works",
+"n": 2,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": true,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+51,
+131
+]
+},
+{
+"key": "w052",
+"n": 1,
+"year": 2009,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+52
+]
+},
+{
+"key": "last_weekend",
+"n": 2,
+"year": 2010,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+55,
+67
+]
+},
+{
+"key": "F:goldfish have a three second memory span",
+"n": 4,
+"year": 2010,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": true,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+56,
+58,
+66,
+139
+]
+},
+{
+"key": "w057",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+57
+]
+},
+{
+"key": "lackberg_hidden_child",
+"n": 4,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+59,
+60,
+78,
+84
+]
+},
+{
+"key": "w061",
+"n": 1,
+"year": 2011,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+61
+]
+},
+{
+"key": "w062",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+62
+]
+},
+{
+"key": "w063",
+"n": 1,
+"year": 2011,
+"stance": "hearsay",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+63
+]
+},
+{
+"key": "w064",
+"n": 1,
+"year": 2011,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+64
+]
+},
+{
+"key": "w065",
+"n": 1,
+"year": 2012,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+65
+]
+},
+{
+"key": "w068",
+"n": 1,
+"year": 2012,
+"stance": "denial",
+"topic": "memory",
+"seconds": 4,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+68
+]
+},
+{
+"key": "w070",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 15,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+70
+]
+},
+{
+"key": "w071",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+71
+]
+},
+{
+"key": "w072",
+"n": 1,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+72
+]
+},
+{
+"key": "w074",
+"n": 1,
+"year": 2013,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+74
+]
+},
+{
+"key": "F:goldfish have a three second memory",
+"n": 2,
+"year": 2013,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": true,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+75,
+82
+]
+},
+{
+"key": "openstax_urban_legend",
+"n": 18,
+"year": 2014,
+"stance": "denial",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 10,
+"members": [
+76,
+79,
+80,
+81,
+83,
+86,
+93,
+101,
+112,
+113,
+116,
+118,
+119,
+120,
+125,
+126,
+129,
+138
+]
+},
+{
+"key": "w077",
+"n": 1,
+"year": 2014,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+77
+]
+},
+{
+"key": "w085",
+"n": 1,
+"year": 2016,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+85
+]
+},
+{
+"key": "w088",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 8,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+88
+]
+},
+{
+"key": "w089",
+"n": 1,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+89
+]
+},
+{
+"key": "F:than the 9 second attention span of a goldfish",
+"n": 3,
+"year": 2017,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+90,
+92,
+95
+]
+},
+{
+"key": "F:the average attention span of a goldfish is 9 seconds",
+"n": 5,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+91,
+94,
+97,
+102,
+103
+]
+},
+{
+"key": "w096",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+96
+]
+},
+{
+"key": "w098",
+"n": 1,
+"year": 2017,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+98
+]
+},
+{
+"key": "w099",
+"n": 1,
+"year": 2019,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 5,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+99
+]
+},
+{
+"key": "w100",
+"n": 1,
+"year": 2020,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+100
+]
+},
+{
+"key": "w104",
+"n": 1,
+"year": 2023,
+"stance": "assertion",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+104
+]
+},
+{
+"key": "w105",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+105
+]
+},
+{
+"key": "w107",
+"n": 1,
+"year": 2025,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 10,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+107
+]
+},
+{
+"key": "w108",
+"n": 1,
+"year": 2025,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 0,
+"members": [
+108
+]
+},
+{
+"key": "archivum_series",
+"n": 3,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 2,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 3,
+"members": [
+109,
+110,
+111
+]
+},
+{
+"key": "w115",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+115
+]
+},
+{
+"key": "w117",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+117
+]
+},
+{
+"key": "w132",
+"n": 1,
+"year": null,
+"stance": "question",
+"topic": "memory",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+132
+]
+},
+{
+"key": "w133",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": 9,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+133
+]
+},
+{
+"key": "w134",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "attention",
+"seconds": null,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+134
+]
+},
+{
+"key": "w136",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+136
+]
+},
+{
+"key": "w137",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+137
+]
+},
+{
+"key": "w140",
+"n": 1,
+"year": null,
+"stance": "assertion",
+"topic": "memory",
+"seconds": 3,
+"src": true,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+140
+]
+},
+{
+"key": "w141",
+"n": 1,
+"year": null,
+"stance": "figurative",
+"topic": "memory",
+"seconds": 20,
+"src": false,
+"split_stance": false,
+"split_topic": false,
+"split_sec": false,
+"undated_members": 1,
+"members": [
+141
+]
+}
+]
+}

@@ -1,0 +1,1961 @@
+n1,n2,run_words,containment,shared_run
+1,2,6,0.41,goldfish have a memory span of
+1,7,4,0.37,a memory span of
+1,8,4,0.25,a memory span of
+1,10,4,0.33,a memory span of
+1,18,4,0.33,a memory span of
+1,19,4,0.33,a memory span of
+1,22,4,0.44,a memory span of
+1,23,4,0.33,a memory span of
+1,27,4,0.31,a memory span of
+1,28,4,0.41,a memory span of
+1,29,4,0.33,a memory span of
+1,30,4,0.41,a memory span of
+1,31,6,0.43,goldfish have a memory span of
+1,33,4,0.33,a memory span of
+1,35,8,0.47,goldfish have a memory span of 3 seconds
+1,36,12,0.69,goldfish have a memory span of 3 seconds they cant even see
+1,37,9,0.52,goldfish have a memory span of 3 seconds they
+1,43,4,0.37,a memory span of
+1,44,13,0.74,goldfish have a memory span of 3 seconds they cant even see the
+1,53,4,0.37,a memory span of
+1,54,4,0.43,a memory span of
+1,55,5,0.37,have a memory span of
+1,65,5,0.37,have a memory span of
+1,67,5,0.37,have a memory span of
+1,68,6,0.42,goldfish have a memory span of
+1,69,4,0.33,a memory span of
+1,87,4,0.36,a memory span of
+1,114,4,0.37,a memory span of
+1,124,6,0.41,goldfish have a memory span of
+1,127,4,0.32,a memory span of
+1,128,13,0.74,goldfish have a memory span of 3 seconds they cant even see the
+1,130,4,0.33,a memory span of
+1,137,4,0.31,a memory span of
+1,140,4,0.32,a memory span of
+1,142,4,0.37,a memory span of
+2,7,4,0.36,a memory span of
+2,8,4,0.25,a memory span of
+2,10,4,0.29,a memory span of
+2,18,4,0.32,a memory span of
+2,19,4,0.3,a memory span of
+2,22,4,0.41,a memory span of
+2,23,4,0.31,a memory span of
+2,27,4,0.26,a memory span of
+2,28,4,0.37,a memory span of
+2,29,4,0.3,a memory span of
+2,30,4,0.38,a memory span of
+2,31,6,0.4,goldfish have a memory span of
+2,33,4,0.29,a memory span of
+2,35,6,0.39,goldfish have a memory span of
+2,36,6,0.38,goldfish have a memory span of
+2,37,6,0.41,goldfish have a memory span of
+2,43,4,0.31,a memory span of
+2,44,6,0.41,goldfish have a memory span of
+2,53,4,0.29,a memory span of
+2,54,4,0.36,a memory span of
+2,55,5,0.33,have a memory span of
+2,65,5,0.35,have a memory span of
+2,67,5,0.33,have a memory span of
+2,68,6,0.39,goldfish have a memory span of
+2,69,4,0.3,a memory span of
+2,87,4,0.35,a memory span of
+2,114,4,0.33,a memory span of
+2,124,6,0.38,goldfish have a memory span of
+2,127,4,0.29,a memory span of
+2,128,6,0.39,goldfish have a memory span of
+2,130,4,0.29,a memory span of
+2,137,4,0.33,a memory span of
+2,140,4,0.3,a memory span of
+2,142,4,0.29,a memory span of
+4,6,10,0.92,a goldfish i have a seven second memory or so
+4,15,4,0.27,a seven second memory
+5,17,4,0.24,of a goldfish is
+5,21,4,0.24,of a goldfish is
+5,25,4,0.29,memory of a goldfish
+5,34,5,0.37,the memory of a goldfish
+5,40,5,0.33,the memory of a goldfish
+5,45,4,0.27,memory of a goldfish
+5,46,5,0.33,the memory of a goldfish
+5,47,5,0.33,the memory of a goldfish
+5,48,5,0.33,the memory of a goldfish
+5,51,6,0.34,the memory of a goldfish is
+5,52,4,0.27,memory of a goldfish
+5,59,5,0.33,the memory of a goldfish
+5,60,5,0.33,the memory of a goldfish
+5,62,4,0.33,of a goldfish is
+5,64,5,0.34,the memory of a goldfish
+5,71,4,0.24,of a goldfish is
+5,74,4,0.29,memory of a goldfish
+5,88,6,0.38,the memory of a goldfish is
+5,91,4,0.24,of a goldfish is
+5,94,4,0.26,of a goldfish is
+5,97,4,0.24,of a goldfish is
+5,102,4,0.28,of a goldfish is
+5,103,4,0.28,of a goldfish is
+5,107,5,0.3,the memory of a goldfish
+5,117,5,0.32,the memory of a goldfish
+5,121,4,0.24,of a goldfish is
+5,122,4,0.24,of a goldfish is
+5,123,4,0.24,of a goldfish is
+5,131,6,0.34,the memory of a goldfish is
+5,132,4,0.37,memory of a goldfish
+5,135,5,0.33,the memory of a goldfish
+5,141,5,0.33,the memory of a goldfish
+6,15,4,0.29,a seven second memory
+7,8,4,0.36,a memory span of
+7,10,9,0.55,a goldfish has a memory span of three seconds
+7,18,10,0.6,and a goldfish has a memory span of three seconds
+7,19,9,0.55,a goldfish has a memory span of three seconds
+7,22,9,0.67,a goldfish has a memory span of three seconds
+7,23,9,0.55,a goldfish has a memory span of three seconds
+7,27,6,0.44,goldfish has a memory span of
+7,28,8,0.56,goldfish has a memory span of three seconds
+7,29,9,0.55,a goldfish has a memory span of three seconds
+7,30,6,0.51,a memory span of three seconds
+7,31,4,0.42,a memory span of
+7,33,9,0.55,a goldfish has a memory span of three seconds
+7,35,4,0.36,a memory span of
+7,36,4,0.37,a memory span of
+7,37,4,0.36,a memory span of
+7,43,9,0.55,a goldfish has a memory span of three seconds
+7,44,4,0.37,a memory span of
+7,53,9,0.55,a goldfish has a memory span of three seconds
+7,54,8,0.55,goldfish has a memory span of three seconds
+7,55,4,0.33,a memory span of
+7,65,6,0.44,a memory span of three seconds
+7,67,4,0.33,a memory span of
+7,68,4,0.37,a memory span of
+7,69,9,0.55,a goldfish has a memory span of three seconds
+7,76,5,0.33,a goldfish has a memory
+7,79,5,0.33,a goldfish has a memory
+7,80,5,0.33,a goldfish has a memory
+7,81,5,0.34,a goldfish has a memory
+7,83,5,0.33,a goldfish has a memory
+7,86,5,0.33,a goldfish has a memory
+7,87,6,0.46,a memory span of three seconds
+7,93,5,0.33,a goldfish has a memory
+7,101,5,0.33,a goldfish has a memory
+7,112,5,0.33,a goldfish has a memory
+7,113,5,0.33,a goldfish has a memory
+7,114,9,0.55,a goldfish has a memory span of three seconds
+7,115,4,0.36,a goldfish has a
+7,116,5,0.33,a goldfish has a memory
+7,118,5,0.33,a goldfish has a memory
+7,119,5,0.33,a goldfish has a memory
+7,120,5,0.33,a goldfish has a memory
+7,124,6,0.47,a memory span of three seconds
+7,125,5,0.33,a goldfish has a memory
+7,126,5,0.33,a goldfish has a memory
+7,127,6,0.49,a memory span of three seconds
+7,128,4,0.37,a memory span of
+7,129,5,0.33,a goldfish has a memory
+7,130,9,0.55,a goldfish has a memory span of three seconds
+7,137,5,0.47,has a memory span of
+7,138,5,0.33,a goldfish has a memory
+7,140,8,0.54,goldfish has a memory span of three seconds
+7,142,9,0.55,a goldfish has a memory span of three seconds
+8,10,4,0.35,a memory span of
+8,18,4,0.35,a memory span of
+8,19,4,0.35,a memory span of
+8,22,4,0.44,a memory span of
+8,23,4,0.35,a memory span of
+8,27,4,0.33,a memory span of
+8,28,4,0.37,a memory span of
+8,29,4,0.35,a memory span of
+8,30,4,0.39,a memory span of
+8,31,6,0.42,a memory span of only three
+8,33,4,0.35,a memory span of
+8,35,4,0.25,a memory span of
+8,36,4,0.25,a memory span of
+8,37,4,0.26,a memory span of
+8,43,4,0.36,a memory span of
+8,44,4,0.25,a memory span of
+8,53,4,0.36,a memory span of
+8,54,4,0.36,a memory span of
+8,55,4,0.26,a memory span of
+8,65,4,0.36,a memory span of
+8,67,4,0.26,a memory span of
+8,68,4,0.26,a memory span of
+8,69,4,0.36,a memory span of
+8,87,4,0.38,a memory span of
+8,114,4,0.36,a memory span of
+8,124,4,0.33,a memory span of
+8,127,4,0.36,a memory span of
+8,128,4,0.25,a memory span of
+8,130,4,0.35,a memory span of
+8,137,4,0.38,a memory span of
+8,140,4,0.39,a memory span of
+8,142,4,0.36,a memory span of
+9,24,5,0.33,second memory like a goldfish
+9,32,5,0.3,second memory like a goldfish
+9,41,4,0.33,a three second memory
+9,42,4,0.33,a three second memory
+9,50,4,0.32,a three second memory
+9,56,4,0.29,a three second memory
+9,58,4,0.37,a three second memory
+9,66,4,0.37,a three second memory
+9,70,4,0.29,memory like a goldfish
+9,73,4,0.29,a three second memory
+9,75,4,0.31,a three second memory
+9,78,4,0.32,memory like a goldfish
+9,82,4,0.3,a three second memory
+9,84,4,0.29,memory like a goldfish
+9,106,4,0.32,a three second memory
+9,115,4,0.32,a three second memory
+9,139,4,0.3,a three second memory
+10,18,9,0.48,a goldfish has a memory span of three seconds
+10,19,9,0.5,a goldfish has a memory span of three seconds
+10,22,9,0.67,a goldfish has a memory span of three seconds
+10,23,9,0.5,a goldfish has a memory span of three seconds
+10,27,6,0.42,goldfish has a memory span of
+10,28,8,0.56,goldfish has a memory span of three seconds
+10,29,9,0.47,a goldfish has a memory span of three seconds
+10,30,6,0.51,a memory span of three seconds
+10,31,4,0.37,a memory span of
+10,33,9,0.71,a goldfish has a memory span of three seconds
+10,35,4,0.3,a memory span of
+10,36,4,0.31,a memory span of
+10,37,4,0.33,a memory span of
+10,43,9,0.49,a goldfish has a memory span of three seconds
+10,44,4,0.33,a memory span of
+10,53,9,0.45,a goldfish has a memory span of three seconds
+10,54,8,0.55,goldfish has a memory span of three seconds
+10,55,4,0.26,a memory span of
+10,65,6,0.4,a memory span of three seconds
+10,67,4,0.26,a memory span of
+10,68,4,0.34,a memory span of
+10,69,9,0.45,a goldfish has a memory span of three seconds
+10,76,5,0.3,a goldfish has a memory
+10,79,5,0.3,a goldfish has a memory
+10,80,5,0.3,a goldfish has a memory
+10,81,5,0.36,a goldfish has a memory
+10,83,5,0.3,a goldfish has a memory
+10,86,5,0.3,a goldfish has a memory
+10,87,6,0.44,a memory span of three seconds
+10,93,5,0.3,a goldfish has a memory
+10,101,5,0.3,a goldfish has a memory
+10,112,5,0.3,a goldfish has a memory
+10,113,5,0.3,a goldfish has a memory
+10,114,9,0.45,a goldfish has a memory span of three seconds
+10,115,4,0.28,a goldfish has a
+10,116,5,0.3,a goldfish has a memory
+10,118,5,0.31,a goldfish has a memory
+10,119,5,0.3,a goldfish has a memory
+10,120,5,0.3,a goldfish has a memory
+10,124,6,0.38,a memory span of three seconds
+10,125,5,0.3,a goldfish has a memory
+10,126,5,0.3,a goldfish has a memory
+10,127,7,0.47,a memory span of three seconds 26
+10,128,4,0.32,a memory span of
+10,129,5,0.3,a goldfish has a memory
+10,130,9,0.74,a goldfish has a memory span of three seconds
+10,137,5,0.45,has a memory span of
+10,138,5,0.3,a goldfish has a memory
+10,140,8,0.44,goldfish has a memory span of three seconds
+10,142,9,0.45,a goldfish has a memory span of three seconds
+12,13,17,1.0,night also my sisters got the attention span of a goldfish two seconds max lifes a perpetual
+12,17,6,0.47,the attention span of a goldfish
+12,21,6,0.42,the attention span of a goldfish
+12,26,6,0.4,the attention span of a goldfish
+12,57,6,0.4,the attention span of a goldfish
+12,62,4,0.29,span of a goldfish
+12,71,6,0.4,the attention span of a goldfish
+12,72,4,0.28,span of a goldfish
+12,77,6,0.4,the attention span of a goldfish
+12,85,6,0.4,the attention span of a goldfish
+12,89,6,0.41,the attention span of a goldfish
+12,90,5,0.35,attention span of a goldfish
+12,91,5,0.41,attention span of a goldfish
+12,92,5,0.37,attention span of a goldfish
+12,94,5,0.39,attention span of a goldfish
+12,95,5,0.39,attention span of a goldfish
+12,96,5,0.4,attention span of a goldfish
+12,97,5,0.41,attention span of a goldfish
+12,98,5,0.39,attention span of a goldfish
+12,99,4,0.23,span of a goldfish
+12,100,6,0.38,the attention span of a goldfish
+12,102,5,0.4,attention span of a goldfish
+12,103,5,0.4,attention span of a goldfish
+12,104,6,0.4,the attention span of a goldfish
+12,121,6,0.42,the attention span of a goldfish
+12,122,6,0.42,the attention span of a goldfish
+12,123,6,0.44,the attention span of a goldfish
+12,133,6,0.4,the attention span of a goldfish
+12,134,6,0.38,the attention span of a goldfish
+13,17,6,0.47,the attention span of a goldfish
+13,21,6,0.42,the attention span of a goldfish
+13,26,6,0.4,the attention span of a goldfish
+13,57,6,0.4,the attention span of a goldfish
+13,62,4,0.29,span of a goldfish
+13,71,6,0.4,the attention span of a goldfish
+13,72,4,0.28,span of a goldfish
+13,77,6,0.4,the attention span of a goldfish
+13,85,6,0.4,the attention span of a goldfish
+13,89,6,0.41,the attention span of a goldfish
+13,90,5,0.35,attention span of a goldfish
+13,91,5,0.41,attention span of a goldfish
+13,92,5,0.37,attention span of a goldfish
+13,94,5,0.39,attention span of a goldfish
+13,95,5,0.39,attention span of a goldfish
+13,96,5,0.4,attention span of a goldfish
+13,97,5,0.41,attention span of a goldfish
+13,98,5,0.39,attention span of a goldfish
+13,99,4,0.23,span of a goldfish
+13,100,6,0.38,the attention span of a goldfish
+13,102,5,0.4,attention span of a goldfish
+13,103,5,0.4,attention span of a goldfish
+13,104,6,0.4,the attention span of a goldfish
+13,121,6,0.42,the attention span of a goldfish
+13,122,6,0.42,the attention span of a goldfish
+13,123,6,0.44,the attention span of a goldfish
+13,133,6,0.4,the attention span of a goldfish
+13,134,6,0.38,the attention span of a goldfish
+14,115,4,0.3,three second memory and
+17,21,8,0.54,the attention span of a goldfish is about
+17,26,6,0.42,the attention span of a goldfish
+17,51,4,0.22,of a goldfish is
+17,57,6,0.45,the attention span of a goldfish
+17,62,5,0.31,span of a goldfish is
+17,71,7,0.46,the attention span of a goldfish is
+17,72,4,0.27,span of a goldfish
+17,77,6,0.42,the attention span of a goldfish
+17,85,6,0.4,the attention span of a goldfish
+17,88,4,0.24,of a goldfish is
+17,89,6,0.46,the attention span of a goldfish
+17,90,5,0.36,attention span of a goldfish
+17,91,6,0.46,attention span of a goldfish is
+17,92,5,0.37,attention span of a goldfish
+17,94,6,0.46,attention span of a goldfish is
+17,95,5,0.46,attention span of a goldfish
+17,96,5,0.41,attention span of a goldfish
+17,97,6,0.45,attention span of a goldfish is
+17,98,5,0.42,attention span of a goldfish
+17,99,4,0.24,span of a goldfish
+17,100,6,0.41,the attention span of a goldfish
+17,102,6,0.45,attention span of a goldfish is
+17,103,6,0.45,attention span of a goldfish is
+17,104,6,0.43,the attention span of a goldfish
+17,121,8,0.54,the attention span of a goldfish is about
+17,122,8,0.54,the attention span of a goldfish is about
+17,123,8,0.54,the attention span of a goldfish is about
+17,131,4,0.22,of a goldfish is
+17,133,6,0.43,the attention span of a goldfish
+17,134,6,0.4,the attention span of a goldfish
+18,19,14,0.98,a goldfish has a memory span of three seconds a jiffy is an actual
+18,22,9,0.67,a goldfish has a memory span of three seconds
+18,23,9,0.5,a goldfish has a memory span of three seconds
+18,27,6,0.35,goldfish has a memory span of
+18,28,8,0.56,goldfish has a memory span of three seconds
+18,29,9,0.47,a goldfish has a memory span of three seconds
+18,30,6,0.51,a memory span of three seconds
+18,31,4,0.37,a memory span of
+18,33,9,0.61,a goldfish has a memory span of three seconds
+18,35,4,0.33,a memory span of
+18,36,4,0.31,a memory span of
+18,37,4,0.34,a memory span of
+18,43,9,0.49,a goldfish has a memory span of three seconds
+18,44,4,0.33,a memory span of
+18,53,9,0.45,a goldfish has a memory span of three seconds
+18,54,8,0.55,goldfish has a memory span of three seconds
+18,55,4,0.28,a memory span of
+18,65,6,0.41,a memory span of three seconds
+18,67,4,0.28,a memory span of
+18,68,4,0.33,a memory span of
+18,69,10,0.47,a goldfish has a memory span of three seconds a
+18,76,5,0.28,a goldfish has a memory
+18,79,5,0.28,a goldfish has a memory
+18,80,5,0.28,a goldfish has a memory
+18,81,5,0.34,a goldfish has a memory
+18,83,5,0.28,a goldfish has a memory
+18,86,5,0.28,a goldfish has a memory
+18,87,6,0.44,a memory span of three seconds
+18,93,5,0.28,a goldfish has a memory
+18,101,5,0.28,a goldfish has a memory
+18,112,5,0.28,a goldfish has a memory
+18,113,5,0.28,a goldfish has a memory
+18,114,9,0.49,a goldfish has a memory span of three seconds
+18,115,4,0.29,a goldfish has a
+18,116,5,0.28,a goldfish has a memory
+18,118,5,0.29,a goldfish has a memory
+18,119,5,0.28,a goldfish has a memory
+18,120,5,0.28,a goldfish has a memory
+18,124,6,0.39,a memory span of three seconds
+18,125,5,0.28,a goldfish has a memory
+18,126,5,0.28,a goldfish has a memory
+18,127,6,0.4,a memory span of three seconds
+18,128,4,0.32,a memory span of
+18,129,5,0.28,a goldfish has a memory
+18,130,9,0.61,a goldfish has a memory span of three seconds
+18,137,5,0.45,has a memory span of
+18,138,5,0.28,a goldfish has a memory
+18,140,8,0.44,goldfish has a memory span of three seconds
+18,142,9,0.45,a goldfish has a memory span of three seconds
+19,22,9,0.67,a goldfish has a memory span of three seconds
+19,23,9,0.5,a goldfish has a memory span of three seconds
+19,27,6,0.37,goldfish has a memory span of
+19,28,8,0.56,goldfish has a memory span of three seconds
+19,29,9,0.47,a goldfish has a memory span of three seconds
+19,30,6,0.51,a memory span of three seconds
+19,31,4,0.37,a memory span of
+19,33,9,0.61,a goldfish has a memory span of three seconds
+19,35,4,0.3,a memory span of
+19,36,4,0.31,a memory span of
+19,37,4,0.33,a memory span of
+19,43,9,0.49,a goldfish has a memory span of three seconds
+19,44,4,0.33,a memory span of
+19,53,9,0.47,a goldfish has a memory span of three seconds
+19,54,8,0.55,goldfish has a memory span of three seconds
+19,55,4,0.27,a memory span of
+19,65,6,0.41,a memory span of three seconds
+19,67,4,0.27,a memory span of
+19,68,4,0.32,a memory span of
+19,69,10,0.49,a goldfish has a memory span of three seconds a
+19,76,5,0.28,a goldfish has a memory
+19,79,5,0.28,a goldfish has a memory
+19,80,5,0.28,a goldfish has a memory
+19,81,5,0.34,a goldfish has a memory
+19,83,5,0.28,a goldfish has a memory
+19,86,5,0.28,a goldfish has a memory
+19,87,6,0.44,a memory span of three seconds
+19,93,5,0.28,a goldfish has a memory
+19,101,5,0.28,a goldfish has a memory
+19,112,5,0.28,a goldfish has a memory
+19,113,5,0.28,a goldfish has a memory
+19,114,9,0.51,a goldfish has a memory span of three seconds
+19,115,4,0.29,a goldfish has a
+19,116,5,0.28,a goldfish has a memory
+19,118,5,0.29,a goldfish has a memory
+19,119,5,0.28,a goldfish has a memory
+19,120,5,0.28,a goldfish has a memory
+19,124,6,0.39,a memory span of three seconds
+19,125,5,0.28,a goldfish has a memory
+19,126,5,0.28,a goldfish has a memory
+19,127,6,0.41,a memory span of three seconds
+19,128,4,0.32,a memory span of
+19,129,5,0.28,a goldfish has a memory
+19,130,9,0.61,a goldfish has a memory span of three seconds
+19,137,5,0.46,has a memory span of
+19,138,5,0.28,a goldfish has a memory
+19,140,8,0.46,goldfish has a memory span of three seconds
+19,142,9,0.47,a goldfish has a memory span of three seconds
+21,26,6,0.36,the attention span of a goldfish
+21,51,4,0.26,of a goldfish is
+21,57,6,0.52,the attention span of a goldfish
+21,62,5,0.33,span of a goldfish is
+21,71,7,0.42,the attention span of a goldfish is
+21,72,4,0.45,span of a goldfish
+21,77,6,0.39,the attention span of a goldfish
+21,85,6,0.45,the attention span of a goldfish
+21,88,4,0.24,of a goldfish is
+21,89,6,0.4,the attention span of a goldfish
+21,90,5,0.36,attention span of a goldfish
+21,91,6,0.46,attention span of a goldfish is
+21,92,5,0.37,attention span of a goldfish
+21,94,6,0.42,attention span of a goldfish is
+21,95,5,0.41,attention span of a goldfish
+21,96,5,0.4,attention span of a goldfish
+21,97,6,0.45,attention span of a goldfish is
+21,98,5,0.36,attention span of a goldfish
+21,99,4,0.22,span of a goldfish
+21,100,6,0.36,the attention span of a goldfish
+21,102,6,0.43,attention span of a goldfish is
+21,103,6,0.43,attention span of a goldfish is
+21,104,6,0.38,the attention span of a goldfish
+21,121,21,1.0,world around us did you know that the attention span of a goldfish is about three seconds mine is a bit
+21,122,21,1.0,world around us did you know that the attention span of a goldfish is about three seconds mine is a bit
+21,123,17,1.0,around us did you know that the attention span of a goldfish is about three seconds mine
+21,131,4,0.26,of a goldfish is
+21,133,6,0.43,the attention span of a goldfish
+21,134,6,0.38,the attention span of a goldfish
+22,23,9,0.67,a goldfish has a memory span of three seconds
+22,27,6,0.52,goldfish has a memory span of
+22,28,8,0.63,goldfish has a memory span of three seconds
+22,29,9,0.67,a goldfish has a memory span of three seconds
+22,30,6,0.56,a memory span of three seconds
+22,31,4,0.51,a memory span of
+22,33,9,0.67,a goldfish has a memory span of three seconds
+22,35,4,0.41,a memory span of
+22,36,4,0.44,a memory span of
+22,37,4,0.41,a memory span of
+22,43,9,0.67,a goldfish has a memory span of three seconds
+22,44,4,0.44,a memory span of
+22,53,9,0.67,a goldfish has a memory span of three seconds
+22,54,8,0.63,goldfish has a memory span of three seconds
+22,55,4,0.4,a memory span of
+22,65,6,0.52,a memory span of three seconds
+22,67,4,0.4,a memory span of
+22,68,4,0.43,a memory span of
+22,69,9,0.68,a goldfish has a memory span of three seconds
+22,72,3,0.51,memory span of
+22,76,5,0.4,a goldfish has a memory
+22,79,5,0.4,a goldfish has a memory
+22,80,5,0.4,a goldfish has a memory
+22,81,5,0.4,a goldfish has a memory
+22,83,5,0.4,a goldfish has a memory
+22,86,5,0.4,a goldfish has a memory
+22,87,6,0.56,a memory span of three seconds
+22,93,5,0.4,a goldfish has a memory
+22,101,5,0.4,a goldfish has a memory
+22,112,5,0.4,a goldfish has a memory
+22,113,5,0.4,a goldfish has a memory
+22,114,9,0.67,a goldfish has a memory span of three seconds
+22,115,4,0.43,a goldfish has a
+22,116,5,0.4,a goldfish has a memory
+22,118,5,0.4,a goldfish has a memory
+22,119,5,0.4,a goldfish has a memory
+22,120,5,0.4,a goldfish has a memory
+22,124,6,0.56,a memory span of three seconds
+22,125,5,0.4,a goldfish has a memory
+22,126,5,0.4,a goldfish has a memory
+22,127,6,0.59,a memory span of three seconds
+22,128,4,0.44,a memory span of
+22,129,5,0.4,a goldfish has a memory
+22,130,9,0.67,a goldfish has a memory span of three seconds
+22,137,5,0.57,has a memory span of
+22,138,5,0.4,a goldfish has a memory
+22,140,8,0.67,goldfish has a memory span of three seconds
+22,142,9,0.67,a goldfish has a memory span of three seconds
+23,27,6,0.4,goldfish has a memory span of
+23,28,8,0.56,goldfish has a memory span of three seconds
+23,29,13,0.69,a goldfish has a memory span of three seconds mmm what who are
+23,30,6,0.51,a memory span of three seconds
+23,31,4,0.38,a memory span of
+23,33,9,0.5,a goldfish has a memory span of three seconds
+23,35,4,0.31,a memory span of
+23,36,4,0.31,a memory span of
+23,37,4,0.33,a memory span of
+23,43,9,0.5,a goldfish has a memory span of three seconds
+23,44,4,0.33,a memory span of
+23,53,9,0.51,a goldfish has a memory span of three seconds
+23,54,8,0.55,goldfish has a memory span of three seconds
+23,55,4,0.29,a memory span of
+23,65,6,0.4,a memory span of three seconds
+23,67,4,0.29,a memory span of
+23,68,4,0.33,a memory span of
+23,69,9,0.5,a goldfish has a memory span of three seconds
+23,76,5,0.31,a goldfish has a memory
+23,79,5,0.31,a goldfish has a memory
+23,80,5,0.31,a goldfish has a memory
+23,81,5,0.35,a goldfish has a memory
+23,83,5,0.31,a goldfish has a memory
+23,86,5,0.31,a goldfish has a memory
+23,87,6,0.44,a memory span of three seconds
+23,93,5,0.31,a goldfish has a memory
+23,101,5,0.31,a goldfish has a memory
+23,112,5,0.31,a goldfish has a memory
+23,113,5,0.31,a goldfish has a memory
+23,114,9,0.5,a goldfish has a memory span of three seconds
+23,115,4,0.31,a goldfish has a
+23,116,5,0.31,a goldfish has a memory
+23,118,5,0.31,a goldfish has a memory
+23,119,5,0.31,a goldfish has a memory
+23,120,5,0.31,a goldfish has a memory
+23,124,6,0.42,a memory span of three seconds
+23,125,5,0.31,a goldfish has a memory
+23,126,5,0.31,a goldfish has a memory
+23,127,6,0.44,a memory span of three seconds
+23,128,4,0.32,a memory span of
+23,129,5,0.31,a goldfish has a memory
+23,130,9,0.5,a goldfish has a memory span of three seconds
+23,137,5,0.45,has a memory span of
+23,138,5,0.31,a goldfish has a memory
+23,140,8,0.49,goldfish has a memory span of three seconds
+23,142,9,0.51,a goldfish has a memory span of three seconds
+24,32,17,1.0,the tyre person has a ten second memory like a goldfish who knows look no matter your
+24,70,4,0.33,memory like a goldfish
+24,78,4,0.33,memory like a goldfish
+24,84,4,0.33,memory like a goldfish
+25,34,4,0.25,memory of a goldfish
+25,40,4,0.3,memory of a goldfish
+25,45,5,0.29,second memory of a goldfish
+25,46,4,0.3,memory of a goldfish
+25,47,4,0.32,memory of a goldfish
+25,48,4,0.3,memory of a goldfish
+25,51,4,0.33,memory of a goldfish
+25,52,4,0.3,memory of a goldfish
+25,59,4,0.26,memory of a goldfish
+25,60,4,0.26,memory of a goldfish
+25,64,4,0.3,memory of a goldfish
+25,74,4,0.33,memory of a goldfish
+25,88,4,0.29,memory of a goldfish
+25,107,4,0.29,memory of a goldfish
+25,117,4,0.3,memory of a goldfish
+25,131,4,0.35,memory of a goldfish
+25,132,4,0.26,memory of a goldfish
+25,135,4,0.32,memory of a goldfish
+25,141,4,0.23,memory of a goldfish
+26,57,6,0.41,the attention span of a goldfish
+26,62,4,0.33,span of a goldfish
+26,71,6,0.39,the attention span of a goldfish
+26,72,4,0.24,span of a goldfish
+26,77,6,0.36,the attention span of a goldfish
+26,85,6,0.4,the attention span of a goldfish
+26,89,6,0.37,the attention span of a goldfish
+26,90,5,0.33,attention span of a goldfish
+26,91,5,0.41,attention span of a goldfish
+26,92,5,0.38,attention span of a goldfish
+26,94,5,0.35,attention span of a goldfish
+26,95,5,0.34,attention span of a goldfish
+26,96,5,0.4,attention span of a goldfish
+26,97,5,0.35,attention span of a goldfish
+26,98,5,0.35,attention span of a goldfish
+26,99,4,0.21,span of a goldfish
+26,100,6,0.34,the attention span of a goldfish
+26,102,5,0.36,attention span of a goldfish
+26,103,5,0.36,attention span of a goldfish
+26,104,6,0.37,the attention span of a goldfish
+26,121,6,0.36,the attention span of a goldfish
+26,122,6,0.36,the attention span of a goldfish
+26,123,6,0.42,the attention span of a goldfish
+26,133,6,0.39,the attention span of a goldfish
+26,134,6,0.36,the attention span of a goldfish
+27,28,6,0.47,goldfish has a memory span of
+27,29,6,0.37,goldfish has a memory span of
+27,30,4,0.41,a memory span of
+27,31,4,0.34,a memory span of
+27,33,6,0.37,goldfish has a memory span of
+27,35,4,0.28,a memory span of
+27,36,4,0.27,a memory span of
+27,37,4,0.29,a memory span of
+27,43,6,0.39,goldfish has a memory span of
+27,44,4,0.3,a memory span of
+27,53,6,0.35,goldfish has a memory span of
+27,54,6,0.47,goldfish has a memory span of
+27,55,4,0.21,a memory span of
+27,65,4,0.33,a memory span of
+27,67,4,0.21,a memory span of
+27,68,4,0.28,a memory span of
+27,69,6,0.34,goldfish has a memory span of
+27,76,4,0.24,goldfish has a memory
+27,79,4,0.24,goldfish has a memory
+27,80,4,0.24,goldfish has a memory
+27,81,4,0.29,goldfish has a memory
+27,83,4,0.24,goldfish has a memory
+27,86,4,0.24,goldfish has a memory
+27,87,4,0.36,a memory span of
+27,93,4,0.24,goldfish has a memory
+27,101,4,0.24,goldfish has a memory
+27,112,4,0.24,goldfish has a memory
+27,113,4,0.24,goldfish has a memory
+27,114,6,0.35,goldfish has a memory span of
+27,116,4,0.24,goldfish has a memory
+27,118,4,0.24,goldfish has a memory
+27,119,4,0.24,goldfish has a memory
+27,120,4,0.24,goldfish has a memory
+27,124,4,0.3,a memory span of
+27,125,4,0.24,goldfish has a memory
+27,126,4,0.24,goldfish has a memory
+27,127,4,0.3,a memory span of
+27,128,4,0.28,a memory span of
+27,129,4,0.24,goldfish has a memory
+27,130,6,0.37,goldfish has a memory span of
+27,137,5,0.38,has a memory span of
+27,138,4,0.24,goldfish has a memory
+27,140,6,0.33,goldfish has a memory span of
+27,142,6,0.35,goldfish has a memory span of
+28,29,8,0.56,goldfish has a memory span of three seconds
+28,30,6,0.56,a memory span of three seconds
+28,31,4,0.49,a memory span of
+28,33,8,0.56,goldfish has a memory span of three seconds
+28,35,4,0.38,a memory span of
+28,36,4,0.41,a memory span of
+28,37,4,0.42,a memory span of
+28,43,13,0.89,goldfish has a memory span of three seconds the oldest goldfish ever known
+28,44,4,0.42,a memory span of
+28,53,9,0.62,goldfish has a memory span of three seconds the
+28,54,13,0.96,goldfish has a memory span of three seconds the oldest goldfish ever known
+28,55,4,0.36,a memory span of
+28,65,6,0.47,a memory span of three seconds
+28,67,4,0.36,a memory span of
+28,68,4,0.38,a memory span of
+28,69,8,0.59,goldfish has a memory span of three seconds
+28,76,4,0.33,goldfish has a memory
+28,79,4,0.33,goldfish has a memory
+28,80,4,0.33,goldfish has a memory
+28,81,4,0.33,goldfish has a memory
+28,83,4,0.33,goldfish has a memory
+28,86,4,0.33,goldfish has a memory
+28,87,6,0.55,a memory span of three seconds
+28,93,4,0.33,goldfish has a memory
+28,101,4,0.33,goldfish has a memory
+28,112,4,0.33,goldfish has a memory
+28,113,4,0.33,goldfish has a memory
+28,114,8,0.6,goldfish has a memory span of three seconds
+28,116,4,0.33,goldfish has a memory
+28,118,4,0.33,goldfish has a memory
+28,119,4,0.33,goldfish has a memory
+28,120,4,0.33,goldfish has a memory
+28,124,6,0.49,a memory span of three seconds
+28,125,4,0.33,goldfish has a memory
+28,126,4,0.33,goldfish has a memory
+28,127,6,0.49,a memory span of three seconds
+28,128,4,0.42,a memory span of
+28,129,4,0.33,goldfish has a memory
+28,130,8,0.56,goldfish has a memory span of three seconds
+28,137,5,0.48,has a memory span of
+28,138,4,0.33,goldfish has a memory
+28,140,8,0.56,goldfish has a memory span of three seconds
+28,142,9,0.62,goldfish has a memory span of three seconds the
+29,30,6,0.51,a memory span of three seconds
+29,31,4,0.37,a memory span of
+29,33,9,0.47,a goldfish has a memory span of three seconds
+29,35,4,0.3,a memory span of
+29,36,4,0.31,a memory span of
+29,37,4,0.33,a memory span of
+29,43,9,0.51,a goldfish has a memory span of three seconds
+29,44,4,0.33,a memory span of
+29,53,9,0.47,a goldfish has a memory span of three seconds
+29,54,8,0.55,goldfish has a memory span of three seconds
+29,55,4,0.29,a memory span of
+29,65,6,0.4,a memory span of three seconds
+29,67,4,0.29,a memory span of
+29,68,4,0.33,a memory span of
+29,69,9,0.47,a goldfish has a memory span of three seconds
+29,76,5,0.29,a goldfish has a memory
+29,79,5,0.29,a goldfish has a memory
+29,80,5,0.29,a goldfish has a memory
+29,81,5,0.34,a goldfish has a memory
+29,83,5,0.29,a goldfish has a memory
+29,86,5,0.29,a goldfish has a memory
+29,87,6,0.44,a memory span of three seconds
+29,93,5,0.29,a goldfish has a memory
+29,101,5,0.29,a goldfish has a memory
+29,112,5,0.29,a goldfish has a memory
+29,113,5,0.29,a goldfish has a memory
+29,114,9,0.47,a goldfish has a memory span of three seconds
+29,115,4,0.3,a goldfish has a
+29,116,5,0.29,a goldfish has a memory
+29,118,5,0.29,a goldfish has a memory
+29,119,5,0.29,a goldfish has a memory
+29,120,5,0.29,a goldfish has a memory
+29,124,6,0.4,a memory span of three seconds
+29,125,5,0.29,a goldfish has a memory
+29,126,5,0.29,a goldfish has a memory
+29,127,6,0.42,a memory span of three seconds
+29,128,4,0.32,a memory span of
+29,129,5,0.29,a goldfish has a memory
+29,130,9,0.47,a goldfish has a memory span of three seconds
+29,137,5,0.45,has a memory span of
+29,138,5,0.29,a goldfish has a memory
+29,140,8,0.46,goldfish has a memory span of three seconds
+29,142,9,0.47,a goldfish has a memory span of three seconds
+30,31,4,0.59,a memory span of
+30,33,6,0.51,a memory span of three seconds
+30,35,4,0.38,a memory span of
+30,36,4,0.41,a memory span of
+30,37,4,0.41,a memory span of
+30,43,6,0.56,a memory span of three seconds
+30,44,4,0.41,a memory span of
+30,53,6,0.54,a memory span of three seconds
+30,54,6,0.56,a memory span of three seconds
+30,55,4,0.37,a memory span of
+30,65,6,0.52,a memory span of three seconds
+30,67,4,0.37,a memory span of
+30,68,4,0.45,a memory span of
+30,69,6,0.51,a memory span of three seconds
+30,87,15,1.0,somewhere that goldfish had a memory span of three seconds every three seconds that poor
+30,114,6,0.54,a memory span of three seconds
+30,124,6,0.51,a memory span of three seconds
+30,127,6,0.49,a memory span of three seconds
+30,128,4,0.41,a memory span of
+30,130,6,0.51,a memory span of three seconds
+30,137,4,0.45,a memory span of
+30,140,6,0.49,a memory span of three seconds
+30,142,6,0.54,a memory span of three seconds
+31,33,4,0.37,a memory span of
+31,35,6,0.37,goldfish have a memory span of
+31,36,6,0.4,goldfish have a memory span of
+31,37,6,0.43,goldfish have a memory span of
+31,43,4,0.41,a memory span of
+31,44,6,0.43,goldfish have a memory span of
+31,53,4,0.39,a memory span of
+31,54,4,0.48,a memory span of
+31,55,5,0.33,have a memory span of
+31,58,3,0.45,goldfish have a
+31,65,5,0.47,have a memory span of
+31,66,3,0.45,goldfish have a
+31,67,5,0.33,have a memory span of
+31,68,7,0.44,that goldfish have a memory span of
+31,69,4,0.37,a memory span of
+31,82,6,0.47,it true that goldfish have a
+31,87,4,0.52,a memory span of
+31,114,4,0.51,a memory span of
+31,124,6,0.44,goldfish have a memory span of
+31,127,4,0.36,a memory span of
+31,128,6,0.41,goldfish have a memory span of
+31,130,4,0.37,a memory span of
+31,137,4,0.41,a memory span of
+31,139,4,0.4,that goldfish have a
+31,140,4,0.38,a memory span of
+31,142,4,0.39,a memory span of
+32,70,4,0.33,memory like a goldfish
+32,78,4,0.33,memory like a goldfish
+32,84,4,0.29,memory like a goldfish
+33,35,4,0.3,a memory span of
+33,36,4,0.31,a memory span of
+33,37,4,0.33,a memory span of
+33,43,9,0.49,a goldfish has a memory span of three seconds
+33,44,4,0.33,a memory span of
+33,53,9,0.47,a goldfish has a memory span of three seconds
+33,54,8,0.55,goldfish has a memory span of three seconds
+33,55,4,0.27,a memory span of
+33,65,6,0.4,a memory span of three seconds
+33,67,4,0.27,a memory span of
+33,68,4,0.32,a memory span of
+33,69,9,0.47,a goldfish has a memory span of three seconds
+33,76,5,0.28,a goldfish has a memory
+33,79,5,0.28,a goldfish has a memory
+33,80,5,0.28,a goldfish has a memory
+33,81,5,0.34,a goldfish has a memory
+33,83,5,0.28,a goldfish has a memory
+33,86,5,0.28,a goldfish has a memory
+33,87,6,0.44,a memory span of three seconds
+33,93,5,0.28,a goldfish has a memory
+33,101,5,0.28,a goldfish has a memory
+33,112,5,0.28,a goldfish has a memory
+33,113,5,0.28,a goldfish has a memory
+33,114,9,0.47,a goldfish has a memory span of three seconds
+33,115,4,0.29,a goldfish has a
+33,116,5,0.28,a goldfish has a memory
+33,118,5,0.29,a goldfish has a memory
+33,119,5,0.28,a goldfish has a memory
+33,120,5,0.28,a goldfish has a memory
+33,124,6,0.39,a memory span of three seconds
+33,125,5,0.28,a goldfish has a memory
+33,126,5,0.28,a goldfish has a memory
+33,127,6,0.42,a memory span of three seconds
+33,128,4,0.32,a memory span of
+33,129,5,0.28,a goldfish has a memory
+33,130,9,0.89,a goldfish has a memory span of three seconds
+33,137,5,0.45,has a memory span of
+33,138,5,0.28,a goldfish has a memory
+33,140,8,0.46,goldfish has a memory span of three seconds
+33,142,9,0.47,a goldfish has a memory span of three seconds
+34,40,5,0.3,the memory of a goldfish
+34,45,4,0.24,memory of a goldfish
+34,46,5,0.3,the memory of a goldfish
+34,47,5,0.32,the memory of a goldfish
+34,48,5,0.3,the memory of a goldfish
+34,51,5,0.27,the memory of a goldfish
+34,52,4,0.25,memory of a goldfish
+34,59,5,0.32,the memory of a goldfish
+34,60,5,0.32,the memory of a goldfish
+34,64,5,0.29,the memory of a goldfish
+34,74,4,0.26,memory of a goldfish
+34,88,5,0.34,the memory of a goldfish
+34,107,5,0.27,the memory of a goldfish
+34,117,5,0.29,the memory of a goldfish
+34,131,5,0.27,the memory of a goldfish
+34,132,4,0.31,memory of a goldfish
+34,135,5,0.32,the memory of a goldfish
+34,141,5,0.29,the memory of a goldfish
+35,36,8,0.43,goldfish have a memory span of 3 seconds
+35,37,8,0.49,goldfish have a memory span of 3 seconds
+35,43,4,0.31,a memory span of
+35,44,8,0.48,goldfish have a memory span of 3 seconds
+35,53,4,0.3,a memory span of
+35,54,4,0.36,a memory span of
+35,55,5,0.35,have a memory span of
+35,65,5,0.35,have a memory span of
+35,67,5,0.35,have a memory span of
+35,68,6,0.4,goldfish have a memory span of
+35,69,4,0.3,a memory span of
+35,87,4,0.33,a memory span of
+35,114,4,0.33,a memory span of
+35,124,6,0.38,goldfish have a memory span of
+35,127,4,0.29,a memory span of
+35,128,8,0.46,goldfish have a memory span of 3 seconds
+35,130,4,0.3,a memory span of
+35,137,4,0.3,a memory span of
+35,140,4,0.29,a memory span of
+35,142,4,0.3,a memory span of
+36,37,9,0.51,goldfish have a memory span of 3 seconds they
+36,43,4,0.34,a memory span of
+36,44,12,0.69,goldfish have a memory span of 3 seconds they cant even see
+36,53,4,0.34,a memory span of
+36,54,4,0.4,a memory span of
+36,55,5,0.35,have a memory span of
+36,65,5,0.36,have a memory span of
+36,67,5,0.35,have a memory span of
+36,68,6,0.39,goldfish have a memory span of
+36,69,4,0.31,a memory span of
+36,87,4,0.36,a memory span of
+36,114,4,0.34,a memory span of
+36,124,6,0.38,goldfish have a memory span of
+36,127,4,0.3,a memory span of
+36,128,12,0.66,goldfish have a memory span of 3 seconds they cant even see
+36,130,4,0.31,a memory span of
+36,137,4,0.3,a memory span of
+36,140,4,0.31,a memory span of
+36,142,4,0.34,a memory span of
+37,43,4,0.37,a memory span of
+37,44,9,0.53,goldfish have a memory span of 3 seconds they
+37,53,4,0.38,a memory span of
+37,54,4,0.4,a memory span of
+37,55,5,0.37,have a memory span of
+37,65,5,0.37,have a memory span of
+37,67,5,0.37,have a memory span of
+37,68,6,0.43,goldfish have a memory span of
+37,69,4,0.33,a memory span of
+37,87,4,0.36,a memory span of
+37,114,4,0.38,a memory span of
+37,124,6,0.41,goldfish have a memory span of
+37,127,4,0.33,a memory span of
+37,128,9,0.52,goldfish have a memory span of 3 seconds they
+37,130,4,0.33,a memory span of
+37,137,4,0.3,a memory span of
+37,140,4,0.33,a memory span of
+37,142,4,0.38,a memory span of
+38,41,4,0.56,evidence shows that goldfish
+38,42,4,0.56,evidence shows that goldfish
+38,49,13,1.0,goldfishs threesecond memory yet all the evidence shows that goldfish and indeed all
+39,56,4,0.3,three second memory span
+39,58,4,0.41,three second memory span
+39,66,4,0.41,three second memory span
+39,139,4,0.34,three second memory span
+40,45,4,0.32,memory of a goldfish
+40,46,19,1.0,for the majority of the time he had the memory of a goldfish around five seconds he could remember
+40,47,17,1.0,majority of the time he had the memory of a goldfish around five seconds he could remember
+40,48,19,1.0,for the majority of the time he had the memory of a goldfish around five seconds he could remember
+40,51,5,0.29,the memory of a goldfish
+40,52,4,0.34,memory of a goldfish
+40,59,5,0.38,the memory of a goldfish
+40,60,5,0.38,the memory of a goldfish
+40,64,5,0.32,the memory of a goldfish
+40,74,4,0.28,memory of a goldfish
+40,88,5,0.33,the memory of a goldfish
+40,107,5,0.29,the memory of a goldfish
+40,117,6,0.37,had the memory of a goldfish
+40,131,5,0.29,the memory of a goldfish
+40,132,4,0.28,memory of a goldfish
+40,135,17,1.0,majority of the time he had the memory of a goldfish around five seconds he could remember
+40,141,5,0.31,the memory of a goldfish
+41,42,15,1.0,believing that goldfish have only a three second memory yet evidence shows that goldfish indeed
+41,49,4,0.59,evidence shows that goldfish
+41,50,4,0.31,a three second memory
+41,56,4,0.38,a three second memory
+41,58,4,0.44,a three second memory
+41,66,4,0.44,a three second memory
+41,73,7,0.47,goldfish have only a three second memory
+41,75,4,0.38,a three second memory
+41,82,4,0.44,a three second memory
+41,106,4,0.31,a three second memory
+41,115,4,0.34,a three second memory
+41,139,4,0.44,a three second memory
+42,49,4,0.59,evidence shows that goldfish
+42,50,4,0.31,a three second memory
+42,56,4,0.38,a three second memory
+42,58,4,0.44,a three second memory
+42,66,4,0.44,a three second memory
+42,73,7,0.47,goldfish have only a three second memory
+42,75,4,0.38,a three second memory
+42,82,4,0.44,a three second memory
+42,106,4,0.31,a three second memory
+42,115,4,0.34,a three second memory
+42,139,4,0.44,a three second memory
+43,44,4,0.37,a memory span of
+43,53,10,0.54,a goldfish has a memory span of three seconds the
+43,54,13,0.87,goldfish has a memory span of three seconds the oldest goldfish ever known
+43,55,4,0.3,a memory span of
+43,65,6,0.4,a memory span of three seconds
+43,67,4,0.3,a memory span of
+43,68,4,0.34,a memory span of
+43,69,9,0.52,a goldfish has a memory span of three seconds
+43,76,5,0.3,a goldfish has a memory
+43,79,5,0.3,a goldfish has a memory
+43,80,5,0.3,a goldfish has a memory
+43,81,5,0.34,a goldfish has a memory
+43,83,5,0.3,a goldfish has a memory
+43,86,5,0.3,a goldfish has a memory
+43,87,6,0.49,a memory span of three seconds
+43,93,5,0.3,a goldfish has a memory
+43,101,5,0.3,a goldfish has a memory
+43,112,5,0.3,a goldfish has a memory
+43,113,5,0.3,a goldfish has a memory
+43,114,9,0.52,a goldfish has a memory span of three seconds
+43,115,4,0.33,a goldfish has a
+43,116,5,0.3,a goldfish has a memory
+43,118,5,0.3,a goldfish has a memory
+43,119,5,0.3,a goldfish has a memory
+43,120,5,0.3,a goldfish has a memory
+43,124,6,0.41,a memory span of three seconds
+43,125,5,0.3,a goldfish has a memory
+43,126,5,0.3,a goldfish has a memory
+43,127,6,0.44,a memory span of three seconds
+43,128,4,0.35,a memory span of
+43,129,5,0.3,a goldfish has a memory
+43,130,9,0.49,a goldfish has a memory span of three seconds
+43,137,5,0.45,has a memory span of
+43,138,5,0.3,a goldfish has a memory
+43,140,8,0.49,goldfish has a memory span of three seconds
+43,142,10,0.54,a goldfish has a memory span of three seconds the
+44,53,4,0.37,a memory span of
+44,54,4,0.4,a memory span of
+44,55,5,0.38,have a memory span of
+44,65,5,0.37,have a memory span of
+44,67,5,0.38,have a memory span of
+44,68,6,0.42,goldfish have a memory span of
+44,69,4,0.33,a memory span of
+44,87,4,0.36,a memory span of
+44,114,4,0.38,a memory span of
+44,124,6,0.41,goldfish have a memory span of
+44,127,4,0.32,a memory span of
+44,128,13,0.77,goldfish have a memory span of 3 seconds they cant even see the
+44,130,4,0.33,a memory span of
+44,137,4,0.31,a memory span of
+44,140,4,0.32,a memory span of
+44,142,4,0.37,a memory span of
+45,46,4,0.32,memory of a goldfish
+45,47,4,0.35,memory of a goldfish
+45,48,4,0.32,memory of a goldfish
+45,51,4,0.29,memory of a goldfish
+45,52,4,0.3,memory of a goldfish
+45,59,4,0.32,memory of a goldfish
+45,60,4,0.32,memory of a goldfish
+45,64,4,0.26,memory of a goldfish
+45,74,4,0.28,memory of a goldfish
+45,88,4,0.29,memory of a goldfish
+45,99,4,0.33,the five second memory
+45,107,5,0.42,memory of a goldfish and
+45,117,4,0.27,memory of a goldfish
+45,131,4,0.31,memory of a goldfish
+45,132,4,0.25,memory of a goldfish
+45,135,4,0.35,memory of a goldfish
+45,141,4,0.31,memory of a goldfish
+46,47,17,1.0,majority of the time he had the memory of a goldfish around five seconds he could remember
+46,48,19,1.0,for the majority of the time he had the memory of a goldfish around five seconds he could remember
+46,51,5,0.29,the memory of a goldfish
+46,52,4,0.34,memory of a goldfish
+46,59,5,0.38,the memory of a goldfish
+46,60,5,0.38,the memory of a goldfish
+46,64,5,0.32,the memory of a goldfish
+46,74,4,0.28,memory of a goldfish
+46,88,5,0.33,the memory of a goldfish
+46,107,5,0.29,the memory of a goldfish
+46,117,6,0.37,had the memory of a goldfish
+46,131,5,0.29,the memory of a goldfish
+46,132,4,0.28,memory of a goldfish
+46,135,17,1.0,majority of the time he had the memory of a goldfish around five seconds he could remember
+46,141,5,0.31,the memory of a goldfish
+47,48,17,1.0,majority of the time he had the memory of a goldfish around five seconds he could remember
+47,51,5,0.31,the memory of a goldfish
+47,52,4,0.36,memory of a goldfish
+47,59,5,0.38,the memory of a goldfish
+47,60,5,0.38,the memory of a goldfish
+47,64,5,0.35,the memory of a goldfish
+47,74,4,0.3,memory of a goldfish
+47,88,5,0.33,the memory of a goldfish
+47,107,5,0.31,the memory of a goldfish
+47,117,6,0.39,had the memory of a goldfish
+47,131,5,0.31,the memory of a goldfish
+47,132,4,0.3,memory of a goldfish
+47,135,17,1.0,majority of the time he had the memory of a goldfish around five seconds he could remember
+47,141,5,0.33,the memory of a goldfish
+48,51,5,0.29,the memory of a goldfish
+48,52,4,0.34,memory of a goldfish
+48,59,5,0.38,the memory of a goldfish
+48,60,5,0.38,the memory of a goldfish
+48,64,5,0.32,the memory of a goldfish
+48,74,4,0.28,memory of a goldfish
+48,88,5,0.33,the memory of a goldfish
+48,107,5,0.29,the memory of a goldfish
+48,117,6,0.37,had the memory of a goldfish
+48,131,5,0.29,the memory of a goldfish
+48,132,4,0.28,memory of a goldfish
+48,135,17,1.0,majority of the time he had the memory of a goldfish around five seconds he could remember
+48,141,5,0.31,the memory of a goldfish
+50,56,4,0.27,a three second memory
+50,58,4,0.35,a three second memory
+50,66,4,0.35,a three second memory
+50,73,4,0.28,a three second memory
+50,75,4,0.3,a three second memory
+50,82,4,0.31,a three second memory
+50,106,19,1.0,chicken day what has a three second memory not a goldfish for starters despite its status as a proverbial
+50,115,5,0.32,has a three second memory
+50,139,4,0.27,a three second memory
+51,52,4,0.29,memory of a goldfish
+51,59,5,0.3,the memory of a goldfish
+51,60,5,0.3,the memory of a goldfish
+51,62,4,0.29,of a goldfish is
+51,64,5,0.33,the memory of a goldfish
+51,71,4,0.2,of a goldfish is
+51,74,4,0.32,memory of a goldfish
+51,88,6,0.35,the memory of a goldfish is
+51,91,4,0.23,of a goldfish is
+51,94,4,0.19,of a goldfish is
+51,97,4,0.21,of a goldfish is
+51,102,4,0.2,of a goldfish is
+51,103,4,0.2,of a goldfish is
+51,107,5,0.31,the memory of a goldfish
+51,117,5,0.32,the memory of a goldfish
+51,121,4,0.26,of a goldfish is
+51,122,4,0.26,of a goldfish is
+51,123,4,0.29,of a goldfish is
+51,131,17,1.0,three second memories youve got the memory of a goldfish is something often heard over your shoulder
+51,132,4,0.26,memory of a goldfish
+51,135,5,0.31,the memory of a goldfish
+51,141,5,0.27,the memory of a goldfish
+52,59,4,0.25,memory of a goldfish
+52,60,4,0.25,memory of a goldfish
+52,64,4,0.25,memory of a goldfish
+52,74,4,0.26,memory of a goldfish
+52,88,4,0.25,memory of a goldfish
+52,107,4,0.29,memory of a goldfish
+52,117,4,0.31,memory of a goldfish
+52,131,4,0.29,memory of a goldfish
+52,132,4,0.24,memory of a goldfish
+52,135,4,0.36,memory of a goldfish
+52,141,4,0.24,memory of a goldfish
+53,54,9,0.6,goldfish has a memory span of three seconds the
+53,55,4,0.27,a memory span of
+53,65,6,0.4,a memory span of three seconds
+53,67,4,0.27,a memory span of
+53,68,4,0.32,a memory span of
+53,69,9,0.45,a goldfish has a memory span of three seconds
+53,76,5,0.29,a goldfish has a memory
+53,79,5,0.29,a goldfish has a memory
+53,80,5,0.29,a goldfish has a memory
+53,81,5,0.35,a goldfish has a memory
+53,83,5,0.29,a goldfish has a memory
+53,86,5,0.29,a goldfish has a memory
+53,87,6,0.47,a memory span of three seconds
+53,93,5,0.29,a goldfish has a memory
+53,101,5,0.29,a goldfish has a memory
+53,112,5,0.29,a goldfish has a memory
+53,113,5,0.29,a goldfish has a memory
+53,114,9,0.46,a goldfish has a memory span of three seconds
+53,115,4,0.31,a goldfish has a
+53,116,5,0.29,a goldfish has a memory
+53,118,5,0.3,a goldfish has a memory
+53,119,5,0.29,a goldfish has a memory
+53,120,5,0.29,a goldfish has a memory
+53,124,6,0.38,a memory span of three seconds
+53,125,5,0.29,a goldfish has a memory
+53,126,5,0.29,a goldfish has a memory
+53,127,6,0.39,a memory span of three seconds
+53,128,4,0.35,a memory span of
+53,129,5,0.29,a goldfish has a memory
+53,130,9,0.47,a goldfish has a memory span of three seconds
+53,137,5,0.45,has a memory span of
+53,138,5,0.29,a goldfish has a memory
+53,140,8,0.45,goldfish has a memory span of three seconds
+53,142,20,1.0,turn its stomach inside out a goldfish has a memory span of three seconds the giant squid has the largest
+54,55,4,0.35,a memory span of
+54,65,6,0.45,a memory span of three seconds
+54,67,4,0.35,a memory span of
+54,68,4,0.37,a memory span of
+54,69,8,0.57,goldfish has a memory span of three seconds
+54,76,4,0.32,goldfish has a memory
+54,79,4,0.32,goldfish has a memory
+54,80,4,0.32,goldfish has a memory
+54,81,4,0.32,goldfish has a memory
+54,83,4,0.32,goldfish has a memory
+54,86,4,0.32,goldfish has a memory
+54,87,6,0.53,a memory span of three seconds
+54,93,4,0.32,goldfish has a memory
+54,101,4,0.32,goldfish has a memory
+54,112,4,0.32,goldfish has a memory
+54,113,4,0.32,goldfish has a memory
+54,114,8,0.57,goldfish has a memory span of three seconds
+54,116,4,0.32,goldfish has a memory
+54,118,4,0.32,goldfish has a memory
+54,119,4,0.32,goldfish has a memory
+54,120,4,0.32,goldfish has a memory
+54,124,6,0.48,a memory span of three seconds
+54,125,4,0.32,goldfish has a memory
+54,126,4,0.32,goldfish has a memory
+54,127,6,0.48,a memory span of three seconds
+54,128,4,0.4,a memory span of
+54,129,4,0.32,goldfish has a memory
+54,130,8,0.55,goldfish has a memory span of three seconds
+54,137,5,0.47,has a memory span of
+54,138,4,0.32,goldfish has a memory
+54,140,8,0.55,goldfish has a memory span of three seconds
+54,142,9,0.6,goldfish has a memory span of three seconds the
+55,65,5,0.36,have a memory span of
+55,67,19,1.0,open mouths and feathery tails churning the surface goldfish are meant to have a memory span of ten seconds
+55,68,5,0.34,have a memory span of
+55,69,4,0.25,a memory span of
+55,87,4,0.32,a memory span of
+55,114,4,0.26,a memory span of
+55,124,5,0.3,have a memory span of
+55,127,4,0.26,a memory span of
+55,128,5,0.35,have a memory span of
+55,130,4,0.27,a memory span of
+55,137,4,0.3,a memory span of
+55,140,4,0.27,a memory span of
+55,142,4,0.27,a memory span of
+56,58,7,0.54,goldfish have a three second memory span
+56,66,7,0.54,goldfish have a three second memory span
+56,73,4,0.34,a three second memory
+56,75,6,0.43,goldfish have a three second memory
+56,82,6,0.38,goldfish have a three second memory
+56,106,4,0.27,a three second memory
+56,115,4,0.29,a three second memory
+56,139,7,0.41,goldfish have a three second memory span
+57,62,4,0.29,span of a goldfish
+57,71,6,0.43,the attention span of a goldfish
+57,72,4,0.33,span of a goldfish
+57,77,6,0.41,the attention span of a goldfish
+57,85,6,0.4,the attention span of a goldfish
+57,89,7,0.46,have the attention span of a goldfish
+57,90,5,0.34,attention span of a goldfish
+57,91,5,0.45,attention span of a goldfish
+57,92,5,0.37,attention span of a goldfish
+57,94,5,0.43,attention span of a goldfish
+57,95,5,0.38,attention span of a goldfish
+57,96,5,0.4,attention span of a goldfish
+57,97,5,0.41,attention span of a goldfish
+57,98,5,0.39,attention span of a goldfish
+57,99,4,0.24,span of a goldfish
+57,100,6,0.52,the attention span of a goldfish
+57,102,5,0.43,attention span of a goldfish
+57,103,5,0.43,attention span of a goldfish
+57,104,8,0.51,the attention span of a goldfish which is
+57,121,6,0.52,the attention span of a goldfish
+57,122,6,0.52,the attention span of a goldfish
+57,123,6,0.51,the attention span of a goldfish
+57,133,7,0.47,have the attention span of a goldfish
+57,134,6,0.41,the attention span of a goldfish
+58,66,16,1.0,in the dark they dont goldfish have a three second memory span they dont and theres
+58,68,3,0.45,goldfish have a
+58,73,4,0.44,a three second memory
+58,75,6,0.46,goldfish have a three second memory
+58,82,6,0.48,goldfish have a three second memory
+58,106,4,0.35,a three second memory
+58,115,4,0.42,a three second memory
+58,124,3,0.45,goldfish have a
+58,139,7,0.55,goldfish have a three second memory span
+59,60,18,1.0,chair across from her i have the memory of a goldfish so in ten seconds all ill remember
+59,64,5,0.32,the memory of a goldfish
+59,74,4,0.3,memory of a goldfish
+59,78,6,0.39,a goldfish so in ten seconds
+59,84,6,0.38,a goldfish so in ten seconds
+59,88,5,0.33,the memory of a goldfish
+59,95,4,0.23,of a goldfish so
+59,107,6,0.36,have the memory of a goldfish
+59,117,5,0.32,the memory of a goldfish
+59,131,5,0.33,the memory of a goldfish
+59,132,4,0.3,memory of a goldfish
+59,135,5,0.38,the memory of a goldfish
+59,141,6,0.38,have the memory of a goldfish
+60,64,5,0.32,the memory of a goldfish
+60,74,4,0.3,memory of a goldfish
+60,78,6,0.39,a goldfish so in ten seconds
+60,84,6,0.38,a goldfish so in ten seconds
+60,88,5,0.33,the memory of a goldfish
+60,95,4,0.23,of a goldfish so
+60,107,6,0.36,have the memory of a goldfish
+60,117,5,0.32,the memory of a goldfish
+60,131,5,0.33,the memory of a goldfish
+60,132,4,0.3,memory of a goldfish
+60,135,5,0.38,the memory of a goldfish
+60,141,6,0.38,have the memory of a goldfish
+62,71,5,0.33,span of a goldfish is
+62,72,5,0.46,memory span of a goldfish
+62,77,4,0.28,span of a goldfish
+62,85,4,0.27,span of a goldfish
+62,88,4,0.3,of a goldfish is
+62,89,4,0.27,span of a goldfish
+62,90,4,0.24,span of a goldfish
+62,91,5,0.41,span of a goldfish is
+62,92,4,0.25,span of a goldfish
+62,94,5,0.4,span of a goldfish is
+62,95,4,0.27,span of a goldfish
+62,96,4,0.36,span of a goldfish
+62,97,5,0.41,span of a goldfish is
+62,98,4,0.37,span of a goldfish
+62,99,5,0.35,memory span of a goldfish
+62,100,4,0.29,span of a goldfish
+62,102,5,0.41,span of a goldfish is
+62,103,5,0.41,span of a goldfish is
+62,104,4,0.29,span of a goldfish
+62,121,5,0.33,span of a goldfish is
+62,122,5,0.33,span of a goldfish is
+62,123,5,0.33,span of a goldfish is
+62,131,4,0.29,of a goldfish is
+62,133,4,0.28,span of a goldfish
+62,134,4,0.29,span of a goldfish
+64,74,4,0.33,memory of a goldfish
+64,88,5,0.35,the memory of a goldfish
+64,107,5,0.26,the memory of a goldfish
+64,117,5,0.35,the memory of a goldfish
+64,131,5,0.32,the memory of a goldfish
+64,132,4,0.28,memory of a goldfish
+64,135,5,0.35,the memory of a goldfish
+64,141,5,0.28,the memory of a goldfish
+65,67,5,0.36,have a memory span of
+65,68,5,0.4,have a memory span of
+65,69,6,0.4,a memory span of three seconds
+65,87,6,0.46,a memory span of three seconds
+65,114,6,0.43,a memory span of three seconds
+65,124,7,0.45,have a memory span of three seconds
+65,127,6,0.4,a memory span of three seconds
+65,128,5,0.35,have a memory span of
+65,130,6,0.4,a memory span of three seconds
+65,137,4,0.38,a memory span of
+65,140,6,0.4,a memory span of three seconds
+65,142,6,0.4,a memory span of three seconds
+66,68,3,0.45,goldfish have a
+66,73,4,0.44,a three second memory
+66,75,6,0.46,goldfish have a three second memory
+66,82,6,0.48,goldfish have a three second memory
+66,106,4,0.35,a three second memory
+66,115,4,0.42,a three second memory
+66,124,3,0.45,goldfish have a
+66,139,7,0.55,goldfish have a three second memory span
+67,68,5,0.34,have a memory span of
+67,69,4,0.25,a memory span of
+67,87,4,0.32,a memory span of
+67,114,4,0.26,a memory span of
+67,124,5,0.3,have a memory span of
+67,127,4,0.26,a memory span of
+67,128,5,0.35,have a memory span of
+67,130,4,0.27,a memory span of
+67,137,4,0.3,a memory span of
+67,140,4,0.27,a memory span of
+67,142,4,0.27,a memory span of
+68,69,4,0.33,a memory span of
+68,82,4,0.3,that goldfish have a
+68,87,4,0.4,a memory span of
+68,114,4,0.36,a memory span of
+68,124,6,0.39,goldfish have a memory span of
+68,127,4,0.31,a memory span of
+68,128,6,0.4,goldfish have a memory span of
+68,130,4,0.32,a memory span of
+68,137,4,0.33,a memory span of
+68,139,4,0.36,that goldfish have a
+68,140,4,0.32,a memory span of
+68,142,4,0.32,a memory span of
+69,76,5,0.29,a goldfish has a memory
+69,79,5,0.29,a goldfish has a memory
+69,80,5,0.29,a goldfish has a memory
+69,81,5,0.35,a goldfish has a memory
+69,83,5,0.29,a goldfish has a memory
+69,86,5,0.29,a goldfish has a memory
+69,87,6,0.44,a memory span of three seconds
+69,93,5,0.29,a goldfish has a memory
+69,101,5,0.29,a goldfish has a memory
+69,112,5,0.29,a goldfish has a memory
+69,113,5,0.29,a goldfish has a memory
+69,114,9,0.43,a goldfish has a memory span of three seconds
+69,115,4,0.3,a goldfish has a
+69,116,5,0.29,a goldfish has a memory
+69,118,5,0.3,a goldfish has a memory
+69,119,5,0.29,a goldfish has a memory
+69,120,5,0.29,a goldfish has a memory
+69,124,6,0.35,a memory span of three seconds
+69,125,5,0.29,a goldfish has a memory
+69,126,5,0.29,a goldfish has a memory
+69,127,6,0.43,a memory span of three seconds
+69,128,4,0.32,a memory span of
+69,129,5,0.29,a goldfish has a memory
+69,130,9,0.47,a goldfish has a memory span of three seconds
+69,137,5,0.45,has a memory span of
+69,138,5,0.29,a goldfish has a memory
+69,140,8,0.43,goldfish has a memory span of three seconds
+69,142,9,0.45,a goldfish has a memory span of three seconds
+70,78,5,0.37,a memory like a goldfish
+70,84,5,0.37,a memory like a goldfish
+71,72,4,0.26,span of a goldfish
+71,77,6,0.4,the attention span of a goldfish
+71,85,6,0.38,the attention span of a goldfish
+71,88,4,0.24,of a goldfish is
+71,89,6,0.37,the attention span of a goldfish
+71,90,5,0.39,attention span of a goldfish
+71,91,6,0.48,attention span of a goldfish is
+71,92,5,0.4,attention span of a goldfish
+71,94,8,0.47,attention span of a goldfish is 9 seconds
+71,95,5,0.38,attention span of a goldfish
+71,96,5,0.46,attention span of a goldfish
+71,97,6,0.4,attention span of a goldfish is
+71,98,5,0.49,attention span of a goldfish
+71,99,4,0.22,span of a goldfish
+71,100,6,0.37,the attention span of a goldfish
+71,102,8,0.46,attention span of a goldfish is 9 seconds
+71,103,8,0.46,attention span of a goldfish is 9 seconds
+71,104,6,0.45,the attention span of a goldfish
+71,121,7,0.42,the attention span of a goldfish is
+71,122,7,0.42,the attention span of a goldfish is
+71,123,7,0.46,the attention span of a goldfish is
+71,131,4,0.2,of a goldfish is
+71,133,6,0.38,the attention span of a goldfish
+71,134,6,0.36,the attention span of a goldfish
+72,77,4,0.31,span of a goldfish
+72,85,4,0.28,span of a goldfish
+72,89,4,0.24,span of a goldfish
+72,90,4,0.22,span of a goldfish
+72,91,4,0.3,span of a goldfish
+72,92,4,0.25,span of a goldfish
+72,94,4,0.25,span of a goldfish
+72,95,4,0.23,span of a goldfish
+72,96,4,0.26,span of a goldfish
+72,97,4,0.26,span of a goldfish
+72,98,4,0.24,span of a goldfish
+72,99,5,0.3,memory span of a goldfish
+72,100,4,0.23,span of a goldfish
+72,102,4,0.25,span of a goldfish
+72,103,4,0.25,span of a goldfish
+72,104,4,0.24,span of a goldfish
+72,121,4,0.45,span of a goldfish
+72,122,4,0.45,span of a goldfish
+72,123,4,0.5,span of a goldfish
+72,133,4,0.25,span of a goldfish
+72,134,4,0.23,span of a goldfish
+73,75,4,0.36,a three second memory
+73,82,4,0.34,a three second memory
+73,106,4,0.28,a three second memory
+73,115,4,0.31,a three second memory
+73,139,4,0.34,a three second memory
+74,88,4,0.31,memory of a goldfish
+74,107,4,0.26,memory of a goldfish
+74,117,4,0.31,memory of a goldfish
+74,123,3,0.46,the attention span
+74,131,4,0.33,memory of a goldfish
+74,132,4,0.28,memory of a goldfish
+74,135,4,0.3,memory of a goldfish
+74,141,4,0.26,memory of a goldfish
+75,82,6,0.39,goldfish have a three second memory
+75,106,4,0.3,a three second memory
+75,115,4,0.32,a three second memory
+75,139,6,0.39,goldfish have a three second memory
+76,79,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,80,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,81,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+76,83,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,86,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,93,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,101,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,112,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,114,5,0.33,a goldfish has a memory
+76,115,4,0.23,a goldfish has a
+76,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+76,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,130,5,0.28,a goldfish has a memory
+76,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+76,140,4,0.29,goldfish has a memory
+76,142,5,0.29,a goldfish has a memory
+77,85,6,0.47,the attention span of a goldfish
+77,89,6,0.41,the attention span of a goldfish
+77,90,5,0.34,attention span of a goldfish
+77,91,5,0.49,attention span of a goldfish
+77,92,5,0.37,attention span of a goldfish
+77,94,5,0.39,attention span of a goldfish
+77,95,5,0.33,attention span of a goldfish
+77,96,5,0.4,attention span of a goldfish
+77,97,5,0.42,attention span of a goldfish
+77,98,5,0.35,attention span of a goldfish
+77,99,4,0.22,span of a goldfish
+77,100,6,0.35,the attention span of a goldfish
+77,102,5,0.37,attention span of a goldfish
+77,103,5,0.37,attention span of a goldfish
+77,104,6,0.37,the attention span of a goldfish
+77,121,6,0.39,the attention span of a goldfish
+77,122,6,0.39,the attention span of a goldfish
+77,123,6,0.45,the attention span of a goldfish
+77,133,6,0.43,the attention span of a goldfish
+77,134,6,0.38,the attention span of a goldfish
+78,84,19,1.0,to his own chair ive got a memory like a goldfish so in ten seconds i wont 463 camilla
+79,80,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,81,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+79,83,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,86,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,93,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,101,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,112,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,114,5,0.33,a goldfish has a memory
+79,115,4,0.23,a goldfish has a
+79,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+79,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,130,5,0.28,a goldfish has a memory
+79,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+79,140,4,0.29,goldfish has a memory
+79,142,5,0.29,a goldfish has a memory
+80,81,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+80,83,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,86,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,93,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,101,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,112,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,114,5,0.33,a goldfish has a memory
+80,115,4,0.23,a goldfish has a
+80,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+80,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,130,5,0.28,a goldfish has a memory
+80,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+80,140,4,0.29,goldfish has a memory
+80,142,5,0.29,a goldfish has a memory
+81,83,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,86,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,93,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,101,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,112,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,113,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,114,5,0.4,a goldfish has a memory
+81,115,4,0.27,a goldfish has a
+81,116,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,118,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,119,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,120,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,125,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,126,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,129,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,130,5,0.34,a goldfish has a memory
+81,138,18,1.0,that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+81,140,4,0.35,goldfish has a memory
+81,142,5,0.35,a goldfish has a memory
+82,106,4,0.31,a three second memory
+82,115,4,0.31,a three second memory
+82,139,7,0.43,that goldfish have a three second memory
+83,86,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,93,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,101,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,112,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,114,5,0.33,a goldfish has a memory
+83,115,4,0.23,a goldfish has a
+83,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+83,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,130,5,0.28,a goldfish has a memory
+83,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+83,140,4,0.29,goldfish has a memory
+83,142,5,0.29,a goldfish has a memory
+85,89,6,0.45,the attention span of a goldfish
+85,90,5,0.44,attention span of a goldfish
+85,91,5,0.45,attention span of a goldfish
+85,92,5,0.42,attention span of a goldfish
+85,94,5,0.4,attention span of a goldfish
+85,95,5,0.44,attention span of a goldfish
+85,96,5,0.39,attention span of a goldfish
+85,97,5,0.49,attention span of a goldfish
+85,98,5,0.37,attention span of a goldfish
+85,99,4,0.26,span of a goldfish
+85,100,6,0.43,the attention span of a goldfish
+85,102,5,0.43,attention span of a goldfish
+85,103,5,0.43,attention span of a goldfish
+85,104,6,0.38,the attention span of a goldfish
+85,121,6,0.45,the attention span of a goldfish
+85,122,6,0.45,the attention span of a goldfish
+85,123,6,0.46,the attention span of a goldfish
+85,133,6,0.44,the attention span of a goldfish
+85,134,6,0.42,the attention span of a goldfish
+86,93,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,101,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,112,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,114,5,0.33,a goldfish has a memory
+86,115,4,0.23,a goldfish has a
+86,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+86,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,130,5,0.28,a goldfish has a memory
+86,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+86,140,4,0.29,goldfish has a memory
+86,142,5,0.29,a goldfish has a memory
+87,114,6,0.47,a memory span of three seconds
+87,124,6,0.44,a memory span of three seconds
+87,127,6,0.43,a memory span of three seconds
+87,128,4,0.36,a memory span of
+87,130,6,0.44,a memory span of three seconds
+87,137,4,0.4,a memory span of
+87,140,6,0.43,a memory span of three seconds
+87,142,6,0.47,a memory span of three seconds
+88,91,4,0.27,of a goldfish is
+88,94,4,0.24,of a goldfish is
+88,97,4,0.24,of a goldfish is
+88,102,4,0.24,of a goldfish is
+88,103,4,0.24,of a goldfish is
+88,107,5,0.31,the memory of a goldfish
+88,117,5,0.31,the memory of a goldfish
+88,121,4,0.24,of a goldfish is
+88,122,4,0.24,of a goldfish is
+88,123,4,0.24,of a goldfish is
+88,131,6,0.35,the memory of a goldfish is
+88,132,4,0.31,memory of a goldfish
+88,135,5,0.33,the memory of a goldfish
+88,141,5,0.33,the memory of a goldfish
+89,90,5,0.32,attention span of a goldfish
+89,91,5,0.48,attention span of a goldfish
+89,92,5,0.37,attention span of a goldfish
+89,94,5,0.37,attention span of a goldfish
+89,95,5,0.38,attention span of a goldfish
+89,96,5,0.39,attention span of a goldfish
+89,97,5,0.44,attention span of a goldfish
+89,98,5,0.35,attention span of a goldfish
+89,99,4,0.22,span of a goldfish
+89,100,6,0.37,the attention span of a goldfish
+89,102,5,0.36,attention span of a goldfish
+89,103,5,0.36,attention span of a goldfish
+89,104,6,0.36,the attention span of a goldfish
+89,121,6,0.4,the attention span of a goldfish
+89,122,6,0.4,the attention span of a goldfish
+89,123,6,0.45,the attention span of a goldfish
+89,133,7,0.47,have the attention span of a goldfish
+89,134,6,0.38,the attention span of a goldfish
+90,91,5,0.4,attention span of a goldfish
+90,92,9,0.57,than the 9 second attention span of a goldfish
+90,94,5,0.36,attention span of a goldfish
+90,95,11,0.57,is less than the 9 second attention span of a goldfish
+90,96,5,0.38,attention span of a goldfish
+90,97,5,0.36,attention span of a goldfish
+90,98,5,0.35,attention span of a goldfish
+90,99,4,0.33,span of a goldfish
+90,100,5,0.38,attention span of a goldfish
+90,102,5,0.39,attention span of a goldfish
+90,103,5,0.39,attention span of a goldfish
+90,104,5,0.34,attention span of a goldfish
+90,121,5,0.36,attention span of a goldfish
+90,122,5,0.36,attention span of a goldfish
+90,123,5,0.4,attention span of a goldfish
+90,133,5,0.32,attention span of a goldfish
+90,134,5,0.48,attention span of a goldfish
+91,92,5,0.43,attention span of a goldfish
+91,94,8,0.57,the average attention span of a goldfish is
+91,95,5,0.41,attention span of a goldfish
+91,96,7,0.52,the average attention span of a goldfish
+91,97,10,0.66,the average attention span of a goldfish is nine seconds
+91,98,7,0.54,the average attention span of a goldfish
+91,99,4,0.26,span of a goldfish
+91,100,5,0.43,attention span of a goldfish
+91,102,8,0.57,the average attention span of a goldfish is
+91,103,8,0.57,the average attention span of a goldfish is
+91,104,5,0.43,attention span of a goldfish
+91,121,6,0.46,attention span of a goldfish is
+91,122,6,0.46,attention span of a goldfish is
+91,123,6,0.46,attention span of a goldfish is
+91,131,4,0.23,of a goldfish is
+91,133,5,0.49,attention span of a goldfish
+91,134,5,0.44,attention span of a goldfish
+92,94,5,0.4,attention span of a goldfish
+92,95,9,0.57,than the 9 second attention span of a goldfish
+92,96,5,0.4,attention span of a goldfish
+92,97,5,0.4,attention span of a goldfish
+92,98,5,0.4,attention span of a goldfish
+92,99,4,0.32,span of a goldfish
+92,100,5,0.54,attention span of a goldfish
+92,102,5,0.4,attention span of a goldfish
+92,103,5,0.4,attention span of a goldfish
+92,104,5,0.4,attention span of a goldfish
+92,121,5,0.37,attention span of a goldfish
+92,122,5,0.37,attention span of a goldfish
+92,123,5,0.37,attention span of a goldfish
+92,133,5,0.42,attention span of a goldfish
+92,134,5,0.47,attention span of a goldfish
+93,101,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,112,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,114,5,0.33,a goldfish has a memory
+93,115,4,0.23,a goldfish has a
+93,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+93,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,130,5,0.28,a goldfish has a memory
+93,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+93,140,4,0.29,goldfish has a memory
+93,142,5,0.29,a goldfish has a memory
+94,95,5,0.36,attention span of a goldfish
+94,96,7,0.56,the average attention span of a goldfish
+94,97,8,0.49,the average attention span of a goldfish is
+94,98,7,0.51,the average attention span of a goldfish
+94,99,4,0.21,span of a goldfish
+94,100,5,0.34,attention span of a goldfish
+94,102,10,0.55,the average attention span of a goldfish is 9 seconds
+94,103,10,0.55,the average attention span of a goldfish is 9 seconds
+94,104,5,0.43,attention span of a goldfish
+94,121,6,0.42,attention span of a goldfish is
+94,122,6,0.42,attention span of a goldfish is
+94,123,6,0.49,attention span of a goldfish is
+94,131,4,0.2,of a goldfish is
+94,133,5,0.39,attention span of a goldfish
+94,134,5,0.35,attention span of a goldfish
+95,96,5,0.4,attention span of a goldfish
+95,97,5,0.33,attention span of a goldfish
+95,98,5,0.35,attention span of a goldfish
+95,99,4,0.33,span of a goldfish
+95,100,5,0.39,attention span of a goldfish
+95,102,5,0.36,attention span of a goldfish
+95,103,5,0.36,attention span of a goldfish
+95,104,5,0.37,attention span of a goldfish
+95,121,5,0.41,attention span of a goldfish
+95,122,5,0.41,attention span of a goldfish
+95,123,5,0.48,attention span of a goldfish
+95,133,5,0.35,attention span of a goldfish
+95,134,5,0.5,attention span of a goldfish
+96,97,7,0.51,the average attention span of a goldfish
+96,98,7,0.59,the average attention span of a goldfish
+96,99,4,0.24,span of a goldfish
+96,100,5,0.38,attention span of a goldfish
+96,102,7,0.56,the average attention span of a goldfish
+96,103,7,0.56,the average attention span of a goldfish
+96,104,5,0.48,attention span of a goldfish
+96,121,5,0.4,attention span of a goldfish
+96,122,5,0.4,attention span of a goldfish
+96,123,5,0.4,attention span of a goldfish
+96,133,5,0.4,attention span of a goldfish
+96,134,5,0.38,attention span of a goldfish
+97,98,7,0.46,the average attention span of a goldfish
+97,99,4,0.22,span of a goldfish
+97,100,5,0.38,attention span of a goldfish
+97,102,9,0.5,that the average attention span of a goldfish is
+97,103,9,0.5,that the average attention span of a goldfish is
+97,104,5,0.37,attention span of a goldfish
+97,121,6,0.45,attention span of a goldfish is
+97,122,6,0.45,attention span of a goldfish is
+97,123,6,0.52,attention span of a goldfish is
+97,131,4,0.2,of a goldfish is
+97,133,5,0.43,attention span of a goldfish
+97,134,5,0.37,attention span of a goldfish
+98,99,4,0.21,span of a goldfish
+98,100,5,0.33,attention span of a goldfish
+98,102,7,0.51,the average attention span of a goldfish
+98,103,7,0.51,the average attention span of a goldfish
+98,104,5,0.49,attention span of a goldfish
+98,121,5,0.36,attention span of a goldfish
+98,122,5,0.36,attention span of a goldfish
+98,123,5,0.42,attention span of a goldfish
+98,133,5,0.39,attention span of a goldfish
+98,134,5,0.35,attention span of a goldfish
+99,100,4,0.28,span of a goldfish
+99,102,4,0.26,span of a goldfish
+99,103,4,0.26,span of a goldfish
+99,104,4,0.21,span of a goldfish
+99,121,4,0.22,span of a goldfish
+99,122,4,0.22,span of a goldfish
+99,123,4,0.25,span of a goldfish
+99,133,4,0.23,span of a goldfish
+99,134,4,0.36,span of a goldfish
+100,102,5,0.32,attention span of a goldfish
+100,103,5,0.32,attention span of a goldfish
+100,104,6,0.4,the attention span of a goldfish
+100,121,6,0.36,the attention span of a goldfish
+100,122,6,0.36,the attention span of a goldfish
+100,123,6,0.42,the attention span of a goldfish
+100,133,6,0.38,the attention span of a goldfish
+100,134,7,0.5,than the attention span of a goldfish
+101,112,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,114,5,0.33,a goldfish has a memory
+101,115,4,0.23,a goldfish has a
+101,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+101,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,130,5,0.28,a goldfish has a memory
+101,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+101,140,4,0.29,goldfish has a memory
+101,142,5,0.29,a goldfish has a memory
+102,103,20,1.0,interesting fact is that the average attention span of a goldfish is 9 seconds so these days we are behind
+102,104,5,0.43,attention span of a goldfish
+102,121,6,0.43,attention span of a goldfish is
+102,122,6,0.43,attention span of a goldfish is
+102,123,6,0.5,attention span of a goldfish is
+102,131,4,0.19,of a goldfish is
+102,133,5,0.37,attention span of a goldfish
+102,134,5,0.36,attention span of a goldfish
+103,104,5,0.43,attention span of a goldfish
+103,121,6,0.43,attention span of a goldfish is
+103,122,6,0.43,attention span of a goldfish is
+103,123,6,0.5,attention span of a goldfish is
+103,131,4,0.19,of a goldfish is
+103,133,5,0.37,attention span of a goldfish
+103,134,5,0.36,attention span of a goldfish
+104,121,6,0.38,the attention span of a goldfish
+104,122,6,0.38,the attention span of a goldfish
+104,123,6,0.43,the attention span of a goldfish
+104,133,6,0.4,the attention span of a goldfish
+104,134,6,0.38,the attention span of a goldfish
+106,115,5,0.32,has a three second memory
+106,139,4,0.27,a three second memory
+107,117,5,0.26,the memory of a goldfish
+107,131,5,0.32,the memory of a goldfish
+107,132,4,0.27,memory of a goldfish
+107,135,5,0.31,the memory of a goldfish
+107,141,6,0.34,have the memory of a goldfish
+109,110,18,1.0,time that is longer than 2 seconds like a goldfish memory you spew reddit conspiracy theories as fact
+109,111,18,1.0,time that is longer than 2 seconds like a goldfish memory you spew reddit conspiracy theories as fact
+110,111,18,1.0,time that is longer than 2 seconds like a goldfish memory you spew reddit conspiracy theories as fact
+112,113,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,114,5,0.33,a goldfish has a memory
+112,115,4,0.23,a goldfish has a
+112,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+112,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,130,5,0.28,a goldfish has a memory
+112,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+112,140,4,0.29,goldfish has a memory
+112,142,5,0.29,a goldfish has a memory
+113,114,5,0.33,a goldfish has a memory
+113,115,4,0.23,a goldfish has a
+113,116,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+113,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+113,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+113,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+113,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+113,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+113,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+113,130,5,0.28,a goldfish has a memory
+113,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+113,140,4,0.29,goldfish has a memory
+113,142,5,0.29,a goldfish has a memory
+114,115,4,0.28,a goldfish has a
+114,116,5,0.33,a goldfish has a memory
+114,118,5,0.34,a goldfish has a memory
+114,119,5,0.33,a goldfish has a memory
+114,120,5,0.33,a goldfish has a memory
+114,124,6,0.37,a memory span of three seconds
+114,125,5,0.33,a goldfish has a memory
+114,126,5,0.33,a goldfish has a memory
+114,127,6,0.39,a memory span of three seconds
+114,128,4,0.36,a memory span of
+114,129,5,0.33,a goldfish has a memory
+114,130,9,0.47,a goldfish has a memory span of three seconds
+114,137,5,0.46,has a memory span of
+114,138,5,0.33,a goldfish has a memory
+114,140,8,0.44,goldfish has a memory span of three seconds
+114,142,9,0.46,a goldfish has a memory span of three seconds
+115,116,4,0.23,a goldfish has a
+115,118,4,0.23,a goldfish has a
+115,119,4,0.23,a goldfish has a
+115,120,4,0.23,a goldfish has a
+115,125,4,0.23,a goldfish has a
+115,126,4,0.23,a goldfish has a
+115,129,4,0.23,a goldfish has a
+115,130,4,0.29,a goldfish has a
+115,138,4,0.23,a goldfish has a
+115,139,4,0.29,a three second memory
+115,142,4,0.31,a goldfish has a
+116,118,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+116,119,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+116,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+116,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+116,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+116,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+116,130,5,0.28,a goldfish has a memory
+116,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+116,140,4,0.29,goldfish has a memory
+116,142,5,0.29,a goldfish has a memory
+117,131,5,0.32,the memory of a goldfish
+117,132,4,0.27,memory of a goldfish
+117,135,6,0.39,had the memory of a goldfish
+117,141,5,0.32,the memory of a goldfish
+118,119,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+118,120,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+118,125,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+118,126,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+118,129,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+118,130,5,0.29,a goldfish has a memory
+118,138,20,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember
+118,140,4,0.3,goldfish has a memory
+118,142,5,0.3,a goldfish has a memory
+119,120,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+119,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+119,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+119,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+119,130,5,0.28,a goldfish has a memory
+119,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+119,140,4,0.29,goldfish has a memory
+119,142,5,0.29,a goldfish has a memory
+120,125,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+120,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+120,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+120,130,5,0.28,a goldfish has a memory
+120,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+120,140,4,0.29,goldfish has a memory
+120,142,5,0.29,a goldfish has a memory
+121,122,21,1.0,world around us did you know that the attention span of a goldfish is about three seconds mine is a bit
+121,123,17,1.0,around us did you know that the attention span of a goldfish is about three seconds mine
+121,131,4,0.26,of a goldfish is
+121,133,6,0.43,the attention span of a goldfish
+121,134,6,0.38,the attention span of a goldfish
+122,123,17,1.0,around us did you know that the attention span of a goldfish is about three seconds mine
+122,131,4,0.26,of a goldfish is
+122,133,6,0.43,the attention span of a goldfish
+122,134,6,0.38,the attention span of a goldfish
+123,131,4,0.3,of a goldfish is
+123,133,6,0.46,the attention span of a goldfish
+123,134,6,0.4,the attention span of a goldfish
+124,127,6,0.36,a memory span of three seconds
+124,128,6,0.39,goldfish have a memory span of
+124,130,6,0.39,a memory span of three seconds
+124,137,4,0.43,a memory span of
+124,140,6,0.35,a memory span of three seconds
+124,142,6,0.38,a memory span of three seconds
+125,126,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+125,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+125,130,5,0.28,a goldfish has a memory
+125,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+125,140,4,0.29,goldfish has a memory
+125,142,5,0.29,a goldfish has a memory
+126,129,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+126,130,5,0.28,a goldfish has a memory
+126,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+126,140,4,0.29,goldfish has a memory
+126,142,5,0.29,a goldfish has a memory
+127,128,4,0.31,a memory span of
+127,130,6,0.45,a memory span of three seconds
+127,137,4,0.41,a memory span of
+127,140,6,0.39,a memory span of three seconds
+127,142,6,0.39,a memory span of three seconds
+128,130,4,0.32,a memory span of
+128,137,4,0.3,a memory span of
+128,140,4,0.31,a memory span of
+128,142,4,0.35,a memory span of
+129,130,5,0.28,a goldfish has a memory
+129,138,21,1.0,urban legend that a goldfish has a memory of 3 seconds but this is just a myth goldfish can remember up
+129,140,4,0.29,goldfish has a memory
+129,142,5,0.29,a goldfish has a memory
+130,137,5,0.45,has a memory span of
+130,138,5,0.28,a goldfish has a memory
+130,140,8,0.46,goldfish has a memory span of three seconds
+130,142,9,0.47,a goldfish has a memory span of three seconds
+131,132,4,0.26,memory of a goldfish
+131,135,5,0.31,the memory of a goldfish
+131,141,5,0.29,the memory of a goldfish
+132,135,4,0.3,memory of a goldfish
+132,141,4,0.31,memory of a goldfish
+133,134,6,0.38,the attention span of a goldfish
+135,141,5,0.33,the memory of a goldfish
+137,140,5,0.45,has a memory span of
+137,142,5,0.45,has a memory span of
+138,140,4,0.29,goldfish has a memory
+138,142,5,0.29,a goldfish has a memory
+140,142,8,0.45,goldfish has a memory span of three seconds

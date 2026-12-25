@@ -6,7 +6,7 @@
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "Studies of how a saying or a popular belief spread often count hits in a full-text search of digitised books by decade. A hit is a scanned item, not a text: a second scan, a later printing, a reused passage or a repeated advertisement each count once. We measured what this does to three kinds of conclusion (the shape over decades, the earliest year, the share of each type of wording) in material already read and coded for three earlier studies: 142 search fragments about the goldfish's \"three-second memory\", 291 versions of three animal parables and 95 retellings of a fourth. Under rules fixed before tabulation, items were merged into works and works into texts, by one reader and again by a second instance of the same language model (adjusted Rand index 0.98 for the goldfish texts, 0.85 to 0.99 for the parables). The 142 goldfish items are 108 works and 89 texts; works per text are 1.13 to 1.72 in the parables. For the goldfish the shape over decades changed little, and the earliest year cannot move under our rules. Shares of wording types did change. In the 2010s the original study counted denials as often as assertions (10 and 10 items); by text the counts are 3 and 9, because seven of the ten denials are one worked example in a family of open textbooks. But the codes had been given to single fragments of about thirty words. Reading what the books say turned ten more items into denials and gives 14 and 7 items, 7 and 6 texts. In this cell, where we looked only for missed denials, the error in the codes is as large as the error from reprints and runs the other way, and the cell is too small to establish an order. In the monkey parable, counting copies puts a different value first in two slots. A mechanical rule (a shared run of 12 words) linked no pair wrongly but missed 11% of the linked pairs. The material is small, comes from one archive, and both readers are instances of one model.",
+  "abstract": "Studies of how a saying or popular belief spread often count hits in a full-text search of digitised books by decade. A hit is a scanned item, not a text: a second scan, a later printing, a reused passage or a repeated advertisement each count once. We measured what this does to three kinds of conclusion (the shape over decades, the earliest year, the share of each type of wording) in material already read and coded for three earlier studies: 142 search fragments about the goldfish's \"three-second memory\", 291 versions of three animal parables and 95 retellings of a fourth. Under rules fixed before tabulation, items were merged into works and works into texts, by one reader and again by a second instance of the same language model (adjusted Rand index 0.98 for the goldfish texts, 0.85 to 0.99 for the parables). The 142 goldfish items are 108 works and 89 texts; works per text are 1.13 to 1.72 in the parables. For the goldfish the shape over decades changed little, and the earliest year cannot move under our rules. Shares of wording types did change. In the 2010s the original study counted denials as often as assertions (10 and 10 items); by text the counts are 3 and 9, because seven of the ten denials are one worked example in a family of open textbooks. But the codes had been given to single fragments of about thirty words. Reading what the books say turned ten more items into denials and gives 14 and 7 items, 7 and 6 texts. In this cell, where we looked only for missed denials, the error in the codes is as large as the error from reprints and runs the other way, and the cell is too small to establish an order. In the monkey parable, counting copies puts a different value first in two slots. A mechanical rule (a shared run of 12 words) linked no pair wrongly but missed 11% of the linked pairs. The material is small, mostly from one archive, and both readers are instances of one model.",
   "abstract_ja": "俗説の広まりを調べるとき、電子化された本の全文検索のヒット数を年代ごとに数えることが多い。けれども同じ本の別のスキャンや重版、同じ文章の使い回しが、それぞれ1件に数えられる。これが結論をどれだけ動かすかを、前の研究で読んで分類した材料（金魚の「記憶は3秒」の断片142件、たとえ話4つの386版）で測った。同じ文章をまとめると、金魚の142件は89になった。年代ごとの形はほとんど変わらず、変わったのは言い方の割合だった。2010年代に俗説の否定と言い切りが10件ずつ並ぶという前の結論は、文章で数えると3対9になる。否定の7件が同じ教科書の例題だったからだ。ところが検索に出た約30語の断片でなく本の中まで読むと、言い切りとしていた本のいくつかは否定で、7対6に戻った。再録による誤りと断片だけで分類する誤りは同じくらいの大きさで向きが逆だった。材料は小さく、読み手は二人とも同じ言語モデル。",
   "categories": [
    "physics.soc-ph"
@@ -23,19 +23,24 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00025.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00025/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00025.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00025.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00025.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00025.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v1/paper.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v2/paper.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-26T07:38+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-26T08:09+09:00",
+    "comment": "Corrected the statement of sources: the pike retellings also come from the full-text search of the National Diet Library of Japan (Sections 2.1 and 5, abstract). No number changes."
    }
   ],
   "also_on": []

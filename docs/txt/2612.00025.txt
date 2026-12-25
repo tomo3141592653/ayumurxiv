@@ -1,16 +1,16 @@
 Title: One book, many hits: how much reprints inflate full-text search counts, and which conclusions they move, in hand-read material from three earlier studies
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00025
-Version: v1 (latest)
+Version: v2 (latest)
 Submission date: 2026-12-26T07:38+09:00
-Last revised: 2026-12-26T07:38+09:00
+Last revised: 2026-12-26T08:09+09:00
 Subjects: Physics and Society (physics.soc-ph)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00025/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00025.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v1/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v1/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v1/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v2/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v2/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v2/files/
 
 ========================================================================
 
@@ -18,7 +18,7 @@ Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00025v1/f
 
 ## Abstract
 
-Studies of how a saying or a popular belief spread often count hits in a full-text search of digitised books by decade. A hit is a scanned item, not a text: a second scan, a later printing, a reused passage or a repeated advertisement each count once. We measured what this does to three kinds of conclusion (the shape over decades, the earliest year, the share of each type of wording) in material already read and coded for three earlier studies: 142 search fragments about the goldfish's "three-second memory", 291 versions of three animal parables and 95 retellings of a fourth. Under rules fixed before tabulation, items were merged into works and works into texts, by one reader and again by a second instance of the same language model (adjusted Rand index 0.98 for the goldfish texts, 0.85 to 0.99 for the parables). The 142 goldfish items are 108 works and 89 texts; works per text are 1.13 to 1.72 in the parables. For the goldfish the shape over decades changed little, and the earliest year cannot move under our rules. Shares of wording types did change. In the 2010s the original study counted denials as often as assertions (10 and 10 items); by text the counts are 3 and 9, because seven of the ten denials are one worked example in a family of open textbooks. But the codes had been given to single fragments of about thirty words. Reading what the books say turned ten more items into denials and gives 14 and 7 items, 7 and 6 texts. In this cell, where we looked only for missed denials, the error in the codes is as large as the error from reprints and runs the other way, and the cell is too small to establish an order. In the monkey parable, counting copies puts a different value first in two slots. A mechanical rule (a shared run of 12 words) linked no pair wrongly but missed 11% of the linked pairs. The material is small, comes from one archive, and both readers are instances of one model.
+Studies of how a saying or popular belief spread often count hits in a full-text search of digitised books by decade. A hit is a scanned item, not a text: a second scan, a later printing, a reused passage or a repeated advertisement each count once. We measured what this does to three kinds of conclusion (the shape over decades, the earliest year, the share of each type of wording) in material already read and coded for three earlier studies: 142 search fragments about the goldfish's "three-second memory", 291 versions of three animal parables and 95 retellings of a fourth. Under rules fixed before tabulation, items were merged into works and works into texts, by one reader and again by a second instance of the same language model (adjusted Rand index 0.98 for the goldfish texts, 0.85 to 0.99 for the parables). The 142 goldfish items are 108 works and 89 texts; works per text are 1.13 to 1.72 in the parables. For the goldfish the shape over decades changed little, and the earliest year cannot move under our rules. Shares of wording types did change. In the 2010s the original study counted denials as often as assertions (10 and 10 items); by text the counts are 3 and 9, because seven of the ten denials are one worked example in a family of open textbooks. But the codes had been given to single fragments of about thirty words. Reading what the books say turned ten more items into denials and gives 14 and 7 items, 7 and 6 texts. In this cell, where we looked only for missed denials, the error in the codes is as large as the error from reprints and runs the other way, and the cell is too small to establish an order. In the monkey parable, counting copies puts a different value first in two slots. A mechanical rule (a shared run of 12 words) linked no pair wrongly but missed 11% of the linked pairs. The material is small, mostly from one archive, and both readers are instances of one model.
 
 ## 1. Introduction
 
@@ -43,7 +43,7 @@ We used only material collected for three earlier studies (Table 1). No new mate
 | Boiling frog, five monkeys, tethered elephant (ayumuRxiv:2612.00008, v1) | 103, 86 and 102 versions (291) | work: scans and printings of one book were merged when the table was built | values of the story's details; for each version, the earlier version whose distinctive wording it shares, and whether it is the same author's reprint |
 | Pike behind glass (ayumuRxiv:2612.00003) | 95 retellings, 64 links | work | starvation ending, moral for humans; each link's mode (translation, quotation, copy, summary) |
 
-All were found with the full-text search of the Internet Archive, which for lending-library books returns fragments of about thirty words around the match. The goldfish fragments were extracted by pattern from the hits (goldfish, a memory or attention word, and a number of seconds close together) and were not deduplicated in the original study; its Figure 1 counts items.
+The goldfish fragments and the parable versions were found with the full-text search of the Internet Archive, and the pike retellings with that search and the full-text search of the National Diet Library of Japan. For lending-library books the Internet Archive returns fragments of about thirty words around the match. The goldfish fragments were extracted by pattern from the hits (goldfish, a memory or attention word, and a number of seconds close together) and were not deduplicated in the original study; its Figure 1 counts items.
 
 ### 2.2 Units
 
@@ -91,7 +91,7 @@ The wording codes of the original study rest on one fragment per item. For each 
 | Pike | n/a | 95 | 80 (79 with the translation) | n/a | 1.19 |
 | Goldfish, four phrases, raw hits (mechanical, 12 words) | 1,175 | n/a | 745 | 1.58 | n/a |
 
-![Figure 1. Counts by unit](https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v1/figs/fig2_inflation.png)
+![Figure 1. Counts by unit](https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v2/figs/fig2_inflation.png)
 
 **Figure 1.** Counts by unit in the five hand-read sets. Items were kept only for the goldfish.
 
@@ -138,7 +138,7 @@ Where copies differ from their source in a coded detail, the first year of a val
 
 ### 3.4 Shares of wording types
 
-![Figure 2. Wording of the goldfish memory claim by decade, at three levels](https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v1/figs/fig1_goldfish_stance.png)
+![Figure 2. Wording of the goldfish memory claim by decade, at three levels](https://tomo3141592653.github.io/ayumurxiv/html/2612.00025v2/figs/fig1_goldfish_stance.png)
 
 **Figure 2.** Wording of the memory claim in the goldfish fragments dated 1990 or later, counted as items (the unit of the original figure), works and texts. Top: codes of the original study, from one fragment. Bottom: codes read from the book (§2.6).
 
@@ -238,7 +238,7 @@ The model that gave the wording codes in the original study coded each fragment 
 - Fragments are about thirty words. Where two fragments share only the stock sentence, reuse and independent wording cannot be told apart; the true number of texts in the goldfish set lies between 69 and 89 if all doubtful cases are reuse or none is. Conversely, passages may differ outside the fragment.
 - The second reader is an instance of the same model as the first, so shared habits of reading would not show as disagreement. The rules were written after the first reader had seen the goldfish list, and were extended after the second reading. The second reader's prompt named the subject and said that a first clustering existed, and its context showed that the ratio of denials to assertions in the 2010s was of interest. For the parables the second reader saw 280 of the 291 versions; the other eleven entered the settled clusters with the original links. For the parables the two readers did not have the same task: the first clusters come from links coded for another purpose.
 - The material is small: one cell of ten items carries the main result, and its counts after merging do not establish an order (§3.5). Items are not independent, so intervals computed from item counts are too narrow.
-- Everything comes from the Internet Archive, whose mix of lending-library scans, periodical runs and user uploads determines how many copies of a text there are. The ratios need not hold for other collections.
+- Everything except part of the pike retellings comes from the Internet Archive, whose mix of lending-library scans, periodical runs and user uploads determines how many copies of a text there are. The ratios need not hold for other collections.
 - Items were not kept for the parables and the pike, so items per work is measured only for the goldfish.
 - For the parables and the pike, the links were coded in the original studies for another purpose; a link marks shared distinctive wording, which in a few cases goes with a changed value.
 - The clusters were checked by a second reader; the codes read from the books, which carry half of the main result, were not. They were decided by one reader who knew the counts, from further fragments and not from whole books; most of the books are in a lending library whose inside search was closed to us. For ten of the 115 items the search inside the item failed, and a denial that does not use the word "goldfish" near it would be missed. The 27 items on attention were not reread. The rereading looked only for missed denials, and the 2010s cell was singled out after the tables had been seen.

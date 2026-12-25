@@ -1,0 +1,97 @@
+id,text,reason
+F001,F001,単独
+F002,F002,マッケナの手紙。同じ文がまるごと一致(653語)
+F003,F003,単独
+F004,F004,"「around his nostrils. Eventually the boiling frog will pass on to his reward, having succumbed」(OCRの崩れをならして)"
+F005,F005,単独
+F006,F006,"「frog in cold water and then warm it up gradually, he doesn't」12語"
+F007,F002,マッケナの手紙。同じ文がまるごと一致(653語)
+F008,F008,単独
+F009,F009,単独
+F010,F010,単独
+F011,F011,単独
+F012,F012,F018と176語一致
+F013,F013,単独
+F014,F014,単独
+F015,F015,単独
+F016,F016,弁護士の「how to boil a frog」。19語一致
+F017,F017,単独
+F018,F012,F012と176語一致(同じ著者の別の本)
+F019,F019,単独
+F020,F020,単独
+F021,F021,単独
+F022,F022,単独
+F023,F012,F012と「without a movement if the water is heated slowly enough」10語。言い換え混じり【迷い】
+F024,F024,単独
+F025,F025,単独
+F026,F026,単独
+F027,F027,単独
+F028,F028,単独
+F029,F029,単独
+F030,F030,単独
+F031,F031,単独
+F032,F032,単独
+F033,F033,単独
+F034,F034,単独
+F035,F035,単独
+F036,F036,単独
+F037,F037,単独
+F038,F038,単独
+F039,F039,単独
+F040,F040,単独
+F041,F041,単独
+F042,F016,弁護士の「how to boil a frog」。19語一致
+F043,F012,F077と38語、F095と31語、F012と13語
+F044,F012,F012・F018・F050と18語一致
+F045,F045,単独
+F046,F046,単独
+F047,F047,単独
+F048,F048,同じ著者の同じ本の初版と2版。話の本文は見えないが、直前の30語と図の題「Boiling a Frog without His Knowing it」が一致【迷い】
+F049,F049,単独
+F050,F012,F012・F018と28語一致(無断の写し)
+F051,F051,「slowly boiled alive if the temperature of the water in which he is placed is raised by slight degrees」
+F052,F052,単独
+F053,F053,単独
+F054,F054,単独
+F055,F055,単独
+F056,F056,単独
+F057,F057,「old saying/story that if you drop a frog into boiling water ... you can cook him before」
+F058,F058,単独
+F059,F059,単独
+F060,F060,単独
+F061,F051,「slowly boiled alive if the temperature of the water in which he is placed is raised by slight degrees」
+F062,F062,単独
+F063,F063,単独
+F064,F064,単独
+F065,F006,"「frog in cold water and then warm it up gradually, he doesn't」12語"
+F066,F066,単独
+F067,F067,単独
+F068,F068,リヒターの引用。同じ誌面の文がまるごと一致(668語)
+F069,F048,同じ著者の同じ本の初版と2版。話の本文は見えないが、直前の30語と図の題「Boiling a Frog without His Knowing it」が一致【迷い】
+F070,F070,単独
+F071,F068,リヒターの引用。同じ誌面の文がまるごと一致(668語)
+F072,F072,単独
+F073,F073,単独
+F074,F074,単独
+F075,F075,単独
+F076,F076,単独
+F077,F012,F043と38語、F095と36語、F012と13語
+F078,F078,単独
+F079,F057,「old saying/story that if you drop a frog into boiling water ... you can cook him before」
+F080,F080,単独
+F081,F081,単独
+F082,F082,単独
+F083,F083,単独
+F084,F084,単独
+F085,F085,単独
+F086,F086,単独
+F087,F087,単独
+F088,F088,単独
+F089,F089,単独
+F090,F090,単独
+F091,F091,単独
+F092,F004,"「around his nostrils. Eventually the boiling frog will pass on to his reward, having succumbed」(OCRの崩れをならして)"
+F093,F093,単独
+F094,F094,単独
+F095,F012,F012と「heated at the rate of .0036 of a degree Fahrenheit per second. The frog never moved」16語、F043と31語、F077と36語
+F096,F096,単独

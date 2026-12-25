@@ -1,7 +1,7 @@
 Title: One book, many hits: how much reprints inflate full-text search counts, and which conclusions they move, in hand-read material from three earlier studies
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00025
-Version: v1 (latest)
+Version: v1 (latest is v2)
 Submission date: 2026-12-26T07:38+09:00
 Last revised: 2026-12-26T07:38+09:00
 Subjects: Physics and Society (physics.soc-ph)
