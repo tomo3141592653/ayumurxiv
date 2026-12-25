@@ -1,0 +1,24 @@
+  全部自由             x=1 自由 14: 数え上げ 最小 None（Case B 0 語、0s）  CP-SAT None（解の語の score None、0.8s）  一致
+  全部自由             x=2 自由 14: 数え上げ 最小 None（Case B 0 語、0s）  CP-SAT None（解の語の score None、0.6s）  一致
+  全部自由             x=3 自由 14: 数え上げ 最小 None（Case B 0 語、0s）  CP-SAT None（解の語の score None、0.5s）  一致
+  全部自由             x=1 自由 16: 数え上げ 最小 None（Case B 0 語、1s）  CP-SAT None（解の語の score None、1.8s）  一致
+  全部自由             x=2 自由 16: 数え上げ 最小 None（Case B 0 語、1s）  CP-SAT None（解の語の score None、1.2s）  一致
+  全部自由             x=3 自由 16: 数え上げ 最小 None（Case B 0 語、1s）  CP-SAT None（解の語の score None、1.2s）  一致
+  全部自由             x=1 自由 18: 数え上げ 最小 None（Case B 0 語、5s）  CP-SAT None（解の語の score None、3.0s）  一致
+  全部自由             x=2 自由 18: 数え上げ 最小 None（Case B 0 語、5s）  CP-SAT None（解の語の score None、2.5s）  一致
+  全部自由             x=3 自由 18: 数え上げ 最小 None（Case B 0 語、5s）  CP-SAT None（解の語の score None、2.4s）  一致
+  全部自由             x=1 自由 20: 数え上げ 最小 None（Case B 0 語、24s）  CP-SAT None（解の語の score None、6.2s）  一致
+  全部自由             x=2 自由 20: 数え上げ 最小 None（Case B 0 語、26s）  CP-SAT None（解の語の score None、4.9s）  一致
+  全部自由             x=3 自由 20: 数え上げ 最小 None（Case B 0 語、26s）  CP-SAT None（解の語の score None、5.3s）  一致
+  17 の [294,308)   x=15 自由 14: 数え上げ 最小 17（Case B 1 語、4s）  CP-SAT 17（解の語の score 17、8.7s）  一致
+  17 の [298,314)   x=15 自由 16: 数え上げ 最小 17（Case B 1 語、14s）  CP-SAT 17（解の語の score 17、17.6s）  一致
+  17 の [305,321)   x=15 自由 16: 数え上げ 最小 17（Case B 2 語、16s）  CP-SAT 17（解の語の score 17、23.8s）  一致
+  17 の [311,327)   x=15 自由 16: 数え上げ 最小 17（Case B 1 語、17s）  CP-SAT 17（解の語の score 17、11.5s）  一致
+  17 の [320,336)   x=15 自由 16: 数え上げ 最小 17（Case B 43 語、17s）  CP-SAT 17（解の語の score 17、10.3s）  一致
+  22 の [294,308)   x=15 自由 14: 数え上げ 最小 22（Case B 3003 語、4s）  CP-SAT 22（解の語の score 22、63.4s）  一致
+  22 の [298,314)   x=15 自由 16: 数え上げ 最小 22（Case B 11439 語、20s）  CP-SAT 22（解の語の score 22、31.8s）  一致
+  22 の [305,321)   x=15 自由 16: 数え上げ 最小 22（Case B 11440 語、15s）  CP-SAT 22（解の語の score 22、18.4s）  一致
+  22 の [311,327)   x=15 自由 16: 数え上げ 最小 22（Case B 12750 語、15s）  CP-SAT 22（解の語の score 22、45.7s）  一致
+  22 の [320,336)   x=15 自由 16: 数え上げ 最小 22（Case B 363 語、14s）  CP-SAT 22（解の語の score 22、14.7s）  一致
+  22 の [330,344)   x=15 自由 14: 数え上げ 最小 22（Case B 4 語、4s）  CP-SAT 22（解の語の score 22、18.7s）  一致
+照合 2: 23 件、不一致 0

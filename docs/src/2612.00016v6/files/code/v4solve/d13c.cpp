@@ -1,0 +1,3 @@
+// e（三連の下端）と (C) を併せて使うとき。(C)=14 で f=e.. の極小
+#include "pack.hpp"
+int main(){ for(int c=14;c<=14;c++)for(int e=8;e<=11;e++){ printf("C=%d e=%d: ",c,e); vector<array<int,3>> mn; for(int s=0;s<18;s++)for(int f=e;f<=16;f++)for(int a=10;a<=16;a++){int b=9+s-(f-e)-(a-10); if(b<9||b>17)continue; bool d=false; for(auto&m:mn)if(m[0]<=f&&m[1]<=a&&m[2]<=b)d=true; if(!d&&closure({{0,0,5,3},{1,2,6,8},{2,5,7,8},{6,1,7,8},{4,11,8,6},{8,7,9,6},{3,0,7,c},{1|4,2,6,a},{1|8,6,6,b},{3,4,6,e},{7,0,6,f}},2,6).ok)mn.push_back({f,a,b});} for(auto&m:mn)printf("(f%d a%d b%d) ",m[0],m[1],m[2]); puts(mn.empty()?"無し":""); fflush(stdout);} }

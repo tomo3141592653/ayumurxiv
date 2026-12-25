@@ -1,0 +1,551 @@
+X K=4 Q={} S=0 s=- surv=0 nodes=2111 t=0.0
+X K=4 Q={-6} S=0 s=- surv=>=1 nodes=532 t=0.0
+  # cost=3 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=2,b=4) -5a | c=3,1,0,1,0,0 mm=0 bound=1,1,0,1,0,0
+X K=4 Q={-5} S=0 s=- surv=0 nodes=1660 t=0.0
+X K=4 Q={-6,-5} S=0 s=- surv=0 nodes=1201 t=0.0
+X K=4 Q={-4} S=0 s=- surv=0 nodes=1066 t=0.0
+X K=4 Q={-6,-4} S=0 s=- surv=0 nodes=412 t=0.0
+X K=4 Q={-5,-4} S=0 s=- surv=0 nodes=1037 t=0.0
+X K=4 Q={-6,-5,-4} S=0 s=- surv=0 nodes=446 t=0.0
+X K=4 Q={-3} S=0 s=- surv=0 nodes=5410 t=0.0
+X K=4 Q={-6,-3} S=0 s=- surv=0 nodes=3473 t=0.0
+X K=4 Q={-5,-3} S=0 s=- surv=0 nodes=2748 t=0.0
+X K=4 Q={-6,-5,-3} S=0 s=- surv=0 nodes=1741 t=0.0
+X K=4 Q={-4,-3} S=0 s=- surv=0 nodes=3666 t=0.0
+X K=4 Q={-6,-4,-3} S=0 s=- surv=0 nodes=1328 t=0.0
+X K=4 Q={-5,-4,-3} S=0 s=- surv=0 nodes=1981 t=0.0
+X K=4 Q={-6,-5,-4,-3} S=0 s=- surv=0 nodes=1031 t=0.0
+X K=4 Q={-2} S=0 s=- surv=0 nodes=1790 t=0.0
+X K=4 Q={-6,-2} S=0 s=- surv=0 nodes=1259 t=0.0
+X K=4 Q={-5,-2} S=0 s=- surv=0 nodes=1237 t=0.0
+X K=4 Q={-6,-5,-2} S=0 s=- surv=0 nodes=628 t=0.0
+X K=4 Q={-4,-2} S=0 s=- surv=0 nodes=1147 t=0.0
+X K=4 Q={-6,-4,-2} S=0 s=- surv=0 nodes=381 t=0.0
+X K=4 Q={-5,-4,-2} S=0 s=- surv=0 nodes=658 t=0.0
+X K=4 Q={-6,-5,-4,-2} S=0 s=- surv=0 nodes=219 t=0.0
+X K=4 Q={-3,-2} S=0 s=- surv=0 nodes=4147 t=0.0
+X K=4 Q={-6,-3,-2} S=0 s=- surv=0 nodes=2658 t=0.0
+X K=4 Q={-5,-3,-2} S=0 s=- surv=0 nodes=1486 t=0.0
+X K=4 Q={-6,-5,-3,-2} S=0 s=- surv=0 nodes=894 t=0.0
+X K=4 Q={-4,-3,-2} S=0 s=- surv=0 nodes=2784 t=0.0
+X K=4 Q={-6,-4,-3,-2} S=0 s=- surv=0 nodes=952 t=0.0
+X K=4 Q={-5,-4,-3,-2} S=0 s=- surv=0 nodes=1253 t=0.0
+X K=4 Q={-6,-5,-4,-3,-2} S=0 s=- surv=0 nodes=814 t=0.0
+X K=4 Q={-1} S=0 s=- surv=0 nodes=5026 t=0.0
+X K=4 Q={-6,-1} S=0 s=- surv=>=1 nodes=2350 t=0.0
+  # cost=3 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=2,b=4) -5a | c=3,1,0,1,0,0 mm=0 bound=1,1,0,1,0,0
+X K=4 Q={-5,-1} S=0 s=- surv=>=1 nodes=2541 t=0.0
+  # cost=3 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=4,b=6) -5a | c=1,2,1,1,0,0 mm=0 bound=1,0,1,1,0,0
+X K=4 Q={-6,-5,-1} S=0 s=- surv=>=1 nodes=1861 t=0.0
+  # cost=3 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=4,b=6) -5a | c=1,2,1,1,0,0 mm=0 bound=1,0,1,1,0,0
+X K=4 Q={-4,-1} S=0 s=- surv=0 nodes=2818 t=0.0
+X K=4 Q={-6,-4,-1} S=0 s=- surv=0 nodes=1163 t=0.0
+X K=4 Q={-5,-4,-1} S=0 s=- surv=0 nodes=3107 t=0.0
+X K=4 Q={-6,-5,-4,-1} S=0 s=- surv=0 nodes=1332 t=0.0
+X K=4 Q={-3,-1} S=0 s=- surv=0 nodes=14272 t=0.0
+X K=4 Q={-6,-3,-1} S=0 s=- surv=0 nodes=10208 t=0.0
+X K=4 Q={-5,-3,-1} S=0 s=- surv=0 nodes=6584 t=0.0
+X K=4 Q={-6,-5,-3,-1} S=0 s=- surv=0 nodes=4414 t=0.0
+X K=4 Q={-4,-3,-1} S=0 s=- surv=0 nodes=10021 t=0.0
+X K=4 Q={-6,-4,-3,-1} S=0 s=- surv=0 nodes=3698 t=0.0
+X K=4 Q={-5,-4,-3,-1} S=0 s=- surv=0 nodes=5145 t=0.0
+X K=4 Q={-6,-5,-4,-3,-1} S=0 s=- surv=0 nodes=2525 t=0.0
+X K=4 Q={-2,-1} S=0 s=- surv=0 nodes=7398 t=0.0
+X K=4 Q={-6,-2,-1} S=0 s=- surv=0 nodes=5734 t=0.0
+X K=4 Q={-5,-2,-1} S=0 s=- surv=0 nodes=5714 t=0.0
+X K=4 Q={-6,-5,-2,-1} S=0 s=- surv=0 nodes=4245 t=0.0
+X K=4 Q={-4,-2,-1} S=0 s=- surv=0 nodes=4193 t=0.0
+X K=4 Q={-6,-4,-2,-1} S=0 s=- surv=0 nodes=1695 t=0.0
+X K=4 Q={-5,-4,-2,-1} S=0 s=- surv=0 nodes=3364 t=0.0
+X K=4 Q={-6,-5,-4,-2,-1} S=0 s=- surv=0 nodes=1174 t=0.0
+X K=4 Q={-3,-2,-1} S=0 s=- surv=0 nodes=18621 t=0.1
+X K=4 Q={-6,-3,-2,-1} S=0 s=- surv=0 nodes=13706 t=0.0
+X K=4 Q={-5,-3,-2,-1} S=0 s=- surv=0 nodes=7123 t=0.0
+X K=4 Q={-6,-5,-3,-2,-1} S=0 s=- surv=0 nodes=4794 t=0.0
+X K=4 Q={-4,-3,-2,-1} S=0 s=- surv=0 nodes=11357 t=0.0
+X K=4 Q={-6,-4,-3,-2,-1} S=0 s=- surv=0 nodes=4082 t=0.0
+X K=4 Q={-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=5728 t=0.0
+X K=4 Q={-6,-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=3286 t=0.0
+X K=5 Q={} S=0 s=- surv=>=1 nodes=3737 t=0.0
+  # cost=4 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=3) -5a | c=2,1,0,1,0,0 mm=0 bound=2,1,0,1,0,0
+X K=5 Q={-6} S=0 s=- surv=>=1 nodes=2274 t=0.0
+  # cost=4 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=0,b=0) -5d deep(j=0,b=0) -5a deep(j=2,b=2) -5a | c=4,1,0,1,0,0 mm=0 bound=2,1,0,1,0,0
+X K=5 Q={-5} S=0 s=- surv=>=1 nodes=3544 t=0.0
+  # cost=4 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1a -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=4,b=6) -5a | c=1,2,1,1,1,0 mm=0 bound=1,0,1,1,1,0
+X K=5 Q={-6,-5} S=0 s=- surv=>=1 nodes=1957 t=0.0
+  # cost=3 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=2,b=2) -5a | c=3,3,0,1,0,0 mm=0 bound=1,1,0,1,0,0
+X K=5 Q={-4} S=0 s=- surv=0 nodes=4836 t=0.0
+X K=5 Q={-6,-4} S=0 s=- surv=0 nodes=2033 t=0.0
+X K=5 Q={-5,-4} S=0 s=- surv=0 nodes=5489 t=0.0
+X K=5 Q={-6,-5,-4} S=0 s=- surv=0 nodes=2668 t=0.0
+X K=5 Q={-3} S=0 s=- surv=0 nodes=21628 t=0.1
+X K=5 Q={-6,-3} S=0 s=- surv=0 nodes=13180 t=0.0
+X K=5 Q={-5,-3} S=0 s=- surv=0 nodes=10958 t=0.0
+X K=5 Q={-6,-5,-3} S=0 s=- surv=0 nodes=5990 t=0.0
+X K=5 Q={-4,-3} S=0 s=- surv=0 nodes=14973 t=0.0
+X K=5 Q={-6,-4,-3} S=0 s=- surv=0 nodes=5732 t=0.0
+X K=5 Q={-5,-4,-3} S=0 s=- surv=0 nodes=8407 t=0.0
+X K=5 Q={-6,-5,-4,-3} S=0 s=- surv=0 nodes=4085 t=0.0
+X K=5 Q={-2} S=0 s=- surv=0 nodes=7172 t=0.0
+X K=5 Q={-6,-2} S=0 s=- surv=0 nodes=4610 t=0.0
+X K=5 Q={-5,-2} S=0 s=- surv=0 nodes=4591 t=0.0
+X K=5 Q={-6,-5,-2} S=0 s=- surv=0 nodes=2464 t=0.0
+X K=5 Q={-4,-2} S=0 s=- surv=0 nodes=4407 t=0.0
+X K=5 Q={-6,-4,-2} S=0 s=- surv=0 nodes=1764 t=0.0
+X K=5 Q={-5,-4,-2} S=0 s=- surv=0 nodes=2907 t=0.0
+X K=5 Q={-6,-5,-4,-2} S=0 s=- surv=0 nodes=973 t=0.0
+X K=5 Q={-3,-2} S=0 s=- surv=0 nodes=15743 t=0.0
+X K=5 Q={-6,-3,-2} S=0 s=- surv=0 nodes=9880 t=0.0
+X K=5 Q={-5,-3,-2} S=0 s=- surv=0 nodes=6117 t=0.0
+X K=5 Q={-6,-5,-3,-2} S=0 s=- surv=0 nodes=3322 t=0.0
+X K=5 Q={-4,-3,-2} S=0 s=- surv=0 nodes=10657 t=0.0
+X K=5 Q={-6,-4,-3,-2} S=0 s=- surv=0 nodes=4161 t=0.0
+X K=5 Q={-5,-4,-3,-2} S=0 s=- surv=0 nodes=5432 t=0.0
+X K=5 Q={-6,-5,-4,-3,-2} S=0 s=- surv=0 nodes=3191 t=0.0
+X K=5 Q={-1} S=0 s=- surv=>=1 nodes=14401 t=0.0
+  # cost=4 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=3) -5a | c=2,1,0,1,0,0 mm=0 bound=2,1,0,1,0,0
+X K=5 Q={-6,-1} S=0 s=- surv=>=1 nodes=11119 t=0.0
+  # cost=4 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=0,b=0) -5d deep(j=0,b=0) -5a deep(j=2,b=2) -5a | c=4,1,0,1,0,0 mm=0 bound=2,1,0,1,0,0
+X K=5 Q={-5,-1} S=0 s=- surv=>=1 nodes=11475 t=0.0
+  # cost=4 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  deep(j=5,b=7) -5a | c=1,3,1,1,0,0 mm=0 bound=1,1,1,1,0,0
+X K=5 Q={-6,-5,-1} S=0 s=- surv=>=1 nodes=5721 t=0.0
+  # cost=3 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=2,b=2) -5a | c=3,3,0,1,0,0 mm=0 bound=1,1,0,1,0,0
+X K=5 Q={-4,-1} S=0 s=- surv=0 nodes=14652 t=0.0
+X K=5 Q={-6,-4,-1} S=0 s=- surv=0 nodes=5962 t=0.0
+X K=5 Q={-5,-4,-1} S=0 s=- surv=0 nodes=14870 t=0.1
+X K=5 Q={-6,-5,-4,-1} S=0 s=- surv=0 nodes=8223 t=0.0
+X K=5 Q={-3,-1} S=0 s=- surv=0 nodes=61494 t=0.2
+X K=5 Q={-6,-3,-1} S=0 s=- surv=0 nodes=43888 t=0.1
+X K=5 Q={-5,-3,-1} S=0 s=- surv=0 nodes=30388 t=0.1
+X K=5 Q={-6,-5,-3,-1} S=0 s=- surv=0 nodes=19201 t=0.1
+X K=5 Q={-4,-3,-1} S=0 s=- surv=0 nodes=46560 t=0.2
+X K=5 Q={-6,-4,-3,-1} S=0 s=- surv=0 nodes=17017 t=0.1
+X K=5 Q={-5,-4,-3,-1} S=0 s=- surv=0 nodes=22697 t=0.1
+X K=5 Q={-6,-5,-4,-3,-1} S=0 s=- surv=0 nodes=12947 t=0.0
+X K=5 Q={-2,-1} S=0 s=- surv=0 nodes=29694 t=0.1
+X K=5 Q={-6,-2,-1} S=0 s=- surv=0 nodes=23885 t=0.1
+X K=5 Q={-5,-2,-1} S=0 s=- surv=0 nodes=23722 t=0.1
+X K=5 Q={-6,-5,-2,-1} S=0 s=- surv=0 nodes=15994 t=0.1
+X K=5 Q={-4,-2,-1} S=0 s=- surv=0 nodes=18103 t=0.1
+X K=5 Q={-6,-4,-2,-1} S=0 s=- surv=0 nodes=6758 t=0.0
+X K=5 Q={-5,-4,-2,-1} S=0 s=- surv=0 nodes=12421 t=0.0
+X K=5 Q={-6,-5,-4,-2,-1} S=0 s=- surv=0 nodes=5114 t=0.0
+X K=5 Q={-3,-2,-1} S=0 s=- surv=0 nodes=78333 t=0.3
+X K=5 Q={-6,-3,-2,-1} S=0 s=- surv=0 nodes=55851 t=0.2
+X K=5 Q={-5,-3,-2,-1} S=0 s=- surv=0 nodes=31152 t=0.1
+X K=5 Q={-6,-5,-3,-2,-1} S=0 s=- surv=0 nodes=20047 t=0.1
+X K=5 Q={-4,-3,-2,-1} S=0 s=- surv=0 nodes=48739 t=0.2
+X K=5 Q={-6,-4,-3,-2,-1} S=0 s=- surv=0 nodes=17623 t=0.1
+X K=5 Q={-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=23754 t=0.1
+X K=5 Q={-6,-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=14422 t=0.1
+X K=6 Q={} S=0 s=- surv=>=1 nodes=15751 t=0.0
+  # cost=5 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=2,b=4) -5a | c=3,1,0,1,0,0 mm=0 bound=3,1,0,1,0,0
+X K=6 Q={-6} S=0 s=- surv=>=1 nodes=9410 t=0.0
+  # cost=5 int=1 [右から] high(a=0*) -1  -2  -3  -2b -1b -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=2,b=4) -5a | c=3,1,0,2,1,0 mm=0 bound=1,1,0,2,1,0
+X K=6 Q={-5} S=0 s=- surv=>=1 nodes=11476 t=0.0
+  # cost=5 int=1 [右から] high(a=0*) -1  -2  -3  -2b -3  -4  -3a -2a -1b -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=4,b=6) -5a | c=1,2,1,2,1,0 mm=0 bound=1,0,1,2,1,0
+X K=6 Q={-6,-5} S=0 s=- surv=>=1 nodes=6640 t=0.0
+  # cost=5 int=1 [右から] high(a=0*) -1  -2  -3  -2b -3  -4  -3a -2a -1b -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=4,b=6) -5a | c=1,2,1,2,1,0 mm=0 bound=1,0,1,2,1,0
+X K=6 Q={-4} S=0 s=- surv=0 nodes=22780 t=0.1
+X K=6 Q={-6,-4} S=0 s=- surv=0 nodes=9607 t=0.0
+X K=6 Q={-5,-4} S=0 s=- surv=0 nodes=25239 t=0.1
+X K=6 Q={-6,-5,-4} S=0 s=- surv=0 nodes=13755 t=0.1
+X K=6 Q={-3} S=0 s=- surv=0 nodes=85946 t=0.3
+X K=6 Q={-6,-3} S=0 s=- surv=0 nodes=48744 t=0.2
+X K=6 Q={-5,-3} S=0 s=- surv=0 nodes=42385 t=0.1
+X K=6 Q={-6,-5,-3} S=0 s=- surv=0 nodes=22570 t=0.1
+X K=6 Q={-4,-3} S=0 s=- surv=0 nodes=60260 t=0.2
+X K=6 Q={-6,-4,-3} S=0 s=- surv=0 nodes=23202 t=0.1
+X K=6 Q={-5,-4,-3} S=0 s=- surv=0 nodes=33247 t=0.1
+X K=6 Q={-6,-5,-4,-3} S=0 s=- surv=0 nodes=17623 t=0.1
+X K=6 Q={-2} S=0 s=- surv=0 nodes=26317 t=0.1
+X K=6 Q={-6,-2} S=0 s=- surv=0 nodes=17071 t=0.1
+X K=6 Q={-5,-2} S=0 s=- surv=0 nodes=17136 t=0.1
+X K=6 Q={-6,-5,-2} S=0 s=- surv=0 nodes=8641 t=0.0
+X K=6 Q={-4,-2} S=0 s=- surv=0 nodes=16859 t=0.1
+X K=6 Q={-6,-4,-2} S=0 s=- surv=0 nodes=6314 t=0.0
+X K=6 Q={-5,-4,-2} S=0 s=- surv=0 nodes=9544 t=0.0
+X K=6 Q={-6,-5,-4,-2} S=0 s=- surv=0 nodes=4162 t=0.0
+X K=6 Q={-3,-2} S=0 s=- surv=0 nodes=59466 t=0.2
+X K=6 Q={-6,-3,-2} S=0 s=- surv=0 nodes=36000 t=0.1
+X K=6 Q={-5,-3,-2} S=0 s=- surv=0 nodes=23206 t=0.1
+X K=6 Q={-6,-5,-3,-2} S=0 s=- surv=0 nodes=12428 t=0.0
+X K=6 Q={-4,-3,-2} S=0 s=- surv=0 nodes=40979 t=0.2
+X K=6 Q={-6,-4,-3,-2} S=0 s=- surv=0 nodes=15782 t=0.1
+X K=6 Q={-5,-4,-3,-2} S=0 s=- surv=0 nodes=20230 t=0.1
+X K=6 Q={-6,-5,-4,-3,-2} S=0 s=- surv=0 nodes=12673 t=0.0
+X K=6 Q={-1} S=0 s=- surv=>=1 nodes=66296 t=0.2
+  # cost=5 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=2,b=4) -5a | c=3,1,0,1,0,0 mm=0 bound=3,1,0,1,0,0
+X K=6 Q={-6,-1} S=0 s=- surv=>=1 nodes=43652 t=0.1
+  # cost=5 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -3a -4  -5  deep(j=0,b=0) -5d deep(j=1,b=1) -5a deep(j=0,b=0) -5a deep(j=2,b=2) -5a | c=4,1,1,1,0,0 mm=0 bound=2,1,1,1,0,0
+X K=6 Q={-5,-1} S=0 s=- surv=>=1 nodes=39374 t=0.1
+  # cost=5 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d -4a -5  deep(j=2,b=4) -5a | c=2,4,0,1,0,0 mm=0 bound=2,2,0,1,0,0
+X K=6 Q={-6,-5,-1} S=0 s=- surv=>=1 nodes=26134 t=0.1
+  # cost=4 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  -4a -5  -4a -5  -4a -5  -4a -5  -4a -5  deep(j=2,b=2) -5d deep(j=0,b=0) -5a deep(j=2,b=2) -5a | c=2,5,0,1,0,0 mm=0 bound=0,3,0,1,0,0
+X K=6 Q={-4,-1} S=0 s=- surv=0 nodes=63361 t=0.2
+X K=6 Q={-6,-4,-1} S=0 s=- surv=0 nodes=30869 t=0.1
+X K=6 Q={-5,-4,-1} S=0 s=- surv=0 nodes=70731 t=0.3
+X K=6 Q={-6,-5,-4,-1} S=0 s=- surv=0 nodes=37111 t=0.2
+X K=6 Q={-3,-1} S=0 s=- surv=0 nodes=258549 t=0.8
+X K=6 Q={-6,-3,-1} S=0 s=- surv=0 nodes=177989 t=0.6
+X K=6 Q={-5,-3,-1} S=0 s=- surv=0 nodes=127072 t=0.5
+X K=6 Q={-6,-5,-3,-1} S=0 s=- surv=0 nodes=80334 t=0.3
+X K=6 Q={-4,-3,-1} S=0 s=- surv=0 nodes=192737 t=0.7
+X K=6 Q={-6,-4,-3,-1} S=0 s=- surv=0 nodes=78771 t=0.3
+X K=6 Q={-5,-4,-3,-1} S=0 s=- surv=0 nodes=104548 t=0.4
+X K=6 Q={-6,-5,-4,-3,-1} S=0 s=- surv=0 nodes=51591 t=0.2
+X K=6 Q={-2,-1} S=0 s=- surv=0 nodes=123602 t=0.4
+X K=6 Q={-6,-2,-1} S=0 s=- surv=0 nodes=90526 t=0.3
+X K=6 Q={-5,-2,-1} S=0 s=- surv=0 nodes=89864 t=0.3
+X K=6 Q={-6,-5,-2,-1} S=0 s=- surv=0 nodes=63834 t=0.2
+X K=6 Q={-4,-2,-1} S=0 s=- surv=0 nodes=69478 t=0.2
+X K=6 Q={-6,-4,-2,-1} S=0 s=- surv=0 nodes=28845 t=0.1
+X K=6 Q={-5,-4,-2,-1} S=0 s=- surv=0 nodes=51743 t=0.2
+X K=6 Q={-6,-5,-4,-2,-1} S=0 s=- surv=0 nodes=18909 t=0.1
+X K=6 Q={-3,-2,-1} S=0 s=- surv=0 nodes=321980 t=1.2
+X K=6 Q={-6,-3,-2,-1} S=0 s=- surv=0 nodes=218475 t=0.7
+X K=6 Q={-5,-3,-2,-1} S=0 s=- surv=0 nodes=126362 t=0.5
+X K=6 Q={-6,-5,-3,-2,-1} S=0 s=- surv=0 nodes=79886 t=0.4
+X K=6 Q={-4,-3,-2,-1} S=0 s=- surv=0 nodes=192547 t=0.8
+X K=6 Q={-6,-4,-3,-2,-1} S=0 s=- surv=0 nodes=73473 t=0.3
+X K=6 Q={-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=98395 t=0.4
+X K=6 Q={-6,-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=54797 t=0.2
+X K=7 Q={} S=0 s=- surv=>=1 nodes=65369 t=0.2
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -2b -1b -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=3) -5a | c=2,1,0,2,1,0 mm=0 bound=2,1,0,2,1,0
+X K=7 Q={-6} S=0 s=- surv=>=1 nodes=38739 t=0.1
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -2b -1b -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=0,b=0) -5d deep(j=0,b=0) -5a deep(j=2,b=2) -5a | c=4,1,0,2,1,0 mm=0 bound=2,1,0,2,1,0
+X K=7 Q={-5} S=0 s=- surv=>=1 nodes=35313 t=0.1
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -2d -3  -4  -3a -2a -1b -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=4,b=8) -5a | c=1,4,1,1,1,0 mm=0 bound=1,2,1,1,1,0
+X K=7 Q={-6,-5} S=0 s=- surv=>=1 nodes=21269 t=0.1
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -2d -3  -4  -3a -2a -1b -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=4,b=8) -5a | c=1,4,1,1,1,0 mm=0 bound=1,2,1,1,1,0
+X K=7 Q={-4} S=0 s=- surv=0 nodes=97602 t=0.4
+X K=7 Q={-6,-4} S=0 s=- surv=0 nodes=43679 t=0.2
+X K=7 Q={-5,-4} S=0 s=- surv=0 nodes=113737 t=0.6
+X K=7 Q={-6,-5,-4} S=0 s=- surv=0 nodes=60649 t=0.3
+X K=7 Q={-3} S=0 s=- surv=0 nodes=335960 t=1.3
+X K=7 Q={-6,-3} S=0 s=- surv=0 nodes=184977 t=0.7
+X K=7 Q={-5,-3} S=0 s=- surv=>=1 nodes=161210 t=0.6
+  # cost=6 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=4,b=10) -5a | c=2,5,0,3,0,0 mm=0 bound=2,3,0,1,0,0
+X K=7 Q={-6,-5,-3} S=0 s=- surv=>=1 nodes=82129 t=0.3
+  # cost=6 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=4,b=8) -5a | c=4,5,0,3,0,0 mm=0 bound=2,3,0,1,0,0
+X K=7 Q={-4,-3} S=0 s=- surv=0 nodes=236257 t=0.9
+X K=7 Q={-6,-4,-3} S=0 s=- surv=0 nodes=92545 t=0.4
+X K=7 Q={-5,-4,-3} S=0 s=- surv=0 nodes=133011 t=0.6
+X K=7 Q={-6,-5,-4,-3} S=0 s=- surv=0 nodes=66524 t=0.3
+X K=7 Q={-2} S=0 s=- surv=0 nodes=98276 t=0.3
+X K=7 Q={-6,-2} S=0 s=- surv=0 nodes=59041 t=0.2
+X K=7 Q={-5,-2} S=0 s=- surv=0 nodes=59881 t=0.2
+X K=7 Q={-6,-5,-2} S=0 s=- surv=0 nodes=32234 t=0.1
+X K=7 Q={-4,-2} S=0 s=- surv=0 nodes=59322 t=0.2
+X K=7 Q={-6,-4,-2} S=0 s=- surv=0 nodes=24275 t=0.1
+X K=7 Q={-5,-4,-2} S=0 s=- surv=0 nodes=37037 t=0.1
+X K=7 Q={-6,-5,-4,-2} S=0 s=- surv=0 nodes=14228 t=0.1
+X K=7 Q={-3,-2} S=0 s=- surv=0 nodes=221587 t=0.8
+X K=7 Q={-6,-3,-2} S=0 s=- surv=0 nodes=129774 t=0.5
+X K=7 Q={-5,-3,-2} S=0 s=- surv=0 nodes=85016 t=0.3
+X K=7 Q={-6,-5,-3,-2} S=0 s=- surv=0 nodes=44896 t=0.2
+X K=7 Q={-4,-3,-2} S=0 s=- surv=0 nodes=146706 t=0.5
+X K=7 Q={-6,-4,-3,-2} S=0 s=- surv=0 nodes=59901 t=0.2
+X K=7 Q={-5,-4,-3,-2} S=0 s=- surv=0 nodes=76651 t=0.3
+X K=7 Q={-6,-5,-4,-3,-2} S=0 s=- surv=0 nodes=44074 t=0.2
+X K=7 Q={-1} S=0 s=- surv=>=1 nodes=266501 t=0.9
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=7) -5a | c=2,2,0,2,0,0 mm=0 bound=2,2,0,2,0,0
+X K=7 Q={-6,-1} S=0 s=- surv=>=1 nodes=195976 t=0.6
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=7) -5a | c=2,2,0,2,0,0 mm=0 bound=2,2,0,2,0,0
+X K=7 Q={-5,-1} S=0 s=- surv=>=1 nodes=177640 t=0.6
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  -4a -5  -4a -5  -4a -5  -4a -5  -4a -5  deep(j=2,b=2) -5d -4a -5  deep(j=2,b=4) -5a | c=1,6,0,1,0,0 mm=0 bound=1,4,0,1,0,0
+X K=7 Q={-6,-5,-1} S=0 s=- surv=>=1 nodes=97729 t=0.3
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  -4d -5  -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=3,b=5) -5a | c=4,4,0,2,0,0 mm=0 bound=2,2,0,2,0,0
+X K=7 Q={-4,-1} S=0 s=- surv=0 nodes=289101 t=1.0
+X K=7 Q={-6,-4,-1} S=0 s=- surv=>=1 nodes=84533 t=0.3
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5a -4a -5  deep(j=2,b=2) -5a deep(j=0,b=0) -5a deep(j=3,b=7) -5a | c=5,1,3,1,0,0 mm=0 bound=3,1,1,1,0,0
+X K=7 Q={-5,-4,-1} S=0 s=- surv=>=1 nodes=165052 t=0.7
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  deep(j=2,b=4) -5a deep(j=4,b=6) -5a | c=3,3,3,1,0,0 mm=0 bound=3,1,1,1,0,0
+X K=7 Q={-6,-5,-4,-1} S=0 s=- surv=>=1 nodes=89331 t=0.4
+  # cost=6 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=2,b=2) -5a deep(j=4,b=6) -5a | c=5,3,3,1,0,0 mm=0 bound=3,1,1,1,0,0
+X K=7 Q={-3,-1} S=0 s=- surv=0 nodes=1037653 t=3.6
+X K=7 Q={-6,-3,-1} S=0 s=- surv=0 nodes=720854 t=2.5
+X K=7 Q={-5,-3,-1} S=0 s=- surv=0 nodes=526797 t=1.9
+X K=7 Q={-6,-5,-3,-1} S=0 s=- surv=0 nodes=317477 t=1.1
+X K=7 Q={-4,-3,-1} S=0 s=- surv=0 nodes=825522 t=3.3
+X K=7 Q={-6,-4,-3,-1} S=0 s=- surv=0 nodes=322980 t=1.3
+X K=7 Q={-5,-4,-3,-1} S=0 s=- surv=0 nodes=423235 t=1.7
+X K=7 Q={-6,-5,-4,-3,-1} S=0 s=- surv=0 nodes=230274 t=1.0
+X K=7 Q={-2,-1} S=0 s=- surv=0 nodes=478305 t=1.8
+X K=7 Q={-6,-2,-1} S=0 s=- surv=0 nodes=363483 t=1.2
+X K=7 Q={-5,-2,-1} S=0 s=- surv=0 nodes=360317 t=1.3
+X K=7 Q={-6,-5,-2,-1} S=0 s=- surv=0 nodes=236116 t=0.8
+X K=7 Q={-4,-2,-1} S=0 s=- surv=0 nodes=281757 t=1.2
+X K=7 Q={-6,-4,-2,-1} S=0 s=- surv=0 nodes=108814 t=0.5
+X K=7 Q={-5,-4,-2,-1} S=0 s=- surv=0 nodes=191005 t=1.0
+X K=7 Q={-6,-5,-4,-2,-1} S=0 s=- surv=0 nodes=77403 t=0.4
+X K=7 Q={-3,-2,-1} S=0 s=- surv=0 nodes=1295525 t=5.5
+X K=7 Q={-6,-3,-2,-1} S=0 s=- surv=0 nodes=860951 t=4.4
+X K=7 Q={-5,-3,-2,-1} S=0 s=- surv=0 nodes=512182 t=2.5
+X K=7 Q={-6,-5,-3,-2,-1} S=0 s=- surv=0 nodes=309525 t=1.5
+X K=7 Q={-4,-3,-2,-1} S=0 s=- surv=0 nodes=777977 t=3.1
+X K=7 Q={-6,-4,-3,-2,-1} S=0 s=- surv=0 nodes=288930 t=1.4
+X K=7 Q={-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=379927 t=1.8
+X K=7 Q={-6,-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=223611 t=1.3
+X K=8 Q={} S=0 s=- surv=>=1 nodes=219182 t=0.9
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -1b -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=7) -5a | c=2,2,0,2,1,0 mm=0 bound=2,2,0,2,1,0
+X K=8 Q={-6} S=0 s=- surv=>=1 nodes=137622 t=0.6
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -1b -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=7) -5a | c=2,2,0,2,1,0 mm=0 bound=2,2,0,2,1,0
+X K=8 Q={-5} S=0 s=- surv=>=1 nodes=147888 t=0.6
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -2d -3  -4  -3a -2a -1b -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  -4a -5  deep(j=5,b=7) -5a | c=1,5,1,1,1,0 mm=0 bound=1,3,1,1,1,0
+X K=8 Q={-6,-5} S=0 s=- surv=>=1 nodes=61862 t=0.2
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -1b -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  -4d -5  -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=3,b=5) -5a | c=4,4,0,2,1,0 mm=0 bound=2,2,0,2,1,0
+X K=8 Q={-4} S=0 s=- surv=>=1 nodes=220372 t=1.0
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -3  -4  -3b -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=1,b=1) -5a deep(j=3,b=7) -5a | c=3,1,4,1,0,0 mm=0 bound=3,1,2,1,0,0
+X K=8 Q={-6,-4} S=0 s=- surv=>=1 nodes=82946 t=0.4
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1a -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5a -4a -5  deep(j=2,b=2) -5a deep(j=0,b=0) -5a deep(j=3,b=7) -5a | c=5,1,3,1,1,0 mm=0 bound=3,1,1,1,1,0
+X K=8 Q={-5,-4} S=0 s=- surv=>=1 nodes=202802 t=1.0
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1a -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  deep(j=2,b=4) -5a deep(j=4,b=6) -5a | c=3,3,3,1,1,0 mm=0 bound=3,1,1,1,1,0
+X K=8 Q={-6,-5,-4} S=0 s=- surv=>=1 nodes=119146 t=0.7
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1a -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=2,b=2) -5a deep(j=4,b=6) -5a | c=5,3,3,1,1,0 mm=0 bound=3,1,1,1,1,0
+X K=8 Q={-3} S=0 s=- surv=>=1 nodes=1291674 t=7.8
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=4,b=14) -5a | c=1,5,0,3,0,0 mm=0 bound=1,5,0,1,0,0
+X K=8 Q={-6,-3} S=0 s=- surv=>=1 nodes=688844 t=3.2
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=4,b=14) -5a | c=1,5,0,3,0,0 mm=0 bound=1,5,0,1,0,0
+X K=8 Q={-5,-3} S=0 s=- surv=>=1 nodes=457807 t=2.1
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -1a -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=4,b=10) -5a | c=2,5,0,3,1,0 mm=0 bound=2,3,0,1,1,0
+X K=8 Q={-6,-5,-3} S=0 s=- surv=>=1 nodes=204650 t=1.0
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -1a -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=4,b=8) -5a | c=4,5,0,3,1,0 mm=0 bound=2,3,0,1,1,0
+X K=8 Q={-4,-3} S=0 s=- surv=0 nodes=955923 t=4.9
+X K=8 Q={-6,-4,-3} S=0 s=- surv=0 nodes=360872 t=1.7
+X K=8 Q={-5,-4,-3} S=0 s=- surv=0 nodes=516962 t=2.6
+X K=8 Q={-6,-5,-4,-3} S=0 s=- surv=0 nodes=270909 t=1.4
+X K=8 Q={-2} S=0 s=- surv=>=1 nodes=197418 t=0.7
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  deep(j=0,b=0) -5d deep(j=1,b=1) -5a deep(j=1,b=1) -5a -4a -5  deep(j=5,b=15) -5a | c=3,1,2,0,3,0 mm=0 bound=3,1,2,0,1,0
+X K=8 Q={-6,-2} S=0 s=- surv=>=1 nodes=123575 t=0.4
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  deep(j=0,b=0) -5d deep(j=1,b=1) -5a deep(j=1,b=1) -5a -4a -5  deep(j=5,b=15) -5a | c=3,1,2,0,3,0 mm=0 bound=3,1,2,0,1,0
+X K=8 Q={-5,-2} S=0 s=- surv=>=1 nodes=125167 t=0.5
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=1,b=1) -5a -4a -5  deep(j=5,b=19) -5a | c=2,4,2,0,3,0 mm=0 bound=2,2,2,0,1,0
+X K=8 Q={-6,-5,-2} S=0 s=- surv=>=1 nodes=60024 t=0.2
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=1,b=1) -5a -4a -5  deep(j=5,b=19) -5a | c=2,4,2,0,3,0 mm=0 bound=2,2,2,0,1,0
+X K=8 Q={-4,-2} S=0 s=- surv=0 nodes=224496 t=1.0
+X K=8 Q={-6,-4,-2} S=0 s=- surv=0 nodes=85926 t=0.4
+X K=8 Q={-5,-4,-2} S=0 s=- surv=0 nodes=130336 t=0.6
+X K=8 Q={-6,-5,-4,-2} S=0 s=- surv=0 nodes=56526 t=0.3
+X K=8 Q={-3,-2} S=0 s=- surv=0 nodes=826463 t=4.8
+X K=8 Q={-6,-3,-2} S=0 s=- surv=0 nodes=477787 t=2.6
+X K=8 Q={-5,-3,-2} S=0 s=- surv=0 nodes=314984 t=1.8
+X K=8 Q={-6,-5,-3,-2} S=0 s=- surv=0 nodes=162036 t=1.0
+X K=8 Q={-4,-3,-2} S=0 s=- surv=0 nodes=546660 t=2.9
+X K=8 Q={-6,-4,-3,-2} S=0 s=- surv=0 nodes=217518 t=1.2
+X K=8 Q={-5,-4,-3,-2} S=0 s=- surv=0 nodes=273553 t=1.7
+X K=8 Q={-6,-5,-4,-3,-2} S=0 s=- surv=0 nodes=166626 t=0.9
+X K=8 Q={-1} S=0 s=- surv=>=1 nodes=1162839 t=7.0
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  -4a -5  deep(j=4,b=6) -5a | c=2,3,0,2,0,0 mm=0 bound=2,3,0,2,0,0
+X K=8 Q={-6,-1} S=0 s=- surv=>=1 nodes=775218 t=3.0
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  -4a -5  deep(j=4,b=6) -5a | c=2,3,0,2,0,0 mm=0 bound=2,3,0,2,0,0
+X K=8 Q={-5,-1} S=0 s=- surv=>=1 nodes=238716 t=0.8
+  # cost=7 int=1 [右から] high(a=0*) -1  0a high(a=0) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3b -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=4,b=14) -5a | c=2,3,2,2,0,1 mm=0 bound=2,1,2,2,0,0
+X K=8 Q={-6,-5,-1} S=0 s=- surv=>=1 nodes=131289 t=0.4
+  # cost=7 int=1 [右から] high(a=0*) -1  0a high(a=0) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=0,b=0) -5a deep(j=2,b=2) -5a deep(j=0,b=0) -5a deep(j=3,b=7) -5a | c=5,3,1,2,0,1 mm=0 bound=3,1,1,2,0,0
+X K=8 Q={-4,-1} S=0 s=- surv=>=1 nodes=782235 t=3.2
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5a -4a -5  deep(j=2,b=2) -5a deep(j=4,b=6) -5a | c=4,1,3,1,0,0 mm=0 bound=4,1,1,1,0,0
+X K=8 Q={-6,-4,-1} S=0 s=- surv=>=1 nodes=391609 t=1.8
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -3a -4  -3a -4  -5  deep(j=0,b=0) -5d -4d -5  deep(j=1,b=1) -5a -4a -5  deep(j=1,b=1) -5a deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=4,b=6) -5a | c=6,1,3,1,0,0 mm=0 bound=4,1,1,1,0,0
+X K=8 Q={-5,-4,-1} S=0 s=- surv=>=1 nodes=721669 t=3.4
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=3,b=3) -5a deep(j=4,b=6) -5a | c=3,4,3,1,0,0 mm=0 bound=3,2,1,1,0,0
+X K=8 Q={-6,-5,-4,-1} S=0 s=- surv=>=1 nodes=346774 t=1.9
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a deep(j=2,b=4) -5a deep(j=0,b=0) -5a deep(j=3,b=7) -5a | c=5,4,3,1,0,0 mm=0 bound=3,2,1,1,0,0
+X K=8 Q={-3,-1} S=0 s=- surv=0 nodes=4197526 t=18.2
+X K=8 Q={-6,-3,-1} S=0 s=- surv=0 nodes=2842343 t=13.6
+X K=8 Q={-5,-3,-1} S=0 s=- surv=>=1 nodes=2079210 t=8.3
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=4,b=10) -5a | c=2,5,0,3,0,0 mm=0 bound=2,3,0,1,0,1
+X K=8 Q={-6,-5,-3,-1} S=0 s=- surv=>=1 nodes=1261331 t=5.0
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=4,b=8) -5a | c=4,5,0,3,0,0 mm=0 bound=2,3,0,1,0,1
+X K=8 Q={-4,-3,-1} S=0 s=- surv=0 nodes=3335503 t=13.8
+X K=8 Q={-6,-4,-3,-1} S=0 s=- surv=0 nodes=1381051 t=6.1
+X K=8 Q={-5,-4,-3,-1} S=0 s=- surv=0 nodes=1801812 t=7.6
+X K=8 Q={-6,-5,-4,-3,-1} S=0 s=- surv=0 nodes=888825 t=4.1
+X K=8 Q={-2,-1} S=0 s=- surv=0 nodes=1930285 t=7.2
+X K=8 Q={-6,-2,-1} S=0 s=- surv=0 nodes=1377474 t=5.1
+X K=8 Q={-5,-2,-1} S=0 s=- surv=0 nodes=1365930 t=5.1
+X K=8 Q={-6,-5,-2,-1} S=0 s=- surv=0 nodes=931912 t=3.2
+X K=8 Q={-4,-2,-1} S=0 s=- surv=0 nodes=1073911 t=4.4
+X K=8 Q={-6,-4,-2,-1} S=0 s=- surv=0 nodes=443013 t=1.9
+X K=8 Q={-5,-4,-2,-1} S=0 s=- surv=0 nodes=769199 t=2.9
+X K=8 Q={-6,-5,-4,-2,-1} S=0 s=- surv=0 nodes=287487 t=1.1
+X K=8 Q={-3,-2,-1} S=0 s=- surv=0 nodes=5261669 t=25.1
+X K=8 Q={-6,-3,-2,-1} S=0 s=- surv=0 nodes=3361758 t=15.2
+X K=8 Q={-5,-3,-2,-1} S=0 s=- surv=0 nodes=2021245 t=9.3
+X K=8 Q={-6,-5,-3,-2,-1} S=0 s=- surv=0 nodes=1207974 t=5.1
+X K=8 Q={-4,-3,-2,-1} S=0 s=- surv=0 nodes=3032188 t=11.7
+X K=8 Q={-6,-4,-3,-2,-1} S=0 s=- surv=0 nodes=1158323 t=5.6
+X K=8 Q={-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=1518733 t=7.2
+X K=8 Q={-6,-5,-4,-3,-2,-1} S=0 s=- surv=0 nodes=831644 t=4.2
+X K=8 Q={} S=1 s=- surv=>=1 nodes=200500 t=0.8
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -1b -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=7) -5a | c=2,2,0,2,1,0 mm=0 bound=2,2,0,2,1,0
+X K=8 Q={-6} S=1 s=- surv=>=1 nodes=129696 t=0.6
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -1b -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=3,b=7) -5a | c=2,2,0,2,1,0 mm=0 bound=2,2,0,2,1,0
+X K=8 Q={-5} S=1 s=- surv=>=1 nodes=140356 t=0.6
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -2d -3  -4  -3a -2a -1b -2  -3  -4  -5  -4d -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  -4a -5  deep(j=5,b=7) -5a | c=1,5,1,1,1,0 mm=0 bound=1,3,1,1,1,0
+X K=8 Q={-6,-5} S=1 s=- surv=>=1 nodes=57757 t=0.2
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -1b -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  -4d -5  -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a -4a -5  deep(j=0,b=0) -5a deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=3,b=5) -5a | c=4,4,0,2,1,0 mm=0 bound=2,2,0,2,1,0
+X K=8 Q={-4} S=1 s=- surv=>=1 nodes=212880 t=0.9
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -3  -4  -3b -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=1,b=1) -5a deep(j=3,b=7) -5a | c=3,1,4,1,0,0 mm=0 bound=3,1,2,1,0,0
+X K=8 Q={-6,-4} S=1 s=- surv=>=1 nodes=81802 t=0.4
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1a -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5a -4a -5  deep(j=2,b=2) -5a deep(j=0,b=0) -5a deep(j=3,b=7) -5a | c=5,1,3,1,1,0 mm=0 bound=3,1,1,1,1,0
+X K=8 Q={-5,-4} S=1 s=- surv=>=1 nodes=198677 t=1.1
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1a -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  deep(j=2,b=4) -5a deep(j=4,b=6) -5a | c=3,3,3,1,1,0 mm=0 bound=3,1,1,1,1,0
+X K=8 Q={-6,-5,-4} S=1 s=- surv=>=1 nodes=118458 t=0.7
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1a -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=2,b=2) -5a deep(j=4,b=6) -5a | c=5,3,3,1,1,0 mm=0 bound=3,1,1,1,1,0
+X K=8 Q={-3} S=1 s=- surv=>=1 nodes=1173292 t=5.1
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=4,b=14) -5a | c=1,5,0,3,0,0 mm=0 bound=1,5,0,1,0,0
+X K=8 Q={-6,-3} S=1 s=- surv=>=1 nodes=635000 t=3.7
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=4,b=14) -5a | c=1,5,0,3,0,0 mm=0 bound=1,5,0,1,0,0
+X K=8 Q={-5,-3} S=1 s=- surv=>=1 nodes=431505 t=1.9
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -1a -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=4,b=10) -5a | c=2,5,0,3,1,0 mm=0 bound=2,3,0,1,1,0
+X K=8 Q={-6,-5,-3} S=1 s=- surv=>=1 nodes=194324 t=0.9
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -1a -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=4,b=8) -5a | c=4,5,0,3,1,0 mm=0 bound=2,3,0,1,1,0
+X K=8 Q={-4,-3} S=1 s=- surv=0 nodes=898525 t=3.9
+X K=8 Q={-6,-4,-3} S=1 s=- surv=0 nodes=349529 t=1.6
+X K=8 Q={-5,-4,-3} S=1 s=- surv=0 nodes=505327 t=2.3
+X K=8 Q={-6,-5,-4,-3} S=1 s=- surv=0 nodes=265726 t=1.2
+X K=8 Q={-2} S=1 s=- surv=>=1 nodes=186427 t=0.6
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  deep(j=0,b=0) -5d deep(j=1,b=1) -5a deep(j=1,b=1) -5a -4a -5  deep(j=5,b=15) -5a | c=3,1,2,0,3,0 mm=0 bound=3,1,2,0,1,0
+X K=8 Q={-6,-2} S=1 s=- surv=>=1 nodes=116876 t=0.4
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  deep(j=0,b=0) -5d deep(j=1,b=1) -5a deep(j=1,b=1) -5a -4a -5  deep(j=5,b=15) -5a | c=3,1,2,0,3,0 mm=0 bound=3,1,2,0,1,0
+X K=8 Q={-5,-2} S=1 s=- surv=>=1 nodes=118468 t=0.4
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=1,b=1) -5a -4a -5  deep(j=5,b=19) -5a | c=2,4,2,0,3,0 mm=0 bound=2,2,2,0,1,0
+X K=8 Q={-6,-5,-2} S=1 s=- surv=>=1 nodes=56158 t=0.2
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2d -1a -2  -1b -2  -1a -2  -3  -4  -5  -4d -3a -4  -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=1,b=1) -5a -4a -5  deep(j=5,b=19) -5a | c=2,4,2,0,3,0 mm=0 bound=2,2,2,0,1,0
+X K=8 Q={-4,-2} S=1 s=- surv=0 nodes=220024 t=0.7
+X K=8 Q={-6,-4,-2} S=1 s=- surv=0 nodes=84440 t=0.3
+X K=8 Q={-5,-4,-2} S=1 s=- surv=0 nodes=127890 t=0.5
+X K=8 Q={-6,-5,-4,-2} S=1 s=- surv=0 nodes=55726 t=0.2
+X K=8 Q={-3,-2} S=1 s=- surv=0 nodes=774695 t=3.0
+X K=8 Q={-6,-3,-2} S=1 s=- surv=0 nodes=442447 t=1.8
+X K=8 Q={-5,-3,-2} S=1 s=- surv=0 nodes=305734 t=1.3
+X K=8 Q={-6,-5,-3,-2} S=1 s=- surv=0 nodes=156104 t=0.6
+X K=8 Q={-4,-3,-2} S=1 s=- surv=0 nodes=532123 t=1.9
+X K=8 Q={-6,-4,-3,-2} S=1 s=- surv=0 nodes=213005 t=0.8
+X K=8 Q={-5,-4,-3,-2} S=1 s=- surv=0 nodes=266535 t=1.0
+X K=8 Q={-6,-5,-4,-3,-2} S=1 s=- surv=0 nodes=162582 t=0.6
+X K=8 Q={-1} S=1 s=- surv=>=1 nodes=1129243 t=3.6
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  -4a -5  deep(j=4,b=6) -5a | c=2,3,0,2,0,0 mm=0 bound=2,3,0,2,0,0
+X K=8 Q={-6,-1} S=1 s=- surv=>=1 nodes=750048 t=2.3
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3d -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5d -4a -5  deep(j=0,b=0) -5a -4a -5  -4a -5  deep(j=4,b=6) -5a | c=2,3,0,2,0,0 mm=0 bound=2,3,0,2,0,0
+X K=8 Q={-5,-1} S=1 s=- surv=>=1 nodes=230366 t=0.7
+  # cost=7 int=1 [右から] high(a=0*) -1  0a high(a=0) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3b -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=4,b=14) -5a | c=2,3,2,2,0,1 mm=0 bound=2,1,2,2,0,0
+X K=8 Q={-6,-5,-1} S=1 s=- surv=>=1 nodes=125198 t=0.4
+  # cost=7 int=1 [右から] high(a=0*) -1  0a high(a=0) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -2a -3  -4  -5  -4d -5  deep(j=0,b=0) -5a -4a -5  deep(j=1,b=1) -5d -4a -5  -4a -5  deep(j=0,b=0) -5a deep(j=2,b=2) -5a deep(j=0,b=0) -5a deep(j=3,b=7) -5a | c=5,3,1,2,0,1 mm=0 bound=3,1,1,2,0,0
+X K=8 Q={-4,-1} S=1 s=- surv=>=1 nodes=765616 t=2.9
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5a -4a -5  deep(j=2,b=2) -5a deep(j=4,b=6) -5a | c=4,1,3,1,0,0 mm=0 bound=4,1,1,1,0,0
+X K=8 Q={-6,-4,-1} S=1 s=- surv=>=1 nodes=387903 t=1.5
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -3a -4  -3a -4  -5  deep(j=0,b=0) -5d -4d -5  deep(j=1,b=1) -5a -4a -5  deep(j=1,b=1) -5a deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=4,b=6) -5a | c=6,1,3,1,0,0 mm=0 bound=4,1,1,1,0,0
+X K=8 Q={-5,-4,-1} S=1 s=- surv=>=1 nodes=708893 t=3.1
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=3,b=3) -5a deep(j=4,b=6) -5a | c=3,4,3,1,0,0 mm=0 bound=3,2,1,1,0,0
+X K=8 Q={-6,-5,-4,-1} S=1 s=- surv=>=1 nodes=344323 t=1.6
+  # cost=7 int=1 [右から] high(a=0*) -1  -2  -3  -4  -3a -2a -1d -2  -3  -4  -3d -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -3a -4  -5  deep(j=1,b=1) -5d -4a -5  -4a -5  -4a -5  -4a -5  deep(j=0,b=0) -5a deep(j=2,b=4) -5a deep(j=0,b=0) -5a deep(j=3,b=7) -5a | c=5,4,3,1,0,0 mm=0 bound=3,2,1,1,0,0
+X K=8 Q={-3,-1} S=1 s=- surv=0 nodes=3979146 t=15.7
+X K=8 Q={-6,-3,-1} S=1 s=- surv=0 nodes=2671920 t=12.9
+X K=8 Q={-5,-3,-1} S=1 s=- surv=>=1 nodes=2010366 t=9.1
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=4,b=10) -5a | c=2,5,0,3,0,0 mm=0 bound=2,3,0,1,0,1
+X K=8 Q={-6,-5,-3,-1} S=1 s=- surv=>=1 nodes=1216568 t=5.1
+  # cost=7 int=1 [右から] high(a=1*) -1  -2  -3  -4  -5  -4a -3d -2a -3  -2a -3  -2a -3  -4  -5  deep(j=0,b=0) -5a -4a -5  -4a -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=0,b=0) -5a deep(j=0,b=0) -5a deep(j=4,b=8) -5a | c=4,5,0,3,0,0 mm=0 bound=2,3,0,1,0,1
+X K=8 Q={-4,-3,-1} S=1 s=- surv=0 nodes=3209133 t=13.8
+X K=8 Q={-6,-4,-3,-1} S=1 s=- surv=0 nodes=1351533 t=6.2
+X K=8 Q={-5,-4,-3,-1} S=1 s=- surv=0 nodes=1764662 t=8.7
+X K=8 Q={-6,-5,-4,-3,-1} S=1 s=- surv=0 nodes=869699 t=4.2
+X K=8 Q={-2,-1} S=1 s=- surv=0 nodes=1817383 t=7.5
+X K=8 Q={-6,-2,-1} S=1 s=- surv=0 nodes=1277622 t=4.9
+X K=8 Q={-5,-2,-1} S=1 s=- surv=0 nodes=1266164 t=4.6
+X K=8 Q={-6,-5,-2,-1} S=1 s=- surv=0 nodes=847986 t=2.9
+X K=8 Q={-4,-2,-1} S=1 s=- surv=0 nodes=1034642 t=3.7
+X K=8 Q={-6,-4,-2,-1} S=1 s=- surv=0 nodes=425845 t=1.7
+X K=8 Q={-5,-4,-2,-1} S=1 s=- surv=0 nodes=734277 t=2.8
+X K=8 Q={-6,-5,-4,-2,-1} S=1 s=- surv=0 nodes=273792 t=1.3
+X K=8 Q={-3,-2,-1} S=1 s=- surv=0 nodes=4972548 t=22.4
+X K=8 Q={-6,-3,-2,-1} S=1 s=- surv=0 nodes=3114191 t=13.5
+X K=8 Q={-5,-3,-2,-1} S=1 s=- surv=0 nodes=1940623 t=8.5
+X K=8 Q={-6,-5,-3,-2,-1} S=1 s=- surv=0 nodes=1144733 t=5.0
+X K=8 Q={-4,-3,-2,-1} S=1 s=- surv=0 nodes=2918412 t=11.7
+X K=8 Q={-6,-4,-3,-2,-1} S=1 s=- surv=0 nodes=1118095 t=5.0
+X K=8 Q={-5,-4,-3,-2,-1} S=1 s=- surv=0 nodes=1453851 t=6.7
+X K=8 Q={-6,-5,-4,-3,-2,-1} S=1 s=- surv=0 nodes=794791 t=4.1
+X K=3 Q={-6} S=0 s=- surv=0 nodes=325 t=0.0
+M K=8 Q={} S=1 s=4 surv=0 nodes=1469391 t=7.4
+M K=8 Q={-6} S=1 s=3 surv=0 nodes=1369040 t=7.4
+M K=8 Q={-5} S=1 s=4 surv=0 nodes=887557 t=4.0
+M K=8 Q={-6,-5} S=1 s=4 surv=0 nodes=539245 t=2.6
+M K=8 Q={-4} S=1 s=7 surv=0 nodes=254821 t=1.5
+M K=8 Q={-6,-4} S=1 s=7 surv=0 nodes=139858 t=0.7
+M K=8 Q={-5,-4} S=1 s=7 surv=0 nodes=188987 t=1.4
+M K=8 Q={-6,-5,-4} S=1 s=7 surv=0 nodes=93725 t=0.5
+M K=8 Q={-3} S=1 s=7 surv=0 nodes=339730 t=2.5
+M K=8 Q={-6,-3} S=1 s=7 surv=0 nodes=247524 t=1.8
+M K=8 Q={-5,-3} S=1 s=6 surv=0 nodes=164498 t=0.8
+M K=8 Q={-6,-5,-3} S=1 s=6 surv=0 nodes=106518 t=0.5
+M K=8 Q={-2} S=1 s=7 surv=0 nodes=535901 t=2.2
+M K=8 Q={-6,-2} S=1 s=7 surv=0 nodes=396757 t=1.6
+M K=8 Q={-5,-2} S=1 s=7 surv=0 nodes=393816 t=1.6
+M K=8 Q={-6,-5,-2} S=1 s=7 surv=0 nodes=242386 t=1.0
+M K=8 Q={-1} S=1 s=- surv=0 nodes=7720716 t=30.9
+M K=8 Q={-6,-1} S=1 s=- surv=0 nodes=5927119 t=22.5
+M K=8 Q={-5,-1} S=1 s=- surv=0 nodes=5909985 t=25.8
+M K=8 Q={-6,-5,-1} S=1 s=- surv=0 nodes=4798761 t=19.6
+M K=8 Q={-4,-1} S=1 s=- surv=0 nodes=5745319 t=25.2
+M K=8 Q={-6,-4,-1} S=1 s=- surv=0 nodes=1696475 t=8.3
+M K=8 Q={-5,-4,-1} S=1 s=- surv=0 nodes=4772088 t=20.2
+M K=8 Q={-6,-5,-4,-1} S=1 s=- surv=0 nodes=1379017 t=6.3
+M K=8 Q={-5,-3,-1} S=1 s=- surv=0 nodes=1966047 t=9.6
+M K=8 Q={-6,-5,-3,-1} S=1 s=- surv=0 nodes=1557516 t=7.5
+R K=8 Q={} S=1 s=- surv=0 nodes=612593 t=2.7
+R K=8 Q={-6} S=1 s=- surv=0 nodes=431156 t=1.8
+R K=8 Q={-5} S=1 s=- surv=0 nodes=335326 t=1.3
+R K=8 Q={-6,-5} S=1 s=- surv=0 nodes=202510 t=0.8
+R K=8 Q={-4} S=1 s=- surv=0 nodes=262327 t=1.1
+R K=8 Q={-6,-4} S=1 s=- surv=0 nodes=115423 t=0.6
+R K=8 Q={-5,-4} S=1 s=- surv=0 nodes=162719 t=0.7
+R K=8 Q={-6,-5,-4} S=1 s=- surv=0 nodes=72297 t=0.3
+R K=8 Q={-3} S=1 s=- surv=0 nodes=558274 t=2.2
+R K=8 Q={-6,-3} S=1 s=- surv=0 nodes=309852 t=1.3
+R K=8 Q={-5,-3} S=1 s=- surv=0 nodes=203181 t=0.9
+R K=8 Q={-6,-5,-3} S=1 s=- surv=0 nodes=102242 t=0.4
+R K=8 Q={-2} S=1 s=- surv=0 nodes=450913 t=1.9
+R K=8 Q={-6,-2} S=1 s=- surv=0 nodes=313381 t=1.3
+R K=8 Q={-5,-2} S=1 s=- surv=0 nodes=311605 t=1.3
+R K=8 Q={-6,-5,-2} S=1 s=- surv=0 nodes=183016 t=0.7
+R K=8 Q={-1} S=1 s=- surv=0 nodes=234703 t=1.1
+R K=8 Q={-6,-1} S=1 s=- surv=0 nodes=166569 t=0.7
+R K=8 Q={-5,-1} S=1 s=- surv=0 nodes=166200 t=0.7
+R K=8 Q={-6,-5,-1} S=1 s=- surv=0 nodes=121869 t=0.5
+R K=8 Q={-4,-1} S=1 s=- surv=0 nodes=158511 t=0.6
+R K=8 Q={-6,-4,-1} S=1 s=- surv=0 nodes=48810 t=0.2
+R K=8 Q={-5,-4,-1} S=1 s=- surv=0 nodes=120552 t=0.5
+R K=8 Q={-6,-5,-4,-1} S=1 s=- surv=0 nodes=37353 t=0.2
+R K=8 Q={-5,-3,-1} S=1 s=- surv=0 nodes=68631 t=0.3
+R K=8 Q={-6,-5,-3,-1} S=1 s=- surv=0 nodes=49022 t=0.2
+# ここから WEAK=1 NOWIN=1（本文より強くした切り方と x-6 の窓を外した版）。A・B・C で 0 だったもののうち証明に要るものだけ
+weak nowin M K=8 Q={} S=1 s=4 surv=0 nodes=1469391 t=7.4
+weak nowin M K=8 Q={-6} S=1 s=3 surv=6 nodes=1709039 t=9.1
+  # cost=7 int=1 [右から] {12:0,3} -1  0d high(a=1) -1  -2  -1b -2  -1a -2  -3  -4  -5  -4a -3a -4  -3a -2a -1a -2  -3  -4  -5  -4d -5  deep(j=4,b=8) -5a deep(j=1,b=1) -5a | c=2,1,2,1,3,0 mm=0 bound=0,1,2,1,3,0
+weak nowin M K=8 Q={-5} S=1 s=4 surv=0 nodes=1491086 t=7.8
+weak nowin M K=8 Q={-6,-5} S=1 s=4 surv=1 nodes=1353132 t=7.1
+  # cost=7 int=1 [右から] {12:0,3} -1  0d high(a=1) -1  -2  -1b -2  -1a -2  -3  -4  -5  -4a -3a -4  -3a -2a -1a -2  -3  -4  -5  -4d -5  -4a -5  -4a -5  deep(j=1,b=1) -5d deep(j=4,b=6) -5a deep(j=1,b=1) -5a | c=2,3,2,1,3,0 mm=0 bound=0,1,2,1,3,0
+weak nowin M K=8 Q={-4} S=1 s=7 surv=0 nodes=502736 t=3.2
+weak nowin M K=8 Q={-6,-4} S=1 s=7 surv=1 nodes=469693 t=2.7
+  # cost=7 int=1 [右から] {13:0,1} -1  0d high(a=1) -1  -2  -3  -2b -3  -4  -5  -4a -3a -2a -1a -2  -3  -4  -3b -4  -3a -4  -5  deep(j=0,b=0) -5a -4d -3a -4  -5  deep(j=2,b=2) -5a deep(j=4,b=10) -5a | c=3,1,4,2,1,0 mm=0 bound=1,1,2,2,1,0
+weak nowin M K=8 Q={-5,-4} S=1 s=7 surv=0 nodes=528371 t=3.7
+weak nowin M K=8 Q={-6,-5,-4} S=1 s=7 surv=0 nodes=486310 t=3.2
+weak nowin M K=8 Q={-3} S=1 s=7 surv=0 nodes=650425 t=4.5
+weak nowin M K=8 Q={-6,-3} S=1 s=7 surv=0 nodes=618919 t=4.0
+weak nowin M K=8 Q={-5,-3} S=1 s=6 surv=0 nodes=1036549 t=7.0
+weak nowin M K=8 Q={-6,-5,-3} S=1 s=6 surv=0 nodes=991649 t=6.4
+weak nowin M K=8 Q={-2} S=1 s=7 surv=0 nodes=1617908 t=9.5
+weak nowin M K=8 Q={-6,-2} S=1 s=7 surv=0 nodes=1140754 t=6.9
+weak nowin M K=8 Q={-5,-2} S=1 s=7 surv=0 nodes=1462142 t=8.8
+weak nowin M K=8 Q={-6,-5,-2} S=1 s=7 surv=0 nodes=910225 t=5.4
+weak nowin M K=8 Q={-1} S=1 s=- surv=0 nodes=24589585 t=129.2
+weak nowin M K=8 Q={-6,-1} S=1 s=- surv=0 nodes=19184240 t=120.8
+weak nowin M K=8 Q={-5,-1} S=1 s=- surv=0 nodes=24610677 t=159.6
+weak nowin M K=8 Q={-6,-5,-1} S=1 TIMEOUT
+weak nowin M K=8 Q={-4,-1} S=1 TIMEOUT
+weak nowin M K=8 Q={-6,-4,-1} S=1 s=- surv=0 nodes=19598923 t=135.5
+weak nowin M K=8 Q={-5,-4,-1} S=1 s=- surv=0 nodes=24632983 t=178.2
+weak nowin M K=8 Q={-6,-5,-4,-1} S=1 s=- surv=0 nodes=15299909 t=100.3
+weak nowin M K=8 Q={-5,-3,-1} S=1 s=- surv=0 nodes=24951040 t=130.5

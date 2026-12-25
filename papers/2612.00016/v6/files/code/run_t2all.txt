@@ -1,0 +1,72 @@
+env FRESH=1 T2X=1 T2J=3 python3 ba_auto.py 8 9 x --dprime --gap --fxpre > t2all_ba_fxpre_9_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ba_aii_9_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 python3 ba_auto.py 7 9 x --dprime --fxpre --aii > t2all_ba_fxpre_aii_9_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 python3 bc_auto.py 7 9 b --dprime --aii > t2all_aii_b_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 python3 bc_auto.py 7 9 c --dprime --aii > t2all_aii_c_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 python3 bc_auto.py 8 9 r > t2all_rev_9_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVT=0,40 python3 ba_auto.py 7 9 x --rev > t2all_revdip7_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVT=-30,40 python3 ba_auto.py 4 9 x --rev > t2all_revdip4_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVT=20,80 python3 ba_auto.py 8 9 x --rev > t2all_revbig8_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVGE=81 python3 ba_auto.py 8 9 x --rev > t2all_revge81_8_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVGE=41 python3 ba_auto.py 7 9 x --rev > t2all_revge41_7_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVGE=41 python3 ba_auto.py 4 9 x --rev > t2all_revge41_4_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVT=-30,80 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfx_all8_fresh_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 REVGE=41 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfxge41_8_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 PLO=4 python3 bc_auto.py 7 9 b --dprime --aii > t2all_ordO_b_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 PLO=4 python3 bc_auto.py 7 9 c --dprime --aii > t2all_ordO_c_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ordO_ba_3.out 2>&1
+env FRESH=1 T2X=1 T2J=3 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii --fxpre > t2all_ordO_fx_3.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 ba_auto.py 8 9 x --dprime --gap --fxpre > t2all_ba_fxpre_9_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ba_aii_9_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 ba_auto.py 7 9 x --dprime --fxpre --aii > t2all_ba_fxpre_aii_9_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 bc_auto.py 7 9 b --dprime --aii > t2all_aii_b_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 bc_auto.py 7 9 c --dprime --aii > t2all_aii_c_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 python3 bc_auto.py 8 9 r > t2all_rev_9_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVT=0,40 python3 ba_auto.py 7 9 x --rev > t2all_revdip7_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVT=-30,40 python3 ba_auto.py 4 9 x --rev > t2all_revdip4_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVT=20,80 python3 ba_auto.py 8 9 x --rev > t2all_revbig8_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVGE=81 python3 ba_auto.py 8 9 x --rev > t2all_revge81_8_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVGE=41 python3 ba_auto.py 7 9 x --rev > t2all_revge41_7_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVGE=41 python3 ba_auto.py 4 9 x --rev > t2all_revge41_4_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVT=-30,80 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfx_all8_fresh_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 REVGE=41 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfxge41_8_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 PLO=4 python3 bc_auto.py 7 9 b --dprime --aii > t2all_ordO_b_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 PLO=4 python3 bc_auto.py 7 9 c --dprime --aii > t2all_ordO_c_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ordO_ba_4.out 2>&1
+env FRESH=1 T2X=1 T2J=4 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii --fxpre > t2all_ordO_fx_4.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 ba_auto.py 8 9 x --dprime --gap --fxpre > t2all_ba_fxpre_9_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ba_aii_9_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 ba_auto.py 7 9 x --dprime --fxpre --aii > t2all_ba_fxpre_aii_9_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 bc_auto.py 7 9 b --dprime --aii > t2all_aii_b_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 bc_auto.py 7 9 c --dprime --aii > t2all_aii_c_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 python3 bc_auto.py 8 9 r > t2all_rev_9_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVT=0,40 python3 ba_auto.py 7 9 x --rev > t2all_revdip7_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVT=-30,40 python3 ba_auto.py 4 9 x --rev > t2all_revdip4_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVT=20,80 python3 ba_auto.py 8 9 x --rev > t2all_revbig8_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVGE=81 python3 ba_auto.py 8 9 x --rev > t2all_revge81_8_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVGE=41 python3 ba_auto.py 7 9 x --rev > t2all_revge41_7_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVGE=41 python3 ba_auto.py 4 9 x --rev > t2all_revge41_4_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVT=-30,80 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfx_all8_fresh_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 REVGE=41 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfxge41_8_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 PLO=4 python3 bc_auto.py 7 9 b --dprime --aii > t2all_ordO_b_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 PLO=4 python3 bc_auto.py 7 9 c --dprime --aii > t2all_ordO_c_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ordO_ba_5.out 2>&1
+env FRESH=1 T2X=1 T2J=5 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii --fxpre > t2all_ordO_fx_5.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 ba_auto.py 8 9 x --dprime --gap --fxpre > t2all_ba_fxpre_9_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ba_aii_9_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 ba_auto.py 7 9 x --dprime --fxpre --aii > t2all_ba_fxpre_aii_9_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 bc_auto.py 7 9 b --dprime --aii > t2all_aii_b_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 bc_auto.py 7 9 c --dprime --aii > t2all_aii_c_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 python3 bc_auto.py 8 9 r > t2all_rev_9_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVT=0,40 python3 ba_auto.py 7 9 x --rev > t2all_revdip7_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVT=-30,40 python3 ba_auto.py 4 9 x --rev > t2all_revdip4_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVT=20,80 python3 ba_auto.py 8 9 x --rev > t2all_revbig8_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVGE=81 python3 ba_auto.py 8 9 x --rev > t2all_revge81_8_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVGE=41 python3 ba_auto.py 7 9 x --rev > t2all_revge41_7_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVGE=41 python3 ba_auto.py 4 9 x --rev > t2all_revge41_4_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVT=-30,80 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfx_all8_fresh_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 REVGE=41 python3 ba_auto.py 8 9 x --rev --fxpre > t2all_revfxge41_8_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 PLO=4 python3 bc_auto.py 7 9 b --dprime --aii > t2all_ordO_b_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 PLO=4 python3 bc_auto.py 7 9 c --dprime --aii > t2all_ordO_c_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii > t2all_ordO_ba_6.out 2>&1
+env FRESH=1 T2X=1 T2J=6 PLO=4 python3 ba_auto.py 7 9 x --dprime --aii --fxpre > t2all_ordO_fx_6.out 2>&1

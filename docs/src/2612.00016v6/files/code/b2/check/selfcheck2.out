@@ -1,0 +1,30 @@
+== corpus + 60000 random, auto
+words=65146 (x-6 not in T2: 25063, word starts inside the block of d_{y-1}: 0)
+g=0 tested=24286 bad=0 min sum=3
+g=2 tested=167 bad=0 min sum=13
+g=3 tested=2022 bad=0 min sum=7
+g=4 tested=594 bad=0 min sum=10
+== mutated words, auto
+words=60000 (x-6 not in T2: 144019, word starts inside the block of d_{y-1}: 0)
+g=0 tested=120807 bad=0 min sum=3
+g=2 tested=23116 bad=0 min sum=9
+g=3 tested=10589 bad=0 min sum=7
+g=4 tested=7120 bad=0 min sum=10
+== corpus + 60000 random, both
+words=65146 (x-6 not in T2: 25063, word starts inside the block of d_{y-1}: 0)
+g=0 tested=24286 bad=0 min sum=3
+g=2 tested=167 bad=0 min sum=13
+g=3 tested=2022 bad=0 min sum=7
+g=4 tested=594 bad=0 min sum=10
+== mutated words, both
+words=60000 (x-6 not in T2: 144019, word starts inside the block of d_{y-1}: 0)
+g=0 tested=120807 bad=0 min sum=3
+g=2 tested=23116 bad=0 min sum=9
+g=3 tested=10589 bad=0 min sum=7
+g=4 tested=7120 bad=0 min sum=10
+== x-1 in T_1, mutated words
+words=60000 (x-6 not in T2: 427, word starts inside the block of d_{y-1}: 0)
+g=0 tested=0 bad=0 min sum=-1
+g=2 tested=99 bad=0 min sum=32
+g=3 tested=319 bad=0 min sum=13
+g=4 tested=49 bad=0 min sum=55

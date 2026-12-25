@@ -1,0 +1,5 @@
+変数 2049
+被覆の行 23223
+需要の行 1872
+結果 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) 送り手あたりの最小 t = 0.6000000000000001
+使った重みの数 186
