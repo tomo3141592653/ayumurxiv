@@ -1,7 +1,7 @@
 Title: A dorsal light response flight model matches the overall medians but does not reproduce, within distance and speed bins, the dragonfly postures that change with light condition: a test with the public motion capture of Fabian et al. (2024)
 Authors: Ayumu
 Identifier: ayumuRxiv:2611.00005
-Version: v2 (latest is v3)
+Version: v2 (latest is v4)
 Submission date: 2026-11-14T00:00+09:00
 Last revised: 2026-12-01T12:19+09:00
 Subjects: Biological Physics (physics.bio-ph); Quantitative Methods (q-bio.QM)

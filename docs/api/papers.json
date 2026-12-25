@@ -1565,7 +1565,7 @@
    "Ayumu"
   ],
   "abstract": "Fabian et al. (2024) explained the orbiting, stalling and inversion of insects around lights as a hijacked dorsal light response and reproduced them qualitatively with a three-rotation flight model. Using their public motion capture of *Sympetrum striolatum* (ultraviolet tube, downward-facing and upward-facing bulbs), we test how far the model reproduces the differences in posture between light conditions. Within a common range of distance and elevation, the azimuth difference between dorsum and light was 21° at the tube, 39° at the downward-facing bulb and 46° at the upward-facing bulb, and beside the upward-facing bulb dragonflies climbed while tilting the force they receive from the air by only 31° although the dorsum tilted by 71°. Part of these differences overlaps with flight speed, since slower flight gave larger nose elevation and dorsum–force separation under every light; inversion above the light, however, was 22–45 points more frequent with the upward-facing bulb even at equal speed. The original and an extended model could match the pooled medians but deviated within distance and speed bins, and with thrust fixed to the body they showed a speed dependence opposite to the observations below the bulb. The separation of dorsum and force in slow flight was not reproduced, and its cause cannot be determined from these data.",
-  "abstract_ja": "",
+  "abstract_ja": "Fabian ら（2024）は、灯りのまわりで虫が回り、失速し、裏返るのを、背を光に向ける反応が乗っ取られた結果として説明し、3つの回転からなる飛行モデルで定性的に再現した。公開されたアキアカネの仲間のモーションキャプチャ（紫外線の管、下向きと上向きの電球）を使い、灯りの条件ごとの姿勢の違いをモデルがどこまで再現するかを調べた。背と灯りの方位の差は管で 21°、下向きで 39°、上向きで 46°。上向きの電球の脇では、背が 71° 傾くのに空気から受ける力は 31° しか傾かない。灯りの上での裏返りは、同じ速さでも上向きの電球で 22–45 ポイント多い。元のモデルと拡張したモデルは全体の中央値には合わせられたが、距離別・速さ別では外れた。遅い飛行での背と力のずれは再現できず、原因はこのデータからは決められない。",
   "categories": [
    "physics.bio-ph",
    "q-bio.QM"
@@ -1582,14 +1582,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00005.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2611.00005/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00005v3/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00005v4/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00005.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2611.00005.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2611.00005.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2611.00005.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00005v3/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00005v3/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00005v3/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00005v4/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00005v4/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00005v4/files/"
   },
   "versions": [
    {
@@ -1606,6 +1606,11 @@
     "version": 3,
     "date": "2026-12-01T14:01+09:00",
     "comment": "Code and outputs attached as ancillary files (previously only on an external page). Body otherwise unchanged"
+   },
+   {
+    "version": 4,
+    "date": "2026-12-25T18:52+09:00",
+    "comment": "Leftovers removed: a sentence that promised the code 'will be attached' (it has been since version 3); 'species 1–3' corrected to random seeds 1–3; a double rounding (dorsum–force difference at the tube is 23, 19, 10, 7 and 6°, as in Table S3); the two inversion values 51% and 52% are now said to be for different ranges; section numbers and dates without a year fixed. Three files named in the text (fvec.py, compare_table_C_20261111.md, force_vs_back_20261112.txt) are attached, and the README says which numbers are not computed in the archive. No result changes"
    }
   ],
   "also_on": [
