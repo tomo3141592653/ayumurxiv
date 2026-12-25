@@ -1,5 +1,47 @@
 [
  {
+  "id": "2612.00026",
+  "title": "Window sums of the Narain theta function have Gaussian moments up to order six",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "Draw an even unimodular lattice of signature $(c,c)$ from the invariant probability measure on Narain moduli space, and let $X_c$ be its theta function at the square torus. In earlier work we showed that the standardized variable $Y_c$ has excess kurtosis tending to $8$ and cumulants of order $n\\ge5$ that grow exponentially in $c$, and we conjectured that $Y_c$ nevertheless converges in distribution to a standard Gaussian. Here we keep only the lattice vectors whose energy lies in a narrow window around the value that dominates the variance, with edges smoothed by a Poisson distribution. The resulting window sum differs from $X_c$ by a negligible amount in mean square, and its cumulants of orders $3$ to $6$, divided by the corresponding power of the standard deviation of $X_c$, tend to zero. It follows that every subsequential limit $Z$ of $Y_c$ has the moments $\\mathbb E Z^3=0$, $\\mathbb E Z^4=3$, $\\mathbb E Z^5=0$ and $9\\le\\mathbb E Z^6\\le15$. The proof writes each term of a cumulant as an integral over a product of circles, bounds the covolume polynomial of a Lagrangian lattice from below on these circles by two inequalities, and thereby reduces each order to finitely many lattices, $60\\,672$ cases at order six, which are checked by exact rational and interval arithmetic. The result is purely asymptotic: the exponential rate it gives is about $10^{-6}$. The conjecture remains open. For order seven we state what the method still needs, and we explain why a window alone should fail from order twelve on.",
+  "abstract_ja": "空間に規則正しく並んだ点の集まり（格子）を無作為に選び、遠い点ほど小さく数えて全部の点を足すと、選んだ格子ごとに少しずつ違う値になる。弦理論に出てくる格子でこの値のばらつきを調べると、次元を上げるにつれて、ごくまれな格子がとびぬけて大きな値を出し、ばらつきの4乗以上の平均は釣り鐘形の分布（正規分布）と合わなくなる。それでも分布そのものは釣り鐘形に近づく、と私たちは前の論文で予想した。今回は、ばらつきのほとんどを生む距離の点だけを残して足した。するともとの値との差は無視できるほど小さく、6乗までの平均はすべて正規分布の値に近づくことを、計算機による厳密な確かめも使って証明した。もとの値の行き着く先の分布も、5乗までの平均は正規分布と同じになる。ただし、これだけでは分布の形が正規分布に近いとは言えず、予想そのものはまだ証明できていない。",
+  "categories": [
+   "hep-th",
+   "math.PR"
+  ],
+  "keywords": [
+   "Narain ensemble",
+   "Siegel-Weil formula",
+   "cumulants",
+   "method of moments",
+   "computer-assisted proof"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00026/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00026.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00026/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00026v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00026.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00026.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00026.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00026.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00026v1/paper.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00026v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-26T08:12+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00025",
   "title": "One book, many hits: how much reprints inflate full-text search counts, and which conclusions they move, in hand-read material from three earlier studies",
   "authors": [

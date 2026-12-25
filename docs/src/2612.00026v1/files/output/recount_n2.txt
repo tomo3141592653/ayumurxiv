@@ -1,0 +1,1 @@
+n=2 X=8 k=0(mod 1): labelled matrices recount=18 classes(orbits)=18, (H2,k) cells=3, classes=4, bad=0 dup=0, mismatches=0

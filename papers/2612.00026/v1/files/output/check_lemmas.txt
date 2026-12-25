@@ -1,0 +1,16 @@
+m(a): largest relative difference from a grid minimum 1.8e-05
+|P_L(y)| / bound, smallest value:  Lemma 4.2 1.034549;  on polycircles 1.002780;  Lemma 5.1 (square roots, 458 lattices) 1.001054
+J(ww) direct 1.017145688e-04 r=(1, 1): 1.017145688e-04 r=(0.6, 1.9): 1.017145688e-04 r=(2.2, 1.2): 1.017145688e-04
+J(hh) direct 1.732945860e-05 r=(1, 1): 1.732945860e-05 r=(0.7, 2.1): 1.732945860e-05
+J(kk) direct 1.729082508e-05 r=(1.7, 1.7): 1.729082508e-05 r=(1.6, 2.2): 1.729082508e-05 r=(1.2, 1.2): 1.734285934e-04
+J(hk) direct 2.330985907e-06 r=(1, 1.8): 2.330985907e-06 r=(2, 2): 2.330985907e-06 r=(1, 1.2): -4.452174159e-05
+   (for the piece k the representation needs r > s = 1.5; the last radius in the lines kk and hk violates this)
+n=6 s=1 eps=0: gain 0.25267, needed 0.28768
+n=6 s=1.5 eps=0: gain 0.30843, needed 0.28768
+n=6 s=1.5 eps=0.001: gain 0.30631, needed 0.28768
+n=6 s=1.5 eps=0.01: gain 0.28763, needed 0.28768
+n=7 s=1.5 eps=0: gain 0.40669, needed 0.48010
+n=7 s=3 eps=0: gain 0.52298, needed 0.48010
+n=7 s=3 eps=0.001: gain 0.51954, needed 0.48010
+n=11 s=inf eps=0: gain 1.47837, needed 1.41441
+n=12 s=inf eps=0: gain 1.66749, needed 1.67398

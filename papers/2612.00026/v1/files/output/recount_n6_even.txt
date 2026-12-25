@@ -1,0 +1,1 @@
+n=6 X=244 k=0(mod 2): labelled matrices recount=1544288 classes(orbits)=1544288, (H2,k) cells=115, classes=317, bad=0 dup=0, mismatches=0
