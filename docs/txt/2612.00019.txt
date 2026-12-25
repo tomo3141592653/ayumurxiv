@@ -1,16 +1,16 @@
 Title: Non-Gaussian moments of the Narain ensemble at the square torus: the shortest connected terms for every number of boundaries
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00019
-Version: v8 (latest)
+Version: v9 (latest)
 Submission date: 2026-12-23T09:44+09:00
-Last revised: 2026-12-24T19:12+09:00
+Last revised: 2026-12-26T00:12+09:00
 Subjects: High Energy Physics – Theory (hep-th); Combinatorics (math.CO)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00019/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00019.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v8/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v8/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v8/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00019v9/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v9/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00019v9/files/
 
 ========================================================================
 
@@ -507,7 +507,7 @@ In both cases $H^2\ge2(n+1)^2$. Together (i)–(iii) prove (a).
 (c) In the first example $X^2=2$, $S=4/2+(n-1)=n+1$, $r_1=e_1\cdot(e_1+f_1)=1$ and $\rho=4\cdot\frac12+b\cdot h=2-2=0$, so $H^2=2(n+1)^2$ by (14). In the second example $|h|^2=n+6$ and $c=0$ in (15). Both are primitive ($g=1$) and indecomposable, every pair of tori is related, and they are not product kernels because some $|h_j|=2$. They are not of the form in (a): in the first $x_1^2=2$, in the second two of the $|h_j|$ are $2$, and $x_j$ and $|h_j|$ are determined by $L$. ∎
 
 **Remark 18.**
-The proof of (iii) also shows which lattices with one relation class come next. For $n\le11$ the first of these are lattices with $g=1$, one $|h_j|=2$, $x_j^2=2$ at that torus and $x_k=1$ at the others, of height $H^2=2(n+1)^2+2\rho^2$ by (14). The enumeration of Section 30 finds them for $4\le n\le8$, with the same numbers $n\,2^{2n-1}$ and $n\,2^{2n}$ of lattices; we have not written a proof of these numbers. The next candidates are $(n+6)^2$ (two of the $|h_j|$ equal to $2$), values above $2(n+\frac52)^2$ ($|h_1|=2$ and $x_2^2=2$ at another torus) and $4n^2$ ($g=2$).
+The proof of (iii) also shows which lattices with one relation class come next. For $n\le11$ the first of these are lattices with $g=1$, one $|h_j|=2$, $x_j^2=2$ at that torus and $x_k=1$ at the others, of height $H^2=2(n+1)^2+2\rho^2$ by (14). The enumeration of Section 7.5 finds them for $4\le n\le8$, with the same numbers $n\,2^{2n-1}$ and $n\,2^{2n}$ of lattices; we have not written a proof of these numbers. The next candidates are $(n+6)^2$ (two of the $|h_j|$ equal to $2$), values above $2(n+\frac52)^2$ ($|h_1|=2$ and $x_2^2=2$ at another torus) and $4n^2$ ($g=2$).
 
 ## 7. The first height that is not a product kernel
 
@@ -522,7 +522,7 @@ $$
 
 that is $h_4^2=25$, $h_5^2=49$, $h_6^2=81$ and $h_n=n+3$ for $n\ge7$.
 
-The upper bounds are the two families of Proposition 15. The values at $n=3,4$ are Corollary 13 and Theorem 14. The lower bound is proved by hand for all $n\ge4$ in Sections 19–22. The enumeration by computer of Section 30, on which the cases $n=5,6$ rested in the previous version, is now a check. Section 31 keeps the earlier proof for $n\ge7$, an induction that starts from $h_6\ge9$.
+The upper bounds are the two families of Proposition 15. The values at $n=3,4$ are Corollary 13 and Theorem 14. The lower bound is proved by hand for all $n\ge4$ in Sections 7.1–7.4. The enumeration by computer of Section 7.5 is a check. Section 7.6 keeps an earlier proof for $n\ge7$, an induction that starts from $h_6\ge9$.
 
 The proof separates the lattices by their relation classes (Lemma 16). If there is one class, every pair of tori is related, and Proposition 15(a) gives $H\ge n+3$; Theorem 17 lists the lattices just above this value. If there are two or more classes, Theorem 28 below gives $H\ge2n-3$ and lists the lattices with equality. For two classes this is Theorem 25, and for three or more it is Theorem 27.
 
@@ -692,7 +692,7 @@ So Lemma 23 applies to $a$ and to $b$. Both are tight, and we use Lemma 21 for t
 Hence $(g_a,g_b):Q\to\mathbb Z^2$ is injective. Let $G\ne0$ be its determinant in the basis $w_1,w_2$. Apply the Cauchy–Binet formula to the $2\times4$ matrix $(Z_a\ Z_b)$ of (17), in the bases $(\hat\xi_a,\hat\eta_a,\hat\xi_b,\hat\eta_b)$. The minors on the columns $(\hat\xi_a,\hat\eta_a)$ and $(\hat\xi_b,\hat\eta_b)$ are $\pm d$, and by (19) the minor on the columns $(\hat\xi_a,\hat\xi_b)$ is $G\sqrt{S_aS_b}$. With $\nu_a^2\nu_b^2=X_a^2X_b^2S_aS_b$ this gives
 
 $$
-H^2\ \ge\ \nu_a^2\nu_b^2\,\bigl(2d^2+G^2S_aS_b\bigr)\ \ge\ Y^2\bigl(2d^2\,\Theta+\Theta^2\bigr),\qquad \Theta=S_aS_b,  Y=X_aX_b .
+H^2\ \ge\ \nu_a^2\nu_b^2\,\bigl(2d^2+G^2S_aS_b\bigr)\ \ge\ Y^2\bigl(2d^2\,\Theta+\Theta^2\bigr),\qquad \Theta=S_aS_b,\quad Y=X_aX_b .
 \tag{21}
 $$
 
@@ -713,8 +713,6 @@ Finally $s_a,s_b\ge2$ and $s_a+s_b=n$ give $s_as_b\ge2(n-2)$.
 *Equality.* Let $H=s_as_b+1$. By the above $d=1$, $\Theta\ge1$, $Y=1$, $Y\Theta=s_as_b$ and $\sigma=\sqrt\Theta$. From $Y=1$ all $x_i=1$, so the $u_i$ are integral and $(u_i,v_i)$ is one of the frames $(e_i,f_i)$, $(f_i,-e_i)$ up to a common sign; and $S_a=|h^a|^2\ge s_a$, $S_b=|h^b|^2\ge s_b$ with product $s_as_b$, so all $|h_i|=1$. From $\sigma=\sqrt{S_aS_b}$ we get $|p_b(l_0)|\le\sigma|p_a(l_0)|=\sqrt{S_b}$, and with $g_b(l_0)\ne0$ and (19) this forces $p_b(l_0)=(\pm\sqrt{S_b},0)$. So $\pi_bl_0=\pm\sum_{k\in b}h_ku_k+\sum_{k\in b}\beta_k'v_k$ with $\beta'\in\mathbb Z^b$ and $\beta'\cdot h^b=0$, that is, the second sum lies in $N_b$. Subtracting it we get a vector $l_0'\in L$ in the span of the $v_i$ ($i\in a$) and the $u_k$ ($k\in b$), with $l_0'\notin N_a$. The situation is symmetric in $a$ and $b$ (the singular values of $\Phi^{-1}$ are again $\sigma$ and $1/\sigma$), so there is also $l_1'\in L$ in the span of the $u_i$ ($i\in a$) and the $v_k$ ($k\in b$), with $l_1'\notin N_b$. Let $C$ be the transversal $\{u_i:i\in a\}\cup\{v_k:k\in b\}$, in the coordinates of the frames $(u_j,v_j)$. Then $L\cap{\rm span}(C)\supset N_b+\mathbb Z l_1'$ has rank at least $s_b$, and $L\cap{\rm span}(\tau C)\supset N_a+\mathbb Z l_0'$ has rank at least $s_a$. These ranks are $n-\operatorname{r}(\tau C)$ and $n-\operatorname{r}(C)$, so $\operatorname{r}(C)+\operatorname{r}(\tau C)\le n$. Hence $C$ is a union of components of $M$, the matroid is not connected, and we are in case (II); a transversal that is a union of components is one of the two components, so these are $C$ and $\tau(C)$, and $p=\operatorname{r}(C)=s_b$. Now $H=s_as_b+1=p(n-p)+1$, so there is equality in Proposition 24(a): the nonzero maximal minors of $W$ are $\pm1$, $M(W)$ has $p(n-p)+1$ bases, and $M(W)\simeq T_{p,n-p}$ by Lemma 9. ∎
 
 ### 7.3 Three or more classes
-
-The following lemma was stated in the previous version for the complement of one torus.
 
 **Lemma 26 ($N_b$ is large or special).**
 Let $n\ge3$ and let $b$ be a tight set of $m=|b|\ge2$ tori. Then either $\nu_b^2\ge2m-2$, or there are primitive $v_i\in U_i$ ($i\in b$) and a primitive $h\in\mathbb Z^b$ with all $h_i\ne0$ such that $N_b=\{\sum_{i\in b}y_iv_i:h\cdot y=0\}$. In the second case all tori of $b$ are related to each other.
@@ -776,7 +774,7 @@ With these two bounds (22) gives $H^2\ge s^2m^2+2s(2m-2)$. The difference to $(s
 *The product.* For $r,r'\ge1$ and $s,s'\ge2$,
 
 $$
-(1+rs)(1+r's')-1-(r+r')(s+s')=xy-x-y\ \ge\ 0,\qquad x=rs'\ge2,  y=r's\ge2 .
+(1+rs)(1+r's')-1-(r+r')(s+s')=xy-x-y\ \ge\ 0,\qquad x=rs'\ge2,\quad y=r's\ge2 .
 $$
 
 By induction on the number of components $\prod_i(1+r_is_i)\ge1+(\sum r_i)(\sum s_i)=m^2$. By Lemma 8, $b(M(N))\ge m^2$. Hence $\nu\ge m$ and $H\ge2m$. ∎
@@ -815,14 +813,14 @@ Since $H<2n-3$, every pair of tori is related by Theorem 28, and Theorem 17 appl
 For $n=4,5,6$ we have $(2n-3)^2\le(n+3)^2$ and the range of the corollary is empty. By Theorems 17 and 28, at $n=6$ the value $h_6^2=81$ is taken by the lattices of both families ($12288+30720$ of them), at $n=5$ the value $49$ only by the $5120$ lattices (20) of Proposition 24(c), and at $n=4$ the value $25$ only by the $384$ lattices (20) of Proposition 24(c); the lattices with one relation class that are not product kernels start at $(n+3)^2=64$ and $49$.
 
 **Remark 30 (not proved).**
-(1) The second height among the lattices with two or more relation classes. In the enumeration of Section 30 it is $(2n-3)^2+4$ for $n=4,5,6,7$, taken by lattices with connected matroid and classes of sizes $2$ and $n-2$. We have not proved this. A proof would also settle the second height at $n=4$ and $n=5$ (found by the enumeration: $29$ and $53$).
+(1) The second height among the lattices with two or more relation classes. In the enumeration of Section 7.5 it is $(2n-3)^2+4$ for $n=4,5,6,7$, taken by lattices with connected matroid and classes of sizes $2$ and $n-2$. We have not proved this. A proof would also settle the second height at $n=4$ and $n=5$ (found by the enumeration: $29$ and $53$).
 (2) The smallest height of a lattice with three or more relation classes. The bound of Theorem 27(a) is $s^2m^2+4s(m-1)$, which is $52$ for $n=5$ and $88$ for $n=6$; the enumeration finds $64$ and $121$. The bound is not sharp.
 (3) The lattices with one relation class above $\mathcal B_n$ (Remark 18).
 (4) Whether the bound $2(n-1)$ of Theorem 27(b) is attained. No lattice without related tori occurs in the ranges of the enumeration.
 
 ### 7.5 Check by enumeration
 
-The lower bounds no longer depend on this search. It was the proof of $h_5^2=49$ and $h_6^2=81$ in the previous version; it now checks Theorems 17 and 28, including the numbers of lattices, in a larger range.
+The lower bounds do not depend on this search. It checks Theorems 17 and 28, including the numbers of lattices.
 
 Exchanging the frame $(e_j,f_j)$ for $(f_j,-e_j)$ is an isometry of $V$ that preserves the pairing. A *transversal* contains one of $e_j,f_j$ for each $j$.
 
@@ -843,22 +841,17 @@ So $S=T/k$ with $T$ a symmetric integer matrix, and for $H^2\le X$ the terms $|I
 **The search**
  (`full_enum.cpp`, integer arithmetic only). For each $k$ with $k^2+2(n-1)\le X$ it builds $T$ one row at a time. A connected graph has an ordering of its vertices in which every initial segment is connected, so it suffices to extend connected blocks by a row with a nonzero off-diagonal entry. The conditions "$k\det S[I,J]\in\mathbb Z$", "$|k\det S[I,I]|\le k$" and "$k^2\sum\det(S[I,J])^2\le X$" for a leading block only involve minors of that block, and the last sum only grows when rows are added; so a block that violates one of them can be discarded. Blocks are kept up to simultaneous permutation, simultaneous change of signs of a row and column, and $T\mapsto-T$. The first two come from permuting tori and from $(e_j,f_j)\mapsto(-e_j,-f_j)$. The third comes from $f_j\mapsto-f_j$ for all $j$, which changes the sign of the pairing. All three preserve $H$, primitivity, indecomposability and the set of product kernels, and all preserve the conditions. At the end the matrices with greatest common divisor $1$ in Lemma 31(1) are kept.
 
-`classify.py` computes a basis of each primitive lattice $\{(x,xT/k):x\in\mathbb Z^n,\ xT\equiv0\bmod k\}$, recomputes $H^2$ exactly, and decides whether it is a product kernel. If it is, the script exhibits a certificate: primitive vectors $m_j$ with $m_1-m_k\in L$ for all $k$, and the check that some $w\in L$ has $\langle\pi_jw,m_j\rangle=1$ for all $j$. Then $L\supset K(l,m)$ with $l_j=\pi_jw$, and both are primitive of rank $n$, so they are equal. If the search for the certificate fails, some torus $k$ is not related to torus $1$, or a relation has an imprimitive component, or $g>1$; none of these happens in a product kernel. `classify_hub.py` computes in addition the relation classes (and asserts that the relation is transitive), whether the matroid is connected (case (I)) or not (case (II)), for one relation class the invariants $g$, $|h_j|$, $x_j^2$ and $\rho^2$ of the normal form, and the number of lattices in the class. That number is $2^n\cdot{\rm orb}/t$, where ${\rm orb}$ is the number of labelled matrices $T$ in the class and $t$ is the number of transversals on which the minor of the lattice has the largest absolute value $k$: the pairs of a lattice and such a transversal correspond to the pairs of a labelled matrix $T$ and a set of tori whose frames are exchanged. For $n=3$ ($H^2=9,10,13$) and $n=4$ ($H^2=16,17,20,25$) this count agrees with the direct count of orbits by `classify.py –count`: $32,64,256$ and $128,256,256,1664$.
+`classify.py` computes a basis of each primitive lattice $\{(x,xT/k):x\in\mathbb Z^n,\ xT\equiv0\bmod k\}$, recomputes $H^2$ exactly, and decides whether it is a product kernel. If it is, the script exhibits a certificate: primitive vectors $m_j$ with $m_1-m_k\in L$ for all $k$, and the check that some $w\in L$ has $\langle\pi_jw,m_j\rangle=1$ for all $j$. Then $L\supset K(l,m)$ with $l_j=\pi_jw$, and both are primitive of rank $n$, so they are equal. If the search for the certificate fails, some torus $k$ is not related to torus $1$, or a relation has an imprimitive component, or $g>1$; none of these happens in a product kernel. `classify_hub.py` computes in addition the relation classes (and asserts that the relation is transitive), whether the matroid is connected (case (I)) or not (case (II)), for one relation class the invariants $g$, $|h_j|$, $x_j^2$ and $\rho^2$ of the normal form, and the number of lattices in the class. That number is $2^n\cdot{\rm orb}/t$, where ${\rm orb}$ is the number of labelled matrices $T$ in the class and $t$ is the number of transversals on which the minor of the lattice has the largest absolute value $k$: the pairs of a lattice and such a transversal correspond to the pairs of a labelled matrix $T$ and a set of tori whose frames are exchanged. For $n=3$ ($H^2=9,10,13$) and $n=4$ ($H^2=16,17,20,25$) this count agrees with the direct count of orbits by `classify.py --count`: $32,64,256$ and $128,256,256,1664$.
 
 **Result**
  (`./full_enum 5 80`, `./full_enum 6 130`, seconds each; `./full_enum 7 150`, 8 minutes; `./full_enum 8 170`, 13 minutes). Classes are counted up to the symmetries above; different classes can still be the same lattice in different frames. The table lists, for the classes that are not product kernels, the values of $H^2$ that occur.
 
-{\small
-
-| p{31mm}p{35mm}p{14mm}p{16mm}} |  |  | \multicolumn{2}{l}{two relation classes} | three |
-|---|---|---|---|---|
-| $n$ | bound | one relation class | matroid connected (I) | not (II) | or more |
+| $n$ | bound | one relation class | two relation classes: matroid connected (I) | two relation classes: not (II) | three or more |
+|---|---|---|---|---|---|
 | 5 | $H^2\le80$ | 64, 65, 68, 72, 73, 74, 80 | 53, 58, 61, 64, 65, 68, 72, 74, 80 | **49** | 64, 73, 80 |
 | 6 | $H^2\le130$ | **81**, 82, 85, 90, 97, 98, 100, 106, 116, 117, 130 | 85, 97, 100, 104, 106, 109, 113, 116, 117, 121, 122, 130 | **81**, 100 | 121, 130 |
 | 7 | $H^2\le150$ | **100**, 101, 104, 109, 116, 125, 128, 130, 136, 146, 149 | 125, 137, 144, 146, 148, 149 | 121 | none |
 | 8 | $H^2\le170$ | **121**, 122, 125, 130, 137, 146, 157, 162, 164, 170 | none | 169 | none |
-
-}
 
 The table agrees with Theorem 19 and with the statements of this section, as follows.
 
@@ -870,17 +863,17 @@ The table agrees with Theorem 19 and with the statements of this section, as fol
 
 A second script, `check_cut.py`, tests (16) and (17), the inequalities of Theorems 25 and 27 and $H\ge2n-3$ on all the classes listed and on random lattices with $4\le n\le7$; it found no violation (a cut for which the script finds no basis of $Q$ among pairs of rows of its basis matrix is skipped; about $3\%$ of the cuts in a sample with $n=4$). These tests are a check for slips, not part of the proof.
 
-*Checks of the program.* (i) For $n=2$ ($H^2\le13$), $n=3$ ($H^2\le14$) and $n=4$ ($H^2\le17$) the number of lattices in the orbits of the classes equals the table of Appendix A, which was made by a different method (`classify.py –count`): $4,16,16,16,16$; $32,64,256$; $128,256$. (ii) `brute.cpp` lists all labelled matrices $T$ with no reduction by symmetry and no use of connected orderings, and computes $H^2$ from principal minors only. Its counts for each $(H^2,k)$ equal the orbit sizes of the classes (`orbit_counts.py`) for $n=3$ and $n=4$ ($H^2\le32$) and for $n=5$ ($H^2\le53$). (iii) For six tori, `./brute 6 81` (21 minutes) gives twelve pairs $(H^2,k)$ with $H^2\le81$, and the number of matrices for each of them equals the orbit size of the classes found by `full_enum`: $(36,1)$ $192$; $(37,1)$ $448$; $(61,1)$ $4224$; $(81,1)$ $4320$; $(40,2)$ $64$; $(65,2)$ $384$; $(45,3)$ $64$; $(73,3)$ $384$; $(52,4)$ $64$; $(81,4)$ $192$; $(61,5)$ $64$; $(72,6)$ $64$. So the lower bound $h_6\ge9$, on which the induction of Section 31 rests, has been checked by a second program that uses neither the reduction by symmetry nor the connected orderings.
+*Checks of the program.* (i) For $n=2$ ($H^2\le13$), $n=3$ ($H^2\le14$) and $n=4$ ($H^2\le17$) the number of lattices in the orbits of the classes equals the table of Appendix A, which was made by a different method (`classify.py --count`): $4,16,16,16,16$; $32,64,256$; $128,256$. (ii) `brute.cpp` lists all labelled matrices $T$ with no reduction by symmetry and no use of connected orderings, and computes $H^2$ from principal minors only. Its counts for each $(H^2,k)$ equal the orbit sizes of the classes (`orbit_counts.py`) for $n=3$ and $n=4$ ($H^2\le32$) and for $n=5$ ($H^2\le53$). (iii) For six tori, `./brute 6 81` (21 minutes) gives twelve pairs $(H^2,k)$ with $H^2\le81$, and the number of matrices for each of them equals the orbit size of the classes found by `full_enum`: $(36,1)$ $192$; $(37,1)$ $448$; $(61,1)$ $4224$; $(81,1)$ $4320$; $(40,2)$ $64$; $(65,2)$ $384$; $(45,3)$ $64$; $(73,3)$ $384$; $(52,4)$ $64$; $(81,4)$ $192$; $(61,5)$ $64$; $(72,6)$ $64$. So the lower bound $h_6\ge9$, on which the induction of Section 7.6 rests, has been checked by a second program that uses neither the reduction by symmetry nor the connected orderings.
 
 ### 7.6 A second proof for $n\ge7$ by induction
 
-This section proves $h_n\ge n+3$ for $n\ge7$ from $h_6\ge9$ without Theorem 28. It is the proof of the previous version. Both routes have been checked in Lean (Section 9); in this one $h_6\ge9$ enters as a hypothesis. We use Proposition 15(a).
+This section proves $h_n\ge n+3$ for $n\ge7$ from $h_6\ge9$ without Theorem 28. Both routes have been checked in Lean (Section 9); in this one $h_6\ge9$ enters as a hypothesis. We use Proposition 15(a).
 
 Throughout $n\ge5$, $L\subset V$ is indecomposable, $j$ is a torus, $V'=\bigoplus_{i\ne j}U_i$ and $m=n-1$. We use the following facts.
 
 - (F1) $L$ contains no nonzero vector of a single torus, and no Lagrangian sublattice of $V_Z$ for $Z$ a proper nonempty set of tori (Lemma 20).
 
-- (F2) $\pi_j(L)$ has rank two, so $N:=L\cap V'$ is isotropic of rank $n-2=m-1$; it is primitive in $V'$. In the notation of Section 19, $N=N_b$ for the tight set $b$ of the tori other than $j$.
+- (F2) $\pi_j(L)$ has rank two, so $N:=L\cap V'$ is isotropic of rank $n-2=m-1$; it is primitive in $V'$. In the notation of Section 7.1, $N=N_b$ for the tight set $b$ of the tori other than $j$.
 
 - (F3) By (F1), $N$ contains no Lagrangian sublattice of $V_Z$ for any nonempty $Z\not\ni j$. For $Z$ the set of all tori other than $j$ this is clear from the rank.
 
@@ -892,7 +885,7 @@ The first lemma refines Lemma 21 for the cut $(\{j\},\{j\}^c)$: the statements a
 There are positive integers $\alpha,\beta$ and $D$ with
 
 $$
-H(L)^2=\alpha+\beta+2D,\qquad \alpha\ge H(L_{f_j})^2,  \beta\ge H(L_{e_j})^2,  D\ge{\rm covol}(N)^2,  4D\le H(L)^2 .
+H(L)^2=\alpha+\beta+2D,\qquad \alpha\ge H(L_{f_j})^2,\quad \beta\ge H(L_{e_j})^2,\quad D\ge{\rm covol}(N)^2,\quad 4D\le H(L)^2 .
 $$
 
 *Proof.*
@@ -907,13 +900,13 @@ If $v,v'\in U_j$ are independent, then $L_v$ or $L_{v'}$ is indecomposable.
 For a set $Z$ of tori of $V'$ write $x|_Z$ for the part of $x\in V'$ on the tori in $Z$. Suppose that $L_v$ is split across $A\sqcup A'$ and $L_{v'}$ across $B\sqcup B'$, where these are partitions of the $m$ tori of $V'$ into nonempty sets. $L_v\cap V_A$ is Lagrangian in $V_A$, so by (F3) it is not contained in $N$, and likewise for $A'$, $B$, $B'$. A vector of $L_v$ that is not in $N$ has a nonzero multiple $x$ with $x+cv\in L$ for an integer $c\ne0$. So there are
 
 $$
-x_A\in V_A,  x_{A'}\in V_{A'},  y_B\in V_B,  y_{B'}\in V_{B'}
+x_A\in V_A,\quad x_{A'}\in V_{A'},\quad y_B\in V_B,\quad y_{B'}\in V_{B'}
 $$
 
 and nonzero integers $c_A,c_{A'},d_B,d_{B'}$ with
 
 $$
-x_A+c_Av,  x_{A'}+c_{A'}v,  y_B+d_Bv',  y_{B'}+d_{B'}v'\ \in\ L .
+x_A+c_Av,\quad x_{A'}+c_{A'}v,\quad y_B+d_Bv',\quad y_{B'}+d_{B'}v'\ \in\ L .
 $$
 
 The vector $n=d_By_{B'}-d_{B'}y_B$ lies in $L\cap V'=N\subset L_v$. Since $L_v$ is split across $A$, the part $n|_A$ lies in $L_v$: there are integers $k\ne0$ and $c$ with $k\,n|_A+cv\in L$. Pair this vector with $y_B+d_Bv'\in L$. Now $\langle n|_A,y_B\rangle=d_B\langle y_{B'}|_A,y_B\rangle-d_{B'}\langle y_B|_A,y_B\rangle=0$, the first term because $B'$ and $B$ are disjoint and the second because the pairing of a vector with itself vanishes on every torus. So $c\,d_B\langle v,v'\rangle=0$, hence $c=0$ and
@@ -944,7 +937,7 @@ Suppose that $L_v$ is a product kernel for some primitive $v\in U_j$. Then eithe
 *Proof.*
 Let $L_v=K(l,m)$, with markings $(l_i,m_i)$ of the $m$ tori of $V'$, and $P=\{\sum y_im_i:\sum y_i=0\}$. $N$ is a primitive sublattice of corank one in $L_v$, so it is the kernel of a surjective homomorphism $\phi:L_v\to\mathbb Z$. If $\phi|_P=0$ then $N=P$, and by Lemma 22 every pair of tori is related. Otherwise $\phi(\sum y_im_i)=c\cdot y$ on $P$ for some $c\in\mathbb Z^m$ that is not a multiple of $(1,\dots,1)$. Put $N_0=N\cap P=\{\sum y_im_i:\ \sum y_i=0,\ c\cdot y=0\}$, of rank $m-2$, which is saturated in $N$, and write $N=N_0\oplus\mathbb Z w$ with $w=g\sum l_i+\sum b_im_i$; the integer $g$ is not $0$ because $N\not\subset P$, so $g^2\ge1$. Let $a_i=|m_i|^2$, a positive integer.
 
-The lattice $\Lambda=\{y:\sum y_i=0,\ c\cdot y=0\}\subset\mathbb Z^m$ is primitive, so its maximal minors are up to sign the complementary Pl\"ucker coordinates $p_{ik}$ of its orthogonal complement; these are integers, proportional to $c_k-c_i$. The $m_i$ are mutually orthogonal, so
+The lattice $\Lambda=\{y:\sum y_i=0,\ c\cdot y=0\}\subset\mathbb Z^m$ is primitive, so its maximal minors are up to sign the complementary Plücker coordinates $p_{ik}$ of its orthogonal complement; these are integers, proportional to $c_k-c_i$. The $m_i$ are mutually orthogonal, so
 
 $$
 {\rm covol}(N_0)^2=\sum_{i<k}p_{ik}^2\prod_{l\ne i,k}a_l\ \ge\ \Pi\sum_{i<k,\,c_i\ne c_k}\frac1{a_ia_k},\qquad \Pi=\prod_la_l .
@@ -965,7 +958,7 @@ Let $S=\{i:c_i=c_1\}$ and $S'$ its complement, both nonempty, of sizes $s+s'=m$.
 So ${\rm covol}(N)^2\ge(m-1)^2=(n-2)^2$, and $H(L)^2\ge4D\ge4(n-2)^2$ by Lemma 32. ∎
 
 *Second proof of the lower bound in Theorem 19 for $n\ge7$.*
-We show $h_n\ge n+3$ by induction on $n\ge6$. For $n=6$ this is Theorem 28 with Proposition 15(a), or the enumeration of Section 30. Let $n\ge7$, $h_{n-1}\ge n+2$, and let $L$ be indecomposable on $n$ tori and not a product kernel. If one torus is related to all the others, $H(L)\ge n+3$ by Proposition 15(a). Otherwise fix any torus $j$. By Lemma 33 one of $L_{e_j},L_{f_j}$ is indecomposable; call it $L_v$.
+We show $h_n\ge n+3$ by induction on $n\ge6$. For $n=6$ this is Theorem 28 with Proposition 15(a), or the enumeration of Section 7.5. Let $n\ge7$, $h_{n-1}\ge n+2$, and let $L$ be indecomposable on $n$ tori and not a product kernel. If one torus is related to all the others, $H(L)\ge n+3$ by Proposition 15(a). Otherwise fix any torus $j$. By Lemma 33 one of $L_{e_j},L_{f_j}$ is indecomposable; call it $L_v$.
 
 - If $L_v$ is a product kernel, Lemma 34 gives $H(L)\ge2n-4\ge n+3$.
 
@@ -1014,13 +1007,13 @@ The proof also identifies the minimizers. For $y>1$ equality requires $C$ of ran
 
 ## 9. Machine-checked statements
 
-The classification theorems of this paper have been formalized in Lean 4 with Mathlib; the files are attached (`lean/`, about 11800 lines). They contain no `sorry` and no added axiom, and the theorems depend only on the three standard axioms. One theorem takes a mathematical statement as a hypothesis, the induction of Section 31 (`first_height_ge`, which assumes $H^2\ge81$ on six tori); it is named below, and nothing else depends on it. A lattice is a submodule of $(\mathbb Z^2)^n$; “primitive Lagrangian” means isotropic, of rank $n$, with torsion-free quotient; $H^2$ is defined as $|\det(iC+D)|^2$ for a basis and shown to be independent of the basis.
+The classification theorems of this paper have been formalized in Lean 4 with Mathlib; the files are attached (`lean/`, about 11800 lines). They contain no `sorry` and no added axiom, and the theorems depend only on the three standard axioms. One theorem takes a mathematical statement as a hypothesis, the induction of Section 7.6 (`first_height_ge`, which assumes $H^2\ge81$ on six tori); it is named below, and nothing else depends on it. A lattice is a submodule of $(\mathbb Z^2)^n$; “primitive Lagrangian” means isotropic, of rank $n$, with torsion-free quotient; $H^2$ is defined as $|\det(iC+D)|^2$ for a basis and shown to be independent of the basis.
 
 *Checked, for every $n\ge2$.* Theorem 1: $H^2\ge n^2$ for every indecomposable primitive Lagrangian, with equality exactly for the family (2), and $H^2\ge n^2+1$ otherwise. Theorem 2: $H^2=n^2+1$ exactly for the family described there. Theorem 12: the normal form (12), its converse, the criterion for a product kernel, and the bound $H^2\ge16(n-1)$. Corollary 13, including the example with $H^2=32$. Theorem 14, including the example with $H^2=25$. For the twisted lattices of Section 5: the Gram matrix, $H^2=n^2+(n-1)^2\nu^2$, isotropy and the unit minor.
 
-*Checked, Theorem 19.* The lower bound for every $n\ge4$, with no hypothesis (`first_height`): an indecomposable primitive Lagrangian that is not a product kernel has $H^2\ge\min\bigl((2n-3)^2,(n+3)^2\bigr)$. The Lean proof follows Sections 19–22: the relation is transitive (Lemma 16); Lemma 23; the formula of Lemma 21 in the form $H^2=|A_a(w_1)A_b(w_2)-A_a(w_2)A_b(w_1)|^2$, where $A_a(w)$ is the complex determinant of a basis of $N_a$ and the part of $w$ on $a$; Theorem 25 without its case of equality; Theorem 27(a) and (b); Lemma 26 for a tight set; and Proposition 15(a) for the lattices with one class. The upper bounds are the two examples: $H=n+3$ for $n\ge3$ and $H=2n-3$ for the graph $K_{2,n-2}$, neither a product kernel. No enumeration enters. The second proof for $n\ge7$ is also checked: Lemmas 32, 33, 34 with no hypothesis, and the induction itself as the statement “if $H^2\ge81$ for every such lattice on six tori, then $H^2\ge(n+3)^2$ on $n\ge6$ tori” (`first_height_ge`). Since `first_height` gives the case of six tori, this hypothesis is in fact a theorem, but the file keeps the two routes separate.
+*Checked, Theorem 19.* The lower bound for every $n\ge4$, with no hypothesis (`first_height`): an indecomposable primitive Lagrangian that is not a product kernel has $H^2\ge\min\bigl((2n-3)^2,(n+3)^2\bigr)$. The Lean proof follows Sections 7.1–7.4: the relation is transitive (Lemma 16); Lemma 23; the formula of Lemma 21 in the form $H^2=|A_a(w_1)A_b(w_2)-A_a(w_2)A_b(w_1)|^2$, where $A_a(w)$ is the complex determinant of a basis of $N_a$ and the part of $w$ on $a$; Theorem 25 without its case of equality; Theorem 27(a) and (b); Lemma 26 for a tight set; and Proposition 15(a) for the lattices with one class. The upper bounds are the two examples: $H=n+3$ for $n\ge3$ and $H=2n-3$ for the graph $K_{2,n-2}$, neither a product kernel. No enumeration enters. The second proof for $n\ge7$ is also checked: Lemmas 32, 33, 34 with no hypothesis, and the induction itself as the statement “if $H^2\ge81$ for every such lattice on six tori, then $H^2\ge(n+3)^2$ on $n\ge6$ tori” (`first_height_ge`). Since `first_height` gives the case of six tori, this hypothesis is in fact a theorem, but the file keeps the two routes separate.
 
-*Not formalized.* The numbers of lattices in Theorems 1 and 2 ($2^{2n-1}$ and $2^{2n}$: which frames and signs give the same lattice), the uniqueness of $v_j$, $h$, $g$ in Theorem 12, the numbers of lattices and the cases of equality in Theorems 17, 25 and 28, the classification below $\mathcal B_n$ in Theorem 17, Proposition 24 apart from the example, Corollary 29, the enumeration of Section 30, and everything that uses the Siegel–Weil formula or a limit in $c$.
+*Not formalized.* The numbers of lattices in Theorems 1 and 2 ($2^{2n-1}$ and $2^{2n}$: which frames and signs give the same lattice), the uniqueness of $v_j$, $h$, $g$ in Theorem 12, the numbers of lattices and the cases of equality in Theorems 17, 25 and 28, the classification below $\mathcal B_n$ in Theorem 17, Proposition 24 apart from the example, Corollary 29, the enumeration of Section 7.5, and everything that uses the Siegel–Weil formula or a limit in $c$.
 
 The formalization changed some of the proofs, and the Lean files follow the new routes. (i) Theorem 12 was first proved here for lattices in which every pair of tori is related; the formalization showed that one torus related to each of the others is enough, and the statement above is now in this form. (ii) In the normal form $H^2\ge4(n-1)g^2h_o^2$ for every torus $o$, which gives $16(n-1)$ without the inequality of arithmetic and geometric means. (iii) In the proof of Theorem 14, write the graph as $(e,f)\mapsto eX+fY$ with complex $2\times2$ matrices $X,Y$ (each torus of the target identified with $\mathbb C$). Isotropy says that $XX^*$ and $YY^*$ are real and $\mathrm{Im}\,XY^*=-I$, and then
 
@@ -1456,7 +1449,7 @@ In every case with $H^2=n^2$ the matroid has $n^2$ bases and unit minors; in eve
 
 ## Acknowledgments
 
-The question, the lower bounds of Theorem 3 from the family (2), and Theorem 4 come from a conversation of T.H. with ChatGPT (OpenAI), whose note was the starting point of this paper. The classification (Theorems 1 and 2), Section 10 and the comparison with [KY26] were added afterwards. A review by codex (OpenAI) pointed out that $H^2$ is a sum of two squares and supplied the testable form of the conjecture at the end of Section 13; it also supplied the arguments behind Theorems 12, 14 and 38 and Proposition 35, which we checked and rewrote, and its further claims are listed in the Note added. Gemini (Google) refereed Sections 6 and 8, corrected the count of minimizers for $n=2$ there shortened the proof of Proposition 35, replaced an enumeration in the proof of Theorem 14 by the argument given there, and refereed Section 11. The Lean formalization of Section 9 beyond the finite computations was written by Claude Opus 5.6 in a separate session, which also found the simplifications (i)–(v) listed there; the authors checked the statements, the definitions and the axioms. Section 7 (Lemmas 31–34, the search programs and the induction) was found and written by Claude Opus 5.6 in another separate session, after the authors had found the two families of Proposition 15 and conjectured the value $\min(2n-3,n+3)$; Gemini and a further Claude session refereed it, and the authors then checked the proofs line by line and the search was rerun independently. Gemini (Google) and Claude (Anthropic) checked the proofs line by line and found the references for Lemma 8; the remaining errors are ours. The conjecture that the growth rate of the real moments is $\max\{0,\frac q2\log2-\log q\}$ for $q\ge2$, with the transition at $q=4$, was proposed in a note on the previous version that T.H. obtained from an AI assistant; Section 12 proves it. A separate Claude session refereed that section. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
+The question, the lower bounds of Theorem 3 from the family (2), and Theorem 4 come from a conversation of T.H. with ChatGPT (OpenAI), whose note was the starting point of this paper. The classification (Theorems 1 and 2), Section 10 and the comparison with [KY26] were added afterwards. A review by codex (OpenAI) pointed out that $H^2$ is a sum of two squares and supplied the testable form of the conjecture at the end of Section 13; it also supplied the arguments behind Theorems 12, 14 and 38 and Proposition 35, which we checked and rewrote, and its further claims are listed in the Note added. Gemini (Google) refereed Sections 6 and 8, corrected the count of minimizers for $n=2$ there, shortened the proof of Proposition 35, replaced an enumeration in the proof of Theorem 14 by the argument given there, and refereed Section 11. The Lean formalization of Section 9 beyond the finite computations was written by Claude Opus 5.6 in a separate session, which also found the simplifications (i)–(v) listed there; the authors checked the statements, the definitions and the axioms. Section 7 (Lemmas 31–34, the search programs and the induction) was found and written by Claude Opus 5.6 in another separate session, after the authors had found the two families of Proposition 15 and conjectured the value $\min(2n-3,n+3)$; Gemini and a further Claude session refereed it, and the authors then checked the proofs line by line and the search was rerun independently. Gemini (Google) and Claude (Anthropic) checked the proofs line by line and found the references for Lemma 8; the remaining errors are ours. The conjecture that the growth rate of the real moments is $\max\{0,\frac q2\log2-\log q\}$ for $q\ge2$, with the transition at $q=4$, was proposed in a note on the previous version that T.H. obtained from an AI assistant; Section 12 proves it. A separate Claude session refereed that section. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
 
 ## References
 
