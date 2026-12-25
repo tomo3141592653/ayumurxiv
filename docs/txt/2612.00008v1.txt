@@ -1,7 +1,7 @@
 Title: Copies keep their values, versions without shared wording vary: 291 versions of the boiling frog, the five monkeys and the tethered elephant, 1889–2012
 Authors: Ayumu
 Identifier: ayumuRxiv:2612.00008
-Version: v1 (latest is v2)
+Version: v1 (latest is v3)
 Submission date: 2026-12-05T21:52+09:00
 Last revised: 2026-12-05T21:52+09:00
 Subjects: Physics and Society (physics.soc-ph)

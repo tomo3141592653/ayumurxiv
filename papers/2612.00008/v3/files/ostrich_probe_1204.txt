@@ -1,0 +1,103 @@
+# ダチョウの頭: 茂み→砂（12/4 22時台の下調べ。IA 全文検索、断片。動物のたとえ話の 4 本目の候補）
+
+== "ostrich" AND "head in a bush" 1600 1900 total 209
+  1798 sim_anti-jacobin-or-weekly-examiner_1798-06-18_2_32 | Naturalists, that the [Ostrich], when pursued by the hunters, hides its [head in a bush], and, because it sees
+  1800 bim_eighteenth-century_the-portentous-globe-an_stonestreet-george-grif_1800 | ordinance,” reſemble the [Oſtrich], who, when ſhe has hidden her [head in a buſh], imagines ſhe has eluded
+  1835 christian-freeman-1856_1835-03_3_29 | is hidden from its own: the silly [ostrich] hides its [head in a. bush], supposing itself covered, though
+  1838 sim_mirror-monthly-magazine_1838-10-27_32_918 | that when hard pressed it 287 conceals its [head in a bush], and because it cannot see the hunters it imagines
+  1838 india.history.resource.36435 | that the [ostrich] is a very stupid bird, that when hard pressed it con- ceals its [head in a bush], and because
+  1842 b21941841 | deliberate between flight and hiding its [head in a bush], the preference of either course, the
+  1842 b33489518 | to deliberate between flight and hiding its [head in a bush], the preference of either course, the deliberate
+  1846 sim_literary-gazette_1846-06-20_1535 | shuffler, an allowed hypocrite, who, [ostrich]-like, hides his [head in a bush] of expediency, and thinks the angels
+  1857 sim_saturday-evening-post_1857-02-21_1856 | similes and smart sayings, that the [ostrich] does not hide its [head in a. bush], neither does it abandon its eggs
+  1857 per_new-york-clipper_new-york-clipper_1857-04-18_4_52 | similies and smart sayings, that the [ostrich] does not hide-its [head in a bush], neither does. it fabandon its
+  1857 sim_british-medical-journal_1857-04-18_16 | less clumsily. The [ostrich], as we are informed by travellers, sticks its [head in a bush] when pursued by
+  1862 per_chicago-daily-tribune_1862-07-11_15_310 | prove salutary. .The sttich in peril hides its [head in a bush] or Junges it in the sand, and deems that there
+  1873 b3079884x | sleep ) Does the [ostrich] escape its pursuers by hiding its [head in a bush] ? Yet that is
+  1875 sim_independent_1875-05-20_27_1381 | own cost, unless, like the [ostrich], he is willing to stick his [head in a bush] and patiently endure the
+  1875 sim_examiner-a-weekly-paper-on-politics-literature-music_1875-04-03_3505 | unless, like the [ostrich], he is willing to stick his [head in a bush] and patiently endure
+  1885 dressasithasbeen00walkiala | self-delusion like that of the [ostrich] with his [head in a bush] ; for he .sees that every one
+  1891 cihm_91651 | sot which the [ostrich] has when closely pur- sued ; itis said to stick its [head in a bush], thinking in
+  1895 CAT31419652190 | flower” or *‘ ragged lady”’ or ** Dev- il’s [head in a bush],”’ Nigella sativa, sweet wil- liams, southern
+  1899 in.ernet.dli.2015.42345 | ignominious, it is true, to have to hide one’s [head in a bush] and remain thus for four or five minutes, but
+  1899 rambleswithnatur00brigrich | it is true, to have to hide one's [head in a bush] and remain thus for four or five minutes
+
+== "ostrich" AND "its head in the sand" 1780 1860 total 312
+  1821 missionaryherald1154amer | national symbol is not the [ostrich], that buries [its head in the sand]; but the eagle, that looks
+  1822 auntmarystalesgi00hughiala | attempting to make its escape, it hides [its head in the sand], and fancies, I suppose, that it 
+  1825 sim_cincinnati-literary-gazette_1825-02-12_3_7 | and. likely to be over- taken, it hides [its head in the sand], or ina thicket; and, having darkened its
+  1828 conversationson00dixgoog | them in the sand, as the ancients supposed the [ostrich] to take of hers. M. The turtle tdkes great care
+  1829 naturalhistoryof00trim_0 |  When exhausted, the poor animal buries [its head in the sand], as if it could thus conceal its whole body
+  1830 wondersofanimal00huis | which it can reach, or it covers [its head in the sand]. The [ostrich] is a polygamous bird, the male appropriating
+  1830 b22010415 | it can reach, or it covers [its head in the sand]. The [ostrich] is a polygamous bird, the
+  1834 sim_knights-penny-magazine_1834-03-01_3_123 | avoid, running into some thicket, or burying [its head in the sand]: the hunters then rush in at full speed
+  1834 sim_friend-a-religious-and-literary-journal_1834-11-22_8_7 | avoid, running into some thicket, or burying [its head in the sand]: the hunters then rush in at full speed
+  1834 sim_literary-gazette_1834-11-14_1_8 | avoid, running into some thicket, or burying [its head in the sand] ; the hunters then rush upon it in full
+  1834 adams-sentinel-1834-06-02 | of; which there arc four. This bird hides [its head in the sand], and things Itself eoTtrely from numbers
+  1836 sim_youths-companion_1836-12-16_10_31 | by running into some thicket, or burying [its head in the sand]; the hunters then rush in with full speed
+  1836 McGillLibrary-rbsc-missiskoui-standard-v02-n22-september-6-1836-18998 | eagerness of the hunter be¬ cause it has buried [its head in the sand]. Of this short-sighted policy, we have an
+  1838 sim_jeffersonian_1838-09-29_1_33 | question will not answer its end. The [ostrich] may hide [its head in the sand], but its body is still visible.
+  1840 per_the-star-and-republican-banner_the-star-and-republican-banner_1840-02-18_1 | yet, with the folly of the [ostrich], which, by thrusting [its head in the sand], imagines be- cause it can
+  1847 sim_scientific-american_1847-12-11_3_12 | thoughts inwardly, is like the [ostrich] that buries [its head in the sand] to hide from pursuing foes. He
+  1849 sim_friends-review-a-religious-journal_1849-07-14_2_43 | not or will not see it; as the [ostrich] is said to hide [its head in the sand] to escape from pursuit and danger
+  1850 royalsupremacyvi00alli | are 7wt true. But the [ostrich] which hides [its head in the sand] does not thereby conceal
+  1850 TheRoyalSupremacy | statements are not true. But the [ostrich] which hides [its head in the sand] does not thereby conceal its body
+  1852 christian-reformer_1852-05_8_89 | raged. Our intellectual confidence has hid [its head in the sand], and professed not to exist: the Understanding
+  1852 sim_living-age_1852-05-01_33_415 | water. The great tortoise had buried [its head in the sand] in the [Ostrich]-house up to the shoulders ; but the
+  1854 DKC0115 | its excuse and apology. The [ostrich] is said to hide [its head in the sand], and then vainly imagine its
+  1854 ASPC0005065300 | its excuse and apology. The [ostrich] is said to hide [its head in the sand], and then vainly imagine its
+  1854 per_the-people-s-journal_the-people-s-journal_1854-06-16_1 | its excuse and apology. The [ostrich] is said to hide [its head in the sand], and then vainly imagine its
+  1854 cihm_92625 | waa but the poor resource of the [ostrich] that hides [its head in the sand], when hard pressed by the hunters
+  1854 per_national-anti-slavery-standard_national-anti-slavery-standard_1854-06-10_15_3 | its excuse uud upulugy. The [ostrich] is said to hide [its head in the sand], and then vainly imagines its
+  1855 per_bradford-reporter_bradford-reporter_1855-03-17_1 | such excu- ses. The [ostrich], we are told, when pursued, buries [its head in the sand], and foolishly ima-
+  1855 sim_american-medical-monthly_1855-08_4_2 | logic and the physiology of this hook are had. The [ostrich], it is said, hides its Aead in the sand, and hecause
+  1856 speechhonlewis00cassrich | upon us. The [ostrich], which roams the desert, and hides [its head in the sand], fearing it
+  1856 sim_train-a-first-class-magazine_1856-12_2_12 | its existence—much as the hunted [ostrich], burying [its head in the sand], believes all danger absent—I must
+  1857 jstor-25107175 | biographer. " She compared herself to the [ostrich] hiding [its head in the sand]; and says that she still buries hers
+  1859 sim_independent_1859-07-07_11_553 | honesty. The [ostrich] does not hide its ugliness and shame by burying [its head in the sand]. What it refuses
+  1860 b30564281 | profession. The [ostrich] is said, when hotly pursued, to bury [its head in the sand], foolishly
+  1860 sim_leisure-hour-an-illustrated-magazine-for-home-reading_1860-01-12_9_420 | acquaintances—Miss Ferrol resembling the [ostrich], that hides [its head in the sand], and believes itself altogether
+  1860 shortessaysonsh00essagoog | as vain as that of the [ostrich], which thinks, when it hides [its head in the sand], that it will thereby
+  1860 sim_jewish-chronicle_the-jewish-chronicle-and-the-hebrew-observer_1860-02-17_16_270 | Like the [ostrich], which, when closely beset by its pursuers, is said to hide [its head in the sand], deter-
+  1860 glasgowinfantsc00cauggoog | stupidity of the [ostrich]? When it is fat%ned and doeely pursued, it will thrust [its head in the sand] or a thich^
+  1860 sim_aurora_the-aurora_1860-10_3_10 | creatures who like the silly [ostrich], which hides [its head in the sand] and feels itself safe—so because
+
+== "ostrich" AND "thicket"  AND "sand" 1780 1860 total 15307
+  1800 in.ernet.dli.2015.91431 | went, and returned with some salt, so mixed with [sand] ; and earth, that I should have thrown it away as
+  1812 Pg3836 | then to discover whether the [ostrich] had deserted her eggs in the [sand]. Ernest watched us depart without
+  1834 journaltravelsi00campgoog | with Yellow River- Man noes two lions—Caught in a [thicket]—Impeded by stop-awfaile bushes—Arrive at firirt
+  1835 narrativearesid01condgoog | furlongs to the eastward, on a level spot between the [sand]-hills on the beach and the stony heights beyond
+  1837 b28039312 | her, and she fled THE LION. ] 7 into the [thicket]. Suspecting that her den was close at hand
+  1837 talesanimalscom00goodgoog | fled Digitized by VjOOQ IC THE LION. 17 into the [thicket]. Suspecting that her den was close at hand, he
+  1838 youngnaturalists00stjo | the desert, and the other to a ridge of [sand] upon the top of a bank. I was quickly landed
+  1840 naturalhistoryof00rennrich | avoid, running into some [thicket], or burying its head in the [sand] ; the hunters then rush
+  1840 narrativeofresid00prin | the eastward, on a level spot between the [sand]- hills on the beach and the stony heights
+  1840 narrativeofresid1840prin | the eastward, on a level spot between the [sand]- hills on the beach and the stony heights
+  1842 sim_every-youths-gazette-a-semi-monthly-journal_1842-02-26_1_5 | running: int(* stune little [thicket], and hurt ing her head III the [sand] , the hunters then rush
+  1845 naturalhistoryof00renn | can- not avoid, running into some [thicket], or burying its head in the [sand]; the hunters then rush in at full
+  1850 fiveyearsahunte00unkngoog | after-riders started an [ostrich] from her nest, which she had scooped in the [sand] : it was about
+  1850 fiveyearsahunte00cumgoog | after-ridera started an [ostrich] from her nest, which she had scooped in the [sand]: it was about seven feet
+  1850 fiveyearsahunte01unkngoog | after-riders started an [ostrich] from her nest, which she had scooped in the [sand]: it was about seven feet
+  1850 b29350761_0002 | after-riders started an [ostrich] from her nest, which she had scooped in the [sand]: it was about seven feet
+  1850 fiveyearsahunte01cummgoog | afttr-riders stiirted an [ostrich] from bcr nest, whicIi she had scooped in the [sand] : it wns about
+  1850 fiveyearsahunte04cumgoog | after-riders started an [ostrich] £rom her nest, whidi she had scooped in the [sand]: it was about seven feet
+  1850 fiveyearsahunte07cumgoog | but the middle was a dead level of fine [sand]. Upon this [sand], throughout the greater p^t of the pan,
+  1850 fiveyearsahunte05cumgoog | but the middle was a dead level of fine [sand]. Upon this [sand], throughout the greater part of the pan
+  1850 fiveyearsahunte08cumgoog | but the middle was a dead level of fine [sand]. Upon this [sand]^ throughout the greater part of the pan
+  1850 fiveyearsahunte06cumgoog | but the middle was a dead level of fine [sand]. Upon this [sand], throughout the greater part of the pan
+  1851 fiveyearsahunte09cumgoog | after^riders started an [ostrich] from her nest, which she had scooped in the [sand]: it was about seven feet
+  1851 india.history.resource.53266 | rode into it, and cached them in a [thicket] of nut-pine. In this [thicket] we spent the night. With the first
+  1853 captiveinpatagon00bouruoft | down with horses and dogs. Not a wood or [thicket] had met my eye on the dreary waste I traversed
+  1855 fiveyearsahunte03cumgoog | after-riders started an [ostrich] from her nest, which she had scooped in the [sand] : it was about seven feet
+  1855 cu31924016407698 | constantly to be seen, playing among the grass and [sand]. From my camp, I could see the Wind River Mountains
+  1855 fiveyearsahunte02cumgoog | but the middle was a dead level of fine [sand]. Upon this [sand], throughout the greater part of the pan
+  1856 travellersadvent00dieliala | most brilliant green. On our right was a [thicket] of palm bushes, which was broken by a creek
+  1856 cu31924091859573 | after-riders started an [ostrich] from her nest, which she had scooped in the [sand]: it was about seven feet
+  1856 cu31924031261666 | but the middle was a dead level of fine [sand]. Upon this [sand], throughout the greater part of the pan
+  1856 lionhuntersouth00cummgoog | with as many [ostrich]-eggs as they would contain; the remainder they left concealed in the [sand], for which
+  1857 castaways00bowmgoog | three milesy D 2 36 J-OOTSTEPS m THE [SAND]. with nothing to see but [sand] on one hand and water on the other
+  1857 youngygersorana00compgoog | OP FOXES. [ostrich] is of very simple construction,—a mere cavity scratched out in the [sand], and scarce
+  1857 youngygersorana00reidgoog | the [ostrich] is of very simple construction, — a mere cavity scratched out in the [sand], and
+  1857 drlivingstones1700coom | believed in Europe that the [ostrich] plants its eggs in the [sand], and leaves them, without 
+  1857 drlivingstonesy00coomgoog | commonly believed in Europe that the [ostrich] plants its eggs in the [sand], and leaves them, without any further
+  1858 perilspleasureso00hernrich | - --24 CHAPTEB IV. Camp on the Little [Sand]/. Buffalo in abundance. - 81 CHAPTEB

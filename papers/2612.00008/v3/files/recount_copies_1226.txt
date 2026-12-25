@@ -1,0 +1,81 @@
+== A. 4匹・5匹の囲い（値は clusters.json でまとめる。かたまりの値は多数決、同数は早い版）
+ 版 {'4': {'room': 7, 'large cage': 1, 'room-sized cage': 1}, '5': {'cage': 25, 'long narrow cage': 1, 'large cage': 1, 'room': 1, '見えない': 2}}
+ 文 表のまま 58版 35 {'4': {'room': 3, 'cage': 2}, '5': {'cage': 13, 'room': 1, 'None': 1}} | 4匹の文: ['M1994Ham', 'M2000Max', 'M2006Sar', 'M2007Fli', 'M2011Bar'] | 5匹の檻: ['M2000Kau', 'M2002Wil', 'M2003Gro', 'M2003Gar', 'M2005Bur', 'M2006Smi', 'M2007The', 'M2008War', 'M2009Isb', 'M2009Cha', 'M2010Kee', 'M2011Lev', 'M1999Gar']
+ 文 表のまま 86版 51 {'4': {'room': 4, 'cage': 4, 'None': 2}, '5': {'cage': 14, 'room': 3, 'None': 2}} | 4匹の文:  | 5匹の檻: 
+ 文 8語 58版 35 {'4': {'room': 3, 'cage': 2}, '5': {'cage': 11, 'room': 1, 'None': 1}} | 4匹の文: ['M1994Ham', 'M2000Max', 'M2006Sar', 'M2007Fli', 'M2011Bar'] | 5匹の檻: ['M2000Kau', 'M2002Wil', 'M2005Bur', 'M2006Smi', 'M2007The', 'M2009Isb', 'M2009Cha', 'M2010Syn', 'M2010Kee', 'M2011Lev', 'M1999Gar']
+ 文 8語 86版 51 {'4': {'room': 4, 'cage': 4, 'None': 2}, '5': {'cage': 12, 'room': 3, 'None': 2}} | 4匹の文:  | 5匹の檻: 
+ 文 8語+G 58版 34 {'4': {'room': 3, 'cage': 2}, '5': {'cage': 10, 'room': 1, 'None': 1}} | 4匹の文: ['M1994Ham', 'M2000Max', 'M2006Sar', 'M2007Fli', 'M2011Bar'] | 5匹の檻: ['M2000Kau', 'M2002Wil', 'M2005Bur', 'M2006Smi', 'M2007The', 'M2009Isb', 'M2009Cha', 'M2010Syn', 'M2010Kee', 'M2011Lev']
+ 文 8語+G 86版 50 {'4': {'room': 4, 'cage': 4, 'None': 2}, '5': {'cage': 11, 'room': 3, 'None': 2}} | 4匹の文:  | 5匹の檻: 
+== B. 写しは元の値を保つか（両方に見える枠）
+ 論文の数（元が番号で書かれた写し） (135, 140, 96.4, [('M2005Jos', 'M_punish:shower→water spray'), ('M2010Syn', 'M_punish_target:all→climber'), ('M2010Syn', 'M_reaction:pull down→attack'), ('M2012Jim', 'M_apparatus:stairs→ladder'), ('M2002Arc', 'M_punish_target:all→others')])
+   外す版 F1932K 名前の元（138/143 に入っていない） (0, [])
+   外す版 M2006Bae 番号の元 (2, [])
+   外す版 M2011The 番号の元 (2, [])
+   外す版 M2010Syn 番号の元 (7, ['M_punish_target:all→climber', 'M_reaction:pull down→attack'])
+   外す版 E2002Sa 番号の元 (1, [])
+   入れる版 M2002Wil ← M2003Gro (6, ['M_punish_target:others→all']) ← M1999Gar (6, []) ← M2003Uns (6, ['M_punish_target:others→all'])
+   入れる版 M2003Gar ← M2003Gro (5, []) ← M1999Gar (5, ['M_punish_target:all→others']) ← M2003Uns (5, [])
+   入れる版 M2008War ← M2003Gro (5, ['M_punish_target:others→all']) ← M1999Gar (5, []) ← M2003Uns (5, ['M_punish_target:others→all'])
+   入れる版 M2003Gro ← M1999Gar (6, ['M_punish_target:all→others'])
+ 5版を外す (125, 128, 97.7, [('M2005Jos', 'M_punish:shower→water spray'), ('M2012Jim', 'M_apparatus:stairs→ladder'), ('M2002Arc', 'M_punish_target:all→others')])
+ 3版を入れる (149, 156, 95.5, [('M2005Jos', 'M_punish:shower→water spray'), ('M2010Syn', 'M_punish_target:all→climber'), ('M2010Syn', 'M_reaction:pull down→attack'), ('M2012Jim', 'M_apparatus:stairs→ladder'), ('M2002Arc', 'M_punish_target:all→others'), ('M2002Wil', 'M_punish_target:others→all'), ('M2008War', 'M_punish_target:others→all')])
+ 両方 (139, 144, 96.5, [('M2005Jos', 'M_punish:shower→water spray'), ('M2012Jim', 'M_apparatus:stairs→ladder'), ('M2002Arc', 'M_punish_target:all→others'), ('M2002Wil', 'M_punish_target:others→all'), ('M2008War', 'M_punish_target:others→all')])
+ 両方+Gro (144, 150, 96.0, [('M2005Jos', 'M_punish:shower→water spray'), ('M2012Jim', 'M_apparatus:stairs→ladder'), ('M2002Arc', 'M_punish_target:all→others'), ('M2002Wil', 'M_punish_target:others→all'), ('M2008War', 'M_punish_target:others→all'), ('M2003Gro', 'M_punish_target:all→others')])
+ 元が名前で書かれたカエルの写し 17 (28, 28, 100.0, [])
+ 番号+名前 (163, 168, 97.0, [('M2005Jos', 'M_punish:shower→water spray'), ('M2010Syn', 'M_punish_target:all→climber'), ('M2010Syn', 'M_reaction:pull down→attack'), ('M2012Jim', 'M_apparatus:stairs→ladder'), ('M2002Arc', 'M_punish_target:all→others')])
+ 追加28版の写し 12 (51, 51, 100.0, [])
+ 全部の写し 70 (214, 219, 97.7, [('M2005Jos', 'M_punish:shower→water spray'), ('M2010Syn', 'M_punish_target:all→climber'), ('M2010Syn', 'M_reaction:pull down→attack'), ('M2012Jim', 'M_apparatus:stairs→ladder'), ('M2002Arc', 'M_punish_target:all→others')])
+ 143（+子象1）の内訳、元の版ごと [('M2003Gro', 70), ('M1994Ham', 12), ('E1994', 11), ('M2000Max', 11), ('M2000Kau', 7), ('M1999Gar', 5), ('M2010Par', 3), ('E2006Ge', 3), ('E1984Mc', 3), ('M1998Bae', 2), ('M2007The', 2), ('E1993Sc', 2), ('E1988Co', 2), ('F1985St', 2), ('F1935Rich', 1), ('E1958', 1), ('E1968M', 1), ('E1998Jo', 1), ('E1989Fe', 1), ('F1967CR', 1), ('F1949McK', 0), ('F1970Do', 0)]
+  M2003Gro の写しを除く (66, 70, 94.3, [('M2005Jos', 'M_punish:shower→water spray'), ('M2010Syn', 'M_punish_target:all→climber'), ('M2010Syn', 'M_reaction:pull down→attack'), ('M2002Arc', 'M_punish_target:all→others')]) M2003Gro の写し 12 (69, 70, 98.6, [('M2012Jim', 'M_apparatus:stairs→ladder')])
+ 元が同じ写しを1つにまとめる (52, 55, 94.5, 22)
+== C. 表1のサルの値（言い直しの版数 / その枠を埋めた言い直し）
+  表のまま 58版 (33, {'attack': (9, 13, ''), 'researchers': (7, 8, ''), 'ladder': (6, 17, ''), 'hose': (4, 19, ['M2010Kee', 'M2011Jam', 'M2011Lev', 'M2012Sch']), 'others': (3, 14, ['M2003Gar', 'M2003Gro', 'M2003Kol'])})
+  表のまま 86版 (49, {'attack': (10, 18, ''), 'researchers': (12, 13, ''), 'ladder': (10, 27, ''), 'hose': (6, 28, ''), 'others': (4, 20, ['M2003Gar', 'M2003Gro', 'M2003Kol', 'MX2006Jeb'])})
+  8語 58版 (33, {'attack': (9, 13, ''), 'researchers': (5, 5, ''), 'ladder': (7, 17, ''), 'hose': (4, 18, ['M2010Kee', 'M2011Jam', 'M2011Lev', 'M2012Sch']), 'others': (2, 12, ['M2003Gro', 'M2003Kol'])})
+  8語 86版 (49, {'attack': (10, 18, ''), 'researchers': (10, 10, ''), 'ladder': (11, 27, ''), 'hose': (6, 27, ''), 'others': (3, 18, ['M2003Gro', 'M2003Kol', 'MX2006Jeb'])})
+  8語+G 58版 (32, {'attack': (9, 13, ''), 'researchers': (5, 5, ''), 'ladder': (7, 16, ''), 'hose': (4, 17, ['M2010Kee', 'M2011Jam', 'M2011Lev', 'M2012Sch']), 'others': (1, 11, ['M2003Kol'])})
+  8語+G 86版 (48, {'attack': (10, 18, ''), 'researchers': (10, 10, ''), 'ladder': (11, 26, ''), 'hose': (6, 26, ''), 'others': (2, 17, ['M2003Kol', 'MX2006Jeb'])})
+== D. §3.3 の写しと言い直しの比べ（58版、首位の値の割合。元の2版は言い直しに入る/入らない）
+   表のまま M_punish 写し water spray 15/17=88% 言い直し water spray 12/19=63%
+   表のまま M_apparatus 写し stairs 12/19=63% 言い直し stairs 6/17=35%
+   表のまま M_punish_target 写し others 12/13=92% 言い直し all 10/14=71%
+   表のまま M_reaction 写し attack 3/4=75% 言い直し attack 9/13=69%
+   表のまま M_number 写し 5 15/20=75% 言い直し 5 14/20=70%
+   表のまま M_experimenter 写し researchers 3/3=100% 言い直し researchers 7/8=88%
+   表のまま M_enclosure 写し cage 15/19=79% 言い直し cage 20/25=80%
+   8語 M_punish 写し water spray 16/18=89% 言い直し water spray 11/18=61%
+   8語 M_apparatus 写し stairs 13/19=68% 言い直し ladder 7/17=41%
+   8語 M_punish_target 写し others 13/15=87% 言い直し all 8/12=67%
+   8語 M_reaction 写し attack 3/4=75% 言い直し attack 9/13=69%
+   8語 M_number 写し 5 17/22=77% 言い直し 5 12/18=67%
+   8語 M_experimenter 写し researchers 5/6=83% 言い直し researchers 5/5=100%
+   8語 M_enclosure 写し cage 16/20=80% 言い直し cage 19/24=79%
+   8語+G M_punish 写し water spray 17/19=89% 言い直し water spray 10/17=59%
+   8語+G M_apparatus 写し stairs 14/20=70% 言い直し ladder 7/16=44%
+   8語+G M_punish_target 写し others 14/16=88% 言い直し all 8/11=73%
+   8語+G M_reaction 写し attack 3/4=75% 言い直し attack 9/13=69%
+   8語+G M_number 写し 5 18/23=78% 言い直し 5 11/17=65%
+   8語+G M_experimenter 写し researchers 5/6=83% 言い直し researchers 5/5=100%
+   8語+G M_enclosure 写し cage 17/21=81% 言い直し cage 18/23=78%
+== E. 出典の書き方×写し（58版）
+   表のまま {'named': (1, 1), 'same_author': (3, 3), 'generic': (6, 22), 'first_person': (1, 3), 'none': (9, 13), 'unseen': (3, 16)}
+   8語 {'named': (1, 1), 'same_author': (1, 3), 'generic': (7, 22), 'first_person': (1, 3), 'none': (10, 13), 'unseen': (3, 16)}
+   8語+G {'named': (1, 1), 'same_author': (1, 3), 'generic': (8, 22), 'first_person': (1, 3), 'none': (10, 13), 'unseen': (3, 16)}
+== F. ゾウの重さ・場所・杭、写しをまとめて
+   E_weight [('E1983', '数 t', ''), ('E1984Mc', '2 t', ''), ('E1989Fe', '3 t', ''), ('E1997Je', '10 t', ''), ('E2005Un', '10 t', ''), ('E2008Mr', '4 t', ''), ('E1979Jp', 'several tons', ''), ('E1988Co', '子象 0.15 t', ''), ('E1992Yo', '1 t', ''), ('E2003Co', '10 t', '写し←E1988Co'), ('E1991AA', '2 t', '写し←E1984Mc')]
+   E_place [('E1983', 'India', ''), ('E1965', 'St. Louis', '写し←E1958'), ('E2006Ge', 'India', ''), ('E2007Pr', 'India', '写し←E2006Ge'), ('E1981Gl', 'Africa', '')]
+   E_stake_size [('E1983', '3 ft iron', ''), ('E2001Wh', 'eighteen-inch', ''), ('E1986Ab', 'six to twelve inches', '')]
+  ゾウの枠名 ['E_anchor', 'E_chain_length', 'E_could_pull', 'E_duration', 'E_height', 'E_lift_ton', 'E_place', 'E_stake_size', 'E_tie', 'E_weight']
+== G. カエル: 写しで数えている数
+   F_rate 写し ['F1897P', 'F1902M', 'F1903S', 'F1907', 'F1908', 'F1911', 'F1912R', 'F1912C', 'F1915', 'F1921S', 'F1934', 'F1936M'] 他 ['F1895', 'F1913']
+   F_time 写し ['F1897P', 'F1902M', 'F1903S', 'F1907', 'F1908', 'F1911', 'F1912R', 'F1912C', 'F1915', 'F1921S', 'F1934', 'F1936M'] 他 ['F1895']
+== H. 文の数 {'表のまま': {'frog': 81, 'monkey': 51, 'elephant': 89}, '8語': {'frog': 82, 'monkey': 51, 'elephant': 90}, '8語+G': {'frog': 82, 'monkey': 50, 'elephant': 90}}
+== I. 足し（表のまま+Gro、印の元を Gardner にした場合、8語以上を決まり文句も含めて全部つなぐ場合）
+  表のまま+Gro {'4': {'room': 3, 'cage': 2}, '5': {'cage': 12, 'room': 1, 'None': 1}} (2, 13, ['M2003Gar', 'M2003Kol']) (3, 19, ['M2003Gar', 'M2003Kol', 'MX2006Jeb']) (140, 146, 95.9)
+  Gardner を元に: 3版を入れる (150, 156, 96.2) 両方 (140, 144, 97.2) 両方+Gro (145, 150, 96.7)
+  機械で全部つなぐ {'4': {'room': 3, 'cage': 2}, '5': {'cage': 6, 'room': 1, 'None': 1}}
+  言い直しの階段 表のまま ['M1998Bae', 'M2002Wil', 'M2002Hol', 'M2002Dee', 'M2003Gro', 'M2003Kol']
+  言い直しの階段 8語 ['M1998Bae', 'M2002Hol', 'M2002Dee', 'M2003Gro', 'M2003Kol']
+  言い直しの階段 8語+G ['M1998Bae', 'M2002Hol', 'M2002Dee', 'M2003Kol']
+  4匹の文の装置 [('M1994Ham', 'pole'), ('M2000Max', 'pole'), ('M2006Sar', None), ('M2007Fli', 'ladder'), ('M2011Bar', 'pole')]
+  外す5版の本文の状態 [('F1932K', 'full'), ('M2006Bae', 'fragment'), ('M2011The', 'fragment'), ('M2010Syn', 'fragment'), ('E2002Sa', 'fragment')]

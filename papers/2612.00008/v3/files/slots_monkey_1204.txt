@@ -1,0 +1,10 @@
+枠                    版   値つき   値の種類 起点  値（初出の年と版の出典の書き方）
+M_reward            56    56      2  なし  bananas(1994 M1994Ham first_person); banana(1998 M1998Bae unseen)
+M_enclosure         46    46      6  なし  room(1994 M1994Ham first_person); cage(1998 M1998Bae unseen); enclosure(2002 M2002Sha unseen); large cage(2006 M2006Sar generic); long narrow cage(2007 M2007The generic); room-sized cage(2011 M2011Bar generic)
+M_number            42    42      4  なし  4(1994 M1994Ham first_person); 5(1999 M1999Gar first_person); 12(2001 M2001Muk unseen); 3(2010 M2010Par unseen)
+M_apparatus         38    38      5  なし  pole(1994 M1994Ham first_person); steps(1998 M1998Bae unseen); stairs(1999 M1999Gar first_person); ladder(2000 M2000Kau none); staircase(2002 M2002Hol unseen)
+M_punish            38    38     13  なし  cold shower(1994 M1994Ham first_person); rain(1998 M1998Bae unseen); cold water spray(1999 M1999Gar first_person); ice-cold water spray(2002 M2002Wil none); water spray(2005 M2005Bur generic); ice-cold water douse(2006 M2006Sar generic); cold water in faces(2006 M2006Jou generic); shower(2007 M2007Fli generic); cold water hose(2010 M2010Kee unseen); fire hose(2011 M2011Jam generic); squirt(2011 M2011Sha unseen); freezing shower(2011 M2011Ket unseen); ice-cold water fire hose(2012 M2012Sch generic)
+M_punish_target     29    29      3  なし  climber(1994 M1994Ham first_person); all(1999 M1999Gar first_person); others(2002 M2002Arc first_person)
+M_reaction          18    18      7  なし  drag down(1994 M1994Ham first_person); pull down(2000 M2000Kau none); leap on(2002 M2002Dee unseen); attack(2003 M2003Gar generic); beat up(2006 M2006Kum unseen); beat(2010 M2010Kee unseen); thrash(2011 M2011Ket unseen)
+M_experimenter      11    11      7  なし  researchers(2000 M2000Max generic); zookeeper(2002 M2002Wil none); experimenter(2003 M2003Gar generic); professors(2006 M2006Jou generic); scientists(2009 M2009Cha generic); social scientists(2011 M2011Jam generic); scientist(2011 M2011Suc unseen)
+M_species            3     3      2  なし  ape(2000 M2000Pow generic); gorilla(2002 M2002Hol unseen)

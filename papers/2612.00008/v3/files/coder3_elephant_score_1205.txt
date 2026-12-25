@@ -1,0 +1,23 @@
+一致（出典の書き方）: 0.52、κ=0.30
+一致（写しか）: 0.97、κ=0.90
+僕の判定の群: {'named': 3, 'none': 6, 'generic': 1, 'same_author': 1, 'first_person': 5, 'unseen': 13} 
+agy の群: {'none': 13, 'unseen': 13, 'generic': 1, 'first_person': 2}
+僕の判定: named 3 版 0.33、比較群 12 版 1.67、差 -1.333、版単位の置換 p=0.0714
+   親ごとにまとめた named 2 単位、差 -1.167、厳密な置換（91 通り）p=0.1978
+agy の判定 : named または比較群が空で推定不能
+
+版ごとの食い違い（僕 → agy）
+  E1941 1941  named → none  新しい枠 1
+  E1955 1955  none → unseen  新しい枠 1
+  E1965 1965  same_author → unseen  新しい枠 2
+  E1968F 1968  first_person → none  新しい枠 2
+  E1982So 1982  unseen → none  新しい枠 2
+  E1983Wa 1983  unseen → none  新しい枠 0
+  E1984Mc 1984  unseen → none  新しい枠 1
+  E1986Ab 1986  first_person → unseen  新しい枠 1
+  E1989Fe 1989  unseen → none  新しい枠 0
+  E1994 1994  first_person → unseen  新しい枠 3
+  E1998Jo 1998  unseen → none  新しい枠 0
+  E2008 2008  named → unseen  新しい枠 0
+  E2011Ha 2011  unseen → none  新しい枠 0
+  E2011P 2011  named → unseen  新しい枠 0

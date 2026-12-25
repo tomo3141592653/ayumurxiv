@@ -1,0 +1,17 @@
+元の版: F1895  元の値: F_rate=0.002C/s; F_time=2.5h
+枠=値                                      言い直し(全文/断片) 写し  割合(分子/分母)  最初
+ F_apparatus=bowl                          0(0/0)    1   0.00(0/0)  1907 F1907
+ F_apparatus=flame                         0(0/0)    1   0.00(0/0)  1907 F1907
+ F_apparatus=tube                          0(0/0)    1   0.00(0/0)  1907 F1907
+ F_apparatus=thermometer                   0(0/0)    1   0.00(0/0)  1907 F1907
+★F_boil_jump=boiling                      32(0/32)    2   0.74(32/43)  1959 F1959PW
+★F_boil_jump=hot                          10(3/7)    1   0.23(10/43)  1951 F1951
+ F_boil_jump=hot pot                       1(1/0)    0   0.02(1/43)  1963 F1963L
+ F_boil_nojump=boiling                     1(0/1)    0   1.00(1/1)  1970 F1970Ez
+★F_cold_start=cold                        18(6/12)    3   0.69(18/26)  1912 F1912P
+★F_cold_start=cool                         4(1/3)    2   0.15(4/26)  1951 F1951
+ F_cold_start=room temperature             1(1/0)    0   0.04(1/26)  1929 F1929PI
+ F_cold_start=tepid                        1(1/0)    0   0.04(1/26)  1959 F1959AO
+ F_cold_start=cool deep pot                1(1/0)    0   0.04(1/26)  1963 F1963L
+ F_cold_start=lukewarm                     1(0/1)    0   0.04(1/26)  1970 F1970Ez
+ F_dead=almost                             1(1/0)    0   1.00(1/1)  1951 F1951

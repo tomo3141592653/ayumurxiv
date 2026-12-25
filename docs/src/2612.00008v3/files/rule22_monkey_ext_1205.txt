@@ -1,0 +1,64 @@
+# 規則 22: 猿の表の上限の先を足した頑健性の確かめ（12/5 4時52分）
+converge.py --cluster、元の版 M1994Ham・M1999Gar。base = 元の表 58 版、extonly = 元の版 2 + 足した 28 版、combined = 86 版
+
+######## base
+元の版: M1994Ham, M1999Gar  元の値: M_apparatus=pole; M_apparatus=stairs; M_enclosure=cage; M_enclosure=room; M_number=4; M_number=5; M_punish=shower; M_punish=water spray; M_punish_target=all; M_punish_target=climber; M_reaction=pull down; M_reward=bananas
+枠=値                                      言い直し(全文/断片) 写し  割合(分子/分母)  最初
+★M_apparatus=ladder                        6(0/6)    2   0.35(6/17)  2000 M2000Kau
+★M_experimenter=researchers                7(0/7)    3   0.88(7/8)  2000 M2000Max
+ M_experimenter=zookeeper                  1(0/1)    0   0.12(1/8)  2002 M2002Wil
+ M_number=12                               1(0/1)    0   0.05(1/20)  2001 M2001Muk
+ M_number=3                                1(0/1)    1   0.05(1/20)  2010 M2010Par
+★M_punish=hose                             4(0/4)    0   0.21(4/19)  2010 M2010Kee
+ M_punish=rain                             1(0/1)    0   0.05(1/19)  1998 M1998Bae
+★M_punish_target=others                    3(0/3)   12   0.21(3/14)  2002 M2002Arc
+★M_reaction=attack                         9(0/9)    3   0.69(9/13)  2002 M2002Dee
+ M_species=ape                             2(0/2)    1   1.00(2/2)  2000 M2000Pow
+######## extonly
+元の版: M1994Ham, M1999Gar  元の値: M_apparatus=pole; M_apparatus=stairs; M_enclosure=cage; M_enclosure=room; M_number=4; M_number=5; M_punish=shower; M_punish=water spray; M_punish_target=all; M_punish_target=climber; M_reaction=pull down; M_reward=bananas
+枠=値                                      言い直し(全文/断片) 写し  割合(分子/分母)  最初
+★M_apparatus=ladder                        4(0/4)    0   0.40(4/10)  1999 MX1999Cat
+ M_apparatus=rope                          1(0/1)    0   0.10(1/10)  2003 MX2003HRM
+ M_apparatus=chair                         1(0/1)    0   0.10(1/10)  2006 MX2006Gym
+★M_experimenter=researchers                5(0/5)    3   1.00(5/5)  1999 MX1999Cat
+ M_number=10                               1(0/1)    0   0.08(1/12)  1999 MX1999Cat
+ M_number=12                               1(0/1)    0   0.08(1/12)  2003 MX2003HRM
+ M_number=3                                1(0/1)    0   0.08(1/12)  2006 MX2006Jeb
+ M_punish=hose                             2(0/2)    0   0.22(2/9)  1999 MX1999Cat
+ M_punish=air                              1(0/1)    0   0.11(1/9)  2003 MX2003Cle
+ M_punish_target=others                    1(0/1)    0   0.17(1/6)  2006 MX2006Jeb
+ M_reaction=attack                         1(0/1)    0   0.20(1/5)  1999 MX1999Cat
+######## combined
+元の版: M1994Ham, M1999Gar  元の値: M_apparatus=pole; M_apparatus=stairs; M_enclosure=cage; M_enclosure=room; M_number=4; M_number=5; M_punish=shower; M_punish=water spray; M_punish_target=all; M_punish_target=climber; M_reaction=pull down; M_reward=bananas
+枠=値                                      言い直し(全文/断片) 写し  割合(分子/分母)  最初
+★M_apparatus=ladder                       10(0/10)    2   0.37(10/27)  1999 MX1999Cat
+ M_apparatus=rope                          1(0/1)    0   0.04(1/27)  2003 MX2003HRM
+ M_apparatus=chair                         1(0/1)    0   0.04(1/27)  2006 MX2006Gym
+★M_experimenter=researchers               12(0/12)    6   0.92(12/13)  1999 MX1999Cat
+ M_experimenter=zookeeper                  1(0/1)    0   0.08(1/13)  2002 M2002Wil
+ M_number=12                               2(0/2)    0   0.06(2/32)  2001 M2001Muk
+ M_number=3                                2(0/2)    1   0.06(2/32)  2006 MX2006Jeb
+ M_number=10                               1(0/1)    0   0.03(1/32)  1999 MX1999Cat
+★M_punish=hose                             6(0/6)    0   0.21(6/28)  1999 MX1999Cat
+ M_punish=rain                             1(0/1)    0   0.04(1/28)  1998 M1998Bae
+ M_punish=air                              1(0/1)    0   0.04(1/28)  2003 MX2003Cle
+★M_punish_target=others                    4(0/4)   12   0.20(4/20)  2002 M2002Arc
+★M_reaction=attack                        10(0/10)    3   0.56(10/18)  1999 MX1999Cat
+ M_species=ape                             2(0/2)    1   1.00(2/2)  2000 M2000Pow
+
+## 読み（規則 22 の c・d）
+- 元の表の★ 5 つ（ladder・researchers・hose・others・attack）は、合わせた表でもすべて★。新しく★になる値は無い。
+- 足した 28 版だけで★になるのは ladder（言い直し 4）と researchers（5）。hose 2・others 1・attack 1 は足した版の中では 3 未満。
+- 仲間の反応: 足した版で反応が読める言い直しは 5 版、attack 1・創始者の pull down 4（drag down を含む）。attack の割合は元の表 0.69（9/13）→ 合わせて 0.56（10/18）。attack が言い直しの多数というのは、検索の順位の上のほうの資料でのこと。
+- 反証の条件（足した版で 3 未満、かつ合わせた表で別の新しい値が上回る）には当たらない。猿の★は打ち切りの先を足しても残る。ただし attack と hose の強さ（割合）は順位の上の資料に寄っている。
+- 初出が早まる: ladder・hose・attack・researchers はすべて Cateora *International Marketing*（1999、10 匹・部屋・梯子・ホース・襲う）に。元の表では ladder 2000、hose 2010、attack 2002。
+- 足した版の写し: Maxwell の文の写し 7（うち同じ著者の再録 2）、系統E の文の写し 4、Bennett & Hess の文の写し 1（MX2009Ste）。
+- 置き換えの向き（規則 20）の新しい組は未判定（罰: hose・cold blast of air・douse・water drench・water jets）。
+
+## 置き換えの向き（規則 20 を新しい 18 組に、4時55分、rule22_intensity.py → rule22_intensity_tally_1205.txt、agy の判定 rule22_intensity_agy_1205.md）
+- 言い直しの版の数（強い／弱い／同じ／混合＝二つの創始者の値で判定が割れる）:
+  - 罰: 元の表 強 8・弱 4 → 足した版 強 4・弱 1・混合 3 → 合わせて 強 12・弱 5・混合 3
+  - 仲間の反応: 元の表 強 9・同 3 → 足した版 強 1・同 3 → 合わせて 強 10・同 6
+  - 写しの版の罰: 足した版 1（MX2011Pea、Maxwell の文に ice cold water を足す）は強
+- 判定者の揺れ: 前回は装置の pole→ladder・stairs→ladder を「比べられない」としたが、今回は pole→stepladder を「弱い」、stairs→rope を「強い」とした（登りやすさで判定）。装置は前回どおり向きを数えない。
+- 読み: 罰が強い方へ替わる傾向は、順位の下の資料でも見える。仲間の反応が強まる（attack）傾向は、足した版では見えない（4 版中 3 版が創始者の pull down のまま）。

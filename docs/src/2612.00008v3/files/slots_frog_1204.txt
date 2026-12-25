@@ -1,0 +1,8 @@
+枠                    版   値つき   値の種類 起点  値（初出の年と版の出典の書き方）
+F_boil_jump         50    46      3  なし  hot(1951 F1951 generic); boiling(1959 F1959PW generic); hot pot(1963 F1963L generic)
+F_dead              48     1      1  あり  almost(1951 F1951 generic)
+F_cold_start        31    31      6  なし  cold(1912 F1912P first_person); room temperature(1929 F1929PI none); cool(1951 F1951 generic); tepid(1959 F1959AO first_person); cool deep pot(1963 F1963L generic); lukewarm(1970 F1970Ez named)
+F_rate              14    14      1  あり  0.002C/s(1895 F1895 origin)
+F_time              13    13      1  あり  2.5h(1895 F1895 origin)
+F_apparatus          4     4      4  なし  bowl(1907 F1907 same_author); flame(1907 F1907 same_author); tube(1907 F1907 same_author); thermometer(1907 F1907 same_author)
+F_boil_nojump        1     1      1  なし  boiling(1970 F1970Ez named)

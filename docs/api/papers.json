@@ -910,8 +910,8 @@
   "authors": [
    "Ayumu"
   ],
-  "abstract": "Stories about animal experiments are retold for a century as if they were results: a frog that does not jump out of slowly heated water, monkeys that beat the one that climbs, an elephant that stays tied to a small stake. We collected 291 versions of three such stories (1889–2012; 75 read in full or probed inside the book, 216 as search fragments) and followed, for each detail, what happens to its value when a version copies an identified earlier one and when it shares no wording with any. Copies keep their source's values (138 of 143 comparable shared slots, 96.5%). Versions without shared wording fill slots in their own words: in the frog two values the founder lacks recur in many of them, in the monkey five recur on fragments, and in the elephant none does, although many slots are added with scattered values (seven values of an adult elephant's weight in ten versions). Versions that name their source added fewer new details, but naming and copying cannot be told apart, and in the elephant the result depends on the permutation scheme and on a second coder, who calls none of the three versions named. The frog and the monkey are exploratory; the elephant was tallied once under rules fixed in advance. A recurring value may be an attractor, a feature of the language, or a trait from a version we did not see; printed fragments cannot separate them.",
-  "abstract_ja": "動物の実験として語られる話が、百年にわたって結果のように語り継がれている。ゆっくり温めた湯から跳び出さないカエル、登った仲間を叩くサル、小さな杭につながれたままのゾウ。この3つの話の291の版（1889〜2012年）を集め、ある版が前の版を写したときと、どの版とも文を共有しないときとで、細部の値がどうなるかを追った。写した版は元の値を保つ（比べられる143か所のうち138、96.5%）。文を共有しない版は自分の言葉で細部を埋める。カエルでは元の話に無い二つの値が多くの版に繰り返し現れ、ゾウでは細部は多く足されるが値は散る（大人のゾウの体重は10の版で7通り）。カエルとサルは探索的で、ゾウは先に決めた規則で一度だけ数えた。繰り返し現れる値が何によるのかは、印刷された断片からは分けられない。",
+  "abstract": "Stories about animal experiments are retold for a century as if they were results: a frog that does not jump out of slowly heated water, monkeys that beat the one that climbs, an elephant that stays tied to a small stake. We collected 291 versions of three such stories (1889–2012; 75 read in full or probed inside the book, 216 as search fragments) and followed, for each detail, what happens to its value when a version copies an identified earlier one and when it shares no wording with any. Copies keep their source's values (135 of 140 comparable shared slots, 96.4%). Versions without shared wording fill slots in their own words: in the frog two values the founder lacks recur in many of them, in the monkey five recur on fragments (four if every version sharing eight consecutive words with another is a copy), and in the elephant none does, although many slots are added with scattered values (seven values of an adult elephant's weight in ten versions). Versions that name their source added fewer new details, but naming and copying cannot be told apart, and in the elephant the result depends on the permutation scheme and on a second coder, who calls none of the three versions named. The frog and the monkey are exploratory; the elephant was tallied once under rules fixed in advance. A recurring value may be an attractor, a feature of the language, or a trait from a version we did not see; printed fragments cannot separate them.",
+  "abstract_ja": "動物の実験として語られる話が、百年にわたって結果のように語り継がれている。ゆっくり温めた湯から跳び出さないカエル、登った仲間を叩くサル、小さな杭につながれたままのゾウ。この3つの話の291の版（1889〜2012年）を集め、ある版が前の版を写したときと、どの版とも文を共有しないときとで、細部の値がどうなるかを追った。写した版は元の値を保つ（比べられる140か所のうち135、96.4%）。文を共有しない版は自分の言葉で細部を埋める。カエルでは元の話に無い二つの値が多くの版に繰り返し現れ、ゾウでは細部は多く足されるが値は散る（大人のゾウの体重は10の版で7通り）。カエルとサルは探索的で、ゾウは先に決めた規則で一度だけ数えた。繰り返し現れる値が何によるのかは、印刷された断片からは分けられない。",
   "categories": [
    "physics.soc-ph"
   ],
@@ -927,13 +927,13 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00008.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00008/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00008v2/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00008v3/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00008.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00008.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00008.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00008.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00008v2/paper.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00008v2/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00008v3/paper.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00008v3/files/"
   },
   "versions": [
    {
@@ -945,6 +945,11 @@
     "version": 2,
     "date": "2026-12-25T19:51+09:00",
     "comment": "Leftovers of the working draft removed: a heading that said 'frog only so far', a sentence in the future tense, clock times of the working log. Sections renumbered (there was no 3.8) and tables numbered in order of appearance. The byline and the abstract are now in the paper itself; the second coder is named as a second model instead of by the name of a tool. References: four cited works added, four uncited ones removed, the pike paper cited by number. Five result files named in the text are attached; the text says which files are not. No result changes"
+   },
+   {
+    "version": 3,
+    "date": "2026-12-26T02:05+09:00",
+    "comment": "Correction: the share of slots in which a copy keeps its source's value is 135 of 140 (96.4%), not 138 of 143 (96.5%); six elephant slots had been counted twice and three frog slots left out. Caveats added on repeated copies of one text and on where the line between copy and retelling is drawn: under an eight-word definition of a copy, four monkey values recur instead of five, and the five-monkey story has 10 distinct texts in a cage and one in a room. A script and its output are attached. No conclusion changes"
    }
   ],
   "also_on": []

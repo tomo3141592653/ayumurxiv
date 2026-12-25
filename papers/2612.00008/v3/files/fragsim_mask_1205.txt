@@ -1,0 +1,15 @@
+F1897P	素の一致 56	値の語を消した一致 40	例: a frog can be without a movement if
+F1903S	素の一致 41	値の語を消した一致 25	例: a frog can be without a movement if
+F1905	素の一致 6	値の語を消した一致 4	例: a community to its needs or its dangers
+F1907	素の一致 374	値の語を消した一致 462	例: a certain law of change page does such
+F1908	素の一致 12	値の語を消した一致 7	例: a frog can be without a movement if
+F1911	素の一致 16	値の語を消した一致 10	例: a moment before that the attention of the
+F1915	素の一致 23	値の語を消した一致 12	例: a frog can be without a movement if
+F1921S	素の一致 1056	値の語を消した一致 1021	例: a careful reader would know that they were
+F1929RD	素の一致 85	値の語を消した一致 79	例: a noisy office for example burns up her
+F1932K	素の一致 0	値の語を消した一致 0	例: -
+F1934	素の一致 36	値の語を消した一致 32	例: a moment before that the attention of the
+F1936M	素の一致 121	値の語を消した一致 112	例: a frog was placed in water at the
+F1962	素の一致 4	値の語を消した一致 2	例: if you drop a frog into water he
+
+写しの組 13: 素の 8 語一致で検出 12、値の語を消しても検出 12

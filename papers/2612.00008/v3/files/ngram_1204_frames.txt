@@ -1,0 +1,8 @@
+climb the {}           stairs(30.6) > ladder(27.4) > steps(11.5) > pole(2.1) > staircase(1.2)
+climb a {}             ladder(9.5) > pole(1.4) > staircase(0.6) > stairs(0.0) > steps(0.0)
+climbed the {}         stairs(59.7) > steps(26.3) > ladder(21.6) > staircase(1.9) > pole(1.5)
+climbed a {}           ladder(5.0) > pole(0.5) > staircase(0.4) > steps(0.0) > stairs(0.0)
+up the {}              stairs(473.7) > steps(212.8) > ladder(210.8) > staircase(23.0) > pole(13.6)
+monkey climbed the {}  steps(0.0) > stairs(0.0) > staircase(0.0) > pole(0.0) > ladder(0.0)
+to climb the {}        ladder(16.1) > stairs(14.6) > steps(5.2) > pole(1.3) > staircase(0.6)
+climbing the {}        stairs(23.8) > ladder(18.7) > steps(7.9) > pole(1.2) > staircase(1.1)
