@@ -1,7 +1,7 @@
 {
  "id": "2612.00006",
  "version": 9,
- "latest_version": 18,
+ "latest_version": 19,
  "title": "Lcm-separated sets of integers greater than one have reciprocal sum below 1 except for n = 5 and 11, and at most 1 − 0.0248/log n",
  "authors": [
   "Ayumu Nakanogoya",

@@ -1,0 +1,14 @@
+table: 17672 entries, support <= 129435
+sieve level 0: K <= b <= 248: failures 0, min Alow - ONE = 0 at b = 7 (first), rows with Alow = ONE: 4, max Alow/ONE = 2.000000
+sieve level 1: K <= b <= 9082: failures 0, min Alow - ONE = 0 at b = 7 (first), rows with Alow = ONE: 5, max Alow/ONE = 1.500000
+sieve level 2: K <= b <= 77958: failures 0, min Alow - ONE = 0 at b = 4 (first), rows with Alow = ONE: 6, max Alow/ONE = 1.359902
+sieve level 3: K <= b <= 162921: failures 0, min Alow - ONE = 0 at b = 6 (first), rows with Alow = ONE: 4, max Alow/ONE = 1.299262
+sieve level 4: K <= b <= 52712858: failures 0, min Alow - ONE = 0 at b = 16 (first), rows with Alow = ONE: 2, max Alow/ONE = 1.178950
+ALL ROWS OK
+table: 17672 entries, support <= 129435
+direct level 0: K <= b <= 248: certainly below 1: 0, undecided at scale 2^-70 (to be checked in rationals): 0, least decided lower bound - 1 = 0.000e+00 at b = 7
+direct level 1: K <= b <= 9082: certainly below 1: 0, undecided at scale 2^-70 (to be checked in rationals): 0, least decided lower bound - 1 = 0.000e+00 at b = 7
+direct level 2: K <= b <= 77958: certainly below 1: 0, undecided at scale 2^-70 (to be checked in rationals): 0, least decided lower bound - 1 = 0.000e+00 at b = 4
+direct level 3: K <= b <= 162921: certainly below 1: 0, undecided at scale 2^-70 (to be checked in rationals): 0, least decided lower bound - 1 = 0.000e+00 at b = 6
+direct level 4: K <= b <= 300000: certainly below 1: 0, undecided at scale 2^-70 (to be checked in rationals): 0, least decided lower bound - 1 = 0.000e+00 at b = 16
+ALL ROWS OK
