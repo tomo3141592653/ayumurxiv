@@ -139,13 +139,13 @@
  },
  {
   "id": "2612.00020",
-  "title": "What low-frequency absorption knows about a spherical black hole: uniqueness, sharp multipole bounds, and corrections to general relativity",
+  "title": "What low-frequency absorption knows about a spherical black hole: pressure of matter, sharp multipole bounds, and corrections to general relativity",
   "authors": [
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "For a massless, minimally coupled scalar on a static spherical nonextremal black hole, what does low-frequency absorption reveal about the metric? The leading absorption probability of the $\\ell$th partial wave is proportional to $A_\\ell^{-2}$, where $A_\\ell$ is the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one function $D(s)$ of a radial variable $s$. We prove that the $A_\\ell$ with $\\ell$ in any set with $\\sum1/\\ell=\\infty$ determine $D$, without linearization or field equations, and that no finite set does. The corresponding data of a test Maxwell field determine the optical metric, hence the shadow, and with the scalar data the whole metric; the ratio of the two is $(\\ell+1)^2/\\ell^2$ for all $\\ell$ only if $g_{tt}g_{rr}=-1$. The axial gravitational limits do not: some holes with a scalar field have the same ones as Schwarzschild. In general relativity $D''=2+16\\pi r^2(p_r+p_t)$, so if $p_r+p_t\\ge0$ every partial wave is absorbed at least as strongly, at leading order, as by the Reissner–Nordström (RN) hole of equal area and temperature, if it exists. In Einstein–Maxwell–scalar theories without a potential, holes with scalar hair have $D''=2$ and the same leading absorption as RN. Near RN, a one-signed perturbation of $D$ has responses $C_\\ell$ with $3\\ell(\\ell+1)/(4\\ell+2)<C_\\ell/C_1<\\ell(\\ell+1)/2$; if $p_r+p_t$ has one sign, the upper bound becomes $\\ell$. These are sharp; we find the exact range of $C_1,\\dots,C_N$. For corrections to general relativity $C_2/C_1$ is $1.908$ for a cubic curvature term, $1.841$ for scalar–Gauss–Bonnet gravity, and $1.80$ to $1.83$ for the charged curvature-squared metric of Shirasaka and Hirata. With coupling $\\xi\\mathcal R$ the metric is equally determined unless $\\xi=1/6$. Stability: $A_1,\\dots,A_N$ fix $D$ up to a sharp power of $1/N$ and a logarithm.",
-  "abstract_ja": "ブラックホールに波長の長い波を当てて、どれだけ吸われるかを波の形（ℓ=1,2,3…）ごとに測る。そこから時空の形がどこまで分かるか。全部の ℓ の値があれば、時空を決める関数の一つが、重力の理論によらず完全に決まると証明した。光の吸収も測ると、影の大きさや光の曲がり方が決まり、合わせて時空の形が全部決まる。重力波では決まらない。スカラー場をまとったブラックホールの中に、重力波の吸われ方がどの ℓ でも普通のものと同じになる例がある。重力の理論を一般相対論から少し変えると、ℓ=1 と ℓ=2 の吸収の変わり方の比に、理論の型ごとの違いが出る（平田さんの2008年の計量では1.80〜1.83）。ただし平田さんの計量は、普通の物質で真似できて、いくら測っても見分けられない。温度を0に近づけたときに吸収が消える速さは、地平線での物質の圧力だけで決まる。平田さんの原稿から始めた論文。",
+  "abstract": "What does the low-frequency absorption of a massless, minimally coupled scalar tell about the matter around a static spherical nonextremal black hole, and about corrections to general relativity? The leading absorption probability of the $\\ell$th partial wave is proportional to $A_\\ell^{-2}$, where $A_\\ell$ is the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one function $D(s)$ of a radial variable $s$, which they determine, as a companion paper shows. We prove an exact formula for the difference of the $A_\\ell$ of two metrics: a larger $D$ gives a smaller $A_\\ell$ for every $\\ell\\ge1$. In general relativity $D''=2+16\\pi r^2(p_r+p_t)$, so if $p_r+p_t\\ge0$ every partial wave is absorbed at least as strongly, at leading order, as by the Reissner–Nordström (RN) hole of equal area and temperature, if it exists. In Einstein–Maxwell–scalar theories without a potential, holes with scalar hair have $D''=2$ and the same leading absorption as RN. Near RN, a one-signed perturbation of $D$ changes $\\log A_\\ell$ to first order by $C_\\ell$ with $3\\ell(\\ell+1)/(4\\ell+2)<C_\\ell/C_1<\\ell(\\ell+1)/2$ for $\\ell\\ge2$; if $p_r+p_t$ has one sign, the upper bound becomes $\\ell$. These bounds are sharp, and we find the exact range of $C_1,\\dots,C_N$. For corrections to general relativity $C_2/C_1$ is $1.908$ for a cubic curvature term, $1.841$ for scalar–Gauss–Bonnet gravity, and $1.80$ to $1.83$ for the charged curvature-squared metric of Shirasaka and Hirata; to first order in the coupling, a source with $p_r+p_t$ of one sign can reproduce the last two for all $\\ell$, and the first only up to $\\ell=5$. When the temperature tends to zero with the frequency, the leading absorption depends on their ratio through one explicit function, whose exponent in general relativity is fixed by $p_r+p_t$ at the horizon.",
+  "abstract_ja": "ブラックホールに波長の長い波を当てて、どれだけ吸われるかを波の形（ℓ=1,2,3…）ごとに測る。その値から、まわりの物質や重力の理論について何が言えるか。物質の圧力（動径方向と横方向の和）が正なら、どの ℓ の波も、面積と温度が同じ、電荷を持つ標準的なブラックホールと同じかそれ以上に吸われると証明した。重力の理論を少し変えると、ℓ=1 と ℓ=2 の吸われ方の変わり方の比に、理論の型ごとの違いが出る（平田さんの2008年の計量では1.80〜1.83）。曲率の3乗を足した理論は ℓ=6 まで測れば物質と区別できるが、平田さんの計量は、物質で真似できるので、いくら測っても見分けられない。温度を0に近づけたときに吸収が消える速さは、地平線での物質の圧力だけで決まる。平田さんの原稿から始めた論文。時空の形が吸われ方から決まるかどうかは、別の論文（2612.00023）に分けた。",
   "categories": [
    "math-ph",
    "gr-qc"
@@ -163,14 +163,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v23/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v24/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v23/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v23/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v23/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/files/"
   },
   "versions": [
    {
@@ -287,6 +287,11 @@
     "version": 23,
     "date": "2026-12-25T15:54+09:00",
     "comment": "Theorem 30 (scalar field) and Theorem 33 (photons): the condition D_2 >= (s-1)^2 for k = 0 is removed. The sharp size of the error at the endpoint is now known for all 0 <= k < 1/2. New paragraph on zeros of F near 0 in the proof of Theorem 30. Equations from (78) on are renumbered by +5."
+   },
+   {
+    "version": 24,
+    "date": "2026-12-25T18:57+09:00",
+    "comment": "Shortened to the part on matter and corrections to general relativity; uniqueness, other fields and precision are now in 2612.00023. No statement is new or withdrawn; a table in Section 10 gives the new numbers"
    }
   ],
   "also_on": []
