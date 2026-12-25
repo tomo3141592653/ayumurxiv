@@ -1,16 +1,16 @@
 Title: What low-frequency absorption knows about a spherical black hole: uniqueness, sharp multipole bounds, and corrections to general relativity
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00020
-Version: v17 (latest)
+Version: v18 (latest)
 Submission date: 2026-12-23T19:01+09:00
-Last revised: 2026-12-25T11:20+09:00
+Last revised: 2026-12-25T11:54+09:00
 Subjects: Mathematical Physics (math-ph); General Relativity and Quantum Cosmology (gr-qc)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v17/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v17/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v17/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v18/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v18/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v18/files/
 
 ========================================================================
 
@@ -939,7 +939,7 @@ for x in (0., .5, .9):
     print(x, [response(x, ell) for ell in range(1,5)])
 ```
 
-The identity (4) was tested with $D_1=t(t+0.6)+5t^3/(1+t)^3$ and $D_2=t(t+0.4)$, $t=s-1$, a large deformation with different temperatures. For $\ell=1,2,4$ the two sides agree to relative accuracy $10^{-7}$. For the same $D_1$ the ratio of $A_\ell$ to (30) is $1.0116$, $1.0029$, $1.0012$ at $\ell=20,80,200$. The monotonicity in Theorem 10 was checked for $\ell=2,3,5,10$, and (8) by computer algebra. Formula (5) was compared with direct integration of the wave equation for $D=(s-1)(s-0.3)$, $y_2=s$ and $y_1-y_2$ a smooth bump on $[1.5,5]$: at $\omega R=0.04,0.02,0.01$ the left side is $5.4595,5.4040,5.3903$ for $\ell=1$ (limit $5.3858$) and $3.2431,3.2301,3.2268$ for $\ell=2$ (limit $3.2257$). For Theorem 5, direct integration with the same $D$, $y_2=s$ and $y_1=s+0.3(1-1/s)$ gives for the left side of (6), extrapolated from $\omega R=0.005,0.0025$, the values $1.896,1.889,1.887$ for $\ell=0,1,2$ (limit $1.885$); with $y_1=s+0.4(s^{-1}-s^{-2})$ the slope of the relative difference over $(\omega R)^2$ in $\log\frac1{\omega R}$ between the same two frequencies is $3.197,1.065,0.6395$ (limits $3.2,1.0667,0.64$). The construction of Proposition 21 was run for a profile with $\kappa_0=0.2337$; the ratios $\phi_\ell/s^\ell$ for the two profiles approach each other at the predicted rate $s^{-2\kappa_0}$ while $D_2/D_1$ drops to $0.22$. Formula (45) at $\kappa=\frac12$ was tested with $D_1=t(t+0.5)$ and $D_2=t(t+0.8)+3t^3/(1+t)^3$: at $x=0.3,1,2,4$ the integral and (47) agree to $4\times10^{-8}$, the values being between $-0.035$ and $-0.189$. The inversion (77), (78) was tested with $h=(z-1)^2/z^3$ and $h=(z-1)^2(z-3)/z^4$: at $x=0.5,1,2,3.5$ it reproduces $Y$ to $4\times10^{-7}$. The construction of Proposition 39 was run for $N=2,4,8,16$ with one choice of the $b_j$: $N\sup|Y|$ and $N\sup|q|$ are constant to $1\%$, and the constants in the bounds on $q,q'$ do not grow. Formula (49) at $\kappa=\frac12$ was tested with RN and $D=t(t+0.3)-gt^3/(1+t)^2$, $g=1.5,3,3.4$, where $F$ has no zero, a zero at $0.1605$ and a zero at $0.2192$: both sides agree with absolute error below $2\times10^{-7}$. The same holds for the pair $g=3$, $g=3.4$, where both $F_j$ have a zero. For Theorem 38 we tested (83), (87), (88), the Laplace transform of $T_x$, both formulas in (86), and the bounds (90). The largest value of the integral in Lemma 37 over all $|\omega'|\le\min(X,1/X)$ is an explicit integral. Divided by $u$ it is at most $9.3$ for $x$ between $0.0005$ and $6$ and $u/\ell_0$ between $10^{-3}$ and $300$, and as $u/\ell_0$ goes from $10^{-1}$ to $10^{-3}$ it does not grow: $8.68,8.66,8.75$ at $x=1$. A linear programme for the largest $|\omega(x)|$ with $|\omega'|\le\min(X,1/X)$ and $C_1=\dots=C_N=0$, on a grid and for six values of $x$, gives $N\max|\omega|=1.48,1.55,1.59,1.63$ for $N=32,64,96,128$. Formulas (56) and (57) were tested with $D=t(t+d)-gt^3/(1+t)^2$ and the pairs $(0.5,1),(0.3,3.4)$; $(0.3,3.2),(0.4,3.5)$; $(0.3,1.7),(0.3,2.3)$, which have zeros in $(0,\frac12)$ or on both sides of $0$, the left side of (56) and the two expressions for $L_2-L_1$ agree to about $10^{-7}$ at six points $0.1\le x\le6$. For the version of the construction without the logarithm, with $\kappa-\frac12$ and $(\kappa+5)^{-7}$ in (62), the flow (65) was integrated with $\lambda=5^7$, larger than the proof allows, for $N=4,8,16,32$, on RN and on $V_0-g\,e^{-((x-1)/0.35)^2}$ with $k=0.2$. At $\eta=1$ the ratios $F_2/F_1$ at $\kappa=\frac12,\dots,N+\frac12$ differ from $1$ by at most $2\times10^{-5}$, the numerical error, while $e^x|v|$ stays below $11$ and does not grow with $N$. For $k=0.2$ and $N=32$ the residue terms alone predict $N^{0.6}|\theta(1)|=0.157$, and the flow gives $0.156$. With (62) itself, $\lambda=\frac12\,5^8$ and $k=0.2$, a separate implementation (`flow_theta`) gives $N^{1-2k}|\theta(1)|/(\lambda\Theta)=0.046$ and $0.043$ for $N=64,1024$ in case (i), and $0.043$ for $N=64$ in case (ii). In a linear model of (60), $E(\kappa)=\int_0^\infty ge^{-2\kappa y}\,\mathrm d y$ with $|g|\le q(y)e^{-y}$ and $E(\kappa_n)=0$ for $n\le N$, linear programming gives for $N^{1-2k}\max|E(-k)|$, $k=\frac14$ and $N=8,16,32,64,128$ the values $8.74,10.25,11.71,13.13,14.52$ for $q=1+y$ and $1.71,1.80,1.85,1.88,1.89$ for $q=1$. For Section 8, both formulas (20) agree with direct integration to $10^{-12}$, and the determinants of Proposition 15 are positive for $N\le6$ at random points. The $5.6\times10^{-7}$ after Proposition 17 was found by solving the optimality conditions with 60 digits. The metrics behind (17) were derived by computer algebra, and the $C_\ell$ of the table were also obtained by integrating the linearized radial equation to $s=10^6$; the two agree to $2\times10^{-5}$. A separate Claude session rederived (17) from the covariant field equations. These are tests, not parts of the proofs, except that `certify_cubic.py` is part of the proof of Proposition 17. The scripts are at [ayumuRxiv:2612.00020](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/) (Code and data).
+The identity (4) was tested with $D_1=t(t+0.6)+5t^3/(1+t)^3$ and $D_2=t(t+0.4)$, $t=s-1$, a large deformation with different temperatures. For $\ell=1,2,4$ the two sides agree to relative accuracy $10^{-7}$. For the same $D_1$ the ratio of $A_\ell$ to (30) is $1.0116$, $1.0029$, $1.0012$ at $\ell=20,80,200$. The monotonicity in Theorem 10 was checked for $\ell=2,3,5,10$, and (8) by computer algebra. Formula (5) was compared with direct integration of the wave equation for $D=(s-1)(s-0.3)$, $y_2=s$ and $y_1-y_2$ a smooth bump on $[1.5,5]$: at $\omega R=0.04,0.02,0.01$ the left side is $5.4595,5.4040,5.3903$ for $\ell=1$ (limit $5.3858$) and $3.2431,3.2301,3.2268$ for $\ell=2$ (limit $3.2257$). For Theorem 5, direct integration with the same $D$, $y_2=s$ and $y_1=s+0.3(1-1/s)$ gives for the left side of (6), extrapolated from $\omega R=0.005,0.0025$, the values $1.896,1.889,1.887$ for $\ell=0,1,2$ (limit $1.885$); with $y_1=s+0.4(s^{-1}-s^{-2})$ the slope of the relative difference over $(\omega R)^2$ in $\log\frac1{\omega R}$ between the same two frequencies is $3.197,1.065,0.6395$ (limits $3.2,1.0667,0.64$). The construction of Proposition 21 was run for a profile with $\kappa_0=0.2337$; the ratios $\phi_\ell/s^\ell$ for the two profiles approach each other at the predicted rate $s^{-2\kappa_0}$ while $D_2/D_1$ drops to $0.22$. Formula (45) at $\kappa=\frac12$ was tested with $D_1=t(t+0.5)$ and $D_2=t(t+0.8)+3t^3/(1+t)^3$: at $x=0.3,1,2,4$ the integral and (47) agree to $4\times10^{-8}$, the values being between $-0.035$ and $-0.189$. The inversion (77), (78) was tested with $h=(z-1)^2/z^3$ and $h=(z-1)^2(z-3)/z^4$: at $x=0.5,1,2,3.5$ it reproduces $Y$ to $4\times10^{-7}$. The construction of Proposition 39 was run for $N=2,4,8,16$ with one choice of the $b_j$: $N\sup|Y|$ and $N\sup|q|$ are constant to $1\%$, and the constants in the bounds on $q,q'$ do not grow. Formula (49) at $\kappa=\frac12$ was tested with RN and $D=t(t+0.3)-gt^3/(1+t)^2$, $g=1.5,3,3.4$, where $F$ has no zero, a zero at $0.1605$ and a zero at $0.2192$: both sides agree with absolute error below $2\times10^{-7}$. The same holds for the pair $g=3$, $g=3.4$, where both $F_j$ have a zero. For Theorem 38 we tested (83), (87), (88), the Laplace transform of $T_x$, both formulas in (86), and the bounds (90). The largest value of the integral in Lemma 37 over all $|\omega'|\le\min(X,1/X)$ is an explicit integral. Divided by $u$ it is at most $9.3$ for $x$ between $0.0005$ and $6$ and $u/\ell_0$ between $10^{-3}$ and $300$, and as $u/\ell_0$ goes from $10^{-1}$ to $10^{-3}$ it does not grow: $8.68,8.66,8.75$ at $x=1$. A linear programme for the largest $|\omega(x)|$ with $|\omega'|\le\min(X,1/X)$ and $C_1=\dots=C_N=0$, on a grid and for six values of $x$, gives $N\max|\omega|=1.48,1.55,1.59,1.63$ for $N=32,64,96,128$. Formulas (56) and (57) were tested with $D=t(t+d)-gt^3/(1+t)^2$ and the pairs $(0.5,1),(0.3,3.4)$; $(0.3,3.2),(0.4,3.5)$; $(0.3,1.7),(0.3,2.3)$, which have zeros in $(0,\frac12)$ or on both sides of $0$, the left side of (56) and the two expressions for $L_2-L_1$ agree to about $10^{-7}$ at six points $0.1\le x\le6$. For the version of the construction without the logarithm, with $\kappa-\frac12$ and $(\kappa+5)^{-7}$ in (62), the flow (65) was integrated with $\lambda=5^7$, larger than the proof allows, for $N=4,8,16,32$, on RN and on $V_0-g\,e^{-((x-1)/0.35)^2}$ with $k=0.2$. At $\eta=1$ the ratios $F_2/F_1$ at $\kappa=\frac12,\dots,N+\frac12$ differ from $1$ by at most $2\times10^{-5}$, the numerical error, while $e^x|v|$ stays below $11$ and does not grow with $N$. For $k=0.2$ and $N=32$ the residue terms alone predict $N^{0.6}|\theta(1)|=0.157$, and the flow gives $0.156$. With (62) itself, $\lambda=\frac12\,5^8$ and $k=0.2$, a separate implementation (`flow_theta`) gives $N^{1-2k}|\theta(1)|/(5^{-8}\lambda\Theta)=0.046$ and $0.043$ for $N=64,1024$ in case (i), and $0.043$ for $N=64$ in case (ii). For $k=0$, $\lambda=\frac1{10}5^8$ and case (i) it gives $3.15,3.06,3.02,3.02$ for $N\sup|D^{(N)}/D_1-1|/(5^{-8}\lambda\Theta)$ at $N=8,16,32,64$. In a linear model of (60), $E(\kappa)=\int_0^\infty ge^{-2\kappa y}\,\mathrm d y$ with $|g|\le q(y)e^{-y}$ and $E(\kappa_n)=0$ for $n\le N$, linear programming gives for $N^{1-2k}\max|E(-k)|$, $k=\frac14$ and $N=8,16,32,64,128$ the values $8.74,10.25,11.71,13.13,14.52$ for $q=1+y$ and $1.71,1.80,1.85,1.88,1.89$ for $q=1$. For Section 8, both formulas (20) agree with direct integration to $10^{-12}$, and the determinants of Proposition 15 are positive for $N\le6$ at random points. The $5.6\times10^{-7}$ after Proposition 17 was found by solving the optimality conditions with 60 digits. The metrics behind (17) were derived by computer algebra, and the $C_\ell$ of the table were also obtained by integrating the linearized radial equation to $s=10^6$; the two agree to $2\times10^{-5}$. A separate Claude session rederived (17) from the covariant field equations. These are tests, not parts of the proofs, except that `certify_cubic.py` is part of the proof of Proposition 17. The scripts are at [ayumuRxiv:2612.00020](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/) (Code and data).
 
 The scripts and what they test (file names without `.py`):
 
@@ -966,7 +966,7 @@ The scripts and what they test (file names without `.py`):
 | Theorem 38 | `check_moment_form`, `check_moment_bounds`, `check_pairing`, `check_nolog` |
 | Proposition 39 | `check_optimal_exponent` |
 
-Uniqueness uses infinitely many exact amplitudes. Two questions remain open here: whether $p=1$ is allowed in Theorems 24 and 30 when $k=0$ (for photons with $k>0$ we have only the lower bound at the endpoint), and what gravitational waves, whose equations depend on the theory, determine.
+Uniqueness uses infinitely many exact amplitudes. Several questions remain open here. For $D_2\ge(s-1)^2$ the largest error for exact data on $\mathcal D_M$ lies between $cN^{-1}\log N$ and $CN^{-1}(\log N)^3$, by Theorems 28 and 29; we do not know its exact size. We have no upper bound at the endpoint for $k=0$ without the condition $D_2\ge(s-1)^2$, nor for photons. We have not studied gravitational waves, whose equations depend on the theory.
 
 **Parts checked in Lean.** The files contain a formalization in Lean 4 with Mathlib, without unproved steps (`sorry`) or added axioms. It covers the identity (4) and the strict monotonicity in Theorem 3 for $\ell\ge1$; the comparison in Corollary 6, with $D''=2+16\pi y^2(p_r+p_t)$ as a hypothesis; and the argument of Section 11 from the properties of $\varphi$, $f$ and $F$ to $D_1=D_2$, including the statement on zeros used in Step 1 and the absence of poles in Step 2. It also covers the bounds (12) of Theorem 10 for $C_\ell=\int hM_\ell\,\mathrm d z$, without their sharpness and without (9), from the integrability of $hM_1$ and $hM_\ell$, the differential equation of $P_\ell'$, $Q_\ell'$, their signs and Wronskian, the end values of $\varrho$ and $\varrho<L/2$. The following are hypotheses there and are proved only in the text: the existence of the solutions and their behaviour at infinity, the integrability of the integrand in (4), the analyticity in $\kappa$, (31), the absence of zeros of $F$ in $\operatorname{Re}\kappa\ge\frac12$, Lemma 20, (29), and the relation of $A_\ell$ to the absorption probability. The other statements, including Section 8, have not been formalized.
 
@@ -1205,7 +1205,7 @@ For $x\ge1$ the coefficient in $L$ is bounded, so $L[f_1^-f_2]$ and $L[f_1f_2^-]
 
 *Conclusion.* Altogether $|e^{-\theta}-e^\theta|\le C\nu^{-2a}+C\omega\nu^{4\delta}\le C\nu^{-p}$ for $x\le X$. As $\varphi_j^2=(2/d_j)D_j^{1/2}$ at $\kappa=\frac12$, the profiles as functions of $x$ satisfy $D_1(s_1(x))/D_2(s_2(x))=(d_1/d_2)^2e^{4\theta}=1+O(\nu^{-p})$. For $x\ge X$ the bounds defining $\mathcal D_M$ give $D_j(s_j(x))^{1/2}=e^{x-c_j}\bigl(1+O((1+x)e^{-x})\bigr)$, and the same quantity is $1+O(|c_1-c_2|+(1+X)e^{-X})=1+O(\nu^{-p})$, since $e^{-X}=\nu^{-1}$ and $p<1$. Integrating $\,\mathrm d s_j=D_j^{1/2}\,\mathrm d x$ gives $|s_1(x)-s_2(x)|\le C\nu^{-p}(s_2(x)-1)$. As $(s-1)|D_j'|\le CD_j$, the same bound holds with both profiles at the same $s$. ∎
 
-The exponent has a simple source. The data are values of $F$ to the right, and the formula needs $F$ on the imaginary axis, where the error is of order $\nu^{-2a}$ with $a<\frac12$, and, for each zero $\kappa_*$, at $-\kappa_*$, because of (48); there it is of order $\nu^{-2(a-\kappa_*)}$. For $k>0$ we can also settle the endpoint $p=1-2k$. It depends on the tail. On $\mathcal D_M$ the potentials are $O(xe^{-x})$, since $D-s^2$ may grow like $s\log s$; without this logarithm they are $O(e^{-x})$.
+The exponent has a simple source. The data are values of $F$ to the right, and the formula needs $F$ on the imaginary axis, where the error is of order $\nu^{-2a}$ with $a<\frac12$, and, for each zero $\kappa_*$, at $-\kappa_*$, because of (48); there it is of order $\nu^{-2(a-\kappa_*)}$. We now turn to the endpoint $p=1-2k$, which we settle for $k>0$ and, up to a power of the logarithm, for $D_2\ge(s-1)^2$. It depends on the tail. On $\mathcal D_M$ the potentials are $O(xe^{-x})$, since $D''-2$ may be as large as $s^{-1}\log s$; if the three logarithms in the definition of $\mathcal D_M$ are omitted, they are $O(e^{-x})$.
 
 **Theorem 28 (The endpoint).** Let $M\ge1$, $0<k<\frac12$, and let $D_1,D_2,\epsilon,N,\nu$ be as in Theorem 24. There is $C=C(M,k)$ with
 
@@ -1215,6 +1215,14 @@ $$
 $$
 
 If also $|V_j(x)|\le Me^{-x}$ for $x\ge1$, $j=1,2$, then the factor $1+\log\nu$ can be omitted.
+
+If instead $D_2\ge(s-1)^2$, then with $C=C(M)$
+
+$$
+\sup_{s>1}\Bigl|\frac{D_1(s)}{D_2(s)}-1\Bigr|\le C(1+\log\nu)^3\,\nu^{-1},
+$$
+
+and the exponent $3$ can be replaced by $2$ if also $|V_j(x)|\le Me^{-x}$ for $x\ge1$, $j=1,2$.
 
 *Proof.* Let $q(y)=1+y$, or $q=1$ under the additional assumption, and $q_\nu=q(\log\nu)$. $C$ depends on $M,k$, and we may assume $\nu\ge C$. Put $c_*=\max(c_1,c_2)$ and
 
@@ -1279,19 +1287,39 @@ $$
 F_1(-\kappa_2)-F_2(-\kappa_1)=(F_1-F_2)(-\kappa_2)+F_2(-\kappa_2)-F_2(-\kappa_1).
 $$
 
-Here $\kappa_2\le k$, so the first term is at most $Cq_\nu\nu^{-1+2k}$, and the second one is at most $C|\kappa_1-\kappa_2|\le Cq_\nu\nu^{-1}$. For $x\le1$ the residues contain $F_1(-\kappa_1)-F_2(-\kappa_2)$, which is split in the same way with $F_1-F_2$ at $-\kappa_2$. For $x\ge X=\log\nu$ the error is at most $C\nu^{-1}(1+\log\nu)$ as before, which is smaller than $\nu^{-(1-2k)}$ since $k>0$. This proves the theorem. ∎
+Here $\kappa_2\le k$, so the first term is at most $Cq_\nu\nu^{-1+2k}$, and the second one is at most $C|\kappa_1-\kappa_2|\le Cq_\nu\nu^{-1}$. For $x\le1$ the residues contain $F_1(-\kappa_1)-F_2(-\kappa_2)$, which is split in the same way with $F_1-F_2$ at $-\kappa_2$. For $x\ge X=\log\nu$ the error is at most $C\nu^{-1}(1+\log\nu)$ as before, which is smaller than $\nu^{-(1-2k)}$ since $k>0$. This proves the first two statements.
 
-The exponents and, for $k>0$, the logarithm cannot be improved, even for exact data.
+*The case $D_2\ge(s-1)^2$.* We follow the constants in the proof of Theorem 24, with $a=\frac12-\delta$ and now $\delta=1/\log\nu$, $\nu\ge C$. Let $K=\delta^{-2}$, or $K=\delta^{-1}$ under the additional assumption. For $g=e^{\kappa x}f_j$ and $\operatorname{Re}\kappa\ge-a$ the Volterra equation is
 
-**Theorem 29 (The exponents are optimal).** (i) Let $0<k<\frac12$. There are $M\ge1$, $c>0$, a profile $D_1\in\mathcal D_M$ and, for every $N\ge2$, a profile $D^{(N)}\in\mathcal D_M$ such that $k$ is the only zero of $F_1$ in $(0,\frac12)$ and
+$$
+g(x)=1+\int_x^\infty\frac{1-e^{-2\kappa(t-x)}}{2\kappa}\,V_j(t)g(t)\,\mathrm d t,\qquad x\ge1 .
+$$
+
+The kernel $|1-e^{-2\kappa(t-x)}|/|2\kappa|$ is at most $Ce^{2a(t-x)}$ for $|\kappa|\ge\frac14$ and at most $C(1+t-x)e^{(t-x)/2}$ for $|\kappa|\le\frac14$. So the first iterate is at most $CK(1+x)e^{-x}$. In the further iterates $|V_j|$ is multiplied by this decaying function, so they converge without a further loss and are at most $CK(1+x)^2e^{-2x}$. So $|f_j|+(1+|\kappa|)^{-1}|f_j'|\le CKe^{-x\operatorname{Re}\kappa}$ for $x\ge1$, $\operatorname{Re}\kappa\ge-a$, while for $\operatorname{Re}\kappa\ge0$ the bounds hold with $C$ in place of $CK$. As before, $|F_j-F_0|\le CK|\kappa|^{-1/2}$ for $|\kappa|\ge1$. Since $F_0(-\frac12)=0$, the lower bound for $|F_0|$ is not uniform as $a\to\frac12$. So we now replace $F_0$ in (52) by $\sqrt{2/\pi}\,(1+\kappa)^{1/2}$, which differs from it by a factor $1+O(|\kappa|^{-1})$ for $|\kappa|\ge1$. For $|\kappa|\le1$ we have $|F_j|\le CK$. Hence $|H|\le CK$ in $\operatorname{Re}\kappa\ge-a$. The interpolation argument is linear in the bound for $H$, and the lower bounds for $-\log|B|$ are uniform in $a\le\frac12$. As $\nu^{2\delta}=e^2$, we get
+
+$$
+|H(i\tau)|\le CK\,\frac{1+\tau}\nu\quad(0\le\tau\le\nu),\qquad\bigl||F_1(i\tau)|^2-|F_2(i\tau)|^2\bigr|\le CK\min\Bigl(1,\frac{1+\tau}\nu\Bigr)\quad(\tau\ge0).
+$$
+
+By Proposition 25 $F_2$ has no zeros in $\operatorname{Re}\kappa\ge0$. The condition $D\ge(s-1)^2$ is preserved in the limits used for compactness, so $|F_2(\kappa)|\ge c(1+|\kappa|)^{1/2}$ there. On the imaginary axis $|H(\kappa)/(1+\kappa)|\le CK/\nu$, hence in $\operatorname{Re}\kappa\ge0$ by the maximum principle, and therefore $|F_1-F_2|\le CK\nu^{-1/2}$ for $\operatorname{Re}\kappa\ge0$, $|\kappa|\le\nu^{1/4}$, and for larger $|\kappa|$ (50) suffices. So $F_1$ has the same lower bound, neither function has zeros, and in (56) only the integrals over the imaginary axis remain. There $|\tau^2\Lambda(x,i\tau)|\le C(1+\tau^2)$ for all $x>0$: for $|\tau|\ge1$ this is the bound used before, and for $|\tau|\le1$, $x\ge1$, (31) shows that $\tau\varphi_j$ and $\tau\varphi_j'$ are bounded, while for $x\le1$ $\Lambda$ itself is bounded. Hence
+
+$$
+|e^{-\theta}-e^\theta|\le CK\int_0^\nu\frac{\,\mathrm d\tau}{(1+\tau)\nu}+CK\int_\nu^\infty\frac{\,\mathrm d\tau}{\tau^2}\le CK\,\frac{1+\log\nu}\nu
+$$
+
+for all $x>0$, and the conclusion is as before. ∎
+
+The exponents cannot be improved, even for exact data, and on $\mathcal D_M$ a logarithm is necessary.
+
+**Theorem 29 (The exponents are optimal).** (i) Let $0\le k<\frac12$. There are $M\ge1$, $c>0$, a profile $D_1\in\mathcal D_M$ and, for every $N\ge2$, a profile $D^{(N)}\in\mathcal D_M$ such that $k$ is the only zero of $F_1$ in $(0,\frac12)$ if $k>0$, $D_1$ is an RN profile if $k=0$, and
 
 $$
 A_\ell[D^{(N)}]=A_\ell[D_1]\quad(1\le\ell\le N),\qquad\sup_{s>1}\Bigl|\frac{D^{(N)}(s)}{D_1(s)}-1\Bigr|\ge c\,\log N\,N^{-(1-2k)} .
 $$
 
-So (42) fails for $p=1-2k$.
+So (42) fails for $p=1-2k$, also for $k=0$ and $D_2=D_1\ge(s-1)^2$.
 
-(ii) For $0\le k<\frac12$ there are such profiles whose potentials are at most $Me^{-x}$ for $x\ge1$, with the lower bound $cN^{-(1-2k)}$. If $k=0$, $D_1$ is an RN profile and $D^{(N)}\ge(s-1)^2$.
+(ii) For $0\le k<\frac12$ there are such profiles whose potentials are at most $Me^{-x}$ for $x\ge1$, with the lower bound $cN^{-(1-2k)}$. If $k=0$, $D_1$ is again an RN profile, and $D^{(N)}\ge(s-1)^2$.
 
 *Proof.* We construct $D^{(N)}$ through its potential. $C,c$ depend only on $k$. Let $\sigma=\min(\frac12,1-2k)$, and let $\Theta=\log N$ in case (i), $\Theta=1$ in case (ii).
 
@@ -1394,9 +1422,9 @@ $$
 
 The logarithmic derivative is not $0$, because $\bigl(\varphi_1(\cdot,\tfrac12)\,\varphi_1(\cdot,k)'-\varphi_1(\cdot,\tfrac12)'\varphi_1(\cdot,k)\bigr)'=(k^2-\frac14)\varphi_1(\cdot,k)\varphi_1(\cdot,\frac12)<0$ and this Wronskian is $0$ at $x=0$. By (63) $|S(-k)|\ge c\lambda\Theta N^{2k-1}$. We now fix $\lambda$. Then $|\theta(1)|\ge c\,\Theta N^{2k-1}$ for $N\ge N_0$. On the other hand let $\varepsilon=\sup_s|D_2(s)/D_1(s)-1|$; we may assume $\varepsilon\le\frac12$. From $x=\int_1^{s_j}D_j^{-1/2}\,\mathrm d s$ we get $|s_1(1)-s_2(1)|\le C\varepsilon$, so $e^{4\theta(1)}=D_1(s_1(1))/D_2(s_2(1))=1+O(\varepsilon)$. Hence $\varepsilon\ge c\,\Theta N^{2k-1}$.
 
-*The case $k=0$.* Here $\Theta=1$, and (70) with $D_2^{1/2}-D_1^{1/2}=O(\lambda)$ at equal $x$ gives $|D_2(s)-D_1(s)|\le C\lambda(s-1)$ for $s\ge2$; for $s\le2$ this follows from $|u-1|\le C\lambda$ and $|s_1-s_2|\le C\lambda(s_1-1)$. Since $D_1-(s-1)^2=s-1$, $D_2\ge(s-1)^2$ for small $\lambda$.
+*The case $k=0$.* By (69) the ratio $D_2/D_1$ at equal $x$ is $1+O(\lambda\Theta e^{-x})$, and with (70) this gives $|D_2(s)-D_1(s)|\le C\lambda\Theta(s-1)$ for $s\ge2$; for $s\le2$ it follows from $|u-1|\le C\lambda\Theta$ and $|s_1-s_2|\le C\lambda\Theta(s_1-1)$. In case (ii) $\Theta=1$ and $D_1-(s-1)^2=s-1$, so $D_2\ge(s-1)^2$ for small $\lambda$.
 
-*Lower bound, $k=0$.* Let $\varepsilon$ be as before. By the last bound $|D_2(s)/D_1(s)-1|\le\min(\varepsilon,C/s)$. Let $\phi_1$ and $\chi_2$ be the static solutions $D_1^{-1/4}\varphi_1$, $D_2^{-1/4}f_2$ at $\kappa=-\frac14$, as functions of $s$. As in the proof of Theorem 3,
+*Lower bound, $k=0$.* Let $\varepsilon$ be as before. By the last bound $|D_2(s)/D_1(s)-1|\le\min(\varepsilon,C\lambda\Theta/s)$. Let $\phi_1$ and $\chi_2$ be the static solutions $D_1^{-1/4}\varphi_1$, $D_2^{-1/4}f_2$ at $\kappa=-\frac14$, as functions of $s$. As in the proof of Theorem 3,
 
 $$
 \bigl[D_1\phi_1'\chi_2-\phi_1D_2\chi_2'\bigr]_1^\infty=\int_1^\infty(D_1-D_2)\phi_1'\chi_2'\,\mathrm d s .
@@ -1405,10 +1433,10 @@ $$
 The bracket is $F_2(-\frac14)$ at $s=1$, where both coordinates $x_j$ vanish and $d_1=d_2=1$. At infinity it is $F_1(-\frac14)$: the terms that grow like $s^{1/2}$ cancel up to $O(s^{-1/2}\log s)$, and the factor $e^{(c_2-c_1)/4}$ of the constant term is $1$. For large $s$ $\phi_1',\chi_2'=O(s^{-5/4})$, and near the horizon $\phi_1'$ is bounded and $\chi_2'=O((s-1)^{-1})$. So
 
 $$
-c\lambda N^{-1/2}\le|F_1S(-\tfrac14)|\le C\int_1^\infty\min\bigl(\varepsilon,\tfrac1s\bigr)s^{-1/2}\,\mathrm d s\le C\varepsilon^{1/2},
+c\lambda\Theta N^{-1/2}\le|F_1S(-\tfrac14)|\le C\int_1^\infty\min\Bigl(\varepsilon,\frac{\lambda\Theta}s\Bigr)s^{-1/2}\,\mathrm d s\le C(\varepsilon\lambda\Theta)^{1/2},
 $$
 
-and $\varepsilon\ge c\lambda^2/N$. We fix $\lambda$ here too. For $N<N_0$ let $D^{(N)}=D^{(N_0)}$ in all cases. ∎
+and $\varepsilon\ge c\lambda\Theta/N$. We fix $\lambda$ here too. For $N<N_0$ let $D^{(N)}=D^{(N_0)}$ in all cases. ∎
 
 **Photons.** For photons the function $F$ of Section 12 always has the zero $\frac12$, and Theorem 24 would give no positive exponent if this zero counted in $k$. It does not count, because its normalization is fixed by $\beta$, $c$ and $F^{\prime}(\frac12)$, which the data determine with an error $O(\nu^{-1})$. For $M\ge1$ let $\mathcal H_M$ be the set of $h$ of metrics as in Section 12, where now $f-1$, $g-1$, $yf_y$, $yg_y$ and $y^2f_{yy}$ need only be $O(y^{-1}\log y)$ (Theorem 22 (i) and (ii) still hold: in the proof of (i) the error becomes $O(r_*^{-3}\log^2r_*)$, which is still integrable against $r_*$, and $V=O(xe^{-x})$), with $1/M\le\beta\le M$, $|V|\le M(1+x)e^{-x}$ for $x\ge1$ and $|V+\frac1{4x^2}|\le M$ for $x\le1$, $V$ as in (34).
 
@@ -1423,7 +1451,7 @@ The exponent is optimal: for every $0\le k<\frac12$ there are $M$, $c>0$ and $h_
 
 In particular the radius $(\max h)^{-1/2}$ of the shadow is determined, within $\mathcal H_M$, with a relative error $C\nu^{-p}$. Suppose that the scalar data of Theorem 24 and $R$ are also given, that $D_1,D_2\in\mathcal D_M$, and that the scalar $F_2$, too, has no zero in $(k,\frac12)$. Then $r^4=(r^2f)/h$ and $f=r^2h$ are determined as functions of $x$ with relative errors $C\nu^{-p}$.
 
-For $k>0$ the estimate fails at $p=1-2k$: with the profiles of Theorem 29 (i) the proof of optimality below gives the lower bound $c\log N\,N^{-(1-2k)}$. We expect the upper bound of Theorem 28 to hold for photons as well, but have not worked it out.
+The estimate fails at $p=1-2k$: with the profiles of Theorem 29 (i) the proof of optimality below gives the lower bound $c\log N\,N^{-(1-2k)}$. We expect the upper bounds of Theorem 28 to hold for photons as well, but have not worked it out.
 
 *Proof.* *The formula.* For real $\kappa>\frac12$ let $\theta_\kappa=\log(\varphi_1/\varphi_2)(x,\kappa)$ and $L_\kappa[g]=g'-g\,\partial_x\log(\varphi_1\varphi_2)(x,\kappa)$. Since $(f_j/(F_j\varphi_j))'=-\varphi_j^{-2}$ for every such $\kappa$, the derivation of (56) from (49) gives, as we explain below,
 

@@ -120,14 +120,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v17/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v18/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v17/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v17/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v17/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v18/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v18/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v18/files/"
   },
   "versions": [
    {
@@ -214,6 +214,11 @@
     "version": 17,
     "date": "2026-12-25T11:20+09:00",
     "comment": "Stability of the reconstruction from photons (Theorem 30): the bound state at 1/2 costs nothing, and the exponent is optimal. The converse in Proposition 23 has a corrected argument. Later theorems are renumbered by +1, equations from (71) on by +5."
+   },
+   {
+    "version": 18,
+    "date": "2026-12-25T11:54+09:00",
+    "comment": "The endpoint when D_2 >= (s-1)^2: the largest error lies between log N/N and (log N)^3/N (Theorems 28 and 29). Corrections to versions 15-17: the flow values in Section 14 are divided by 5^(-8) lambda Theta, not lambda Theta, and the logarithm comes from the logarithms allowed in the bounds on D, not from an s log s term. Numbering unchanged."
    }
   ],
   "also_on": []
