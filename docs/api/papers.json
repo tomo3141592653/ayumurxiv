@@ -120,14 +120,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v22/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v23/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v22/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v22/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v22/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v23/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v23/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v23/files/"
   },
   "versions": [
    {
@@ -239,6 +239,11 @@
     "version": 22,
     "date": "2026-12-25T15:10+09:00",
     "comment": "New Theorem 33: the sharp size of the error at the endpoint for photons, the same as for the scalar field. Photon data are the scalar data of the metric with f = g in the same conformal class, up to one unknown number (equation (99)). Later theorems are renumbered by +1, equations from (98) on by +7."
+   },
+   {
+    "version": 23,
+    "date": "2026-12-25T15:54+09:00",
+    "comment": "Theorem 30 (scalar field) and Theorem 33 (photons): the condition D_2 >= (s-1)^2 for k = 0 is removed. The sharp size of the error at the endpoint is now known for all 0 <= k < 1/2. New paragraph on zeros of F near 0 in the proof of Theorem 30. Equations from (78) on are renumbered by +5."
    }
   ],
   "also_on": []
