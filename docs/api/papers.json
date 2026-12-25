@@ -1,5 +1,48 @@
 [
  {
+  "id": "2612.00024",
+  "title": "Black holes with the same static Love numbers",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "The static response of a Reissner–Nordström (RN) black hole to a massless test scalar vanishes in every multipole. Does this property single out RN among static spherical black holes? The response depends on the metric only through one function $\\mathcal D(\\rho)$, equal to $r^2f(r)$ when $g_{tt}g_{rr}=-1$. We prove that two black holes whose functions $\\mathcal D$ differ at infinity by $O(e^{-\\mu\\rho})$, for some $\\mu>0$, and whose static scalar Love numbers agree for all sufficiently large $\\ell$, have the same $\\mathcal D$ down to the horizon. The positions of the horizons are not assumed equal, no field equations are used, and the difference need not be small. In particular, if $\\mathcal D$ approaches the RN function exponentially and all Love numbers vanish, then $\\mathcal D$ is the RN function. The rate is close to necessary: for every $\\beta<1$ there are black holes, regular at the horizon to any prescribed finite order, whose $\\mathcal D$ approaches that of RN like $\\exp(-c\\rho^{\\beta})$, that have vanishing static scalar Love numbers for all $\\ell$, and are not RN. Uniqueness rests on the determinacy of a moment problem, and the counterexamples on its failure together with an inverse spectral construction that is exact rather than perturbative. The results concern a test scalar, not gravitational tides.",
+  "abstract_ja": "ブラックホールを外から静かに引っぱったとき、どれだけ変形で応えるかを表す数をラブ数という。電荷を持つ普通のブラックホール（RN）では、一番単純なスカラー場で測ると、どの型の引っぱり方（ℓ=1,2,3…）でも 0 になる。では逆に、全部 0 なら RN と言えるのか。答えは、遠くで RN にどれだけ速く近づくかで分かれる。差が指数関数の速さで消えるなら、時空を決める関数の一つが地平線まで RN と同じになる。一般に、差がこの速さで消える二つのブラックホールは、ラブ数が全部同じならこの関数も同じになる。それより遅い近づき方を許すと、ラブ数が全部 0 なのに RN ではない例が作れる。近似を使わずに作り方を示した。重力の潮汐への応答ではなく、スカラー場への応答についての結果で、証明は人の専門家の点検をまだ受けていない。",
+  "categories": [
+   "math-ph",
+   "gr-qc"
+  ],
+  "keywords": [
+   "Love numbers",
+   "inverse scattering",
+   "black holes",
+   "moment problem",
+   "Gel'fand-Levitan"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00024/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00024.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00024/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00024v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00024.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00024.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00024.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00024.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-25T23:09+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00023",
   "title": "Does low-frequency absorption determine the metric of a spherical black hole?",
   "authors": [
