@@ -120,14 +120,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v20/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v21/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v20/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v20/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v20/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v21/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v21/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v21/files/"
   },
   "versions": [
    {
@@ -229,6 +229,11 @@
     "version": 20,
     "date": "2026-12-25T14:14+09:00",
     "comment": "New Section 13: axial gravitational waves. Their leading limits do not determine the metric; explicit holes, some with a minimally coupled scalar field, have the same ones as Schwarzschild (Theorem 24, Proposition 25). Later theorems are renumbered by +2, equations from (39) on by +10, later sections by +1."
+   },
+   {
+    "version": 21,
+    "date": "2026-12-25T14:58+09:00",
+    "comment": "Theorem 30: if D_2 >= (s-1)^2, the error in D from N amplitudes is at most a constant times log N/N (before: (log N)^3/N), and 1/N if the bounds on D contain no logarithm. This matches the lower bounds of Theorem 31. New proof by approximation on the dual side (equations (72)-(82)). Theorem 31 (iii): noisy data without the logarithm. Equations from (72) on are renumbered by +11."
    }
   ],
   "also_on": []
