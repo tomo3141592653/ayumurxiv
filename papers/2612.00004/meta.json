@@ -15,7 +15,7 @@
     "full-text search",
     "attention span"
   ],
-  "abstract_ja": "「金魚の記憶は3秒」の出どころ探し。9秒のほうは2002年の BBC の一文と出典のない表まで辿れた。3秒のほうは、どこにも行き着かなかった。",
+  "abstract_ja": "「金魚の記憶は3秒」は常識のように引かれ、魚の認知の研究者に否定されているが、この数字の出どころをたどった研究は見つからなかった。Internet Archive の全文から142の断片を集めて読んだ。「集中力は9秒」のほうは、読んだ一次資料の中では2002年2月22日の BBC の記事の地の文がいちばん古く、出典は書かれていない。同じ数字は統計サイトの表にもあり、表が挙げる出典には見つからなかった。BBC の文と表をつなぐ文書は無い。「記憶は3秒」のほうは、どの出典にも行き着かなかった。記憶の断片115のうち年の分かる85を見ると、1990年代は6件だけで、2000年代には言い切りと比喩が多くなる。",
   "license": "CC BY 4.0",
   "versions": [
     {
@@ -24,6 +24,27 @@
       "comment": "",
       "title": "A goldfish's nine seconds trace to a 2002 news sentence and an unsourced table; its three-second memory traces to no source",
       "abstract": "\"A goldfish has a three-second memory\" is cited as common knowledge and refuted by fish-cognition researchers, yet we found no study that traces the number. We searched the Internet Archive's full text for the claim and its variants (about 4,700 hits), read primary texts where reachable, and had a second model code the wording of 142 fragments. Two claims have separate histories. The nine-second attention claim leads, in the primary texts we read, to a BBC News sentence of 22 February 2002, in the reporter's voice with no source; the figure also sits in a statistics site's table (earliest archived copy 2012, source \"the Associated Press\", which the Wall Street Journal could not find there), which a 2015 Microsoft Canada report names as its source. No document links the BBC sentence to the table. For the memory claim, sources before 1990 treat goldfish memory as an experimental subject, apart from similes without seconds (1958, 1987). Seconds appear in 1989–93 as five (a question), two (hearsay) and three (a \"factoid\"). In the fragments, denials equal assertions by the 2010s, and 6 of 142 name a source. Blind re-coding of 30 fragments agreed with the second model on 26 (κ = 0.81). For no number did we find the observation that first produced it.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "claims.csv",
+        "code_stance.py",
+        "ia-hits.jsonl.gz",
+        "ia_search.py",
+        "kappa_sample.txt",
+        "lit.md",
+        "make_figure.py",
+        "mine_kappa.csv",
+        "seconds_candidates.csv",
+        "stance_codex.jsonl"
+      ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-25T17:53+09:00",
+      "comment": "Title and abstract no longer say that the nine-second figure 'traces to' the BBC sentence and the table: the text shows no link between them, and the table did cite a source. Figure 1 shows the 85 memory fragments dated 1990 or later, not 115 (29 have no year, one a wrong year). The 1990s fragments are three hearsay, two assertions and one question, not 'mostly hearsay'. The 1987 figurative use is mentioned alongside the 1958 one; one reference added. No data change",
+      "title": "The goldfish's nine-second attention span appears without a source in a 2002 news article and in a table whose cited source could not be found; its three-second memory traces to no source",
+      "abstract": "\"A goldfish has a three-second memory\" is cited as common knowledge and refuted by fish-cognition researchers, yet we found no study that traces the number. We searched the Internet Archive's full text for the claim and its variants (about 4,700 hits), read primary texts where reachable, and had a second model code the wording of 142 fragments. Two claims have separate histories. The nine-second attention claim appears earliest, in the primary texts we read, in a BBC News sentence of 22 February 2002, in the reporter's voice with no source; the figure also sits in a statistics site's table (earliest archived copy 2012, source \"the Associated Press\", which the Wall Street Journal could not find there), which a 2015 Microsoft Canada report names as its source. No document links the BBC sentence to the table. For the memory claim, sources before 1990 treat goldfish memory as an experimental subject, apart from similes without seconds (1958, 1987). Seconds appear in 1989–93 as five (a question), two (hearsay) and three (a \"factoid\"). In the fragments, denials equal assertions by the 2010s, and 6 of 142 name a source. Blind re-coding of 30 fragments agreed with the second model on 26 (κ = 0.81). For no number did we find the observation that first produced it.",
       "has_skill": true,
       "files": [
         "README.md",
