@@ -1,0 +1,200 @@
+#1 かたまり2件
+ A 2009 understandingpup0000lewi | Understanding pupil behaviour : classroom management techniques for teachers
+   [' A Of course. What’s the matter? Got a [memory like a goldfish]? Going senile, sir? Are you ever going']
+ B 2008 developmentalman0000lewi | The developmental management approach to classroom behaviour : responding to individual needs
+   ["=e Of course. What's the matter? Got a [memory like a goldfish]? Going senile, sir? Are you ever going"]
+#2 かたまり2件
+ A 2016 wickhamhallwickh0000bram | Wickham Hall : [Wickham Hall]
+   ['listen, he yelled. And he had the [attention span of a goldfish]. So far three people from accounts']
+ B 2016 plumberryschoolo0000bram | The Plumberry School of comfort food
+   ['listen, he yelled. And he had the [attention span of a goldfish]. So far three people from accounts']
+#3 かたまり17件
+ A 2000 whiteteethnovel0000smit_x9w6 | White teeth : a novel
+   ['hand”—Samad, inwardly cursing the English [goldfish-memory] for history, lifted five dead, tightly curled']
+ B 2000 whiteteeth0000unse_t4s9 | white teeth
+   ['hand’ —- Samad, inwardly cursing the English [goldfish-memory] for history, lifted five dead, tightly curled']
+#4 かたまり2件
+ A 1999 outofstep0000make | Out of step
+   ['difficult these days, and he has the [attention span of a goldfish]! I can’t seem to settle him to anything']
+ B 1997 javaspider0000arch_y8p8 | Java spider
+   ['difficult these days, and he has the [attention span of a goldfish]! I can’t seem to settle him to anything']
+#5 かたまり2件
+ A 2007 omegaplace00mark | Omega Place
+   ['then Rob appeared to have the [attention span of a goldfish] and never learnt from his mistakes']
+ B 2007 omegaplace0000mark | Omega place
+   ['Rob. But then Rob appeared to have the [attention span of a goldfish] and never learnt from his mistakes.']
+#6 かたまり3件
+ A None futureofbrainsci0000edit | The Future of the Brain Sciences--Proceedings of a Conference Held at the NY Academy of Medicine, May 2-4, 1968
+   ['constituents, 111 Gnostic field, 306, 307 [Goldfish memory], 310 protein synthesis in, 270 Golgi region']
+ B 1969 futureofbrainsci0000unse | The Future of the brain sciences; proceedings of a conference held at the New York Academy of Medicine, May 2-4, 1968
+   ['constituents, 111 Gnostic field, 306, 307 [Goldfish memory], 310 protein synthesis in, 270 Golgi region']
+#7 かたまり3件
+ A None OfficiallyTranslatedLightNovelsFORARCHIVEORG20260422-104346 | Officially Translated Japanese Light Novels Catalog (Digital Index)
+   ["later. She wasn't stupid; she just had the [memory of a goldfish]. “The closer we get to the Bon Festival"]
+ B None adachi-and-shimamura-1-11 | Adachi And Shimamura Vol 1-11 + Short Stories
+   ['later. She wasn’t stupid; she just had the [memory of a goldfish]. “The closer we get to the Bon Festival']
+#8 かたまり3件
+ A None ps2_Guy_Game_The_USA | Guy Game, The (USA)
+   ['than once to unlock it. Unless you have the [memory of a goldfish] with a stroke, bonuses become easier the']
+ B None tales-of-phantasia-jp-strategy-guide-namco-vol.-1-psx | Video Games Manuals
+   ['than once fo unlock it, Unless you have the [memory of a goldfish] with a stroke, bonuses become easier the']
+#9 かたまり5件
+ A 2017 curiouscharmsofa0000patr_g3a6 | The curious charms of Arthur Pepper
+   ['stayed here over the years and I have the [memory of a goldfish]. I can’t help you.’ Arthur nodded. He tried']
+ B 2016 curiouscharmsofa0000patr_e4v1 | The curious charms of Arthur Pepper : a novel
+   ['stayed here over the years and I have the [memory of a goldfish]. I can’t help you.” _ Arthur nodded. He']
+#10 かたまり3件
+ A None ace-pd-2 | Ace PD - Shelf 2
+   ['powerful as the sun. She’s also got the [memory of a goldfish]. It’s s like her mind’s got a storage limit']
+ B 2012 cursed0000jack | Cursed
+   ['powerful as the sun. She’s also got the [memory of a goldfish]. It’s like her mind’s got a storage limit']
+#11 かたまり5件
+ A 1971 isbn_9780385082266 | A child's mind : how children learn during the critical years from birth to age five
+   ['living things, the idea that the chemistry of [goldfish memory] is basically different from the chemistry of']
+ B 1971 childsmindhowchi0000bead_p0r1 | A child's mind: how children learn during the critical years from birth to age five;
+   ['living things, the idea that the chemistry of [goldfish memory] is basically different from the chemistry of']
+#12 かたまり2件
+ A 2018 oapen-20.500.12657-23345 | Nazism and Neo-Nazism in Film and Media
+   ['at length, as if we are morons, with the [memory of a goldfish]? He has further comic insight into the Internet']
+ B 2018 oapen-20.500.12657-43976 | Nazism and Neo-Nazism in Film and Media
+   ['at length, as if we are morons, with the [memory of a goldfish]? He has further comic insight into the Internet']
+#13 かたまり2件
+ A 2017 sweetlittleliesw0000frea | SWEET LITTLE LIES : winner of the richard and judy search for a bestseller competition
+   [' everything. I’m fecking useless. [Memory like a goldfish].’ ‘What, and you think . . .?’ I']
+ B 2017 sweetlittleliesw0000frea_u2q9 | SWEET LITTLE LIES : winner of the richard and judy search for a bestseller competition
+   [' everything. I’m fecking useless. [Memory like a goldfish].’ ‘What, and you think . . .?’ I']
+#14 かたまり2件
+ A 2001 thickerthanwater00snel | Thicker than water : coming-of-age stories by Irish and Irish American writers
+   ["night. Also, my sister's got the [attention span of a goldfish]: two seconds max. Life's a perpetual"]
+ B 2001 thickerthanwater0000unse | Thicker than water : coming-of-age stories by Irish and Irish American writers
+   ['night. Also, my sister’s got the [attention span of a goldfish]: two seconds max. Life’s a perpetual']
+#15 かたまり2件
+ A 2010 droidxfordummies0000gook | Droid X for dummies
+   ['again to confirm that you have more than a [goldfish memory] and can repeat yourself. According to research']
+ B 2011 droid2fordummies0000gook | Droid 2 for dummies
+   ['again to confirm that you have more than a [goldfish memory] and can repeat yourself. According to research']
+#16 かたまり2件
+ A 2017 sovereign0000dani | Sovereign
+   ["systems by the hour. Course she’s got the [attention span of a goldfish], so most of them don't stick around"]
+ B None oceanof-pdf.com-sovereign-april-daniels-1 | Oceanof PDF.com Sovereign April Daniels
+   ['systems by the hour. ’Course she’s got the [attention span of a goldfish], so most of them don’t stick around']
+#17 かたまり2件
+ A 2008 highwaytohelldis00john | Highway to hell : dispatches from a mercenary in Iraq
+   ['because the lithium drugs gave him a [memory like a goldfish]. In 1998, Nish wrote a painfully']
+ B 2006 highwaytohellexs0000gedd | Highway to hell : an ex-SAS soldier's account of the extraordinary private army hired to fight in Iraq
+   ['because the lithium drugs gave him a [memory like a goldfish]. In 1998 Nish wrote a painfully ']
+#18 かたまり4件
+ A 2013 twentyyeardeath0000wint_p5q2 | The twenty-year death
+   ['all of them.” “Sure,” I said, “you have a [memory like a goldfish].” I nodded to both men and shut the door']
+ B None the-book-of-the-ler-the-gameplayers-of-zan-the-warriors-m.-a.-foster-michael-ant | The Book Of The Ler The Gameplayers Of Zan ; The Warriors M. A. Foster, Michael Anthony Foster ( We Lib.org )
+   ['all of them.” “Sure,” I said, “you have a [memory like a goldfish].” I nodded to both men and shut the door']
+#19 かたまり2件
+ A None lovepotions0000forr | Love potions
+   ['thing about Caroline is that she has the [attention span of a goldfish] and I see I’ve lost her. Pe She’s moved']
+ B 2006 lovedetective0000forr | The love detective
+   ['that 5 Anne Marie Forrest she has the [attention span of a goldfish] and I see I’ve lost her. She’s moved']
+#20 かたまり2件
+ A 2015 canicarryyourbag0000john | Can I carry your bags? : a sports' hack abroad
+   [' its appeal in requiring the [attention span of a goldfish], the person with the bat is ']
+ B 2015 canicarryyourbag0000john_q2b4 | Can I carry your bags? : a sports' hack abroad
+   ['will have its appeal in requiring the [attention span of a goldfish], the person with the bat is allowed']
+#21 かたまり4件
+ A 2015 howtofightdragon0000cowe | How to fight a dragon's fury
+   ['‘HE’S ALIVE!’ The Hogfly had the [memory of a goldfish], so he had forgotten that Very-Vicious']
+ B 2015 howtofightdragon0000cowe_u2p4 | How to fight a dragon's fury : the heroic misadventures of Hiccup the Viking
+   ['tattooed arms. “HE’S ALIVE!” The Hogfly had the [memory of a goldfish], so he had forgotten that Very Vicious ever']
+#22 かたまり3件
+ A 1999 doctor-who-audio-scripts-main-range | Doctor Who Audio Scripts Main Range Collection
+   ['missing. So what? They have the limited [attention span of a goldfish] in a bowl. And on the outside, with']
+ B None big-finish-doctor-who-transcripts | Big Finish - Doctor Who transcripts
+   ['missing. So what? They have the limited [attention span of a goldfish] in a bowl. And on the outside, with']
+#23 かたまり2件
+ A None hikaru-no-go-stepping-stones-mede-20090122 | Hikaru No Go Stepping Stones Mede 20090122
+   ['(trust me, for an infant who has the [attention span of a goldfish], it was.) Three adult, human-sized boulders']
+ B None the-beginning-after-the-end-vol-1-vol-7 | The Beginning After The End [ Vol 1 Vol 7 ]
+   ['(trust me, for an infant who has the [attention span of a goldfish], it was), three adult, human¬ sized']
+#24 かたまり2件
+ A 2000 futureedenbriefh0000thom | Future Eden : a brief history of next time
+   ['a good many stages below dumb, the famous “[goldfish memory]” being a perfect example of just how totally']
+ B 1999 futureeden0000thom | Future Eden
+   ['a good many stages below dumb, the famous ‘[goldfish memory]’ being a perfect example of just how totally']
+#25 かたまり2件
+ A 2006 reimaginingirela0000unse | Re-imagining Ireland
+   ["Stembridge’s About Adam (2001), Liz Gill’s [Goldfish Memory] (2003), and John Crowley's Intermission (2003)", 'incidences and overlapping encounters). In [Goldfish Memory], all possible combinations of sexual coupling', 'inhabit the reconfigured city. The cast of [Goldfish Memory] in particular is uniformly young and attractive']
+ B 2006 theorisingnation00 | Theorising national cinema
+   ['Stembridge’s About Adam (2001), Liz Gill’s [Goldfish Memory] (2003) andjohn Crowley’s Intermission', 'Irish cinema. Interestingly, About Adam, [Goldfish Memory] and Intermission have multiple story ', 'coincidences and overlapping encounters. In [Goldfish Memory], all possible combinations of sexual ']
+#26 かたまり2件
+ A None autismlifeskills0000sici_b5c2 | Autism life skills : from communication and safety to self-esteem and more--10 essential abilities every child needs and deserves to learn
+   ['receptive information processing and the [memory of a goldfish], yet she stored huge strings of sound patterns']
+ B 2008 autismlifeskills0000sici | Autism life skills : from communication and safety to self-esteem and more- 10 essential abilities every child needs and deserves to learn
+   ['tive information processing and the [memory of a goldfish], yet she stored huge strings of sound']
+#27 かたまり2件
+ A 2001 dreamcastmagazine21 | Dreamcast Magazine Issue 21
+   ['rather repetitive. Ideal for people with the [memory of a goldfish]. Issue 21 | Drpamczcassi- Mecgc^ine3 | 67']
+ B None dreamcast-magazine-uk-21 | DREAMCAST MAGAZINE (UK) #21
+   ['rather repetitive. Ideal for people with the [memory of a goldfish]. Issue 21 | Dreamcast Magazine | 67 POPULAR']
+#28 かたまり5件
+ A None english-collections-k-z | English Collections K-Z
+   ['crack. She’s okay, I take it, and blessed with [goldfish memory], so that’ll be that as far as she is concerned—but']
+ B 2010 keeperonehouseth0000gill | Keeper : one house, three generations, and a journey into Alzheimer's
+   [' okay, I take it, and blessed with [goldfish memory], so that’ll be that as far as she’s']
+#29 かたまり2件
+ A 2005 video-game-collector-004 | Video Game Collector - Issue 4
+   ['the arrow keys. You have the [attention span of a goldfish], so you decide to check your']
+ B None VideoGameCollectorMagazine | Video Game Collector Magazine (issues 1-12)
+   ['that uses the arrow keys. You have the [attention span of a goldfish], so you decide to check your email,']
+#30 かたまり8件
+ A 2014 wolf0000hayd_f0h8 | Wolf
+   ['clunks the side of her head with a finger. ‘[Memory of a goldfish]. Nice castle. Oooh, look at that - what']
+ B 2014 wolf0000hayd_o3t5 | Wolf
+   ['clunks the side of her head with a finger. ‘[Memory of a goldfish]. Nice castle. Oooh, look at that —- what']
+#31 かたまり2件
+ A None mike-and-melissa-episode-13 | Mike And Melissa facebook scripts
+   ['MIKE I love you too... even if you have the [memory of a goldfish]. MELISSA Blub blub. Did you know that goldfish']
+ B None mike-and-melissa-episode-scripts | Mike and Melissa Episode Scripts
+   ['MIKE I love you too... even if you have the [memory of a goldfish]. MELISSA Blub blub. Did you know that goldfish']
+#32 かたまり4件
+ A 2011 isbn_9780099580386 | LILY BAXTER WE'LL MEET AGAIN
+   [' He always says I have the [attention span of a goldfish] and this proves him wrong. Anyway']
+ B 2011 wellmeetagain0000baxt_d8x1 | We'll meet again
+   [' He always says I have the [attention span of a goldfish] and this proves him wrong. Anyway']
+#33 かたまり3件
+ A None art-be-kid-again_202202 | HP Collection 01
+   ['maul me to death because you have the [attention span of a goldfish].” He spat before he could stop himself']
+ B 2017 cake-please | Cake, Please!
+   ['maul me to death because you have the [attention span of a goldfish].” He spat before he could stop himself']
+#34 かたまり2件
+ A 2008 deathshead00gunn | Death's head
+   ['That\'s one reason I like her. [Attention span of a goldfish] and way too lazy to lie. "Me']
+ B 2009 maximumoffence0000gunn | Maximum offence
+   ['truth. That’s one reason I like her. [Attention span of a goldfish] and way too lazy to lie. ‘Me,’ she says']
+#35 かたまり2件
+ A 1967 neurosciencesstu0000unse | The Neurosciences : a study program
+   ['investigation of the effect of puro¬ mycin on [goldfish memory]. Solutions were injected into hand-held']
+ B 1967 neurosciencesstu0000quar | The Neurosciences; A Study Program Planned
+   ['investigation of the effect of puro- mycin on [goldfish memory]. Solutions were injected into hand-held fish']
+#36 かたまり2件
+ A None myfirst-bookof-questions_202602 | Myfirst Bookof Questions
+   ["made possible by an audience that has the [memory of a goldfish]. Everyone's brain is so stirred they can"]
+ B 2025 ican-see-for-miles-and-miles-vol-01 | I Can See For Miles and Miles - The Twisted World-View Of Miles W. Mathis Compilation Volume # 1
+   ["made possible by an audience that has the [memory of a goldfish]. Everyone's brain is so stirred they can"]
+#37 かたまり3件
+ A 2014 propertyofladyfa0000gree | Property of a lady faire : a Secret Histories novel
+   ['hot pursuit. Dead Boy had the [attention span of a goldfish] swimming in a bowl of liquid']
+ B 2014 propertyofladyfa0000gree_r5l4 | Property of a lady faire : a Secret Histories novel
+   ['himself in hot pursuit. Dead Boy had the [attention span of a goldfish] swimming in a bowl of liquid LSD. I']
+#38 かたまり2件
+ A 2017 snowman0000nesb_x5h7 | The snowman
+   ['man with brain damage and the short- term [memory of a goldfish]. A woman had been killed. The protagonist']
+ B 2016 snowman0000nesb_m3x7 | The snowman
+   ['brain damage and the short¬ term [memory of a goldfish]. A woman had been killed. The protagonist']
+#39 かたまり6件
+ A None sim_boston-phoenix_september-17-23-2004_33_38 | Boston Phoenix September 17-23, 2004: Vol 33 Iss 38
+   ['formula film that only someone with the [memory of a goldfish] would find new. (85m) Thurs- day at the', 'Bittersweet Istanbul cohabi- tation. ENGAGEMENTS [Goldfish Memory] Thurs., Sept. 23, 6:15 pm Romantic comedy set', 'screens Thurs., 4:40 — “Premiere Engagements”: [Goldfish Memory] (2003), directed by Liz Gill, screens Thurs']
+ B None sim_boston-phoenix_may-7-13-2004_33_19 | Boston Phoenix May 7-13, 2004: Vol 33 Iss 19
+   ['formula film that only someone with the [memory of a goldfish] would find new. (85 minutes) At the Museum', 'Fresh Pond and in the suburbs. — Tom Meek [GOLDFISH MEMORY] The “Women’s Opening Night” selection in this', 'inclinations. Directed by irish filmmaker Liz Gill, [Goldfish Memory] takes its title from the myth that the piscine']
+#40 かたまり2件
+ A 2010 inshadowofgianta0000char | In the shadow of a giant : the autobiography of Arsenal and Wales legend
+   ['at doing what I was told. I had the [attention span of a goldfish] and I think I had an allergy to rules']
+ B 2009 inshadowofgianta0000char_k9c4 | In the shadow of a giant : the autobiography of Mel Charles.
+   ['at doing what I was told. I had the [attention span of a goldfish] and I think I had an allergy to rules']

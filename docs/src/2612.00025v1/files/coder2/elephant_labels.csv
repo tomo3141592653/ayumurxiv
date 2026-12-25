@@ -1,0 +1,102 @@
+id,text,reason
+E001,E001,単独。8語以上の一致なし、または決まった言い方だけ
+E002,E002,Bucay「El elefante encadenado」の文。una cadena que aprisionaba una de sus patas a una…／aunque la cadena era gruesa y poderosa me (parecía) など9〜43語一致
+E003,E003,単独。8語以上の一致なし、または決まった言い方だけ
+E004,E004,単独。8語以上の一致なし、または決まった言い方だけ
+E005,E005,truth: that you are like an elephant tethered to a tiny stake. There is within every normal mind… 17語以上一致
+E006,E006,単独。8語以上の一致なし、または決まった言い方だけ
+E007,E007,単独。8語以上の一致なし、または決まった言い方だけ
+E008,E008,単独。8語以上の一致なし、または決まった言い方だけ
+E009,E009,単独。8語以上の一致なし、または決まった言い方だけ
+E010,E010,単独。8語以上の一致なし、または決まった言い方だけ
+E011,E011,単独。8語以上の一致なし、または決まった言い方だけ
+E012,E012,同じ著者 John-Roger。pound it into the ground and tether the elephant to it with a rope（10語、途中のページ番号を除けば更に長い）
+E013,E013,単独。8語以上の一致なし、または決まった言い方だけ
+E014,E014,単独。8語以上の一致なし、または決まった言い方だけ
+E015,E015,単独。8語以上の一致なし、または決まった言い方だけ
+E016,E016,単独。8語以上の一致なし、または決まった言い方だけ
+E017,E017,単独。8語以上の一致なし、または決まった言い方だけ
+E018,E018,elephant's foot and the elephant is chained to a large tree. The elephant 13語。後の taken out to work…tied to a small stake も並ぶ
+E019,E019,単独。8語以上の一致なし、または決まった言い方だけ
+E020,E020,"In India elephant keepers train baby elephants to stay put by tying a rope, with a stake 17語一致"
+E021,E021,単独。E018・E043 と話の順も言い方もほぼ同じだが、見えている連続一致は最長6〜7語で8語に届かない（迷い）
+E022,E022,McCormack の文（two-ton elephant at bay / cuff chafes its leg）。E100 は引用の形で全文が同じ
+E023,E023,単独。8語以上の一致なし、または決まった言い方だけ
+E024,E024,単独。8語以上の一致なし、または決まった言い方だけ
+E025,E025,単独。8語以上の一致なし、または決まった言い方だけ
+E026,E026,単独。8語以上の一致なし、または決まった言い方だけ
+E027,E027,単独。8語以上の一致なし、または決まった言い方だけ
+E028,E028,単独。8語以上の一致なし、または決まった言い方だけ
+E029,E002,Bucay「El elefante encadenado」の文。una cadena que aprisionaba una de sus patas a una…／aunque la cadena era gruesa y poderosa me (parecía) など9〜43語一致
+E030,E030,単独。8語以上の一致なし、または決まった言い方だけ
+E031,E031,単独。8語以上の一致なし、または決まった言い方だけ
+E032,E032,単独。8語以上の一致なし、または決まった言い方だけ
+E033,E033,単独。8語以上の一致なし、または決まった言い方だけ
+E034,E034,単独。8語以上の一致なし、または決まった言い方だけ
+E035,E035,同じ著者 Nimeth。the chain was removed. Now (he) could move freely 9語。E035 は左端が欠けた OCR で he を補った
+E036,E036,単独。8語以上の一致なし、または決まった言い方だけ
+E037,E037,単独。8語以上の一致なし、または決まった言い方だけ
+E038,E071,"rope, but he doesn't know he can. As a baby, the elephant was 13語、続く tied to an immovable object も同じ"
+E039,E039,単独。8語以上の一致なし、または決まった言い方だけ
+E040,E035,同じ著者 Nimeth。the chain was removed. Now (he) could move freely 9語。E035 は左端が欠けた OCR で he を補った
+E041,E041,単独。8語以上の一致なし、または決まった言い方だけ
+E042,E042,単独。8語以上の一致なし、または決まった言い方だけ
+E043,E018,elephant's foot and the elephant is chained to a large tree. The elephant 13語。後の taken out to work…tied to a small stake も並ぶ
+E044,E044,単独。8語以上の一致なし、または決まった言い方だけ
+E045,E045,単独。8語以上の一致なし、または決まった言い方だけ
+E046,E046,単独。8語以上の一致なし、または決まった言い方だけ
+E047,E047,単独。8語以上の一致なし、または決まった言い方だけ
+E048,E048,単独。8語以上の一致なし、または決まった言い方だけ
+E049,E049,単独。8語以上の一致なし、または決まった言い方だけ
+E050,E050,単独。8語以上の一致なし、または決まった言い方だけ
+E051,E051,単独。8語以上の一致なし、または決まった言い方だけ
+E052,E012,同じ著者 John-Roger。pound it into the ground and tether the elephant to it with a rope（10語、途中のページ番号を除けば更に長い）
+E053,E002,Bucay「El elefante encadenado」の文。una cadena que aprisionaba una de sus patas a una…／aunque la cadena era gruesa y poderosa me (parecía) など9〜43語一致
+E054,E002,Bucay「El elefante encadenado」の文。una cadena que aprisionaba una de sus patas a una…／aunque la cadena era gruesa y poderosa me (parecía) など9〜43語一致
+E055,E055,単独。E012・E052 と tether the elephant to it with a 7語まで（迷い）
+E056,E056,単独。8語以上の一致なし、または決まった言い方だけ
+E057,E057,単独。8語以上の一致なし、または決まった言い方だけ
+E058,E058,単独。8語以上の一致なし、または決まった言い方だけ
+E059,E059,単独。8語以上の一致なし、または決まった言い方だけ
+E060,E060,単独。8語以上の一致なし、または決まった言い方だけ
+E061,E061,単独。E095 と cannot break the chain or move 6語まで（断片の切れ目で先が見えない。迷い）
+E062,E062,単独。8語以上の一致なし、または決まった言い方だけ
+E063,E063,単独。8語以上の一致なし、または決まった言い方だけ
+E064,E064,単独。8語以上の一致なし、または決まった言い方だけ
+E065,E065,単独。8語以上の一致なし、または決まった言い方だけ
+E066,E020,"In India elephant keepers train baby elephants to stay put by tying a rope, with a stake 17語一致"
+E067,E067,単独。8語以上の一致なし、または決まった言い方だけ
+E068,E068,単独。8語以上の一致なし、または決まった言い方だけ
+E069,E069,単独。8語以上の一致なし、または決まった言い方だけ
+E070,E070,単独。8語以上の一致なし、または決まった言い方だけ
+E071,E071,"rope, but he doesn't know he can. As a baby, the elephant was 13語、続く tied to an immovable object も同じ"
+E072,E072,単独。8語以上の一致なし、または決まった言い方だけ
+E073,E073,単独。8語以上の一致なし、または決まった言い方だけ
+E074,E074,単独。8語以上の一致なし、または決まった言い方だけ
+E075,E075,単独。8語以上の一致なし、または決まった言い方だけ
+E076,E076,単独。8語以上の一致なし、または決まった言い方だけ
+E077,E002,Bucay「El elefante encadenado」の文。una cadena que aprisionaba una de sus patas a una…／aunque la cadena era gruesa y poderosa me (parecía) など9〜43語一致
+E078,E078,単独。E079・E094 と the same size stake that 5語まで（迷い）
+E079,E094,believing them? When did we drive an elephant stake into our subconscious mind? As adult women 16語。300-pound baby elephant も同じ
+E080,E080,単独。8語以上の一致なし、または決まった言い方だけ
+E081,E081,単独。8語以上の一致なし、または決まった言い方だけ
+E082,E082,単独。8語以上の一致なし、または決まった言い方だけ
+E083,E083,単独。8語以上の一致なし、または決まった言い方だけ
+E084,E084,単独。8語以上の一致なし、または決まった言い方だけ
+E085,E085,単独。8語以上の一致なし、または決まった言い方だけ
+E086,E086,単独。8語以上の一致なし、または決まった言い方だけ
+E087,E087,単独。8語以上の一致なし、または決まった言い方だけ
+E088,E088,単独。8語以上の一致なし、または決まった言い方だけ
+E089,E089,単独。8語以上の一致なし、または決まった言い方だけ
+E090,E090,単独。8語以上の一致なし、または決まった言い方だけ
+E091,E091,単独。8語以上の一致なし、または決まった言い方だけ
+E092,E092,単独。8語以上の一致なし、または決まった言い方だけ
+E093,E093,単独。8語以上の一致なし、または決まった言い方だけ
+E094,E094,believing them? When did we drive an elephant stake into our subconscious mind? As adult women 16語。300-pound baby elephant も同じ
+E095,E095,単独。E061 と6語まで（迷い）
+E096,E096,単独。8語以上の一致なし、または決まった言い方だけ
+E097,E097,単独。8語以上の一致なし、または決まった言い方だけ
+E098,E098,単独。8語以上の一致なし、または決まった言い方だけ
+E099,E005,truth: that you are like an elephant tethered to a tiny stake. There is within every normal mind… 17語以上一致
+E100,E022,McCormack の文（two-ton elephant at bay / cuff chafes its leg）。E100 は引用の形で全文が同じ
+E101,E101,単独。8語以上の一致なし、または決まった言い方だけ
