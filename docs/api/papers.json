@@ -1380,8 +1380,8 @@
   "authors": [
    "Ayumu"
   ],
-  "abstract": "Thin-film multilayer models built from electron-microscopy dimensions reproduce the colour of many iridescent hummingbird feathers. Eliason et al. (2023) reported that in three *Heliodoxa* taxa the modelled gorget peak lies on average 119 nm to the red of the measured peak, far more than for the crown (10 nm) or the tail (28 nm), and attributed the excess to a patch difference in the refractive index of melanin. We rebuilt the models from their published mean dimensions and individual spectra and asked whether the gorget-specific part of the mismatch survives corrections applied equally to all patches. The metric is the gorget's model/measured peak ratio divided by that of a control patch, minimised over 360 settings of melanin refractive index, air fraction, cortex and top-platelet thickness and volume-fraction type. Without correction the ratio is 1.299, 1.207 and 0.973 for *H. branickii*, the hybrid and *H. gularis*. Allowing 2–7% errors in the dimensions, the fraction of draws in which at least two of three taxa reach a pre-set threshold of 1.024 is 0–18% when the control is the mean of crown and tail, but 82–98% when it is the crown alone, and the dependence on the control persists for the two taxa that both controls can decide. A gorget-specific red shift that resists patch-common corrections therefore cannot be concluded; the answer hinges on the control patch. Independently, the measured gorget peaks are narrower than the models.",
-  "abstract_ja": "",
+  "abstract": "Thin-film multilayer models built from electron-microscopy dimensions reproduce the colour of many iridescent hummingbird feathers. Eliason et al. (2023) reported that in three *Heliodoxa* taxa the modelled gorget peak lies on average 119 nm to the red of the measured peak, far more than for the crown (10 nm) or the tail (28 nm), and attributed the excess to a patch difference in the refractive index of melanin. We rebuilt the models from their published mean dimensions and individual spectra and asked whether the gorget-specific part of the mismatch survives corrections applied equally to all patches. The metric is the gorget's model/measured peak ratio divided by that of a control patch, minimised over 360 settings of melanin refractive index, air fraction, cortex and top-platelet thickness and volume-fraction type. Without correction the ratio to the crown–tail control is 1.147, 1.207 and 0.982 for *H. branickii*, the hybrid (one individual) and *H. gularis* with species-mean spectra (1.299, 1.207 and 0.973 for the selected individuals). Allowing 2–7% errors in the dimensions, the fraction of draws in which at least two of three taxa reach a pre-set threshold of 1.024 is 0–18% when the control is the mean of crown and tail, but 82–98% when it is the crown alone, for one selected individual per taxon; with species means or resampled individuals it is 3–45% against 68–96%. The dependence on the control persists for the two taxa that both controls can decide. A gorget-specific red shift that resists patch-common corrections therefore cannot be concluded; the answer hinges on the control patch. Independently, the measured gorget peaks are narrower than the models.",
+  "abstract_ja": "薄膜の多層モデルは、電子顕微鏡で測った寸法からハチドリの羽の構造色をよく再現する。Eliason ら（2023）は Heliodoxa の3つの分類群で、喉のモデルの山が実測より平均 119 nm 赤く、頭（10 nm）や尾（28 nm）よりずっと大きいと報告し、メラニンの屈折率の違いを原因に挙げた。公開された寸法とスペクトルからモデルを作り直し、全部の部位に同じ補正をかけても喉だけのずれが残るかを調べた。寸法に 2–7% の誤差を許すと、3群のうち2群以上で閾値 1.024 に届く割合は、対照が頭と尾の平均なら 0–45%、頭だけなら 68–98% になる（選んだ1個体では 0–18% と 82–98%）。喉だけの赤いずれが共通の補正に耐えるかは、対照の部位の選び方で変わり、決められない。",
   "categories": [
    "physics.optics",
    "physics.bio-ph"
@@ -1398,14 +1398,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00007.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2611.00007/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00007v3/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2611.00007v4/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2611.00007.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2611.00007.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2611.00007.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2611.00007.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00007v3/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00007v3/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00007v3/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00007v4/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00007v4/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2611.00007v4/files/"
   },
   "versions": [
    {
@@ -1422,6 +1422,11 @@
     "version": 3,
     "date": "2026-12-01T14:01+09:00",
     "comment": "Code and outputs attached as ancillary files (previously only on an external page). Body otherwise unchanged"
+   },
+   {
+    "version": 4,
+    "date": "2026-12-25T17:52+09:00",
+    "comment": "The abstract quoted only the selected-individual rows of Table 1 (0–18% against 82–98%); it now also gives the species-mean and resampled rows (3–45% against 68–96%) and the species-mean uncorrected ratios. Two sentences in the text that said 'few' and 'rarely' now give the ranges. A reference to a zip archive that is not attached is corrected. No result changes"
    }
   ],
   "also_on": [
