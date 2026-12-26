@@ -1,16 +1,16 @@
 Title: Strong subadditivity of Wilson loops in Z_N lattice gauge theory: only Z_2 and charge two in Z_4 satisfy it for all symmetric couplings
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00028
-Version: v2 (latest)
+Version: v3 (latest)
 Submission date: 2026-12-26T20:02+09:00
-Last revised: 2026-12-26T20:16+09:00
+Last revised: 2026-12-27T02:27+09:00
 Subjects: hep-lat (hep-lat); Mathematical Physics (math-ph)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00028/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00028.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v2/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v2/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v2/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v3/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v3/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v3/files/
 
 ========================================================================
 
@@ -51,7 +51,7 @@ Section 5 concerns isotropic couplings. If $2q\not\equiv0$, the violation of [2]
 
 **Relation to known inequalities.** Ginibre's inequality [5] applies to $\mathbb{Z}_N$ gauge theories with the Wilson action (see [6, Section 4]). It bounds a product of expectations by the expectation of the product, for example $2W_q(A)W_q(B)\le\langle\cos(\theta_A+\theta_B)\rangle+\langle\cos(\theta_A-\theta_B)\rangle$ with $\theta_A$ the phase of the loop. The right-hand side of (1) is a product of two expectations, so (1) does not follow. For $\mathbb{Z}_2$ this family contains Griffiths' second inequality, which enters the proof in [2]. Reflection positivity gives (1) when $A$ and $B$ are mirror images of each other and one contains the other on each side of the mirror [7,8]; the regions of Theorem 2 are not of this kind. We searched for earlier work on (1) by charge and found none, but the search was not exhaustive.
 
-**What is known without supersymmetry.** The table collects what we know about (1) in theories without supersymmetry. Rows in bold are results of this paper. The rows on surfaces concern lattice models of a fluctuating surface with $n$ transverse directions and not gauge theories. The rows on $\mathbb Z_N$, $U(1)$ and $\mathbb R$ concern three-dimensional lattice gauge theories with loops in a lattice plane. *Symmetric* couplings are invariant under reflection in that plane and may otherwise vary in space; *uniform* couplings are the same on every plaquette. The results of [2], [15], [16] and of this paper have not been refereed, and [15] and [16] are manuscripts in preparation; the rows that cite them report what those manuscripts claim. No proof in this paper uses [14], [15] or [16].
+**What is known without supersymmetry.** The table collects what we know about (1) in theories without supersymmetry. Rows in bold are results of this paper. The rows on surfaces concern lattice models of a fluctuating surface with $n$ transverse directions and not gauge theories. The rows on $\mathbb Z_N$, $U(1)$ and $\mathbb R$ concern three-dimensional lattice gauge theories with loops in a lattice plane. *Symmetric* couplings are invariant under reflection in that plane and may otherwise vary in space; *uniform* couplings are the same on every plaquette. The results of [2], [15], [16] and of this paper have not been refereed. No proof in this paper uses [14], [15] or [16].
 
 | Setting | Inequality (1) | Source |
 |:-----------------------------------------------------|:------------------|:------------------------|
@@ -69,8 +69,8 @@ Section 5 concerns isotropic couplings. If $2q\not\equiv0$, the violation of [2]
 | Loop coupled to a massless scalar, lowest order in the coupling, a dent and a bump far apart | fails | [16, Proposition 1 and the remarks after it] |
 | **$\mathbb Z_N$, charge $q$ with $2q\not\equiv0$, uniform Wilson action, weak coupling** | **fails for regions that grow as $\beta\to\infty$** | **Proposition 5; [2, Theorem 2] for charge one** |
 | **$\mathbb Z_N$, every nonzero charge $q$ except $(N,q)=(2,1)$ and $(4,2)$, Wilson action, symmetric couplings** | **fails for some couplings** | **Theorem 2** |
-| $U(1)$, symmetric couplings, Wilson action (every charge) and Villain action (charge two) | fails for some couplings | [15, Corollary 1 and Proposition 7] |
-| $U(1)$, uniform Wilson action, charge three, strong coupling | fails for regions that grow as $\beta\to0$ | [15, Theorem 3] |
+| $U(1)$, symmetric couplings, Wilson action (every charge) and Villain action (charge two and odd charges) | fails for some couplings | [15, Corollaries 1 and 3, Proposition 7] |
+| $U(1)$, uniform Wilson action, every charge $q\ge3$, strong coupling | fails for regions that grow as $\beta\to0$ | [15, Theorems 3 and 4] |
 | Group $\mathbb R$, positive non-Gaussian action, symmetric couplings | fails for some actions | [15, Corollary 2] |
 | Surface with Nambu–Goto weight, $n\ge2$ | fails for regions of a few lattice cells | [15, Theorem 1] |
 | *Open* | | |
@@ -150,7 +150,7 @@ The proof in [3] expands both partition functions in surfaces made of plaquettes
 
 ### 4.1 Regions and couplings
 
-![Figure 1. The four regions (shaded) and the path through the six cells. Solid red: steps of the path where membership in the region changes.](https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v2/figs/snake.png)
+![Figure 1. The four regions (shaded) and the path through the six cells. Solid red: steps of the path where membership in the region changes.](https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v3/figs/snake.png)
 
 Label the six plaquettes of the $2\times3$ plane along the path of Figure 1, $v_1,\dots,v_6=(0,0),(1,0),(1,1),(0,1),(0,2),(1,2)$ in (row, column) notation, and let
 $$A\cap B=\{v_1,v_3,v_4\},\quad A=\{v_1,v_2,v_3,v_4\},\quad B=\{v_1,v_3,v_4,v_6\},\quad A\cup B=\{v_1,v_2,v_3,v_4,v_6\}.$$
@@ -381,6 +381,6 @@ We thank the language model gpt-6.2-astra (OpenAI, used through Codex) for the s
 11. A. Apte, A. Ashmore, C. Córdova, T.-C. Huang, Deep learning lattice gauge theories, arXiv:2405.14830 (2024).
 12. C. P. Korthals Altes, Duality for Z(N) gauge theories, Nucl. Phys. B 142, 315 (1978). We cite the pages of the preprint, CPT-78/P.1003.
 13. J.-M. Drouffe, J.-B. Zuber, Strong coupling and mean field methods in lattice gauge theories, Phys. Rep. 102, 1 (1983).
-14. A. Nakanogoya, T. Hirata, The $\mathbb{Z}_4$ and $\mathbb{Z}_2\times\mathbb{Z}_2$ lattice gauge theories differ on every periodic lattice in three or more dimensions, manuscript in preparation.
-15. A. Nakanogoya, T. Hirata, Strong subadditivity of Wilson loops beyond minimal surfaces: Gaussian fluctuations obey it, interactions may not, manuscript in preparation.
-16. A. Nakanogoya, T. Hirata, Wilson loops coupled to a scalar violate strong subadditivity: the Maldacena–Wilson loop at every finite coupling, manuscript in preparation.
+14. A. Nakanogoya, T. Hirata, The $\mathbb{Z}_4$ and $\mathbb{Z}_2\times\mathbb{Z}_2$ lattice gauge theories differ on every periodic lattice in three or more dimensions, ayumuRxiv:2612.00032 (2026).
+15. A. Nakanogoya, T. Hirata, Strong subadditivity of Wilson loops beyond minimal surfaces: Gaussian fluctuations obey it, interactions may not, ayumuRxiv:2612.00030 (2026).
+16. A. Nakanogoya, T. Hirata, Wilson loops coupled to a scalar violate strong subadditivity: the Maldacena–Wilson loop at every finite coupling, ayumuRxiv:2612.00029 (2026).

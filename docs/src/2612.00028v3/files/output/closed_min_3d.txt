@@ -1,0 +1,24 @@
+  |Q|=0: 1 sets of cubes
+  |Q|=1: 2 sets of cubes
+  |Q|=2: 11 sets of cubes
+  |Q|=3: 80 sets of cubes
+  |Q|=4: 601 sets of cubes
+  |Q|=5: 0 sets of cubes
+[(0, 0)] amax 17 kmax 5 sets S tested 612 without lift by area {} |Q| {}
+  |Q|=0: 1 sets of cubes
+  |Q|=1: 6 sets of cubes
+  |Q|=2: 37 sets of cubes
+  |Q|=3: 264 sets of cubes
+  |Q|=4: 1958 sets of cubes
+  |Q|=5: 1144 sets of cubes
+  |Q|=6: 0 sets of cubes
+[(0, 0), (1, 0), (0, 1)] amax 17 kmax 6 sets S tested 668 without lift by area {17: 2} |Q| {17: {4}}
+  |Q|=0: 1 sets of cubes
+  |Q|=1: 4 sets of cubes
+  |Q|=2: 22 sets of cubes
+  |Q|=3: 156 sets of cubes
+  |Q|=4: 1165 sets of cubes
+  |Q|=5: 7924 sets of cubes
+  |Q|=6: 276 sets of cubes
+  |Q|=7: 0 sets of cubes
+[(0, 0), (1, 0)] amax 20 kmax 7 sets S tested 2828 without lift by area {20: 8} |Q| {20: {5}}

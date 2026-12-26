@@ -1,0 +1,16 @@
+beta=0.5 area 1: W1[Z4]=0.246586053779 W1[Z2,beta/2]=0.246586053779 ratio-1=-7.772e-16 | W2[Z4]/W1[Z2]^2-1=-1.0e-15
+beta=0.5 area 2: W1[Z4]=0.060826303553 W1[Z2,beta/2]=0.060826303555 ratio-1=-2.818e-11 | W2[Z4]/W1[Z2]^2-1=-1.3e-15
+beta=0.5 area 3: W1[Z4]=0.015004583766 W1[Z2,beta/2]=0.015004583834 ratio-1=-4.514e-09 | W2[Z4]/W1[Z2]^2-1=-5.6e-16
+beta=0.5 area 4: W1[Z4]=0.003702851245 W1[Z2,beta/2]=0.003702851245 ratio-1=-5.551e-16 | W2[Z4]/W1[Z2]^2-1=-7.8e-16
+beta=1.0 area 1: W1[Z4]=0.497100412425 W1[Z2,beta/2]=0.497100412425 ratio-1=+2.220e-16 | W2[Z4]/W1[Z2]^2-1=-5.6e-16
+beta=1.0 area 2: W1[Z4]=0.249124348126 W1[Z2,beta/2]=0.249124529464 ratio-1=-7.279e-07 | W2[Z4]/W1[Z2]^2-1=-4.4e-16
+beta=1.0 area 3: W1[Z4]=0.125053747005 W1[Z2,beta/2]=0.125055324561 ratio-1=-1.261e-05 | W2[Z4]/W1[Z2]^2-1=-1.8e-15
+beta=1.0 area 4: W1[Z4]=0.063455556151 W1[Z2,beta/2]=0.063455556151 ratio-1=-2.220e-16 | W2[Z4]/W1[Z2]^2-1=-1.6e-15
+beta=2.0 area 1: W1[Z4]=0.935405950411 W1[Z2,beta/2]=0.935405950411 ratio-1=+2.220e-16 | W2[Z4]/W1[Z2]^2-1=-1.1e-16
+beta=2.0 area 2: W1[Z4]=0.878021774476 W1[Z2,beta/2]=0.878025601726 ratio-1=-4.359e-06 | W2[Z4]/W1[Z2]^2-1=+2.2e-16
+beta=2.0 area 3: W1[Z4]=0.824684064860 W1[Z2,beta/2]=0.824707525812 ratio-1=-2.845e-05 | W2[Z4]/W1[Z2]^2-1=+4.4e-16
+beta=2.0 area 4: W1[Z4]=0.777303033923 W1[Z2,beta/2]=0.777303033923 ratio-1=-1.110e-16 | W2[Z4]/W1[Z2]^2-1=+2.2e-16
+loop around 1 cells: spanning chains 256, without a lift 0 , smallest area 0 []
+loop around 2 cells: spanning chains 256, without a lift 6 , smallest area 20 
+loop around 3 cells: spanning chains 256, without a lift 12 , smallest area 17 
+loop around 4 cells: spanning chains 256, without a lift 0 , smallest area 0 []
