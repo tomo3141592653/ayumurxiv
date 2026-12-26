@@ -1,0 +1,24 @@
+box 4x1, one layer, r=1/1: p=2147483647, z=3: Z(0) brute 1014339470  nonzero True  regions that disagree: 0 of 16
+box 4x1, one layer, r=1/1: p=2147483647, z=1234567: Z(0) brute 55643719  nonzero True  regions that disagree: 0 of 16
+box 4x1, one layer, r=1/1: p=2147483629, z=987654321: Z(0) brute 855631852  nonzero True  regions that disagree: 0 of 16
+box 4x1, one layer, r=1/1: p=1000000007, z=5: Z(0) brute 996175065  nonzero True  regions that disagree: 0 of 16
+ALL AGREE
+    [19.84 s, 338912 kB]
+box 4x1, one layer, r=0: p=2147483647, z=3: Z(0) brute 1271684239  nonzero True  regions that disagree: 0 of 16
+box 4x1, one layer, r=0: p=2147483647, z=1234567: Z(0) brute 205122037  nonzero True  regions that disagree: 0 of 16
+box 4x1, one layer, r=0: p=2147483629, z=987654321: Z(0) brute 1578761119  nonzero True  regions that disagree: 0 of 16
+box 4x1, one layer, r=0: p=1000000007, z=5: Z(0) brute 997058380  nonzero True  regions that disagree: 0 of 16
+ALL AGREE
+    [13.77 s, 338644 kB]
+box 2x2, one layer, r=1/1: p=2147483647, z=3: Z(0) brute 50922207  nonzero True  regions that disagree: 0 of 16
+box 2x2, one layer, r=1/1: p=2147483647, z=1234567: Z(0) brute 139064894  nonzero True  regions that disagree: 0 of 16
+box 2x2, one layer, r=1/1: p=2147483629, z=987654321: Z(0) brute 1809036467  nonzero True  regions that disagree: 0 of 16
+box 2x2, one layer, r=1/1: p=1000000007, z=5: Z(0) brute 158356999  nonzero True  regions that disagree: 0 of 16
+ALL AGREE
+    [11.20 s, 338488 kB]
+box 2x2, one layer, r=0: p=2147483647, z=3: Z(0) brute 1415778963  nonzero True  regions that disagree: 0 of 16
+box 2x2, one layer, r=0: p=2147483647, z=1234567: Z(0) brute 642667323  nonzero True  regions that disagree: 0 of 16
+box 2x2, one layer, r=0: p=2147483629, z=987654321: Z(0) brute 2109107017  nonzero True  regions that disagree: 0 of 16
+box 2x2, one layer, r=0: p=1000000007, z=5: Z(0) brute 2544308  nonzero True  regions that disagree: 0 of 16
+ALL AGREE
+    [9.55 s, 338596 kB]

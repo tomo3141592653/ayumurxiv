@@ -1,0 +1,12 @@
+box 2x1, 1 layer, all r > 1/1: Z(S)>0 certified: True;  triples certified positive: 1/1  []
+    RESULT: D>0 for all beta>0, all r>1/1 and all A,B with A\B, B\A non-empty (proved)
+    [0.21 s, 46880 kB]
+box 3x1, 1 layer, all r > 1/1: Z(S)>0 certified: True;  triples certified positive: 6/6  []
+    RESULT: D>0 for all beta>0, all r>1/1 and all A,B with A\B, B\A non-empty (proved)
+    [0.44 s, 47604 kB]
+box 2x2, 1 layer, all r > 1/1: Z(S)>0 certified: True;  triples certified positive: 24/24  []
+    RESULT: D>0 for all beta>0, all r>1/1 and all A,B with A\B, B\A non-empty (proved)
+    [2.75 s, 53408 kB]
+box 4x1, 1 layer, all r > 1/8: Z(S)>0 certified: True;  triples certified positive: 24/24  []
+    RESULT: D>0 for all beta>0, all r>1/8 and all A,B with A\B, B\A non-empty (proved)
+    [33.97 s, 62644 kB]
