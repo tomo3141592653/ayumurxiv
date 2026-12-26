@@ -1,0 +1,21 @@
+(1) weak coupling: -gamma h/2 -> (1/2) int p'^2 as gamma -> 0
+   height 0.2, gamma=0.2: -gamma h/2 = 0.05897;  (1/2) int p'^2 = 0.06169;  exact extra length = 0.05992
+   height 0.2, gamma=0.05: -gamma h/2 = 0.06085;  (1/2) int p'^2 = 0.06169;  exact extra length = 0.05992
+   height 0.2, gamma=0.01: -gamma h/2 = 0.06151;  (1/2) int p'^2 = 0.06169;  exact extra length = 0.05992
+   height 0.5, gamma=0.2: -gamma h/2 = 0.36854;  (1/2) int p'^2 = 0.38553;  exact extra length = 0.33260
+   height 0.5, gamma=0.05: -gamma h/2 = 0.38029;  (1/2) int p'^2 = 0.38553;  exact extra length = 0.33260
+   height 0.5, gamma=0.01: -gamma h/2 = 0.38443;  (1/2) int p'^2 = 0.38553;  exact extra length = 0.33260
+   so (C_D^2 c^2/4) h_p h_q -> (C_D/gamma)^2 c^2 dl_p dl_q = 9 (lambda/72 pi^2) dl_p dl_q = (lambda/8 pi^2) dl_p dl_q
+(2) T* for a dent and a bump of height 0.5, half-width 1
+   intermediate coupling; Delta_1 from Grabner-Gromov-Julius (arXiv:2001.11039, App. E), C_1^2 from Cavaglia et al. (arXiv:2107.08510, Table II)
+   g=0.5, lambda=39.5, Delta_1=1.443398: c^2=0.004281, T* = 23.4
+   g=1.5, lambda=355.3, Delta_1=1.76643: c^2=0.000755, T* = 4.32e+04
+   strong coupling, c^2 = 5/(18 lambda), Delta_1 = 2 - 5/sqrt(lambda) [+ 295/(24 lambda) - 305/(16 lambda^1.5)]
+   lambda=100: Delta_1=1.5000, T* = 3.722e+01
+   lambda=100: Delta_1=1.6039, T* = 1.514e+02
+   lambda=400: Delta_1=1.7500, T* = 2.076e+04
+   lambda=400: Delta_1=1.7783, T* = 8.471e+04
+   lambda=1000: Delta_1=1.8419, T* = 4.588e+07
+   lambda=1000: Delta_1=1.8536, T* = 2.007e+08
+   lambda=10000: Delta_1=1.9500, T* = 5.943e+29
+   lambda=10000: Delta_1=1.9512, T* = 3.304e+30

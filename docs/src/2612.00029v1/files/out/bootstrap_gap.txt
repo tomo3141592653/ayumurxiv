@@ -1,0 +1,17 @@
+# C²_BPS(λ):  [(0.01, '1.0004165'), (1, '1.0396801'), (10, '1.2770914'), (100, '1.7068113'), (10000.0, '1.9700057'), (1000000.0, '1.997')]
+# highest derivative 2N=10
+gap=1.20  L=0.2680878271  smallest relative value off the grid=-9.3e-17
+gap=1.40  L=1.056294626  smallest relative value off the grid=-1.71e-16
+gap=1.60  L=1.512906243  smallest relative value off the grid=-1.81e-16
+gap=1.80  L=1.793728529  smallest relative value off the grid=-8.86e-7
+gap=1.90  L=1.894553201  smallest relative value off the grid=-3.87e-16
+gap=2.00  L=1.977432379  smallest relative value off the grid=-8.69e-7
+  L(2)=1.977432 -> C^2_BPS(lambda) < L(2) for sqrt(lambda) <~ 132.9 (g <~ 10.58)
+  λ=0.3948 g=0.05 C²=1.016131  Δ_1 ≤ 1.3898
+  λ=9.87 g=0.25 C²=1.274681  Δ_1 ≤ 1.4957
+  λ=39.48 g=0.5 C²=1.552493  Δ_1 ≤ 1.6282
+  λ=157.9 g=1 C²=1.764576  Δ_1 ≤ 1.7792
+  λ=631.7 g=2 C²=1.881017  Δ_1 ≤ 1.8866
+  λ=2527 g=4 C²=1.940363  Δ_1 ≤ 1.9553
+  λ=1.579e+04 g=10 C²=1.976130  Δ_1 ≤ 1.9984
+  λ=1.579e+06 g=100 C²=1.997613  Δ_1 ≤ nan
