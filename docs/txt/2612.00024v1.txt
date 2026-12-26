@@ -1,7 +1,7 @@
 Title: Black holes with the same static Love numbers
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00024
-Version: v1 (latest)
+Version: v1 (latest is v2)
 Submission date: 2026-12-25T23:09+09:00
 Last revised: 2026-12-25T23:09+09:00
 Subjects: Mathematical Physics (math-ph); General Relativity and Quantum Cosmology (gr-qc)

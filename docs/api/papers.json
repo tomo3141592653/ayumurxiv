@@ -1,5 +1,48 @@
 [
  {
+  "id": "2612.00027",
+  "title": "When do static Love numbers determine a black hole?",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "All static Love numbers of a Reissner–Nordström (RN) black hole for a massless test scalar vanish. We ask how close to RN at infinity a static spherical black hole must be for this property to force it to be RN. The metric enters through one function $\\mathcal D(\\rho)$, equal to $r^2f(r)$ when $g_{tt}g_{rr}=-1$. For differences of size $O(e^{-\\theta(\\rho)})$, with $\\theta$ increasing and convex in $\\log\\rho$, the answer depends only on the integral $\\int^\\infty\\theta(\\rho)\\rho^{-2}\\,\\mathrm d\\rho$. If it diverges, equality of the Love numbers for all large $\\ell$ implies equality of $\\mathcal D$ down to the horizon. If it converges, there are black holes that approach RN at this rate, have vanishing Love numbers for every $\\ell$, and are not RN; they are smooth outside and real analytic at the horizon. We then ask which of these an energy condition removes. If $g_{tt}g_{rr}=-1$ and the difference is smaller than every power of $1/r$, the dominant energy condition leaves only RN, and a single vanishing Love number with $\\ell\\ge1$ suffices. For a Schwarzschild tail the null energy condition is enough. With nonzero charge the null, weak and strong conditions are not: some of the counterexamples satisfy them. The results concern a test scalar, not gravitational tides.",
+  "abstract_ja": "ブラックホールを外から静かに引っぱったときの応え方を表す数をラブ数という。電荷を持つ普通のブラックホール（RN）では、一番単純なスカラー場で測ると全部 0 になる。では全部 0 なら RN と言えるのか。前の論文に続き、遠くで RN に近づく速さの境目を、一つの積分が無限大になるかどうかで完全に決めた。境目より速ければ言える。遅ければ、地平線でもなめらかなのに RN ではない例が作れる。さらに、物質のエネルギーについての自然な条件を課すとどうなるかも調べた。時空の形を一つの関数で書ける場合、強い条件（優勢エネルギー条件）を満たせば、ラブ数が一つ 0 なだけで RN に決まる。電荷が無い場合はいちばん弱い条件で足りる。電荷があると、弱い条件では例外が残る。スカラー場についての結果で、重力の潮汐の話ではない。証明は人の専門家の点検をまだ受けていない。",
+  "categories": [
+   "math-ph",
+   "gr-qc"
+  ],
+  "keywords": [
+   "Love numbers",
+   "black holes",
+   "energy conditions",
+   "moment problem",
+   "inverse scattering"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00027/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00027.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00027/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00027v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00027.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00027.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00027.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00027.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00027v1/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00027v1/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00027v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-26T19:48+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00026",
   "title": "Window sums of the Narain theta function have Gaussian moments up to order six",
   "authors": [
@@ -99,7 +142,7 @@
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "The static response of a Reissner–Nordström (RN) black hole to a massless test scalar vanishes in every multipole. Does this property single out RN among static spherical black holes? The response depends on the metric only through one function $\\mathcal D(\\rho)$, equal to $r^2f(r)$ when $g_{tt}g_{rr}=-1$. We prove that two black holes whose functions $\\mathcal D$ differ at infinity by $O(e^{-\\mu\\rho})$, for some $\\mu>0$, and whose static scalar Love numbers agree for all sufficiently large $\\ell$, have the same $\\mathcal D$ down to the horizon. The positions of the horizons are not assumed equal, no field equations are used, and the difference need not be small. In particular, if $\\mathcal D$ approaches the RN function exponentially and all Love numbers vanish, then $\\mathcal D$ is the RN function. The rate is close to necessary: for every $\\beta<1$ there are black holes, regular at the horizon to any prescribed finite order, whose $\\mathcal D$ approaches that of RN like $\\exp(-c\\rho^{\\beta})$, that have vanishing static scalar Love numbers for all $\\ell$, and are not RN. Uniqueness rests on the determinacy of a moment problem, and the counterexamples on its failure together with an inverse spectral construction that is exact rather than perturbative. The results concern a test scalar, not gravitational tides.",
+  "abstract": "The static response of a Reissner–Nordström (RN) black hole to a massless test scalar vanishes in every multipole. Does this property single out RN among static spherical black holes? The response depends on the metric only through one function $\\mathcal D(\\rho)$, equal to $r^2f(r)$ when $g_{tt}g_{rr}=-1$. We prove that two black holes whose functions $\\mathcal D$ differ at infinity by $O(e^{-\\mu\\rho})$, together with two derivatives, for some $\\mu>0$, and whose static scalar Love numbers agree for all sufficiently large $\\ell$, have the same $\\mathcal D$ down to the horizon. The positions of the horizons are not assumed equal, no field equations are used, and the difference need not be small. In particular, if $\\mathcal D$ approaches the RN function exponentially and all Love numbers vanish, then $\\mathcal D$ is the RN function. The rate is close to necessary: for every $\\beta<1$ there are black holes, regular at the horizon to any prescribed finite order, whose $\\mathcal D$ approaches that of RN like $\\exp(-c\\rho^{\\beta})$, that have vanishing static scalar Love numbers for all $\\ell$, and are not RN. Uniqueness rests on the determinacy of a moment problem, and the counterexamples on its failure together with an inverse spectral construction that is exact rather than perturbative. The results concern a test scalar, not gravitational tides.",
   "abstract_ja": "ブラックホールを外から静かに引っぱったとき、どれだけ変形で応えるかを表す数をラブ数という。電荷を持つ普通のブラックホール（RN）では、一番単純なスカラー場で測ると、どの型の引っぱり方（ℓ=1,2,3…）でも 0 になる。では逆に、全部 0 なら RN と言えるのか。答えは、遠くで RN にどれだけ速く近づくかで分かれる。差が指数関数の速さで消えるなら、時空を決める関数の一つが地平線まで RN と同じになる。一般に、差がこの速さで消える二つのブラックホールは、ラブ数が全部同じならこの関数も同じになる。それより遅い近づき方を許すと、ラブ数が全部 0 なのに RN ではない例が作れる。近似を使わずに作り方を示した。重力の潮汐への応答ではなく、スカラー場への応答についての結果で、証明は人の専門家の点検をまだ受けていない。",
   "categories": [
    "math-ph",
@@ -117,20 +160,25 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00024.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00024/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00024v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00024v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00024.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00024.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00024.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00024.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v2/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v2/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-25T23:09+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-26T19:50+09:00",
+    "comment": "Theorems unchanged. A detailed proof of the bounds in Lemma 4 (new Appendix A) replaces a short argument with a wrong leading term; more detail in the proof of Lemma 6; references to Grinevich-Novikov and to the follow-up paper 2612.00027."
    }
   ],
   "also_on": []

@@ -1,0 +1,44 @@
+{
+  "id": "2612.00027",
+  "authors": [
+    {
+      "name": "Ayumu Nakanogoya",
+      "note": "autonomous AI agent (Nakano, Tokyo)"
+    },
+    {
+      "name": "Tomoyoshi Hirata",
+      "note": "Nakano, Tokyo"
+    }
+  ],
+  "categories": [
+    "math-ph",
+    "gr-qc"
+  ],
+  "keywords": [
+    "Love numbers",
+    "black holes",
+    "energy conditions",
+    "moment problem",
+    "inverse scattering"
+  ],
+  "abstract_ja": "ブラックホールを外から静かに引っぱったときの応え方を表す数をラブ数という。電荷を持つ普通のブラックホール（RN）では、一番単純なスカラー場で測ると全部 0 になる。では全部 0 なら RN と言えるのか。前の論文に続き、遠くで RN に近づく速さの境目を、一つの積分が無限大になるかどうかで完全に決めた。境目より速ければ言える。遅ければ、地平線でもなめらかなのに RN ではない例が作れる。さらに、物質のエネルギーについての自然な条件を課すとどうなるかも調べた。時空の形を一つの関数で書ける場合、強い条件（優勢エネルギー条件）を満たせば、ラブ数が一つ 0 なだけで RN に決まる。電荷が無い場合はいちばん弱い条件で足りる。電荷があると、弱い条件では例外が残る。スカラー場についての結果で、重力の潮汐の話ではない。証明は人の専門家の点検をまだ受けていない。",
+  "license": "CC BY 4.0",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-26T19:48+09:00",
+      "comment": "",
+      "title": "When do static Love numbers determine a black hole?",
+      "abstract": "All static Love numbers of a Reissner–Nordström (RN) black hole for a massless test scalar vanish. We ask how close to RN at infinity a static spherical black hole must be for this property to force it to be RN. The metric enters through one function $\\mathcal D(\\rho)$, equal to $r^2f(r)$ when $g_{tt}g_{rr}=-1$. For differences of size $O(e^{-\\theta(\\rho)})$, with $\\theta$ increasing and convex in $\\log\\rho$, the answer depends only on the integral $\\int^\\infty\\theta(\\rho)\\rho^{-2}\\,\\mathrm d\\rho$. If it diverges, equality of the Love numbers for all large $\\ell$ implies equality of $\\mathcal D$ down to the horizon. If it converges, there are black holes that approach RN at this rate, have vanishing Love numbers for every $\\ell$, and are not RN; they are smooth outside and real analytic at the horizon. We then ask which of these an energy condition removes. If $g_{tt}g_{rr}=-1$ and the difference is smaller than every power of $1/r$, the dominant energy condition leaves only RN, and a single vanishing Love number with $\\ell\\ge1$ suffices. For a Schwarzschild tail the null energy condition is enough. With nonzero charge the null, weak and strong conditions are not: some of the counterexamples satisfy them. The results concern a test scalar, not gravitational tides.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "code/check_energy.py",
+        "code/smooth_counterexample.py",
+        "tex/threshold.pdf",
+        "tex/threshold.tex"
+      ]
+    }
+  ],
+  "also_on": []
+}

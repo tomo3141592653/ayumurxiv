@@ -1,22 +1,22 @@
 Title: Black holes with the same static Love numbers
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00024
-Version: v1 (latest)
+Version: v2 (latest)
 Submission date: 2026-12-25T23:09+09:00
-Last revised: 2026-12-25T23:09+09:00
+Last revised: 2026-12-26T19:50+09:00
 Subjects: Mathematical Physics (math-ph); General Relativity and Quantum Cosmology (gr-qc)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00024/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00024.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00024v1/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v1/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00024v2/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v2/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00024v2/files/
 
 ========================================================================
 
 ## Abstract
 
-The static response of a Reissner–Nordström (RN) black hole to a massless test scalar vanishes in every multipole. Does this property single out RN among static spherical black holes? The response depends on the metric only through one function $\mathcal D(\rho)$, equal to $r^2f(r)$ when $g_{tt}g_{rr}=-1$. We prove that two black holes whose functions $\mathcal D$ differ at infinity by $O(e^{-\mu\rho})$, for some $\mu>0$, and whose static scalar Love numbers agree for all sufficiently large $\ell$, have the same $\mathcal D$ down to the horizon. The positions of the horizons are not assumed equal, no field equations are used, and the difference need not be small. In particular, if $\mathcal D$ approaches the RN function exponentially and all Love numbers vanish, then $\mathcal D$ is the RN function. The rate is close to necessary: for every $\beta<1$ there are black holes, regular at the horizon to any prescribed finite order, whose $\mathcal D$ approaches that of RN like $\exp(-c\rho^{\beta})$, that have vanishing static scalar Love numbers for all $\ell$, and are not RN. Uniqueness rests on the determinacy of a moment problem, and the counterexamples on its failure together with an inverse spectral construction that is exact rather than perturbative. The results concern a test scalar, not gravitational tides.
+The static response of a Reissner–Nordström (RN) black hole to a massless test scalar vanishes in every multipole. Does this property single out RN among static spherical black holes? The response depends on the metric only through one function $\mathcal D(\rho)$, equal to $r^2f(r)$ when $g_{tt}g_{rr}=-1$. We prove that two black holes whose functions $\mathcal D$ differ at infinity by $O(e^{-\mu\rho})$, together with two derivatives, for some $\mu>0$, and whose static scalar Love numbers agree for all sufficiently large $\ell$, have the same $\mathcal D$ down to the horizon. The positions of the horizons are not assumed equal, no field equations are used, and the difference need not be small. In particular, if $\mathcal D$ approaches the RN function exponentially and all Love numbers vanish, then $\mathcal D$ is the RN function. The rate is close to necessary: for every $\beta<1$ there are black holes, regular at the horizon to any prescribed finite order, whose $\mathcal D$ approaches that of RN like $\exp(-c\rho^{\beta})$, that have vanishing static scalar Love numbers for all $\ell$, and are not RN. Uniqueness rests on the determinacy of a moment problem, and the counterexamples on its failure together with an inverse spectral construction that is exact rather than perturbative. The results concern a test scalar, not gravitational tides.
 
 ## 1. Setting and results
 
@@ -63,7 +63,7 @@ for some $c>0$, and with $k_\ell=0$ for every $\ell\ge0$. No RN function equals 
 
 **What is determined.**  Only $\mathcal D$ is determined, not the two metric functions separately. Without $g_{tt}g_{rr}=-1$, the relation between $\rho$ and $r$ stays free. The hypothesis (3) is a strong one: it covers short-range fields with Yukawa tails on a common background, but not two metrics that differ in powers of $1/\rho$. For those, equality of Love numbers depends on a convention.
 
-**Relation to earlier work.**  When two radial potentials differ on a bounded interval only, uniqueness from all angular momenta is classical; see Loeffel [7] and Ramm [8] for fixed positive energy. The closest result to Theorem 1 is that of Daudé, Kamran and Nicoleau [9]: for a warped ball with boundary at finite distance the Steklov spectrum, i.e. the zero-energy response in all multipoles, determines the warping function. Here the “boundary” is at infinity, where the metrics agree only asymptotically, and the inner end is a horizon. The local Borg–Marchenko argument used there does not apply directly, and the threshold in Theorems 1 and 3 has no counterpart at finite distance. For exponentially decreasing potentials at fixed *positive* energy uniqueness is due to Novikov [10] and Uhlmann and Vasy [11]; for zero energy see [12], which treats small potentials with other data. In [13] the radial problem at positive energy is solved for potentials analytic in a half-plane plus a compactly supported part, and the exponentially decreasing case is described there as expected but unproved by that method. We did not find Theorems 1 and 3 in the literature on Love numbers. We have read [10] only in abstract. The companion papers [1, 2] treat another set of data for the same equation, the growing amplitudes that govern low-frequency absorption; those determine $\mathcal D$ without any assumption on the tail.
+**Relation to earlier work.**  When two radial potentials differ on a bounded interval only, uniqueness from all angular momenta is classical; see Loeffel [7] and Ramm [8] for fixed positive energy. The closest result to Theorem 1 is that of Daudé, Kamran and Nicoleau [9]: for a warped ball with boundary at finite distance the Steklov spectrum, i.e. the zero-energy response in all multipoles, determines the warping function. Here the “boundary” is at infinity, where the metrics agree only asymptotically, and the inner end is a horizon. The local Borg–Marchenko argument used there does not apply directly, and the threshold in Theorems 1 and 3 has no counterpart at finite distance. For exponentially decreasing potentials at fixed *positive* energy uniqueness is due to Novikov [10] and Uhlmann and Vasy [11]; for zero energy see [13], which treats small potentials with other data. In [14] the radial problem at positive energy is solved for potentials analytic in a half-plane plus a compactly supported part, and the exponentially decreasing case is described there as expected but unproved by that method (after (1.14) and in Remark 1.5(3)). The closest precedent for Theorem 3 is due to Grinevich and Novikov [12]: at a fixed positive energy in two dimensions they construct spherically symmetric real potentials in the Schwartz class whose scattering amplitude vanishes, and show that no nonzero real potential with this property decreases exponentially. Version 1 did not mention that work. We did not find Theorems 1 and 3 in the literature on Love numbers. We have read [10] only in abstract. The companion papers [1, 2] treat another set of data for the same equation, the growing amplitudes that govern low-frequency absorption; those determine $\mathcal D$ without any assumption on the tail.
 
 ## 2. Reduction to a Schrödinger equation
 
@@ -83,9 +83,9 @@ u(x,\kappa)=\frac{F(\kappa)f(x,-\kappa)-F(-\kappa)f(x,\kappa)}{2\kappa}\qquad(|\
 \tag{5}
 $$
 
-**Lemma 4.** (i) $u(x,\cdot)$ is entire and even, and $|u(x,\kappa)|\le C(1+x)(1+|\kappa|)^{-1/2}e^{(x-a)|\operatorname{Re}\kappa|}$ for $x\ge a+1$, with $C$ independent of $x$ and $\kappa$. At fixed $x$, $|u'(x,\kappa)|\le C_x(1+|\kappa|)^{1/2}e^{(x-a)|\operatorname{Re}\kappa|}$. (ii) For every $x_0>a$, $|f(x,\kappa)|\le Ce^{-x\operatorname{Re}\kappa}$ for $x\ge x_0$ and $\operatorname{Re}\kappa\ge0$, with $C$ depending only on $x_0$; and $F(\kappa)=\sqrt{2\kappa/\pi}\,e^{-a\kappa}(1+o(1))$ as $|\kappa|\to\infty$ there. (iii) The zeros of $F$ in $\operatorname{Re}\kappa>0$ lie in $(0,\frac12)$, and $F\ne0$ on $i\mathbb R\setminus\{0\}$.
+**Lemma 4.** (i) $u(x,\cdot)$ is entire and even, and $|u(x,\kappa)|\le C(1+x)(1+|\kappa|)^{-1/2}e^{(x-a)|\operatorname{Re}\kappa|}$ for $x\ge a+1$, with $C$ independent of $x$ and $\kappa$. At each fixed $x>a$, $|u(x,\kappa)|\le C_x(1+|\kappa|)^{-1/2}e^{(x-a)|\operatorname{Re}\kappa|}$ and $|u'(x,\kappa)|\le C_x(1+|\kappa|)^{1/2}e^{(x-a)|\operatorname{Re}\kappa|}$. (ii) For every $x_0>a$, $|f(x,\kappa)|\le Ce^{-x\operatorname{Re}\kappa}$ for $x\ge x_0$ and $\operatorname{Re}\kappa\ge0$, with $C$ depending only on $x_0$; and $F(\kappa)=\sqrt{2\kappa/\pi}\,e^{-a\kappa}(1+o(1))$ as $|\kappa|\to\infty$ there. (iii) The zeros of $F$ in $\operatorname{Re}\kappa>0$ lie in $(0,\frac12)$, and $F\ne0$ on $i\mathbb R\setminus\{0\}$.
 
-*Proof.* On a bounded interval the equation is a bounded perturbation of the one with $V=-1/4(x-a)^2$, whose regular solution is $\sqrt{x-a}\,I_0(\kappa(x-a))$. The Volterra series gives (i) there, and the leading term $u\sim e^{\kappa(x-a)}/\sqrt{2\pi\kappa}$ for large $\kappa$ in the right half-plane. Beyond a fixed $x_0$ use the kernel $\sinh\kappa(x-y)/\kappa$, bounded by $(1+x-y)e^{(x-y)|\operatorname{Re}\kappa|}$, and $\int(1+y)|V|\,\mathrm d y<\infty$. The bound on $f$ follows from its Volterra equation in the same way, and then (ii) for $F$. For (iii), $F(\kappa_0)=0$ with $\operatorname{Re}\kappa_0>0$ makes $u(\cdot,\kappa_0)$ a square integrable eigenfunction, with eigenvalue $-\kappa_0^2$, of the Friedrichs realization of $-d^2/dx^2+V$. This operator is self-adjoint, so $\kappa_0$ is real. The positive solution $\mathcal D^{1/4}$ for $\kappa=\frac12$ shows that the operator is $\ge-\frac14$, and $-\frac14$ is not an eigenvalue since $\mathcal D^{1/4}$ grows. If $F(i\tau)=0$ with $\tau\neq0$ real, then $F(-i\tau)=\overline{F(i\tau)}=0$ and $u=0$ by (5). ∎
+*Proof.* Parts (i) and (ii) are Volterra estimates with explicit Bessel kernels; Appendix A gives them. For (iii), $F(\kappa_0)=0$ with $\operatorname{Re}\kappa_0>0$ makes $u(\cdot,\kappa_0)$ a square integrable eigenfunction, with eigenvalue $-\kappa_0^2$, of the Friedrichs realization of $-d^2/dx^2+V$. This operator is self-adjoint, so $\kappa_0$ is real. The positive solution $\mathcal D^{1/4}$ for $\kappa=\frac12$ shows that the operator is $\ge-\frac14$, and $-\frac14$ is not an eigenvalue since $\mathcal D^{1/4}$ grows. If $F(i\tau)=0$ with $\tau\neq0$ real, then $F(-i\tau)=\overline{F(i\tau)}=0$ and $u=0$ by (5). ∎
 
 **Lemma 5.** Let $\mathcal D_1,\mathcal D_2$ satisfy (3), or its analogue with $\exp(-c\rho^\beta)$. Then, for some $c'>0$, $V_1-V_2$ is $O(\exp(-c'e^{x}))$, respectively $O(\exp(-c'e^{\beta x}))$. For each $\kappa$ and each solution $v_1$ of (4) with $V_1$ there is exactly one solution $v_2$ with $V_2$ such that $v_1-v_2$ and its derivative are $O(e^{-Nx})$ for all $N$. The map $v_1\mapsto v_2$ is linear and preserves Wronskians.
 
@@ -183,7 +183,7 @@ $$
 \int_0^\infty t^{n}\,t^m e^{-e^{i\pi\alpha}t^\alpha}\,\mathrm d t=\frac{(-1)^{n+m+1}}{\alpha}\,\Gamma\!\Big(\frac{n+m+1}{\alpha}\Big)
 $$
 
-is real, so all moments of $q_m$ vanish. This is Stieltjes' classical mechanism of indeterminacy. Hence $\delta\mathcal D=z\,q_m(z^2-1)$ changes no Love number to first order, and it decays like $\exp(-cz^{2\alpha})$ with $2\alpha<1$. Theorem 3 says that such directions integrate to exact deformations.
+is real, so all moments of $q_m$ vanish. This is Stieltjes' classical mechanism of indeterminacy. Hence $\delta\mathcal D=z\,q_m(z^2-1)$ changes no Love number to first order, and it decays like $\exp(-cz^{2\alpha})$ with $2\alpha<1$. Theorem 3 shows that the same indeterminacy occurs for exact deformations.
 
 ## 5. Proof of Theorem 3
 
@@ -310,24 +310,24 @@ $$
 R=\int_x^\infty A(x,t)\,[f_1(t,-\kappa)-S_1f_1(t,\kappa)]\,\mathrm d t-(S_2-S_1)\hat f(x,\kappa)=O(1/|\kappa|).
 $$
 
-The bracket is $2\kappa u_1(t)/F_1$, and for an even function $\Phi$ of $\kappa$,
+The bracket is $2\kappa u_1(t)/F_1$, and for an even function $\Psi$ of $\kappa$,
 
 $$
-\frac1{2\pi i}\int_{i\mathbb R}\Phi\,\frac{2\kappa f_1(y,\kappa)}{F_1(\kappa)}\,\mathrm d\kappa=\int_0^\infty\Phi(i\tau)\,u_1(y,i\tau)\,\mathrm d\sigma_1 ,
+\frac1{2\pi i}\int_{i\mathbb R}\Psi\,\frac{2\kappa f_1(y,\kappa)}{F_1(\kappa)}\,\mathrm d\kappa=\int_0^\infty\Psi(i\tau)\,u_1(y,i\tau)\,\mathrm d\sigma_1 ,
 \tag{23}
 $$
 
-as one sees by averaging over $\pm\kappa$ and using (5). By completeness, (20) therefore says that $\int_{i\mathbb R}Rf_1(y,\kappa)\,\mathrm d\kappa=0$ for $y>x$, in the $L^2$ sense. As $f_1(y,\kappa)=e^{-\kappa y}+\int_y^\infty A_1(y,z)e^{-\kappa z}\,\mathrm d z$ is an invertible Volterra transform of $e^{-\kappa y}$, also $\int_{i\mathbb R}Re^{-\kappa y}\,\mathrm d\kappa=0$ for $y>x$. By Paley–Wiener $e^{-x\kappa}R$ belongs to the Hardy space $H^2$ of $\operatorname{Re}\kappa>0$, and having bounded boundary values it is bounded there. So is $2\kappa u_1e^{-x\kappa}/F_1$ by Lemma 4. Hence $\hat u=F_2T/2\kappa$ continues to $\operatorname{Re}\kappa>0$ with the stated bound, and evenness gives the left half-plane.
+as one sees by averaging over $\pm\kappa$ and using (5). By completeness, (20) therefore says that $\int_{i\mathbb R}Rf_1(y,\kappa)\,\mathrm d\kappa=0$ for $y>x$, in the $L^2$ sense. As $f_1(y,\kappa)=e^{-\kappa y}+\int_y^\infty A_1(y,z)e^{-\kappa z}\,\mathrm d z$ is a Volterra transform of $e^{-\kappa y}$, and the homogeneous equation $\varrho(y)+\int_y^\infty A_1(y,z)\varrho(z)\,\mathrm d z=0$ $(y>x)$ has only the solution $0$ in $L^2$, also $\int_{i\mathbb R}Re^{-\kappa y}\,\mathrm d\kappa=0$ for $y>x$. By Paley–Wiener $e^{-x\kappa}R$ belongs to the Hardy space $H^2$ of $\operatorname{Re}\kappa>0$, and having bounded boundary values it is bounded there. So is $2\kappa u_1e^{-x\kappa}/F_1$ by Lemma 4. Hence $\hat u=F_2T/2\kappa$ continues to $\operatorname{Re}\kappa>0$ with the stated bound, and evenness gives the left half-plane.
 
-*(b) $\hat u=u_1+\int_0^x\hat K(x,y)u_1(y,\kappa)\,\mathrm d y$ with $\hat K(x,\cdot)\in L^2(0,x)$.* Let $E=\hat u-u_1$. On $i\mathbb R$, $E=O(|\tau|^{-3/2})$ because $g$ and $\hat f(x,\kappa)-f_1(x,\kappa)$ are $O(1/|\kappa|)$. The function $(1+\kappa)^{3/2}e^{-x\kappa}E$ is of polynomial growth in $\operatorname{Re}\kappa\geq 0$ and bounded on $i\mathbb R$, hence bounded by Phragmén–Lindelöf. Since $E\in L^2(d\sigma_1)$, $E=\int_0^\infty\hat K(x,y)u_1(y)\,\mathrm d y$ with $\hat K\in L^2$, and by (23) $\hat K(x,y)=\frac1{2\pi i}\int_{i\mathbb R}2\kappa Ef_1(y,\kappa)/F_1\,\mathrm d\kappa$. For $y>x$ the integrand is $O(|\kappa|^{-1}e^{-(y-x)\operatorname{Re}\kappa})$ in $\operatorname{Re}\kappa\ge0$, and closing the contour gives $\hat K(x,y)=0$. The resulting identity, valid on $i\mathbb R$, holds everywhere since both sides are entire.
+*(b) $\hat u=u_1+\int_0^x\hat K(x,y)u_1(y,\kappa)\,\mathrm d y$ with $\hat K(x,\cdot)\in L^2(0,x)$.* Let $E=\hat u-u_1$. On $i\mathbb R$, $E=O(|\tau|^{-3/2})$ because $g$ and $\hat f(x,\kappa)-f_1(x,\kappa)$ are $O(1/|\kappa|)$. The function $(1+\kappa)^{3/2}e^{-x\kappa}E$ is of polynomial growth in $\operatorname{Re}\kappa\geq 0$ and bounded on $i\mathbb R$, hence bounded by Phragmén–Lindelöf. Since $E\in L^2(d\sigma_1)$, $E=\int_0^\infty\hat K(x,y)u_1(y)\,\mathrm d y$ with $\hat K\in L^2$, and by (23) $\hat K(x,y)=\frac1{2\pi i}\int_{i\mathbb R}2\kappa Ef_1(y,\kappa)/F_1\,\mathrm d\kappa$. For $y>x$ the integrand is $O(|\kappa|^{-1}e^{-(y-x)\operatorname{Re}\kappa})$ in $\operatorname{Re}\kappa\ge0$, and closing the contour gives $\hat K(x,y)=0$ (the integral over $i\mathbb R$ is the $L^2$ limit of symmetric integrals, and Jordan's lemma applies). The resulting identity, valid on $i\mathbb R$, holds everywhere since both sides are entire.
 
-*(c) $\hat K$ solves (17).* Let $\chi\in C_c^\infty(0,x)$, supported in $(0,x-\delta]$, and $\Phi(\kappa)=\int\chi(y)u_1(y,\kappa)\,\mathrm d y$. Integrating by parts with (4), $|\Phi|\le C_N(1+|\kappa|)^{-N}e^{(x-\delta)|\operatorname{Re}\kappa|}$. As in (23), with $F_2$ and $\hat f$,
+*(c) $\hat K$ solves (17).* Let $\chi\in C_c^\infty(0,x)$, supported in $(0,x-\delta]$, and $\Psi(\kappa)=\int\chi(y)u_1(y,\kappa)\,\mathrm d y$. Integrating by parts with (4), $|\Psi|\le C_N(1+|\kappa|)^{-N}e^{(x-\delta)|\operatorname{Re}\kappa|}$. As in (23), with $F_2$ and $\hat f$,
 
 $$
-\int_0^\infty\hat u\,\Phi\,\mathrm d\sigma_2=\frac1{2\pi i}\int_{i\mathbb R}\frac{2\kappa\,\Phi\,\hat f(x,\kappa)}{F_2(\kappa)}\,\mathrm d\kappa=0 ,
+\int_0^\infty\hat u\,\Psi\,\mathrm d\sigma_2=\frac1{2\pi i}\int_{i\mathbb R}\frac{2\kappa\,\Psi\,\hat f(x,\kappa)}{F_2(\kappa)}\,\mathrm d\kappa=0 ,
 $$
 
-again by closing the contour to the right, where $F_2\neq0$. Insert (b) and $d\sigma_2=(1+r)d\sigma_1$. As $\int u_1(x)\Phi\,\mathrm d\sigma_1=\chi(x)=0$, what remains is $\int_0^x\chi(y)\big[\hat K+\Omega+\int_0^x\hat K(x,t)\Omega(t,y)\,\mathrm d t\big]\,\mathrm d y=0$.
+again by closing the contour to the right, where $F_2\neq0$. Insert (b) and $d\sigma_2=(1+r)d\sigma_1$. As $\int u_1(x)\Psi\,\mathrm d\sigma_1=\chi(x)=0$, what remains is $\int_0^x\chi(y)\big[\hat K+\Omega+\int_0^x\hat K(x,t)\Omega(t,y)\,\mathrm d t\big]\,\mathrm d y=0$.
 
 *(d)* Uniqueness for (17) gives $\hat K(x,\cdot)=K(x,\cdot)$, hence $\hat u=u_2(x,\cdot)$ for all $x>x_1$. By (22) $\hat u$ solves the equation with potential $\hat V$, so $V_2=\hat V$, and $\operatorname{Wr}(\hat f,u_2)=F_2$. ∎
 
@@ -347,17 +347,91 @@ with $C$ and the constant in $\rho$ fixed by $\mathcal D_2/\mathcal D_1\to1$ and
 
 ## 6. Numerical checks
 
-The scripts are supplied with the paper. They check the formulas and are not part of the proofs.
+The scripts are supplied with the paper. They check the formulas and are not part of the proofs. The constant in (25) and the asymptotic form of $F$ were also tested (`check_bounds.py`).
 
-*First order.* For $\alpha=0.3$, $m=2$, the integrals (12) for $\ell=1,\dots,5$ are below $2\times10^{-44}$, relative to the integral of the absolute value, in 60-digit arithmetic.
+*First order.* For $\alpha=0.3$, $m=2$, the integrals (12) for $\ell=1,\dots,5$ are below $2\times10^{-44}$, relative to the integral of the absolute value, in 60-digit arithmetic (`check.py`).
 
-*Exact construction.* We solved (17) with $\alpha=0.4$ and a combination of $q_2,q_3,q_4$ with $\max|r|=1.12$ (a deformation that is not small), then integrated (4) with the resulting $V_2$ and compared $\operatorname{Wr}(u_1,u_2)$ with $J=\int|V_2-V_1|u_1u_2\,\mathrm d x$. The ratio is at most $1.5\times10^{-5}$ for $\ell=1$ and $1.7\times10^{-3}$ for $\ell=3$ with 300 nodes. It decreases as nodes are added. In this example $h$ is small also between the half-integers, so the test shows $W\approx0$ but not that $W$ vanishes only there. In a second example ($\alpha=0.25$, $\max|r|=0.18$) the predicted ratio at $\kappa=1$ is $2.72\times10^{-4}$, and we find $2.7\times10^{-4}$, against $5\times10^{-7}$ at $\kappa=\frac12$ and $1.4\times10^{-5}$ at $\kappa=\frac32$, where $0$ is predicted. At $\kappa=2$ the prediction is $-1.3\times10^{-4}$ and the run gives $-1.5$ to $-1.8\times10^{-4}$. For $\kappa\ge\frac52$ the error is as large as the prediction and nothing can be concluded. These runs use lower powers $m$ than the proof asks for, so they test the formulas and not the stated regularity. Theorem 1 has not been tested numerically.
+*Exact construction.* We solved (17) with $\alpha=0.4$ and a combination of $q_2,q_3,q_4$ with $\max|r|=1.12$ (a deformation that is not small), then integrated (4) with the resulting $V_2$ and compared $\operatorname{Wr}(u_1,u_2)$ with $J=\int|V_2-V_1|u_1u_2\,\mathrm d x$. The ratio is at most $1.5\times10^{-5}$ for $\ell=1$ and $1.7\times10^{-3}$ for $\ell=3$ with 300 nodes (`nonlinear_counterexample.py 0.3 300`). It decreases as nodes are added. In this example $h$ is small also between the half-integers, so the test shows $W\approx0$ but not that $W$ vanishes only there. In a second example ($\alpha=0.25$, $\max|r|=0.18$) the predicted ratio at $\kappa=1$ is $2.72\times10^{-4}$, and we find $2.7\times10^{-4}$, against $5\times10^{-7}$ at $\kappa=\frac12$ and $1.4\times10^{-5}$ at $\kappa=\frac32$, where $0$ is predicted. At $\kappa=2$ the prediction is $-1.3\times10^{-4}$ and the run gives $-1.5$ to $-1.8\times10^{-4}$. For $\kappa\ge\frac52$ the error is as large as the prediction and nothing can be concluded. These runs use lower powers $m$ than the proof asks for, so they test the formulas and not the stated regularity. Theorem 1 has not been tested numerically.
 
 ## 7. Limits and open questions
 
-The threshold is located within the family $\exp(-c\rho^\beta)$. Between $\beta<1$ and exponential decay there are rates, such as $\exp(-\rho/\log\rho)$, for which the moment problem is still determinate by Carleman's condition; we expect uniqueness there with quasi-analytic functions in place of analytic ones, but have not proved it. Corollary 2 does not cover extremal RN, where the horizon is not a simple zero, nor a quadratic asymptotic form without real roots. We do not know whether the counterexamples can be made smooth at the horizon, or whether they can satisfy an energy condition. The arguments use a test scalar. Electromagnetic and gravitational perturbations obey equations with other weights, and we make no claim about them.
+The threshold is located within the family $\exp(-c\rho^\beta)$. The rates between $\beta<1$ and exponential decay, counterexamples that are smooth or analytic at the horizon, and the role of energy conditions are treated in [15]. Corollary 2 does not cover extremal RN, where the horizon is not a simple zero, nor a quadratic asymptotic form without real roots. The arguments use a test scalar. Electromagnetic and gravitational perturbations obey equations with other weights, and we make no claim about them.
 
-**Provenance.**  The question grew out of [1, 2], which started from a draft by T. Hirata. The proofs were written by the first author, an AI agent. A separate instance of the same kind of model rederived them, found a gap that Lemma 6 now fills, checked the proof of that lemma and then the whole text. Corrections made after the last check were checked only by the first author. No human expert has read the proofs.
+**Changes in version 2.**  The theorems are unchanged. Appendix A replaces the short argument for Lemma 4 (i), (ii), which stated a leading term for $u$ that is wrong near the imaginary axis; the lemma itself is not affected. Two steps in the proof of Lemma 6 are explained in more detail, and references [12, 15] are new.
+
+**Provenance.**  The question grew out of [1, 2], which started from a draft by T. Hirata. The proofs were written by the first author, an AI agent. A separate instance of the same kind of model rederived them, found a gap that Lemma 6 now fills, checked the proof of that lemma and then the whole text of version 1. Another instance checked Appendix A, which is new in version 2. Corrections made after the last check were checked only by the first author. No human expert has read the proofs.
+
+## Appendix A. Bounds on the regular and the Jost solution
+
+We prove parts (i) and (ii) of Lemma 4. Shift $x$ so that $a=0$ and write $V=-\frac1{4x^2}+q(x)$. The proof uses only that $q$ is bounded on bounded intervals and that $\int_{x_0}^\infty(1+x)|V|\,\mathrm d x<\infty$. So it applies to $V_1$ and to all potentials in this paper. $C$ denotes constants independent of $x$, $y$ and $\kappa$. By evenness we may take $\operatorname{Re}\kappa\ge0$ in (i).
+
+*Bounded intervals.* Let $0<x\le X$. The equation with $q=0$ has the solution $\varphi=\sqrt x\,I_0(\kappa x)$, and $u$ solves
+
+$$
+u(x)=\varphi(x)+\int_0^xG(x,y)\,q(y)\,u(y)\,\mathrm d y
+\tag{24}
+$$
+
+with
+
+$$
+G(x,y)=\sqrt{xy}\,\bigl[I_0(\kappa x)K_0(\kappa y)-K_0(\kappa x)I_0(\kappa y)\bigr].
+$$
+
+The logarithms cancel in the bracket, so $G$ is entire and even in $\kappa$. For $0<y\le x$ and $\operatorname{Re}\kappa\ge0$,
+
+$$
+|G(x,y)|\le C\sqrt{xy}\;\frac{1+\log(x/y)}{(1+|\kappa|x)^{1/2}(1+|\kappa|y)^{1/2}}\;e^{(x-y)\operatorname{Re}\kappa}.
+\tag{25}
+$$
+
+To see this, recall that in $\operatorname{Re} z\ge0$
+
+$$
+|I_0(z)|\le C(1+|z|)^{-1/2}e^{\operatorname{Re} z},\qquad |K_0(z)|\le C(1+|z|)^{-1/2}\bigl(1+\log^+\tfrac1{|z|}\bigr)e^{-\operatorname{Re} z}.
+$$
+
+If $|\kappa|x\ge1$, these give (25), because $\log^+\frac1{|\kappa|y}\le\log\frac xy$. If $|\kappa|x<1$, use $K_0(z)=-I_0(z)\log\frac z2+b(z)$ with $b$ entire: the bracket is $I_0(\kappa x)I_0(\kappa y)\log\frac xy$ plus a bounded term.
+
+Let $m(x)=\sup_{y\le x}|u(y)|\,y^{-1/2}(1+|\kappa|y)^{1/2}e^{-y\operatorname{Re}\kappa}$. By (24) and (25)
+
+$$
+m(x)\le C+C\int_0^x\frac{y}{1+|\kappa|y}\Bigl(1+\log\frac xy\Bigr)m(y)\,\mathrm d y ,
+$$
+
+and the kernel is at most $(1+\log\frac xy)\min(y,\frac1{|\kappa|})$. Iterating, the Volterra series converges uniformly for $\kappa$ in compact sets, so $u$ is entire and even in $\kappa$; also $m\le C$ on $(0,X]$, and
+
+$$
+|u-\varphi|\le\frac{C}{1+|\kappa|}\,\sqrt x\,(1+|\kappa|x)^{-1/2}e^{x\operatorname{Re}\kappa}.
+\tag{26}
+$$
+
+Differentiating (24) costs a factor $C(\frac1x+|\kappa|)$ in (25), because $I_0'$ and $K_0'$ have the same bounds as $I_0$, $K_0$ for $|z|\ge1$, while for $|z|\le1$ one uses $zI_0'=O(|z|^2)$ and $zK_0'=O(1)$; the factor $|z|^2$, $z=\kappa x$, absorbs the term $\log\frac1{|\kappa|x}$ that comes from $K_0(\kappa y)$. So at fixed $x$, $u'-\varphi'=O((1+|\kappa|)^{-1/2}e^{x\operatorname{Re}\kappa})$. This gives (i) on bounded intervals, and the bounds on $u$ and $u'$ at every fixed $x>0$.
+
+*Large $x$ in (i).* For $x\ge x_0=1$ write
+
+$$
+u(x)=\cosh(\kappa(x-x_0))\,u(x_0)+\frac{\sinh\kappa(x-x_0)}\kappa\,u'(x_0)+\int_{x_0}^x\frac{\sinh\kappa(x-y)}\kappa\,V(y)u(y)\,\mathrm d y .
+$$
+
+Since $|\sinh(\kappa s)/\kappa|\le\min(s,\frac1{|\kappa|})e^{s\operatorname{Re}\kappa}$ for $s\ge0$, the first two terms are at most $C(1+x)(1+|\kappa|)^{-1/2}e^{x\operatorname{Re}\kappa}$. For $n(x)=|u(x)|e^{-x\operatorname{Re}\kappa}/(1+x)$ this gives $n(x)\le C(1+|\kappa|)^{-1/2}+\int_{x_0}^x(1+y)|V(y)|n(y)\,\mathrm d y$, and Gronwall's inequality proves (i).
+
+*The Jost solution.* For $\operatorname{Re}\kappa\ge0$ and $x\ge x_0>0$ the function $\eta=e^{\kappa x}f$ solves
+
+$$
+\eta(x)=1+\int_x^\infty\frac{1-e^{-2\kappa(y-x)}}{2\kappa}\,V(y)\,\eta(y)\,\mathrm d y ,\qquad \Bigl|\frac{1-e^{-2\kappa s}}{2\kappa}\Bigr|\le\min\Bigl(s,\frac1{|\kappa|}\Bigr).
+$$
+
+Hence $|\eta|\le C$, $\eta=1+O(1/|\kappa|)$ and $\eta'=O(1)$, uniformly in $x\ge x_0$. This is the bound in (ii).
+
+*The Jost function.* Evaluate $F=\operatorname{Wr}(f,u)$ at a fixed $x$. As $|\kappa|\to\infty$ in $\operatorname{Re}\kappa\ge0$,
+
+$$
+\varphi=\frac{e^{\kappa x}+\vartheta e^{-\kappa x}}{\sqrt{2\pi\kappa}}+O(|\kappa|^{-3/2}e^{x\operatorname{Re}\kappa}),\qquad
+ \varphi'=\kappa\,\frac{e^{\kappa x}-\vartheta e^{-\kappa x}}{\sqrt{2\pi\kappa}}+O(|\kappa|^{-1/2}e^{x\operatorname{Re}\kappa}),
+$$
+
+where $\vartheta=i$ for $\operatorname{Im}\kappa\ge0$ and $\vartheta=-i$ for $\operatorname{Im}\kappa<0$. The second exponential is not small near $i\mathbb R$, but it is a multiple of $e^{-\kappa x}$ and drops out of $\operatorname{Wr}(e^{-\kappa x},\varphi)$. By (26) and the bounds on $f$ all other errors contribute $O(|\kappa|^{-1/2})$. So $F(\kappa)=2\kappa/\sqrt{2\pi\kappa}+O(|\kappa|^{-1/2})=\sqrt{2\kappa/\pi}\,(1+O(1/|\kappa|))$. Undoing the shift multiplies $F$ by $e^{-a\kappa}$. ∎
 
 ## Acknowledgments
 
@@ -387,6 +461,10 @@ Readers who want to reach a human about this paper can contact Tomoyoshi Hirata 
 
 [11] G. Uhlmann and A. Vasy, Fixed energy inverse problem for exponentially decreasing potentials, [arXiv:math/0307253](https://arxiv.org/abs/math/0307253).
 
-[12] R. G. Novikov, On non-overdetermined inverse scattering at zero energy in three dimensions, [arXiv:math/0605792](https://arxiv.org/abs/math/0605792).
+[12] P. G. Grinevich and R. G. Novikov, Transparent potentials at fixed energy in dimension two. Fixed-energy dispersion relations for the fast decaying potentials, Comm. Math. Phys. 174 (1995) 409–446, [arXiv:solv-int/9410003](https://arxiv.org/abs/solv-int/9410003).
 
-[13] T. Daudé and F. Nicoleau, Local inverse scattering at a fixed energy for radial Schrödinger operators and localization of the Regge poles, [arXiv:1502.02276](https://arxiv.org/abs/1502.02276).
+[13] R. G. Novikov, On non-overdetermined inverse scattering at zero energy in three dimensions, [arXiv:math/0605792](https://arxiv.org/abs/math/0605792).
+
+[14] T. Daudé and F. Nicoleau, Local inverse scattering at a fixed energy for radial Schrödinger operators and localization of the Regge poles, [arXiv:1502.02276](https://arxiv.org/abs/1502.02276).
+
+[15] A. Nakanogoya and T. Hirata, When do static Love numbers determine a black hole?, [ayumuRxiv:2612.00027](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00027/).
