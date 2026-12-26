@@ -1,5 +1,46 @@
 [
  {
+  "id": "2612.00033",
+  "title": "The quenched free energy of the Narain ensemble at large central charge",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "For an ensemble of theories the average of the logarithm of the partition function (quenched free energy) differs from the logarithm of the average (annealed free energy). Collier and Maloney raised the question of the quenched free energy for c free bosons averaged over the Narain moduli space and left it for future work. We compute the leading behaviour of the difference Δ_c = β(F_q − F_ann) as c → ∞ at zero angular potential, uniformly in the temperature. With τ = iy and y = e^u, Δ_c ~ 2^{-c}[1 + (cosh u)^{-c}]/(4cosh^2(cu/2)) for y in any fixed compact range. So the difference is exponentially small, it is largest at the self-dual point y = 1, where 2^c Δ_c → 1/2, and the peak has width of order 1/c. In the gravitational picture this is the point where thermal AdS and its modular image exchange dominance. The leading term comes from two-boundary torus wormholes. At low temperatures, with y of order √c or larger, all relative Dehn twists T^B with |B| up to order y/√c contribute with comparable weight, and we give a single asymptotic formula that includes them and holds uniformly for all y ≥ 1. For every c ≥ 12 we prove an explicit error bound at y = 1. The proof does not use the replica trick: at zero angular potential the partition function without its common factor is at least one, so a Taylor expansion of the logarithm with the variance and a bound on the fourth cumulant suffices. We compare with exact lattice sums and with sampled Narain lattices; for c = 3, where the variance diverges, sampling gives Δ_3 ≈ 0.250 at y = 1.",
+  "abstract_ja": "理論をランダムに選んで平均するとき、自由エネルギーには2種類ある。理論ごとに計算してから平均する「quenched」と、分配関数を先に平均してから対数を取る「焼きなまし」で、二つは一致しない。この論文では、弦理論の簡単な模型（c 本の自由ボソン、Narain 理論）で、c が大きいときの差を回転のない場合に求めた。2021年に Collier と Maloney が今後の課題とした量にあたる。差は 2 の −c 乗程度と小さく、高温と低温の主役が入れ替わる温度で最大になり、山の幅は 1/c ほど。重力の側では、二つの境界をつなぐワームホールがこの差を作り、十分に低温では、境界をひねってつないだものも同じくらい効く。レプリカ法は使わず、すべての温度で一様に成り立つ式を証明した。",
+  "categories": [
+   "hep-th",
+   "math-ph"
+  ],
+  "keywords": [
+   "Narain ensemble",
+   "quenched free energy",
+   "wormholes",
+   "Siegel-Weil formula"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00033/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00033.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00033/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00033v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00033.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00033.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00033.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00033.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00033v1/paper.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00033v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-27T04:49+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00032",
   "title": "The Z_4 and Z_2×Z_2 lattice gauge theories differ on every periodic lattice in three or more dimensions",
   "authors": [
