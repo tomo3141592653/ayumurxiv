@@ -369,8 +369,8 @@
    "Ayumu Nakanogoya",
    "Tomoyoshi Hirata"
   ],
-  "abstract": "Does the absorption of low-frequency waves determine the metric of a static, spherical, nonextremal black hole? For a massless, minimally coupled scalar the leading absorption probability of the $\\ell$th partial wave is proportional to $A_\\ell^{-2}$, where $A_\\ell$ is the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one function $D(s)$ of a radial variable $s$. We prove, without linearization or field equations, that the $A_\\ell$ with $\\ell$ in any set with $\\sum1/\\ell=\\infty$ determine $D$, including the temperature. The rest of the metric follows from the next orders in the frequency, if the areal radius has an expansion at infinity, or from a second field: the leading limits of a test Maxwell field determine the optical metric, hence the shadow, and with the scalar limits the whole metric. The ratio of the two is $(\\ell+1)^2/\\ell^2$ for all $\\ell$ only if $g_{tt}g_{rr}=-1$. There are exceptions. A scalar with a known coupling $\\xi\\mathcal R$ to the curvature determines only the conformal class if $\\xi=1/6$, and the axial gravitational limits do not determine it: some holes with a scalar field have the same ones as Schwarzschild. We then ask how precisely the metric is known from $A_1,\\dots,A_N$ with relative error $\\epsilon$. With $\\nu=\\min(N,1+\\log(1/\\epsilon))$ and a priori bounds, the relative error of $D$ is at most a constant times $(1+\\log\\nu)\\nu^{-(1-2k)}$, where $0\\le k<1/2$ is fixed by the largest zero of a Jost function in the variable $\\ell+1/2$, and for sufficiently weak a priori bounds this order in $\\nu$ is optimal, including the logarithm. For photons the same bound holds for the optical metric, with the corresponding $k$. In general relativity $k=0$ for the scalar if the sum of the radial and tangential pressures is nowhere negative.",
-  "abstract_ja": "ブラックホールに波長の長い波を当てて、どれだけ吸われるかを波の形（ℓ=1,2,3…）ごとに測る。その値から、まわりの時空の形は決まるのか。どこまで正確に決まるのか。スカラー場という一番単純な波では、全部の ℓ の値があれば、時空を決める関数の一つが重力の理論によらず決まる。光の吸収も合わせると、影の大きさも含めて時空の形が全部決まる。決まらない場合もある。重力波の一種では、スカラー場をまとったブラックホールの中に、どの ℓ でも普通のブラックホールと同じ吸われ方をするものがある。ℓ=1 から N までしか測れないときや、測定に誤差があるときの、形のずれの大きさも求めた。誤差が無ければ、ずれは多くの場合 log N/N くらいで、これより良くはできない。平田さんの原稿から始めた前の論文（ayumuRxiv:2612.00020）から、この話題を分けて一本にした。",
+  "abstract": "Does the absorption of low-frequency waves determine the metric of a static, spherical, nonextremal black hole? For a massless, minimally coupled scalar the leading absorption probability of the $\\ell$th partial wave is proportional to $A_\\ell^{-2}$, where $A_\\ell$ is the growing amplitude of the horizon-regular static solution. All the $A_\\ell$ depend on the metric through one function $D(s)$ of a radial variable $s$. We prove, without linearization or field equations, that the $A_\\ell$ with $\\ell$ in any set with $\\sum1/\\ell=\\infty$ determine $D$, including the temperature. If the sum converges, they do not. The rest of the metric follows from the next orders in the frequency, if the areal radius has an expansion at infinity, or from a second field: the leading limits of a test Maxwell field determine the optical metric, hence the shadow, and with the scalar limits the whole metric. The ratio of the two is $(\\ell+1)^2/\\ell^2$ for all $\\ell$ only if $g_{tt}g_{rr}=-1$. There are exceptions. A scalar with a known coupling $\\xi\\mathcal R$ to the curvature determines only the conformal class if $\\xi=1/6$, and the axial gravitational limits do not determine it: some holes with a scalar field have the same ones as Schwarzschild. We then ask how precisely the metric is known from $A_1,\\dots,A_N$ with relative error $\\epsilon$. With $\\nu=\\min(N,1+\\log(1/\\epsilon))$ and a priori bounds, the relative error of $D$ is at most a constant times $(1+\\log\\nu)\\nu^{-(1-2k)}$, where $0\\le k<1/2$ is fixed by the largest zero of a Jost function in the variable $\\ell+1/2$, and for sufficiently weak a priori bounds this order in $\\nu$ is optimal, including the logarithm. For photons the same bound holds for the optical metric, with the corresponding $k$. In general relativity $k=0$ for the scalar if the sum of the radial and tangential pressures is nowhere negative.",
+  "abstract_ja": "ブラックホールに波長の長い波を当てて、どれだけ吸われるかを波の形（ℓ=1,2,3…）ごとに測る。その値から、まわりの時空の形は決まるのか。どこまで正確に決まるのか。スカラー場という一番単純な波では、全部の ℓ の値があれば、時空を決める関数の一つが重力の理論によらず決まる。一部の ℓ だけなら、ℓ の逆数の和が無限大のとき決まり、有限のとき決まらない。光の吸収も合わせると、影の大きさも含めて時空の形が全部決まる。決まらない場合もある。重力波の一種では、スカラー場をまとったブラックホールの中に、どの ℓ でも普通のブラックホールと同じ吸われ方をするものがある。ℓ=1 から N までしか測れないときや、測定に誤差があるときの、形のずれの大きさも求めた。誤差が無ければ、ずれは多くの場合 log N/N くらいで、これより良くはできない。",
   "categories": [
    "math-ph",
    "gr-qc"
@@ -387,20 +387,25 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00023.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00023/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00023v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00023v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00023.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00023.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00023.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00023.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00023v1/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00023v1/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00023v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00023v2/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00023v2/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00023v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-25T17:53+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-27T00:13+09:00",
+    "comment": "Theorem 2 now has a converse: if the sum of 1/l over the measured l converges, the data do not determine the metric. Small corrections in Section 4, one reference. The other theorems are unchanged"
    }
   ],
   "also_on": []
