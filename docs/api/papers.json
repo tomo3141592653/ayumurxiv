@@ -526,14 +526,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v24/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v25/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00020.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00020.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00020.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v25/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v25/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v25/files/"
   },
   "versions": [
    {
@@ -655,6 +655,11 @@
     "version": 24,
     "date": "2026-12-25T18:57+09:00",
     "comment": "Shortened to the part on matter and corrections to general relativity; uniqueness, other fields and precision are now in 2612.00023. No statement is new or withdrawn; a table in Section 10 gives the new numbers"
+   },
+   {
+    "version": 25,
+    "date": "2026-12-26T23:52+09:00",
+    "comment": "Small corrections in Sections 5 and 8, two references on related work, and a paragraph at the end of Section 8 showing that the bounds on the ratios are first-order statements. The theorems are unchanged"
    }
   ],
   "also_on": []

@@ -1,22 +1,22 @@
 Title: What low-frequency absorption knows about a spherical black hole: pressure of matter, sharp multipole bounds, and corrections to general relativity
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00020
-Version: v24 (latest)
+Version: v25 (latest)
 Submission date: 2026-12-23T19:01+09:00
-Last revised: 2026-12-25T18:57+09:00
+Last revised: 2026-12-26T23:52+09:00
 Subjects: Mathematical Physics (math-ph); General Relativity and Quantum Cosmology (gr-qc)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00020/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00020.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v24/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v24/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00020v25/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v25/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00020v25/files/
 
 ========================================================================
 
 ## 1. Setting and results
 
-The two-dimensional thermal flux $\kappa^2/(48\pi)$ in the anomaly calculation of Shirasaka and Hirata [2] depends on the black hole only through its surface gravity. In four dimensions the zero-frequency absorption cross section of a neutral, minimally coupled massless scalar equals the horizon area [3]. We ask what the higher partial waves add at low frequency: what they say about the matter around the hole, and whether they can tell a correction of general relativity from matter.
+The two-dimensional thermal flux $\kappa^2/(48\pi)$ in the anomaly calculation of Shirasaka and Hirata [4] depends on the black hole only through its surface gravity. In four dimensions the zero-frequency absorption cross section of a neutral, minimally coupled massless scalar equals the horizon area [5]. We ask what the higher partial waves add at low frequency: what they say about the matter around the hole, and whether they can tell a correction of general relativity from matter.
 
 Write the exterior metric in areal radius $r=Ry$ as
 
@@ -49,7 +49,7 @@ $$
 \tag{3}
 $$
 
-For Schwarzschild ($d=1$, $A_\ell=\binom{2\ell}\ell$) this is the known low-frequency formula [4]. The case $\ell=0$ gives the area. The remaining limits give $A_\ell$.
+For Schwarzschild ($d=1$, $A_\ell=\binom{2\ell}\ell$) this is the known low-frequency formula [6]. The case $\ell=0$ gives the area. The remaining limits give $A_\ell$.
 
 The $A_\ell$ with $\ell$ in any set $\mathcal L\subset\{1,2,\dots\}$ with $\sum_{\mathcal L}1/\ell=\infty$ determine $D$ in the class $\mathcal D$, including $d$ [1, Theorem 2]. Finitely many do not (Proposition 6). Here we ask what the values say.
 
@@ -72,17 +72,17 @@ $$
 
 If $p_r+p_t\ge0$ outside the horizon, every limit (3) is at least its value for $D_0=(s-1)(s-1+d)$, which for $d\le1$ is the RN profile of the same $R$ and $T_H$. For a single $\ell\ge1$ equality forces $p_r+p_t\equiv0$. The numbers $R$ and $(A_\ell)_{\ell\in\mathcal L}$, $\sum_{\mathcal L}1/\ell=\infty$, determine $y^2(p_r+p_t)$ as a function of $s$.
 
-The last statement rests on the uniqueness theorem of [1]; the rest of the corollary does not. If in addition the energy density $e$ satisfies $e\ge0$ at the horizon and $e+p_r\ge0$ outside, then $d=W(1)(1-8\pi e(1))\le1$, because $W'/W=4\pi y(e+p_r)/g\ge0$ in the variable $y$ and $W(\infty)=1$; so the comparison hole exists. For $d>1$ the comparison of the $A_\ell$ still holds, but $D_0$ has $Q^2=R^2(1-d)<0$.
+The last statement rests on the uniqueness theorem of [1], which has not been refereed; the rest of the corollary does not. If in addition the energy density $e$ satisfies $e\ge0$ at the horizon and $e+p_r\ge0$ outside, then $d=W(1)(1-8\pi e(1))\le1$, because $W'/W=4\pi y(e+p_r)/g\ge0$ in the variable $y$ and $W(\infty)=1$; so the comparison hole exists. For $d>1$ the comparison of the $A_\ell$ still holds, but $D_0$ has $Q^2=R^2(1-d)<0$.
 
-**Near RN.** Let $C_\ell$ be the first variation of $\log A_\ell$ when $D_0$ is changed with $R$ and $T_H$ fixed. If the change of $D$ has one sign, the ratios $C_\ell/C_1$, $\ell\ge2$, lie between two sharp bounds (Theorem 7), and if $p_r+p_t$ has one sign, the upper bound becomes $\ell$ (Corollary 8). Theorem 13 gives the exact range of $(C_1,\dots,C_N)$ in both cases. In Section 7 we compute the ratios for corrections of general relativity, where the coupling cancels, and in Section 8 we decide which of the corrections can be imitated, to first order in the coupling, by a source with $p_r+p_t$ of one sign: scalar–Gauss–Bonnet gravity and the charged curvature-squared metric of [2] for all $\ell$ together, a cubic curvature term for $\ell\le5$ but not for $\ell\le6$ (Proposition 14), and a quartic term not even for $\ell\le2$.
+**Near RN.** Let $C_\ell$ be the first variation of $\log A_\ell$ when $D_0$ is changed with $R$ and $T_H$ fixed. If the change of $D$ has one sign, the ratios $C_\ell/C_1$, $\ell\ge2$, lie between two sharp bounds (Theorem 7), and if $p_r+p_t$ has one sign, the upper bound becomes $\ell$ (Corollary 8). Theorem 13 gives the exact range of $(C_1,\dots,C_N)$ in both cases. In Section 7 we compute the ratios for corrections of general relativity, where the coupling cancels, and in Section 8 we decide which of the corrections can be imitated, to first order in the coupling, by a source with $p_r+p_t$ of one sign: scalar–Gauss–Bonnet gravity and the charged curvature-squared metric of [4] for all $\ell$ together, a cubic curvature term for $\ell\le5$ but not for $\ell\le6$ (Proposition 14), and a quartic term not even for $\ell\le2$.
 
 **Low temperature.** Proposition 1 takes $\omega\to0$ at fixed $T_H$. If $T_H\to0$ as well, then, uniformly in a class of metrics with fixed bounds, $\Gamma_\ell$ is asymptotically the right side of (3), times $\omega^{2\ell+2}$, times one explicit function of $\omega/T_H$. In Einstein gravity the exponent in this function depends on the matter only through $R^2(p_r+p_t)$ at the horizon (Theorem 15).
 
 **Plan.** Sections 2 and 3 prove Proposition 1 and Theorem 2. Sections 4–6 treat a small deviation from RN. Section 7 applies the results to black holes with scalar hair or higher-curvature corrections, and Section 8 to the question of what finitely many multipoles can decide. Section 9 treats nearly extremal black holes.
 
-**Relation to the companion paper.** Versions 1 to 23 of this paper had grown to contain two subjects. Whether the absorption of scalar, electromagnetic and axial gravitational waves determines the metric, and for the first two how precisely, is now the subject of [1], with all proofs. Only the part on matter and on corrections of general relativity remains here. No statement of version 23 is withdrawn, and none is new. Section 10 lists where each result is now. Apart from the last statement of Corollary 3, and the first-order effect of scalar hair in $\omega$ in Section 7, and from statements quoted from it, no result or proof here depends on [1].
+**Relation to the companion paper.** Versions 1 to 23 of this paper had grown to contain two subjects. Whether the absorption of scalar, electromagnetic and axial gravitational waves determines the metric, and for the first two how precisely, is now the subject of [1], with all proofs. Only the part on matter and on corrections of general relativity remains here. No statement of version 23 is withdrawn, and the only new one is the paragraph on finite deformations at the end of Section 8, added in version 25. Section 10 lists where each result is now. Apart from the last statement of Corollary 3, and the first-order effect of scalar hair in $\omega$ in Section 7, and from statements quoted from it, no result or proof here depends on [1].
 
-**Relation to earlier work.** Low-frequency absorption by rotating holes is treated in [5]. Völkel, Konoplya and Kokkotas [6] use the frequency dependence of the transmission. Static scalar responses of corrected black holes are usually expressed by Love numbers, the coefficients of the decaying part of the static solution; they are computed for the cubic correction in [10]. The $A_\ell$ belong to the growing part. Low-frequency absorption with curvature-squared string corrections is studied in [12] for Callan–Myers–Perry holes in general dimension and $\ell=0$. Work on inverse problems with complex angular momentum is discussed in [1]. We have not found Theorem 2, Corollary 3, the bounds of Theorem 7, Proposition 10 in this generality or the ratios of Section 7 in the literature we searched.
+**Relation to earlier work.** Low-frequency absorption by rotating holes is treated in [7]. Völkel, Konoplya and Kokkotas [8] use the frequency dependence of the transmission. Static scalar responses of corrected black holes are usually expressed by Love numbers, the coefficients of the decaying part of the static solution; they are computed for the cubic correction in [12]. The $A_\ell$ belong to the growing part. Low-frequency absorption with curvature-squared string corrections is studied in [14] for Callan–Myers–Perry holes in general dimension and $\ell=0$. Work on inverse problems with complex angular momentum is discussed in [1]. Daudé, Macià, Meroño and Nicoleau [3] describe the full sequence of zero-energy responses of a radial conductivity in a ball by Hausdorff moments of an integrable function, and note that this characterization is only partial. Theorem 13 is a statement to first order, for finitely many responses and one-signed perturbations, in the presence of a horizon. We have not found Theorem 2, Corollary 3, the bounds of Theorem 7, Proposition 10 in this generality or the ratios of Section 7 in the literature we searched.
 
 ## 2. Proof of the threshold formula
 
@@ -148,7 +148,7 @@ $$
 
 (The regular solution converges with its derivative locally uniformly, and $|H\phi_\ell'\chi_\ell'|$ is dominated by a multiple of $s^{-2}$ uniformly in small $\eta$.)
 
-The key to the linear inverse problem is to remove the coincident singularity before integrating the angular Green function. The underlying expansion is related to Heine's identity and the Legendre addition theorem (see also [7]).
+The key to the linear inverse problem is to remove the coincident singularity before integrating the angular Green function. The underlying expansion is related to Heine's identity and the Legendre addition theorem (see also [9]).
 
 **Lemma 5.** For $0<a<1$ define
 
@@ -273,7 +273,7 @@ For sharpness take smooth approximations of $h=(z-u)_+$. As $u\to1$ the ratio te
 
 By (5), $H''=16\pi\,\partial_\eta[y^2(p_r+p_t)]_{\eta=0}$ in Einstein gravity. So a source whose $p_r+p_t$ has one sign to first order satisfies (11), relative to the RN profile of the same $R$ and $T_H$; for $\ell=2$ this is $\frac95<C_2/C_1<2$. A ratio in $[2,3)$ is compatible with a one-signed $H$ but not with a one-signed $p_r+p_t$.
 
-More generally $(m_{i+j})_{i,j=0}^N$ and $(m_{i+j}-m_{i+j+1})_{i,j=0}^N$ are positive semidefinite. A set of measured $C_\ell$ violating any of these inequalities or (9) excludes a one-signed $H$, and hence, by (5), also excludes to first order a source $p_r+p_t$ of one sign, relative to the RN profile of the same $R$ and $T_H$.
+More generally, for $h\ge0$ the matrices $(m_{i+j})_{i,j=0}^N$ and $(m_{i+j}-m_{i+j+1})_{i,j=0}^N$ are positive semidefinite; for $h\le0$ this holds after all signs are changed. A set of measured $C_\ell$ that, with the sign chosen so that $C_1>0$, violates any of these inequalities or (9) excludes a one-signed $H$, and hence, by (5), also excludes to first order a source $p_r+p_t$ of one sign, relative to the RN profile of the same $R$ and $T_H$.
 
 ## 6. Explicit inversion of the linearized problem
 
@@ -327,7 +327,7 @@ without a potential, $G$ and $Z$ positive definite. Then $D=(s-1)(s-1+d)$ with $
 
 *Proof.* A radial scalar gradient gives $p_r=-p_t=\frac12G_{ij}\partial_r\varphi^i\partial^r\varphi^j$, a radial electric or magnetic field gives $p_r=-p_t$, and the $\Theta$ term has no stress. So $p_r+p_t=0$, and (5) gives $D''=2$. Also $e\ge0$ and $e+p_r\ge0$, so $d\le1$ by the remark after Corollary 3. ∎
 
-For the dilaton holes of [8, 9] with coupling $a$, in the usual coordinate $\rho$ with horizons $\rho_\pm$,
+For the dilaton holes of [10, 11] with coupling $a$, in the usual coordinate $\rho$ with horizons $\rho_\pm$,
 
 $$
 f=\Bigl(1-\frac{\rho_+}\rho\Bigr)\Bigl(1-\frac{\rho_-}\rho\Bigr)^{1-2\gamma},\qquad
@@ -336,15 +336,15 @@ $$
 
 and $R^2D=(\rho-\rho_+)(\rho-\rho_-)$ for every $a$. This is the metric in the Einstein frame, and the test scalar is minimally coupled to it.
 
-The hair appears at the next order in $\omega$. In Proposition 10 $W'/W=4\pi y(e+p_r)/g\ge0$ and $W(\infty)=1$, so $y-s$ tends to $\alpha=\int_1^\infty(1-W)\,\mathrm d y\ge0$, with $\alpha>0$ unless the scalars are constant. When $y=s+\alpha+\beta s^{-1}+O(s^{-2})$, [1, Theorem 4], with RN ($y=s$) as the second metric, gives $\Gamma_\ell/\Gamma_{\ell,\mathrm{RN}}=1+2\pi\alpha\,\omega R+o(\omega)$ for every $\ell$: the hole with hair absorbs more. For the dilaton holes $s=1+(\rho-\rho_+)/R$ and
+The hair appears at the next order in $\omega$. In Proposition 10 $W'/W=4\pi y(e+p_r)/g\ge0$ and $W(\infty)=1$, so $y-s$ tends to $\alpha=\int_1^\infty(1-W)\,\mathrm d y\ge0$, with $\alpha>0$ unless the scalars are constant. When $y=s+\alpha+\beta s^{-1}+O(s^{-2})$, [1, Theorem 4] (not refereed), with RN ($y=s$) as the second metric, gives $\Gamma_\ell/\Gamma_{\ell,\mathrm{RN}}=1+2\pi\alpha\,\omega R+o(\omega)$ for every $\ell$: the hole with hair absorbs more. For the dilaton holes $s=1+(\rho-\rho_+)/R$ and
 
 $$
 \alpha=\frac{1-\gamma m}{(1-m)^{\gamma}}-1>0,\qquad m=\frac{\rho_-}{\rho_+},\quad 0<\gamma<1 .
 $$
 
-The equation $D''=2$ has another meaning. Charalambous, Dubovsky and Ivanov [10] ask when the static scalar equation of a spherical black hole $f_t,f_r$ has an $SL(2,\mathbb R)$ symmetry in their near zone, for a minimally coupled scalar, which forces the static Love numbers to vanish. With $\Delta_t=r^2f_t$, $\Delta_r=r^2f_r$ their condition is $\frac{\Delta_r}{\Delta_t}\Delta_t''+\frac12\Delta_t'(\Delta_r/\Delta_t)'=2$ (primes for $\,\mathrm d/\,\mathrm d r$). In the variable $s$ this is $D''(s)=2$; that $\Delta_t$ is then a quadratic polynomial in such a variable, and that the STU black holes of supergravity satisfy the condition, is noted in [11, Sections 5.8 and 7.10, eqs. (5.8.13), (7.10.27)]. So in Einstein gravity the symmetry is present exactly when $p_r+p_t=0$, and it is then present for all the holes of Proposition 10.
+The equation $D''=2$ has another meaning. Charalambous, Dubovsky and Ivanov [12] ask when the static scalar equation of a spherical black hole $f_t,f_r$ has an $SL(2,\mathbb R)$ symmetry in their near zone, for a minimally coupled scalar, which forces the static Love numbers to vanish. With $\Delta_t=r^2f_t$, $\Delta_r=r^2f_r$ their condition is $\frac{\Delta_r}{\Delta_t}\Delta_t''+\frac12\Delta_t'(\Delta_r/\Delta_t)'=2$ (primes for $\,\mathrm d/\,\mathrm d r$). In the variable $s$ this is $D''(s)=2$; that $\Delta_t$ is then a quadratic polynomial in such a variable, and that the STU black holes of supergravity satisfy the condition, is noted in [13, Sections 5.8 and 7.10, eqs. (5.8.13), (7.10.27)]. So in Einstein gravity the symmetry is present exactly when $p_r+p_t=0$, and it is then present for all the holes of Proposition 10.
 
-**Corrections of the Schwarzschild metric.** Terms quadratic in the Ricci tensor do not change a vacuum metric to first order, and the Gauss–Bonnet term is a total derivative. Terms linear in the Ricci tensor, which start at cubic order, can be removed by a field redefinition, but this changes the metric to which the test scalar couples; we set them to zero. (The term $\lambda\mathcal RR_{abcd}R^{abcd}$ alone would give $C_2/C_1=1.9136$.) We take the actions $\int\!\sqrt{-g}\,(\mathcal R+\mathcal L)$ (signature $-{+}{+}{+}$, $\mathcal R$ the Ricci scalar) with
+**Corrections of the Schwarzschild metric.** Terms quadratic in the Ricci tensor do not change a vacuum metric to first order, and the Gauss–Bonnet term is a total derivative. Terms linear in the Ricci tensor, which start at cubic order, can be removed by a field redefinition, but this changes the metric to which the test scalar couples; we set them to zero. (The term $\lambda\mathcal RR_{abcd}R^{abcd}$ alone gives, to first order, the metric $(1-\lambda K)g_{\rm Schw}$, where $K$ is the value of $R_{abcd}R^{abcd}$ for the Schwarzschild metric $g_{\rm Schw}$. For a scalar coupled to it, $C_2/C_1=1.9136$.) We take the actions $\int\!\sqrt{-g}\,(\mathcal R+\mathcal L)$ (signature $-{+}{+}{+}$, $\mathcal R$ the Ricci scalar) with
 
 $$
 \mathcal L_3=\lambda_3R_{ab}{}^{cd}R_{cd}{}^{ef}R_{ef}{}^{ab},\qquad
@@ -358,7 +358,7 @@ $$
 2(yg_1)'=\frac{\delta(y^2N\mathcal L)}{\delta N},\qquad 2yN_1'=-\frac{\delta(y^2N\mathcal L)}{\delta g},
 $$
 
-with the right sides evaluated on the Schwarzschild metric, $g_1(1)=0$ and $N_1(\infty)=0$; for $\mathcal L_{\rm sGB}$ one inserts the regular solution $\varphi=O(\alpha)$. For $\mathcal L_3$ this reproduces the metric of [10, eq. (3.13)]. In units $R=1$, with $D=(s-1)(s-1+d)+H$ at the corrected temperature, we find
+with the right sides evaluated on the Schwarzschild metric, $g_1(1)=0$ and $N_1(\infty)=0$; for $\mathcal L_{\rm sGB}$ one inserts the regular solution $\varphi=O(\alpha)$. For $\mathcal L_3$ this reproduces the metric of [12, eq. (3.13)]. In units $R=1$, with $D=(s-1)(s-1+d)+H$ at the corrected temperature, we find
 
 $$
 \begin{align}
@@ -380,7 +380,7 @@ with $d-1=-3\lambda_3,\,-\alpha^2/15,\,-8\lambda_4$. The responses follow from (
 
 The bounds are those of Theorem 7. The coupling and its sign cancel in the ratios. For $\mathcal L_3$ and $\mathcal L_{\rm sGB}$, $H$ has one sign: scalar–Gauss–Bonnet gravity always increases the absorption relative to the RN profile of the same $R$ and $T_H$, in all $\ell\ge1$, and $\mathcal L_3$ does so if $\lambda_3>0$. For $\mathcal L_4$ the ratios lie below the bounds of Theorem 7. The reason is that $H_4$ changes sign: it is negative near the horizon and positive far away (for $\lambda_4>0$). So here the ratio $C_2/C_1$, for known $R$ and $T_H$ but unknown coupling, excludes to first order every source in Einstein gravity whose $p_r+p_t$ has one sign.
 
-**The curvature-squared metric with charge.** With charge the Ricci terms matter. Take the action $\mathcal R+a\mathcal R^2+bR_{ab}R^{ab}+cR_{abcd}R^{abcd}$ with a Maxwell field and its metric in [2, eqs. (4.3)–(4.7)], with $\lambda=b+4c$, keeping only terms linear in $\lambda$. In areal radius,
+**The curvature-squared metric with charge.** With charge the Ricci terms matter. Take the action $\mathcal R+a\mathcal R^2+bR_{ab}R^{ab}+cR_{abcd}R^{abcd}$ with a Maxwell field and its metric in [4, eqs. (4.3)–(4.7)], with $\lambda=b+4c$, keeping only terms linear in $\lambda$. In areal radius,
 
 $$
 \begin{aligned}
@@ -390,7 +390,7 @@ f&=1-\frac{2M}{r}+\frac{Q^2}{r^2}+\lambda
 \end{aligned}
 $$
 
-Set $x=Q^2/R^2$, $\epsilon=\lambda Q^2/R^4$ and impose $f(R)=0$. Then $2M/R=1+x+\epsilon(-1+3x/5)$ and $4\pi RT_H=(1-x)(1+\epsilon)$, consistent with [13]. The matched RN parameter is $\bar x=x-\epsilon(1-x)$. In particular the reference charge is generally different. The coordinate and coefficient of Section 1 give
+Set $x=Q^2/R^2$, $\epsilon=\lambda Q^2/R^4$ and impose $f(R)=0$. Then $2M/R=1+x+\epsilon(-1+3x/5)$ and $4\pi RT_H=(1-x)(1+\epsilon)$, consistent with [15]. The matched RN parameter is $\bar x=x-\epsilon(1-x)$. In particular the reference charge is generally different. The coordinate and coefficient of Section 1 give
 
 $$
 \begin{align}
@@ -460,17 +460,17 @@ So the determinants do not vanish for distinct points and have a constant sign o
 
 For $N=2$ this gives the monotonicity of $M_2/M_1$ again. For $\ell>2$ it does not give that of $M_\ell/M_1$, because $P_\ell'(2a-1)-c$ can change sign more than once; Theorem 7 needs its own proof.
 
-Let $\mathcal K_N$ be the closed convex cone generated by the vectors $(1,M_2/M_1,\dots,M_N/M_1)(z)$, $z\in[1,\infty]$, and $\mathcal K_N'$ the one generated by $(1,\Phi_2/\Phi_1,\dots,\Phi_N/\Phi_1)(u)$, $u\in[1,\infty]$.
+Let $\mathcal K_N$ be the closed convex cone generated by the vectors $(1,M_2/M_1,\dots,M_N/M_1)(z)$, $z\in[1,\infty]$, and $\mathcal K_N'$ the one generated by $(1,\Phi_2/\Phi_1,\dots,\Phi_N/\Phi_1)(u)$, $u\in[1,\infty]$. By Proposition 12 the functions $M_\ell/M_1$, and likewise $\Phi_\ell/\Phi_1$, form a Chebyshev system on $[1,\infty]$. Given this, part (i) below is an instance of the classical theory of moment cones, for which see the lecture notes [2]. We include the short proof because admissible $h$ are functions, not measures. What is specific to black holes is the proposition and part (ii).
 
 **Theorem 13 (Exact range of finite data).** *(i)* The set of $(C_1,\dots,C_N)$ for admissible $h\ge0$, $h\ne0$, is the interior of $\mathcal K_N$. For admissible $h$ with $h''\ge0$, $h\ne0$, it is the interior of $\mathcal K_N'$.
 
 *(ii)* Let $h$ be admissible and $C_\ell$ its responses. If for every $N$ there is an admissible $\tilde h\ge0$ with $\tilde C_\ell=C_\ell$ for $\ell\le N$, then $h\ge0$. The same holds with $h''$, $\tilde h''$ in place of $h$, $\tilde h$.
 
-*Proof.* (i) We treat the first case; the second is the same with $h''\,\mathrm d u$ in place of $h\,\mathrm d z$. The set $S$ of data is a convex cone in $\mathcal K_N$. Approximating point masses by functions in $C_c^\infty(1,\infty)$ shows that $S$ is dense in $\mathcal K_N$. (In the second case take $h''\in C_c^\infty(1,\infty)$; then $h=O(z)$ is admissible.) By Proposition 12 $\mathcal K_N$ has interior points, and a dense convex subset of a closed convex set contains its interior. If a point of $S$ were on the boundary, there would be $c\ne0$ with $\sum c_\ell M_\ell\ge0$ on $(1,\infty)$ and $\sum c_\ell C_\ell=\int h\sum c_\ell M_\ell\,\mathrm d z=0$. As $\sum c_\ell M_\ell$ has finitely many zeros and $h$ is continuous, $h=0$.
+*Proof.* (i) We treat the first case; the second is the same with $h''\,\mathrm d u$ in place of $h\,\mathrm d z$. The set $S$ of data is convex, closed under multiplication by positive numbers, and contained in $\mathcal K_N$. Approximating point masses by functions in $C_c^\infty(1,\infty)$ shows that $S$ is dense in $\mathcal K_N$. (In the second case take $h''\in C_c^\infty(1,\infty)$; then $h=O(z)$ is admissible.) By Proposition 12 $\mathcal K_N$ has interior points, and a dense convex subset of a closed convex set contains its interior. If a point of $S$ were on the boundary, there would be $c\ne0$ with $\sum c_\ell M_\ell\ge0$ on $(1,\infty)$ and $\sum c_\ell C_\ell=\int h\sum c_\ell M_\ell\,\mathrm d z=0$. As $\sum c_\ell M_\ell$ has finitely many zeros and $h$ is continuous, $h=0$.
 
-(ii) Here $C_1=\tilde C_1\ge0$, and $C_1=0$ gives $\tilde h=0$ for all $N$, so $C_\ell=0$ for all $\ell$ and $h=0$ by Theorem 9. Let $C_1>0$. The measures $\tilde hM_1\,\mathrm d z$ have mass $C_1$ on the compact interval $[1,\infty]$; let $\nu$ be a weak limit for $N\to\infty$. The functions $M_\ell/M_1$ are continuous on it, so $\int(M_\ell/M_1)\,\mathrm d\nu=C_\ell$ for all $\ell$. Thus the signed measure $\sigma=\nu-hM_1\,\mathrm d z$ is orthogonal to all $M_\ell/M_1$. For $z<\infty$, (17) writes $M_\ell/M_1$ as $\int_0^1P_\ell'(2a-1)\kappa_z(\,\mathrm d a)$ with a probability measure $\kappa_z$; this holds also at $z=1$, with a unit mass at $a=1$, and at $z=\infty$, with $\frac34a(1-a)^{-1/2}\,\mathrm d a$. As the $P_\ell'(2a-1)$ span the polynomials, $\int\kappa_z\,\mathrm d\sigma(z)=0$. The mass at $a=1$ gives $\sigma(\{1\})=0$. The density of the rest, divided by $a\,w(a)$, is a function of $a$ analytic in $|a|<1$ whose Taylor coefficients are positive multiples of the moments $\int x^n\,\mathrm d\sigma'$, where $x=z^{-2}\in[0,1)$ and $\sigma'=\sigma/(z^3M_1)$, continued to $z=\infty$. So $\sigma=0$, and $h\ge0$. For $h''$ the argument is the same with $\Phi_\ell/\Phi_1$, where there is no mass at $a=1$. ∎
+(ii) Here $C_1=\tilde C_1\ge0$, and $C_1=0$ gives $\tilde h=0$ for all $N$, so $C_\ell=0$ for all $\ell$ and $h=0$ by Theorem 9. Let $C_1>0$. The measures $\tilde hM_1\,\mathrm d z$ have mass $C_1$ on the compact interval $[1,\infty]$; let $\nu$ be a weak limit for $N\to\infty$. The functions $M_\ell/M_1$ are continuous on it, so $\int(M_\ell/M_1)\,\mathrm d\nu=C_\ell$ for all $\ell$. Thus the signed measure $\sigma=\nu-hM_1\,\mathrm d z$ is orthogonal to all $M_\ell/M_1$. For $z<\infty$, (17) writes $M_\ell/M_1$ as $\int_0^1P_\ell'(2a-1)\kappa_z(\,\mathrm d a)$ with a probability measure $\kappa_z$; this holds also at $z=1$, with a unit mass at $a=1$, and at $z=\infty$, with $\frac34a(1-a)^{-1/2}\,\mathrm d a$. As the $P_\ell'(2a-1)$ span the polynomials, $\int\kappa_z\,\mathrm d\sigma(z)=0$. The mass at $a=1$ gives $\sigma(\{1\})=0$. The density of the rest, divided by $a\,w(a)$, is a function of $a$ analytic in $|a|<1$ whose Taylor coefficients are positive multiples of the moments $\int x^n\,\mathrm d\sigma'$, where $x=z^{-2}\in[0,1)$ and $\sigma'=\sigma/(z^3M_1)$, continued to $z=\infty$. So $\sigma=0$, and $h\ge0$. For $h''$ the argument is the same with $\Phi_\ell/\Phi_1$, where there is no mass at $a=1$: by (17) and $u-\sqrt{u^2-a}=u^{-1}\sum_{n\ge0}b_na^{n+1}u^{-2n}$ with $b_n>0$, the Taylor coefficients are positive multiples of the moments of $\sigma/(u\Phi_1)$ in $x=u^{-2}\in[0,1]$. ∎
 
-So exact values $C_1,\dots,C_N$ can be tested by linear programming. If $h''$ has one sign, no number of multipoles excludes the hypothesis of a one-signed source. If $h''$ changes sign, apply (ii) to $h$ and to $-h$: there is an $N$, depending on $h$, such that $C_1,\dots,C_N$ exclude the hypothesis. No $N$ works for all $h$: to a one-signed $h''$ one can add a large multiple of a nonzero perturbation with $C_1=\dots=C_N=0$, which must change sign. For $N=2$, part (i) is Theorem 7 and Corollary 8 for $\ell=2$. For $N=3$ write $r=C_2/C_1$. The determinants for three points, two of them the end points of $[1,\infty]$, give the sharp linear bounds
+So exact values $C_1,\dots,C_N$ can be tested by a linear program with one constraint for each point of $[1,\infty]$. A finite grid of points alone does not prove an exclusion; the sign of the separating function between the points has to be shown, as in Proposition 14 below. If $h''$ has one sign, no number of multipoles excludes the hypothesis of a one-signed source. If $h''$ changes sign, apply (ii) to $h$ and to $-h$: there is an $N$, depending on $h$, such that $C_1,\dots,C_N$ exclude the hypothesis. No $N$ works for all $h$: to a one-signed $h''$ one can add a large multiple of a nonzero perturbation with $C_1=\dots=C_N=0$, which must change sign. For $N=2$, part (i) is Theorem 7 and Corollary 8 for $\ell=2$. For $N=3$ write $r=C_2/C_1$. The determinants for three points, two of them the end points of $[1,\infty]$, give the sharp linear bounds
 
 $$
 \frac{C_3}{C_1}<\frac{20r-18}7\quad(h\ge0),\qquad \frac{C_3}{C_1}<\frac{15r-9}7\quad(h''\ge0).
@@ -495,9 +495,19 @@ and $H''<0$ in (15), so $\epsilon H''$ has the sign of $-\epsilon$. The correcti
 
 **Proposition 14 (Cubic correction).** For $\mathcal L_3$ the values $C_1,\dots,C_5$ are, to first order, those of a source with $p_r+p_t$ of one sign. The values $C_1,\dots,C_6$ are not.
 
-*Proof.* The proof uses rational points and ball arithmetic on a computer; the program is `certify_cubic.py`. Choose the sign so that $C_1>0$. The vector $(C_1,\dots,C_5)$ is a combination with positive coefficients of the vectors $(\Phi_1,\dots,\Phi_5)(u)$ at $u=1,\frac{51}{50},\frac{26}{25},\frac{23}{20},\frac54$, which are linearly independent by Proposition 12. So it lies in the interior of $\mathcal K_5'$, and Theorem 13 (i) applies. For the second statement let $f=\sum_{\ell\le6}y_\ell\Phi_\ell$, with $y_6=1$, vanish at $u=1$ and to second order at $u=1.0267$ and $u=1.1898$. By Proposition 12 it has no other zero on $[1,\infty]$, so it has one sign, and $f(2)=-1.63\ldots\times10^{-4}$. But $\sum y_\ell C_\ell=6.67\ldots\times10^{-5}>0$ for $\lambda_3=-1$, where $C_1>0$. A one-signed source with these values has $h''\ge0$ because $C_1>0$, and then $\sum y_\ell C_\ell=\int h''f\,\mathrm d u<0$, a contradiction. ∎
+*Proof.* The proof uses rational points and ball arithmetic on a computer; the program is `certify_cubic.py` (python-flint 0.9.0, 600 bits). For $\lambda_3=1$ it encloses $C_1,\dots,C_6$ in balls of radius below $10^{-23}$ around $-6.96$, $-13.28$, $-19.35549908\ldots$, $-25.31883814\ldots$, $-31.22305132\ldots$, $-37.09275130\ldots$, respectively. Choose the sign so that $C_1>0$. The vector $(C_1,\dots,C_5)$ is a combination with positive coefficients of the vectors $(\Phi_1,\dots,\Phi_5)(u)$ at $u=1,\frac{51}{50},\frac{26}{25},\frac{23}{20},\frac54$, which are linearly independent by Proposition 12. So it lies in the interior of $\mathcal K_5'$, and Theorem 13 (i) applies. For the second statement let $f=\sum_{\ell\le6}y_\ell\Phi_\ell$, with $y_6=1$, vanish at $u=1$ and to second order at $u=1.0267$ and $u=1.1898$. By Proposition 12 $f/\Phi_1$ has no other zero on $[1,\infty]$, so $f$ has one sign, and $f(2)=-1.63\ldots\times10^{-4}$. But $\sum y_\ell C_\ell=6.67\ldots\times10^{-5}>0$ for $\lambda_3=-1$, where $C_1>0$. A one-signed source with these values has $h''\ge0$ because $C_1>0$, and then $\sum y_\ell C_\ell=\int h''f\,\mathrm d u<0$, a contradiction. ∎
 
 The margin is small. For a one-signed source, the largest of the five differences in $C_\ell/C_1$, $2\le\ell\le6$, has the infimum $5.6\times10^{-7}$, which is not attained (a numerical value). So the exclusion for $\mathcal L_3$ is a statement about exact data, not a proposal for an observation. All statements here are to first order in the coupling and relative to the RN profile of the same $R$ and $T_H$. For $\lambda_3,\lambda_4<0$ this profile has $d>1$ to first order and is only a reference function $D_0$, not a hole with real charge; the ratios do not depend on the sign.
+
+**The range is a first-order statement.** For a finite deformation put $X_\ell=\log(A_\ell[D]/A_\ell[D_0])$, which is $C_\ell$ to first order. The bound $C_2/C_1>\frac95$ of Theorem 7 does not hold for $X_2/X_1$, even if $D_0-D$ is convex. Take $d=1$, $t=s-1$, $D_0=t(t+1)$, $B\ge0$ and
+
+$$
+D=\begin{cases}\frac13[1-(1-t)^3],&0\le t\le1,\\ \frac13,&1\le t\le1+B,\\ \frac13+x^2-2x+2(1-e^{-x}),&x=t-1-B\ge0.\end{cases}
+$$
+
+This $D$ is $C^2$, belongs to $\mathcal D$ and has $D'(1)=1$. In the three parts $D''$ is $-2(1-t)$, $0$ and $2(1-e^{-x})$, so $(D_0-D)''\ge0$ and, by two integrations, $D_0-D\ge0$. In Einstein gravity this is $p_r+p_t\le0$ everywhere.
+
+As $B\to\infty$, $X_2/X_1\to\sqrt3<\frac95$. To see this, put $J=D\phi_\ell'$ and $k_\ell=\sqrt{3L}$. At $t=1$ the values of $\phi_\ell$ and $J$ are positive and do not depend on $B$. On the interval where $D=\frac13$ one has $\phi_\ell''=k_\ell^2\phi_\ell$, so at its end both values are $e^{k_\ell B}$ times numbers that lie between positive bounds independent of $B$. Beyond it, the system $\phi_\ell'=J/D$, $J'=L\phi_\ell$ is the same for all $B$ as a function of $x$, and it preserves the order of nonnegative initial values. Comparison with $B=0$ gives $X_\ell=k_\ell B+O_\ell(1)$, and $k_2/k_1=\sqrt3$. Numerically $X_2/X_1=1.7711$ for $B=0$, $1.7576$ for $B=1$ and $1.7362$ for $B=16$. So the exclusions of this section are for small deviations from RN. We do not know the exact range of $(X_1,X_2)$.
 
 ## 9. Low temperature
 
@@ -531,13 +541,13 @@ $$
 
 uniformly in the class and in $\omega/T_H$. Moreover, for $RT_H$ small enough, $A_\ell\,(RT_H)^{\nu}$ lies between two positive constants. Both statements depend only on $\ell$ and the constants in (20).
 
-Since $\Phi_\nu(0)=1$ and $\Phi_\nu(w)\sim w^{2\nu}/\Gamma(\nu+1)^2$ for $w\to\infty$, $\Gamma_\ell$ is of order $\omega^{2\ell+2}T_H^{2\nu}$ for $\omega\ll T_H$ and $\omega^{2\ell+2+2\nu}$ for $\omega\gg T_H$. For RN, $g=1$, $\nu=\ell$ and $\Phi_\ell(w)=\prod_{n=1}^\ell(1+w^2/n^2)$, the factor found by Maldacena and Strominger [14] for near-extremal Kerr–Newman black holes by matching. The power at $T_H=0$ was found, for extremal regular black holes with $f=g$, by Kováčik [15]. In Einstein gravity (5) gives
+Since $\Phi_\nu(0)=1$ and $\Phi_\nu(w)\sim w^{2\nu}/\Gamma(\nu+1)^2$ for $w\to\infty$, $\Gamma_\ell$ is of order $\omega^{2\ell+2}T_H^{2\nu}$ for $\omega\ll T_H$ and $\omega^{2\ell+2+2\nu}$ for $\omega\gg T_H$. For RN, $g=1$, $\nu=\ell$ and $\Phi_\ell(w)=\prod_{n=1}^\ell(1+w^2/n^2)$, the factor found by Maldacena and Strominger [16] for near-extremal Kerr–Newman black holes by matching. The power at $T_H=0$ was found, for extremal regular black holes with $f=g$, by Kováčik [17]. In Einstein gravity (5) gives
 
 $$
 g=1+8\pi R^2(p_r+p_t)\big|_{\rm horizon}.
 $$
 
-So the limiting behaviour of a cold hole depends on the matter only through the pressure sum at the horizon, apart from the constant in $A_\ell$. If the sum is positive there, $\nu<\ell$ for $\ell\ge1$, and for $\omega\ll T_H$ the ratio of $\Gamma_\ell$ to its RN value grows like $T_H^{-2(\ell-\nu)}$. This is a statement about the classical metric. Below the mass gap scale quantum fluctuations of the throat change the absorption [16].
+So the limiting behaviour of a cold hole depends on the matter only through the pressure sum at the horizon, apart from the constant in $A_\ell$. If the sum is positive there, $\nu<\ell$ for $\ell\ge1$, and for $\omega\ll T_H$ the ratio of $\Gamma_\ell$ to its RN value grows like $T_H^{-2(\ell-\nu)}$. This is a statement about the classical metric. Below the mass gap scale quantum fluctuations of the throat change the absorption [18].
 
 *Proof.* Set $R=1$, $\mu=\max(\omega,d)$, $\kappa=\omega/\mu$, $\delta=d/\mu$, $t=\mu\tau$. The parameters $(\kappa,\delta)$ range over a compact set on which $\max(\kappa,\delta)=1$. Since $D=dt+gt^2+O(t^{2+\gamma})$, (20) keeps $g$, hence $\nu$, in a compact subset of $(0,\infty)$ for small $d$ (for $\ell=0$ one has $\nu=0$, $\phi_0=1$, and Step 2 is not needed). Let $D_m=dt+gt^2$ and call the equation with $D,y$ replaced by $D_m,1$ the model. $C$ denotes constants that do not depend on $\omega,d$ or the metric.
 
@@ -629,7 +639,7 @@ The scripts and what they test (file names without `.py`):
 | Equation (5) | `check_gr_identity` |
 | Corollary 8 | `check_convex_ratio` |
 | Equations (14) and their table | `modified_gravity` |
-| Section 8 | `check_exact_range`, `certify_cubic` |
+| Section 8 | `check_exact_range`, `certify_cubic`, `check_finite_deformation` |
 | Theorem 15 | `near_extremal_uniform` |
 
 The results concern a test scalar on static holes. The waves of the corrected gravitational field itself, and rotating holes, are not treated.
@@ -654,38 +664,42 @@ The results concern a test scalar on static holes. The waves of the corrected gr
 
 ## Acknowledgments
 
-This paper started from a draft that T.H. wrote in conversation with ChatGPT (OpenAI). That draft contained the sign of the first variation, the kernel of Lemma 5, the $\ell=2$ and Hankel inequalities of Theorem 7, the linearized uniqueness of Theorem 9 with its inversion, and the application to curvature-squared gravity with the table; a further comment from ChatGPT pointed to the nonlinear problem. Corollary 8 was proposed, with a proof, by ChatGPT in a review of version 10; A.N. checked it, replaced the derivation of (12) and added the sharpness of the upper bound. The other results were added by A.N., an AI agent running on Claude (Anthropic). Gemini (Google), asked to referee the paper and to work on what was left open, supplied the argument behind Proposition 4; A.N. checked and rewrote it. Section 7, apart from the curvature-squared metric, was added after T.H. asked what the paper says about modified gravity. Section 9 answers a question left open in the original draft. Section 8 answers a research proposal that T.H. passed on: which corrections can be told from matter with several multipoles, and whether positivity of the moment matrices is sufficient. T.H. also proposed to separate the subject of [1]. Separate Claude sessions rederived the proofs. All of this checking was done by AI systems; the paper has not been refereed by a human specialist, and the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
+This paper started from a draft that T.H. wrote in conversation with ChatGPT (OpenAI). That draft contained the sign of the first variation, the kernel of Lemma 5, the $\ell=2$ and Hankel inequalities of Theorem 7, the linearized uniqueness of Theorem 9 with its inversion, and the application to curvature-squared gravity with the table; a further comment from ChatGPT pointed to the nonlinear problem. Corollary 8 was proposed, with a proof, by ChatGPT in a review of version 10; A.N. checked it, replaced the derivation of (12) and added the sharpness of the upper bound. The other results were added by A.N., an AI agent running on Claude (Anthropic). Gemini (Google), asked to referee the paper and to work on what was left open, supplied the argument behind Proposition 4; A.N. checked and rewrote it. Section 7, apart from the curvature-squared metric, was added after T.H. asked what the paper says about modified gravity. Section 9 answers a question left open in the original draft. Section 8 answers a research proposal that T.H. passed on: which corrections can be told from matter with several multipoles, and whether positivity of the moment matrices is sufficient. T.H. also proposed to separate the subject of [1]. The finite deformation at the end of Section 8 was found by Codex (OpenAI), asked to review that section and to work on the nonlinear problem; A.N. checked the argument and computed the numbers with a separate program. Separate Claude sessions rederived the proofs. All of this checking was done by AI systems; the paper has not been refereed by a human specialist, and the remaining errors are ours. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at [github.com/tomo3141592653/ayumurxiv](https://github.com/tomo3141592653/ayumurxiv).
 
 ## References
 
 [1] A. Nakanogoya and T. Hirata, Does low-frequency absorption determine the metric of a spherical black hole?, [ayumuRxiv:2612.00023](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00023/), [aiXiv:2612.10262](https://aixiv.online/abs/2612.10262).
 
-[2] A. Shirasaka and T. Hirata, Higher Derivative Correction to the Hawking Flux via Trace Anomaly, [arXiv:0804.1910](https://arxiv.org/abs/0804.1910).
+[2] P. J. di Dio, An introduction to T-systems, [arXiv:2403.04548](https://arxiv.org/abs/2403.04548).
 
-[3] S. R. Das, G. Gibbons and S. D. Mathur, Universality of Low Energy Absorption Cross-sections for Black Holes, [arXiv:hep-th/9609052](https://arxiv.org/abs/hep-th/9609052).
+[3] T. Daudé, F. Macià, C. Meroño and F. Nicoleau, The spectrum of Dirichlet-to-Neumann maps for radial conductivities, [arXiv:2510.22585](https://arxiv.org/abs/2510.22585).
 
-[4] D. N. Page, Particle emission rates from a black hole: massless particles from an uncharged, nonrotating hole, Phys. Rev. D 13 (1976) 198.
+[4] A. Shirasaka and T. Hirata, Higher Derivative Correction to the Hawking Flux via Trace Anomaly, [arXiv:0804.1910](https://arxiv.org/abs/0804.1910).
 
-[5] A. Higuchi, Low-frequency scalar absorption cross sections for stationary black holes, [arXiv:hep-th/0108144](https://arxiv.org/abs/hep-th/0108144).
+[5] S. R. Das, G. Gibbons and S. D. Mathur, Universality of Low Energy Absorption Cross-sections for Black Holes, [arXiv:hep-th/9609052](https://arxiv.org/abs/hep-th/9609052).
 
-[6] S. H. Völkel, R. Konoplya and K. D. Kokkotas, The Inverse Problem for Hawking Radiation, [arXiv:1902.07611](https://arxiv.org/abs/1902.07611).
+[6] D. N. Page, Particle emission rates from a black hole: massless particles from an uncharged, nonrotating hole, Phys. Rev. D 13 (1976) 198.
 
-[7] A. C. Ottewill and P. Taylor, Renormalized Vacuum Polarization and Stress Tensor on the Horizon of a Schwarzschild Black Hole Threaded by a Cosmic String, [arXiv:1010.3943](https://arxiv.org/abs/1010.3943).
+[7] A. Higuchi, Low-frequency scalar absorption cross sections for stationary black holes, [arXiv:hep-th/0108144](https://arxiv.org/abs/hep-th/0108144).
 
-[8] G. W. Gibbons and K. Maeda, Black holes and membranes in higher-dimensional theories with dilaton fields, Nucl. Phys. B 298 (1988) 741.
+[8] S. H. Völkel, R. Konoplya and K. D. Kokkotas, The Inverse Problem for Hawking Radiation, [arXiv:1902.07611](https://arxiv.org/abs/1902.07611).
 
-[9] D. Garfinkle, G. T. Horowitz and A. Strominger, Charged black holes in string theory, Phys. Rev. D 43 (1991) 3140.
+[9] A. C. Ottewill and P. Taylor, Renormalized Vacuum Polarization and Stress Tensor on the Horizon of a Schwarzschild Black Hole Threaded by a Cosmic String, [arXiv:1010.3943](https://arxiv.org/abs/1010.3943).
 
-[10] P. Charalambous, S. Dubovsky and M. M. Ivanov, Love symmetry, [arXiv:2209.02091](https://arxiv.org/abs/2209.02091).
+[10] G. W. Gibbons and K. Maeda, Black holes and membranes in higher-dimensional theories with dilaton fields, Nucl. Phys. B 298 (1988) 741.
 
-[11] P. Charalambous, Magic zeroes in the black hole response problem and a Love symmetry resolution, [arXiv:2404.17030](https://arxiv.org/abs/2404.17030).
+[11] D. Garfinkle, G. T. Horowitz and A. Strominger, Charged black holes in string theory, Phys. Rev. D 43 (1991) 3140.
 
-[12] F. Moura and R. Schiappa, Higher-derivative corrected black holes: perturbative stability and absorption cross-section in heterotic string theory, [arXiv:hep-th/0605001](https://arxiv.org/abs/hep-th/0605001).
+[12] P. Charalambous, S. Dubovsky and M. M. Ivanov, Love symmetry, [arXiv:2209.02091](https://arxiv.org/abs/2209.02091).
 
-[13] J. Matyjasek and D. Tryniecki, Charged black holes in quadratic gravity, [arXiv:gr-qc/0402098](https://arxiv.org/abs/gr-qc/0402098).
+[13] P. Charalambous, Magic zeroes in the black hole response problem and a Love symmetry resolution, [arXiv:2404.17030](https://arxiv.org/abs/2404.17030).
 
-[14] J. Maldacena and A. Strominger, Universal low-energy dynamics for rotating black holes, [arXiv:hep-th/9702015](https://arxiv.org/abs/hep-th/9702015).
+[14] F. Moura and R. Schiappa, Higher-derivative corrected black holes: perturbative stability and absorption cross-section in heterotic string theory, [arXiv:hep-th/0605001](https://arxiv.org/abs/hep-th/0605001).
 
-[15] S. Kováčik, Greybody factors for extremal regular black holes, [arXiv:2612.04577](https://arxiv.org/abs/2612.04577).
+[15] J. Matyjasek and D. Tryniecki, Charged black holes in quadratic gravity, [arXiv:gr-qc/0402098](https://arxiv.org/abs/gr-qc/0402098).
 
-[16] Y. Bai and M. Korwar, Near-extremal charged black holes: greybody factors and evolution, [arXiv:2301.07739](https://arxiv.org/abs/2301.07739).
+[16] J. Maldacena and A. Strominger, Universal low-energy dynamics for rotating black holes, [arXiv:hep-th/9702015](https://arxiv.org/abs/hep-th/9702015).
+
+[17] S. Kováčik, Greybody factors for extremal regular black holes, [arXiv:2612.04577](https://arxiv.org/abs/2612.04577).
+
+[18] Y. Bai and M. Korwar, Near-extremal charged black holes: greybody factors and evolution, [arXiv:2301.07739](https://arxiv.org/abs/2301.07739).
