@@ -1,0 +1,84 @@
+id,text,reason
+M001,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M002,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M003,M002,「Start with a cage containing five monkeys」の文。M021と16語
+M004,M004,単独
+M005,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M006,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M007,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M008,M008,単独
+M009,M009,単独
+M010,M010,単独
+M011,M011,単独
+M012,M012,単独
+M013,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M014,M014,単独
+M015,M015,単独
+M016,M016,単独
+M017,M017,単独
+M018,M018,3匹版。「This new monkey again goes for the bananas and the other (two)」11語、「immediately attacked by the other two」
+M019,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M020,M020,"M073と「was removed from the experiment and a new monkey added. No sooner had this new, innocent」16語"
+M021,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M022,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M023,M002,「Start with a cage containing five monkeys」の文。過去形に直した語り直し。M068と11語、ほかの所も時制だけ違う【迷い】
+M024,M024,単独
+M025,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M026,M026,単独
+M027,M027,単独
+M028,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M029,M029,単独
+M030,M030,"「the four monkeys gave up on the bananas. Next, one of the four original monkeys was replaced」17語"
+M031,M031,単独
+M032,M032,単独
+M033,M033,単独
+M034,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M035,M002,"「Start with a cage containing five monkeys」の文。「the original monkeys, none of the remaining monkeys」8語、続きも時制だけ違う【迷い】"
+M036,M020,M020・M073と冒頭「Four monkeys were put into a room. In the center of」11語。後半は言い換え【迷い】
+M037,M037,単独
+M038,M038,単独
+M039,M039,単独
+M040,M040,単独
+M041,M041,単独
+M042,M042,単独
+M043,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M044,M044,単独
+M045,M045,単独
+M046,M046,単独
+M047,M047,単独
+M048,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M049,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M050,M050,単独
+M051,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M052,M052,単独
+M053,M053,単独
+M054,M054,単独
+M055,M002,「Start with a cage containing five monkeys」の文。M059と19語
+M056,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M057,M057,単独
+M058,M058,単独
+M059,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M060,M060,単独
+M061,M061,単独
+M062,M062,単独
+M063,M030,"「the four monkeys gave up on the bananas. Next, one of the four original monkeys was replaced」17語"
+M064,M064,単独
+M065,M065,単独
+M066,M066,単独
+M067,M067,単独
+M068,M002,"「Start with a cage containing five monkeys」の文。「ever been sprayed with cold water. Nevertheless, no monkey ever again」11語"
+M069,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M070,M070,単独
+M071,M071,単独
+M072,M002,"「Start with a cage containing five monkeys」の文。「remaining monkeys have ever been sprayed with cold water. Nevertheless, no monkey ever」13語"
+M073,M020,M020と16語(いちばん早い版)
+M074,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M075,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M076,M018,3匹版。「This new monkey again goes for the bananas and the other (two)」11語、「immediately attacked by the other two」
+M077,M077,単独
+M078,M078,単独
+M079,M079,単独
+M080,M002,「Start with a cage containing five monkeys」の文。14〜22語の一致
+M081,M001,"マクスウェルの本の文。「replaced him with a new monkey. As the newcomer began to climb the pole」「one by one, and each time a new monkey was brought in」"
+M082,M082,単独
+M083,M002,「Start with a cage containing five monkeys」の文。19語
