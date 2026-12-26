@@ -1,0 +1,15 @@
+Z6 q=3 Ly=2 m=11 k=2 r=1.0 β=1.4: μ1,μ2=0.3217,0.1497 d=10..60 | min D/μ1^d=1.500e-05 (d=10, left 0000+0 right 0000+1; max 2.06e-02) | none negative
+Z6 q=3 Ly=2 m=11 k=2 r=1.0 β=2.0: μ1,μ2=0.2427,0.1313 d=11..60 | min D/μ1^d=1.226e-05 (d=11, left 0000+0 right 0000+1; max 1.01e-02) | none negative
+Z6 q=3 Ly=2 m=11 k=2 r=1.0 β=2.6: μ1,μ2=0.1926,0.1302 d=12..60 | min D/μ1^d=1.752e-05 (d=12, left 0000+0 right 0000+1; max 4.86e-03) | none negative
+Z6 q=3 Ly=2 m=11 k=2 r=1.0 β=3.2: μ1,μ2=0.1692,0.1239 d=12..60 | min D/μ1^d=2.498e-05 (d=12, left 0000+0 right 0000+1; max 1.72e-03) | none negative
+Z6 q=3 Ly=2 m=11 k=2 r=1.0 β=4.0: μ1,μ2=0.1347,0.1055 d=10..60 | min D/μ1^d=3.628e-06 (d=10, left 1101+1 right 1110+0; max 1.76e-04) | none negative
+Z6 q=3 Ly=2 m=01 k=2 r=1.0 β=1.4: μ1,μ2=0.1641,0.0926 d=10..60 | min D/μ1^d=2.879e-06 (d=60, left 0000+1 right 0000+1; max 1.43e-02) | none negative
+Z6 q=3 Ly=2 m=01 k=2 r=1.0 β=2.0: μ1,μ2=0.1494,0.1028 d=12..60 | min D/μ1^d=3.868e-06 (d=60, left 0000+1 right 0000+1; max 8.34e-03) | none negative
+Z6 q=3 Ly=2 m=01 k=2 r=1.0 β=2.6: μ1,μ2=0.1521,0.1061 d=13..60 | min D/μ1^d=5.506e-06 (d=60, left 0000+1 right 0000+1; max 4.93e-03) | none negative
+Z6 q=3 Ly=2 m=01 k=2 r=1.0 β=3.2: μ1,μ2=0.1635,0.1222 d=12..60 | min D/μ1^d=2.290e-05 (d=12, left 0000+0 right 0000+1; max 1.59e-03) | none negative
+Z6 q=3 Ly=2 m=01 k=2 r=1.0 β=4.0: μ1,μ2=0.1474,0.1126 d=10..60 | min D/μ1^d=2.980e-06 (d=60, left 1110+0 right 1110+0; max 2.91e-04) | none negative
+Z6 q=3 Ly=2 m=00 k=2 r=1.0 β=1.4: μ1,μ2=0.0784,0.0645 d=10..60 | min D/μ1^d=7.933e-06 (d=10, left 0000+1 right 0000+0; max 3.37e-03) | none negative
+Z6 q=3 Ly=2 m=00 k=2 r=1.0 β=2.0: μ1,μ2=0.1113,0.0797 d=13..60 | min D/μ1^d=8.146e-06 (d=13, left 0000+0 right 0000+1; max 1.16e-03) | none negative
+Z6 q=3 Ly=2 m=00 k=2 r=1.0 β=2.6: μ1,μ2=0.1188,0.0880 d=13..60 | min D/μ1^d=7.920e-06 (d=13, left 0000+0 right 0000+1; max 1.12e-03) | none negative
+Z6 q=3 Ly=2 m=00 k=2 r=1.0 β=3.2: μ1,μ2=0.1533,0.1147 d=11..60 | min D/μ1^d=2.041e-05 (d=11, left 0000+0 right 0000+1; max 1.29e-03) | none negative
+Z6 q=3 Ly=2 m=00 k=2 r=1.0 β=4.0: μ1,μ2=0.1552,0.1176 d=10..60 | min D/μ1^d=5.122e-06 (d=10, left 1101+1 right 1110+0; max 2.40e-04) | none negative

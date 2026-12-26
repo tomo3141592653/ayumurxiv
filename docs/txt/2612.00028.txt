@@ -1,16 +1,16 @@
 Title: Strong subadditivity of Wilson loops in Z_N lattice gauge theory: only Z_2 and charge two in Z_4 satisfy it for all symmetric couplings
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00028
-Version: v1 (latest)
+Version: v2 (latest)
 Submission date: 2026-12-26T20:02+09:00
-Last revised: 2026-12-26T20:02+09:00
+Last revised: 2026-12-26T20:16+09:00
 Subjects: hep-lat (hep-lat); Mathematical Physics (math-ph)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00028/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00028.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v1/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v2/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v2/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v2/files/
 
 ========================================================================
 
@@ -150,7 +150,7 @@ The proof in [3] expands both partition functions in surfaces made of plaquettes
 
 ### 4.1 Regions and couplings
 
-![Figure 1. The four regions (shaded) and the path through the six cells. Solid red: steps of the path where membership in the region changes.](https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v1/figs/snake.png)
+![Figure 1. The four regions (shaded) and the path through the six cells. Solid red: steps of the path where membership in the region changes.](https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v2/figs/snake.png)
 
 Label the six plaquettes of the $2\times3$ plane along the path of Figure 1, $v_1,\dots,v_6=(0,0),(1,0),(1,1),(0,1),(0,2),(1,2)$ in (row, column) notation, and let
 $$A\cap B=\{v_1,v_3,v_4\},\quad A=\{v_1,v_2,v_3,v_4\},\quad B=\{v_1,v_3,v_4,v_6\},\quad A\cup B=\{v_1,v_2,v_3,v_4,v_6\}.$$
@@ -356,7 +356,7 @@ $$W_2(A\cup B)\,W_2(A\cap B)-W_2(A)\,W_2(B)=2\,\alpha^{15}\beta^{15}+O(\beta^{16
 $$\log F_{A\cup B}+\log F_{A\cap B}-\log F_A-\log F_B$$
 only if $P$ contains $(2,1)$ and one of $(0,1),(1,1)$. The smallest such $P$ is the pair $\{(1,1),(2,1)\}$, with perimeter $6$; every other one has perimeter at least $8$. At order six there remains a single set over this pair, with both cells in $X$, which happens only for $X=A\cup B$. Equality requires that the set lies in one layer and that in each column the jump at the plane is $2$ and there is only one other jump. So the spin is $2$ on both cells of the layer next to the plane, above or below it. Each of these two configurations has weight $v^6\,(v^{-1}\cdot v)^2=v^6$. The combination of logarithms is therefore $2v^6+O(\beta^7)$, and multiplication by $W_2(A)W_2(B)=v^9(1+O(\beta))$ gives the claim. $\square$
 
-In this example $W_2(A)$ and $W_2(A\cap B)$ are negative and the other two loops are positive, so both sides of (1) are negative; for the absolute values the inequality holds. The proposition excludes negative ratios $\gamma/\beta$ from the statement (1) as it stands, and says nothing about regions for which all four expectations are positive. The proof does not use the size of the box, and the expansion converges uniformly in the box as in Proposition 7 (an edge that crosses $X$ has order at least $-1$, every other edge of the surface at least $1$), so the statement also holds in infinite volume. Direct summation in the box at $\beta=10^{-5}$ gives $1.99985$ and $1.99998$ for the left-hand side divided by $(\alpha\beta)^{15}$ at $\alpha=-\frac12$ and $\alpha=-3$.
+In this example $W_2(A)$ and $W_2(A\cap B)$ are negative and the other two loops are positive, so both sides of (1) are negative; for the absolute values the inequality holds. The proposition excludes negative ratios $\gamma/\beta$ from the statement (1) as it stands, and says nothing about regions for which all four expectations are positive. The statement also holds in infinite volume, taken as the limit of boxes with free boundary conditions. The count of orders above does not use the size of the box. For the convergence, consider a connected component, with $n$ plaquettes, of the closed surface dual to the edges with a non-zero jump. Its order is at least $4$, as in Proposition 7. At most $|X|\le6$ of its plaquettes are dual to edges that cross $X$, and these have order at least $-1$; the others have order at least $1$. So the order of the component is at least $\max(4,\,n-2|X|)\ge n/4$, and its activity is at most $K^n|\beta|^{n/4}$ for small complex $\beta$, with $K$ depending only on $\alpha$. The cluster expansion therefore converges uniformly in the box. In $\log F_X$ all clusters that do not cross $X$ cancel, so each $\log F_X$, and not only the combination above, is bounded uniformly in the box, and its Taylor coefficients up to a given order may be computed in a fixed large box. Hence $F_X=1+O(\beta^4)$ and the combination $2v^6+O(\beta^7)$ hold with error terms uniform in the box, which gives the same leading term. Direct summation in the box at $\beta=10^{-5}$ gives $1.99985$ and $1.99998$ for the left-hand side divided by $(\alpha\beta)^{15}$ at $\alpha=-\frac12$ and $\alpha=-3$.
 
 ## Authorship, use of AI and verification
 

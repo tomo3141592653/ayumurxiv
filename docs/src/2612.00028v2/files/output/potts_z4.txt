@@ -1,0 +1,15 @@
+rho=1/5 d=22: charge 1 D'=1.2807e-28 charge 2 D'=2.6586e-27
+rho=1/5 d=30: charge 1 D'=-1.0691e-36 charge 2 D'=1.4703e-36
+rho=1/5 d=40: charge 1 D'=-1.6711e-47 charge 2 D'=4.0173e-48
+rho=1/2 d=22: charge 1 D'=-5.7215e-27 charge 2 D'=1.7575e-26
+rho=1/2 d=30: charge 1 D'=-2.4174e-35 charge 2 D'=2.0189e-35
+rho=1/2 d=40: charge 1 D'=-5.2719e-46 charge 2 D'=1.3766e-46
+rho=9/10 d=22: charge 1 D'=-5.3894e-25 charge 2 D'=9.5402e-25
+rho=9/10 d=30: charge 1 D'=-7.3796e-33 charge 2 D'=6.5638e-33
+rho=9/10 d=40: charge 1 D'=-8.0478e-43 charge 2 D'=4.4305e-43
+rho=99/100 d=22: charge 1 D'=-6.4345e-25 charge 2 D'=4.1036e-25
+rho=99/100 d=30: charge 1 D'=-2.662e-32 charge 2 D'=-8.3165e-33
+rho=99/100 d=40: charge 1 D'=-6.1547e-42 charge 2 D'=-2.5016e-42
+rho=1 d=22: charge 1 D'=-3.5406e-25 charge 2 D'=-3.9185e-25
+rho=1 d=30: charge 1 D'=-2.6728e-32 charge 2 D'=-2.9393e-32
+rho=1 d=40: charge 1 D'=-7.0333e-42 charge 2 D'=-7.8214e-42

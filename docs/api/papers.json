@@ -25,20 +25,25 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00028.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00028/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00028.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00028.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00028.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00028.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v2/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v2/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-26T20:02+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-26T20:16+09:00",
+    "comment": "Appendix B, after Proposition 9: the argument for the infinite-volume limit is written out (order bound for surface components, uniform bound for each log F_X). No change in the statements."
    }
   ],
   "also_on": []
