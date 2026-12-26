@@ -1,0 +1,6 @@
+warning: `VIRTUAL_ENV=/home/tomoyoshi_hirata/.cache/uv/environments-v2/run-long-3b1e4e2ce8a18c61` does not match the project environment path `/home/tomoyoshi_hirata/self-driving-ai-prototype/.venv` and will be ignored; use `--active` to target the active environment instead
+n=8 s=399/100 eps=1/1000: classes=113 cases=28928 distinct P=25984 verified by type={'N': 6509, 'C': 7218, 'R': 12257} without certificate=0
+  largest margin of type C: (-0.03457985952096456, 64, 1, 31, 0, [637, 1519, 1519, 1519, 1519, 1519, 1519, 1519])
+  largest margin of type N: (-0.004768416213238076, 64, 1, 31, 1, [1519, 1519, 1519, 1519, 1519, 1519, 1519, 1519])
+  largest margin of type R: (-0.09257404272375234, 68, 2, 41, 1, [50, 1489, 1520, 1496, 1486, 1480, 1522, 1528])
+ALL VERIFIED

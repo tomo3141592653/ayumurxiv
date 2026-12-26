@@ -1,0 +1,4 @@
+n=5 s=399/100 eps=1/1000: classes=4 cases=128 distinct P=96 verified by type={'N': 28, 'C': 68} without certificate=0
+  largest margin of type C: (-0.19788438022466281, 25, 1, 2, 2, [698, 698, 1426, 1426, 1426])
+  largest margin of type N: (-0.006440601973767262, 29, 2, 3, 3, [674, 674, 1458, 1458, 1458])
+ALL VERIFIED

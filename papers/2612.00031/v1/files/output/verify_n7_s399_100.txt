@@ -1,0 +1,5 @@
+n=7 s=399/100 eps=1/1000: classes=30 cases=3840 distinct P=3520 verified by type={'N': 908, 'C': 1542, 'R': 1070} without certificate=0
+  largest margin of type C: (-0.03490829721814092, 53, 2, 12, 1, [641, 1507, 1507, 1507, 1507, 1507, 1507])
+  largest margin of type N: (-0.0027650327519703633, 97, 3, 14, 6, [1038, 641, 641, 1507, 1507, 1507, 1507])
+  largest margin of type R: (-0.24727965999745055, 85, 1, 1, 3, [50, 50, 1478, 1438, 1472, 1459, 1417])
+ALL VERIFIED

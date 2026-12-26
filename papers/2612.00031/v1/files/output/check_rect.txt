@@ -1,0 +1,7 @@
+1. Theorem 3.1: min lhs/rhs over 20000 random pairs = 1.000000000158
+   equality example h=2,b=1: 4.47213595499958 4.47213595499958
+2. Corollary 3.2 on 113 classes x 4 frames x 25 points: min |P_L(y)| / bound = 1.692947
+3. max g(t) on [0,1e4] = 0.000e+00 (at t = 0.0),  1/(2 alpha) = 1.00200, 8 alpha = 3.992
+   T = 5.15, R = 8.98; max F on the four sides: ['1.000000', '1.000000', '0.999926', '0.999926']
+4. J_L for P=(y1+y2)^2, c=12, eps=0.2:  circle r=s: 0.00014959376179552917  circle r=3.5: 0.00014959376179552884  circle r=4.5: 0.00014959376179552903  rectangle [1,1+2s]x[-6,6]: 0.00014959376179553104
+   exact integral: 0.00014959376179548976
