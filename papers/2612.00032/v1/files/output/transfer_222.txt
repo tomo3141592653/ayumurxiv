@@ -1,0 +1,5 @@
+t=0.1  Z4/(Z2)^2 = 0.999999999841   1-ratio = 1.593475e-10   [(Z2)^2-Z4]/t^12 in the normalisation of (2) = 159.5417
+t=0.3  Z4/(Z2)^2 = 0.999951377670   1-ratio = 4.862233e-05   [(Z2)^2-Z4]/t^12 in the normalisation of (2) = 103.3266
+t=0.5  Z4/(Z2)^2 = 0.998169216080   1-ratio = 1.830784e-03   [(Z2)^2-Z4]/t^12 in the normalisation of (2) = 35.9562
+t=0.7  Z4/(Z2)^2 = 0.999904604348   1-ratio = 9.539565e-05   [(Z2)^2-Z4]/t^12 in the normalisation of (2) = 3.2558
+t=0.9  Z4/(Z2)^2 = 0.999999991713   1-ratio = 8.287193e-09   [(Z2)^2-Z4]/t^12 in the normalisation of (2) = 0.0026

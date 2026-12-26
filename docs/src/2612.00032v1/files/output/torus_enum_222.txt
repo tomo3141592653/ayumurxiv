@@ -1,0 +1,5 @@
+lattice (2, 2, 2) plaquettes 24 closed sets 1024
+  without a lift, by area: {12: 84} total 84
+  of these with trivial homology class: 0
+  smallest area 12 ; smallest cross-section 4
+  one smallest set: [((0, 0, 0), 0, 2), ((0, 0, 1), 0, 1), ((0, 1, 0), 0, 1), ((0, 1, 0), 1, 2), ((0, 1, 1), 0, 2), ((0, 1, 1), 1, 2), ((1, 0, 0), 1, 2), ((1, 0, 1), 0, 1), ((1, 0, 1), 0, 2), ((1, 0, 1), 1, 2), ((1, 1, 0), 0, 1), ((1, 1, 0), 0, 2)]

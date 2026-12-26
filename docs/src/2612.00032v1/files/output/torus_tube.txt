@@ -1,0 +1,7 @@
+(1) Lemma 2 checked on 333 pairs of plaquettes that share a link: True
+(2)-(4) lattices L1,L2 in 2..6, L3 in 3..7: 125 checked, failures: []
+    areas, e.g. {(2, 2, 3): 16, (3, 3, 3): 23, (4, 4, 4): 34, (6, 6, 7): 66}
+    larger lattices: {(2, 2, 9): False, (7, 3, 12): False, (10, 10, 10): False}
+    controls (must be True): plane True ; plane + two cubes on the same side True ; tube alone True
+(5) 2x2x2: area 12 lift True
+    four-dimensional periodic lattices (slice x4=0): {((2, 2, 3), 2): False, ((3, 3, 3), 3): False, ((2, 3, 4), 5): False}

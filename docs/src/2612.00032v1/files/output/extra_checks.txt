@@ -1,0 +1,10 @@
+(1) two planes with two cubes: 125 lattices, failures []
+(2) box (2, 2, 1, 1) random sets A on the surface x all Q: 10240 sets S, without lift: 0
+(3) box (2, 2, 1, 1) single plaquette (all 36 positions) x all Q: 9216 sets S, without lift: 0
+(2) box (3, 2, 1, 1) random sets A on the surface x all Q: 49152 sets S, without lift: 0
+(3) box (3, 2, 1, 1) single plaquette (all 52 positions) x all Q: 212992 sets S, without lift: 0
+(2) box (2, 2, 2, 1) random sets A on the surface x all Q: 49152 sets S, without lift: 0
+(3) box (2, 2, 2, 1) single plaquette (all 52 positions) x all Q: 212992 sets S, without lift: 0
+(4) beta 0.5  periodic: Z4 1.00720938 Z2^2 1.00720938 | C*: Z4 1.00001295 Z2^2 1.00720938 | 1+t^8 1.00001295 (1+t^4)^2 1.00720938
+(4) beta 1.0  periodic: Z4 1.09328892 Z2^2 1.09328892 | C*: Z4 1.00207978 Z2^2 1.09328892 | 1+t^8 1.00207978 (1+t^4)^2 1.09328892
+(4) beta 2.0  periodic: Z4 1.78604452 Z2^2 1.78604452 | C*: Z4 1.11318499 Z2^2 1.78604452 | 1+t^8 1.11318499 (1+t^4)^2 1.78604452
