@@ -1,0 +1,51 @@
+g=3 K=6 Q={-6} six=both nodes=27361 surv=0 cut cost/req/eq/go=10218/9107/16637/4950 done 0.1s
+g=3 K=6 Q={-6,-5} six=both nodes=89481 surv=0 cut cost/req/eq/go=40376/16735/44107/21068 done 0.2s
+g=3 K=6 Q={-6,-4} six=both nodes=178617 surv=0 cut cost/req/eq/go=60991/69247/295709/31353 done 0.3s
+g=3 K=6 Q={-6,-5,-4} six=both nodes=758788 surv=0 cut cost/req/eq/go=307480/179587/905164/182903 done 0.6s
+g=3 K=6 Q={-6,-3} six=both nodes=127745 surv=0 cut cost/req/eq/go=49527/42796/160123/22886 done 0.2s
+g=3 K=6 Q={-6,-5,-3} six=both nodes=448230 surv=0 cut cost/req/eq/go=203830/84339/556180/108073 done 0.4s
+g=3 K=6 Q={-6,-4,-3} six=both nodes=784569 surv=0 cut cost/req/eq/go=270095/304278/1967964/141328 done 0.8s
+g=3 K=6 Q={-6,-5,-4,-3} six=both nodes=3441565 surv=0 cut cost/req/eq/go=1387024/830050/7022523/846245 done 2.8s
+g=3 K=6 Q={-6,-2} six=both nodes=100402 surv=0 cut cost/req/eq/go=44642/30703/66063/14175 done 0.2s
+g=3 K=6 Q={-6,-5,-2} six=both nodes=299548 surv=0 cut cost/req/eq/go=162756/46899/172595/52617 done 0.4s
+g=3 K=6 Q={-6,-4,-2} six=both nodes=606894 surv=0 cut cost/req/eq/go=261119/202557/1027831/86099 done 0.6s
+g=3 K=6 Q={-6,-5,-4,-2} six=both nodes=2285538 surv=0 cut cost/req/eq/go=1210830/390031/2877739/419170 done 1.6s
+g=3 K=6 Q={-6,-3,-2} six=both nodes=459396 surv=0 cut cost/req/eq/go=208797/140137/619854/65992 done 0.5s
+g=3 K=6 Q={-6,-5,-3,-2} six=both nodes=1521035 surv=0 cut cost/req/eq/go=831924/238188/2074693/276221 done 1.1s
+g=3 K=6 Q={-6,-4,-3,-2} six=both nodes=2692539 surv=0 cut cost/req/eq/go=1163801/898317/6912952/396532 done 2.5s
+g=3 K=6 Q={-6,-5,-4,-3,-2} six=both nodes=11020488 surv=0 cut cost/req/eq/go=5809227/1920241/23354439/2085136 done 9.6s
+g=3 K=6 Q={-6,-1} six=both nodes=459643 surv=0 cut cost/req/eq/go=204016/142583/335712/63565 done 0.4s
+g=3 K=6 Q={-6,-5,-1} six=both nodes=1665498 surv=0 cut cost/req/eq/go=929657/256613/1025483/273451 done 1.1s
+g=3 K=6 Q={-6,-4,-1} six=both nodes=3246484 surv=0 cut cost/req/eq/go=1435410/1066763/6022069/439043 done 2.3s
+g=3 K=6 Q={-6,-5,-4,-1} six=both nodes=15155542 surv=0 cut cost/req/eq/go=8275755/2519448/20488989/2591127 done 9.7s
+g=3 K=6 Q={-6,-3,-1} six=both nodes=2357333 surv=0 cut cost/req/eq/go=1067747/731548/3585799/333023 done 2.1s
+g=3 K=6 Q={-6,-5,-3,-1} six=both nodes=9148414 surv=0 cut cost/req/eq/go=5099874/1419789/13940881/1586022 done 6.0s
+g=3 K=6 Q={-6,-4,-3,-1} six=both nodes=15516092 surv=0 cut cost/req/eq/go=6861193/5084300/44917120/2219837 done 13.5s
+g=3 K=6 Q={-6,-5,-4,-3,-1} TIMEOUT
+g=3 K=6 Q={-6,-2,-1} six=both nodes=2080081 surv=0 cut cost/req/eq/go=949272/633258/1702284/285477 done 1.2s
+g=3 K=6 Q={-6,-5,-2,-1} six=both nodes=7690977 surv=0 cut cost/req/eq/go=4316323/1176613/5818438/1279990 done 4.7s
+g=3 K=6 Q={-6,-4,-2,-1} six=both nodes=14064395 surv=0 cut cost/req/eq/go=6250287/4610585/27144910/1923729 done 10.1s
+g=3 K=6 Q={-6,-5,-4,-2,-1} six=both nodes=65550192 surv=0 cut cost/req/eq/go=35759721/10922137/97206172/11379375 done 48.7s
+g=3 K=6 Q={-6,-3,-2,-1} six=both nodes=10058611 surv=0 cut cost/req/eq/go=4658158/3050267/16863369/1423657 done 7.2s
+g=3 K=6 Q={-6,-5,-3,-2,-1} six=both nodes=39346062 surv=0 cut cost/req/eq/go=22007575/6087355/69322987/6863242 done 29.8s
+g=3 K=6 Q={-6,-4,-3,-2,-1} TIMEOUT
+g=3 K=6 Q={-6,-5,-4,-3,-2,-1} TIMEOUT
+g=3 K=6 Q={-6,1} six=both nodes=479851 surv=0 cut cost/req/eq/go=211962/152301/357764/65140 done 0.4s
+g=3 K=6 Q={-6,-5,1} six=both nodes=1824989 surv=0 cut cost/req/eq/go=1015263/277948/1067743/305976 done 1.2s
+g=3 K=6 Q={-6,-4,1} six=both nodes=3587844 surv=0 cut cost/req/eq/go=1540134/1216722/6604165/497353 done 2.6s
+g=3 K=6 Q={-6,-5,-4,1} six=both nodes=16974267 surv=0 cut cost/req/eq/go=9146256/2834439/22180211/3008456 done 11.0s
+g=3 K=6 Q={-6,-3,1} six=both nodes=2408546 surv=0 cut cost/req/eq/go=1072378/767254/3603119/343442 done 1.6s
+g=3 K=6 Q={-6,-5,-3,1} six=both nodes=9443437 surv=0 cut cost/req/eq/go=5217993/1459256/13702823/1685158 done 6.4s
+g=3 K=6 Q={-6,-4,-3,1} six=both nodes=16327005 surv=0 cut cost/req/eq/go=7000784/5516163/45949177/2395222 done 14.7s
+g=3 K=6 Q={-6,-5,-4,-3,1} TIMEOUT
+g=3 K=6 Q={-6,-2,1} six=both nodes=1806128 surv=0 cut cost/req/eq/go=1277894/309560/1484319/35282 done 1.2s
+g=3 K=6 Q={-6,-5,-2,1} six=both nodes=6876331 surv=0 cut cost/req/eq/go=4969148/951233/4986252/127229 done 3.9s
+g=3 K=6 Q={-6,-4,-2,1} six=both nodes=12861942 surv=0 cut cost/req/eq/go=9350835/2152466/24772222/185416 done 8.9s
+g=3 K=6 Q={-6,-5,-4,-2,1} six=both nodes=60364142 surv=0 cut cost/req/eq/go=44034595/8450599/87215993/928821 done 48.6s
+g=3 K=6 Q={-6,-3,-2,1} six=both nodes=8630501 surv=0 cut cost/req/eq/go=6310267/1389462/14268236/136107 done 7.0s
+g=3 K=6 Q={-6,-5,-3,-2,1} six=both nodes=33862378 surv=0 cut cost/req/eq/go=24746886/4759224/57564352/542204 done 28.0s
+g=3 K=6 Q={-6,-4,-3,-2,1} TIMEOUT
+g=3 K=6 Q={-6,-5,-4,-3,-2,1} TIMEOUT
+g=3 K=6 Q={-6,-1,1} six=both nodes=9146538 surv=0 cut cost/req/eq/go=6765338/1426215/8303854/43487 done 6.1s
+g=3 K=6 Q={-6,-5,-1,1} six=both nodes=37363486 surv=0 cut cost/req/eq/go=27669266/5098365/27750919/112297 done 22.4s
+g=3 K=6 Q={-6,-4,-1,1} six=both nodes=72798661 surv=0 cut cost/req/eq/go=54850908/11152926/151057742/166126 done 53.2s

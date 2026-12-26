@@ -1,0 +1,11 @@
+--- ws.cpp	2026-12-25 08:24:51.910113961 +0900
++++ <tmp>/ws_m0.cpp	2026-12-25 14:40:30.675323239 +0900
+@@ -448,7 +448,7 @@
+     if(c.found) return;
+     if(needY&&(!gd||dy>=0)){ // d_y を含む: 右に m+1 個の y-1 と m 個の y（m>=1）、左に n+1 組
+       int gm=1,gn=0; if(gd){ gm=(R-dy-1)/2; gn=(dy-L-1)/2; if(gm<1) die("d_y が Type I でない"); }
+-      State t; cp(&t,s); int m=newVar(t),nn=newVar(t); Lin n1(3),n2(2); n1.add(m,1,gm-1).add(nn,1,gn); n2.add(m,1,gm-1).add(nn,1,gn);
++      State t; cp(&t,s); int m=newVar(t),nn=newVar(t); int z=start==2; Lin n1(3-z),n2(2-z); n1.add(m,1,gm-1).add(nn,1,gn); n2.add(m,1,gm-1).add(nn,1,gn);
+       Lin r(mutate_==13?3:4); r.add(nn,3,gn); Row dr=toRow(r); finish(t,n1,n2,Lin(),true,delta,0,Lin(),&dr,nm+"(dy)",ch); }
+   }
+ }

@@ -1,0 +1,16 @@
+191a192
+> static const char*why="";
+194c195
+<   int p=S.pr[i]+3*(S.U[i]-S.Up[i]); if(rem<p)return true; if(rem>p||S.c[i]<=rem||S.mm[i]<=rem)return false;
+---
+>   int p=S.pr[i]+3*(S.U[i]-S.Up[i]); if(rem<p){why="ρ<p";return true;} if(rem>p||S.c[i]<=rem||S.mm[i]<=rem)return false;
+196,197c197,198
+<   if(un>3)return true; int dv=-1; for(int k=0;k<S.nd6;k++)if(S.dj[k]>=0){if(dv>=0)return true; dv=S.dj[k];}
+<   if(dv<0)return false; St T=S; for(int k=dv;k<dv+2;k++){ int w=k==dv?2:1; /* (j,b)=(2,4) */ if(T.lb[k]>w||T.ub[k]<w)return true; T.lb[k]=T.ub[k]=w; } return !prop(T); }
+---
+>   if(un>3){why="n>3";return true;} int dv=-1; for(int k=0;k<S.nd6;k++)if(S.dj[k]>=0){if(dv>=0){why="単独でない束が2つ";return true;} dv=S.dj[k];}
+>   if(dv<0)return false; St T=S; for(int k=dv;k<dv+2;k++){ int w=k==dv?2:1; /* (j,b)=(2,4) */ if(T.lb[k]>w||T.ub[k]<w){why="(j,b)≠(2,4)";return true;} T.lb[k]=T.ub[k]=w; } why="(2,4) で式に解なし";return !prop(T); }
+207c208
+<   if(S.nq==0&&(S.found&needT)==needT){ if(lemS(S,co)){sk++;return;} leaves++; if(leaves<=maxprint){printf("生き残り cost=%d %s |",cost(S),trs); for(int i=0;i<S.nv;i++)printf(" z%d∈[%d,%d]",i,S.lb[i],S.ub[i]>=INF?-1:S.ub[i]); for(int e=0;e<S.ne;e++){printf(" | %d",S.eq[e].c);for(int i=0;i<S.nv;i++)if(S.eq[e].v[i])printf("%+dz%d",S.eq[e].v[i],i);printf("=0");} printf("\n");} if(ONE){ printf("X K=%d Q=%s 生き残りあり（節点 %lld で打ち切り）\n",K,QS,nodes); exit(1); } return; }
+---
+>   if(S.nq==0&&(S.found&needT)==needT){ if(lemS(S,co)){sk++;printf("窓[%s] cost=%d %s |",why,co,trs);for(int i=0;i<S.nv;i++)printf(" z%d∈[%d,%d]",i,S.lb[i],S.ub[i]>=INF?-1:S.ub[i]);for(int e=0;e<S.ne;e++){printf(" | %d",S.eq[e].c);for(int i=0;i<S.nv;i++)if(S.eq[e].v[i])printf("%+dz%d",S.eq[e].v[i],i);printf("=0");}printf("\n");return;} leaves++; if(leaves<=maxprint){printf("生き残り cost=%d %s |",cost(S),trs); for(int i=0;i<S.nv;i++)printf(" z%d∈[%d,%d]",i,S.lb[i],S.ub[i]>=INF?-1:S.ub[i]); for(int e=0;e<S.ne;e++){printf(" | %d",S.eq[e].c);for(int i=0;i<S.nv;i++)if(S.eq[e].v[i])printf("%+dz%d",S.eq[e].v[i],i);printf("=0");} printf("\n");} if(ONE){ printf("X K=%d Q=%s 生き残りあり（節点 %lld で打ち切り）\n",K,QS,nodes); exit(1); } return; }

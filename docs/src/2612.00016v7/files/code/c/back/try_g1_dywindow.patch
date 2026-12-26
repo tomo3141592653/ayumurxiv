@@ -1,0 +1,103 @@
+diff --git a/ayumu-lab/research/recaman/c/back/canon2.h b/ayumu-lab/research/recaman/c/back/canon2.h
+index 2a15f6eb9..34d0e7628 100644
+--- a/ayumu-lab/research/recaman/c/back/canon2.h
++++ b/ayumu-lab/research/recaman/c/back/canon2.h
+@@ -8,6 +8,7 @@ static bool canon(St&S){ const int u=S.u; const bool six=Q[LO-1+OF]; const bool
+   // 同じ高さ・同じ式の請求は1つでよい（B があれば B を残す）
+   for(int a=0;a<S.nq;a++)for(int b=a+1;b<S.nq;b++)if(S.q[a].L==S.q[b].L&&!memcmp(&S.q[a].V,&S.q[b].V,sizeof(E))){S.q[a].B|=S.q[b].B;S.q[b]=S.q[--S.nq];b--;}
+   for(int k=0;k<S.nq;k++){f[nf]=&S.q[k].V;isq[nf++]=false;}
++  if(S.pyv&&S.maxh<Y)S.pyv=false; if(S.pyv){f[nf]=&S.PY;isq[nf++]=false;} else S.PY=K0(0);
+   int n1=nf; bool use[NV]={0}; for(int i=0;i<S.nv;i++)for(int k=0;k<n1;k++)if(f[k]->v[i]){use[i]=true;break;}
+   int nd=(six&&!S.nolem&&S.djn<=3)?S.djn:0; bool pt[NV]={0}; for(int k=0;k<nd;k++)for(int z=0;z<2;z++)use[S.djv[k]+z]=pt[S.djv[k]+z]=true;
+   bool eu[NEQ]={0},chg=true; while(chg){chg=false; for(int e=0;e<S.ne;e++)if(!eu[e]){bool t=false; for(int i=0;i<S.nv;i++)if(S.eq[e].v[i]&&use[i])t=true; if(t){eu[e]=true;chg=true;for(int i=0;i<S.nv;i++)if(S.eq[e].v[i])use[i]=true;}}}
+@@ -48,6 +49,7 @@ static void keyof(const St&S,uint64_t&A,uint64_t&B){ ha=0x243F6A8885A308D3ull;hb
+   for(int q=LO;q<Y-2;q++)if(Q[q+OF]&&!(S.found>>(q+OF)&1))mix(S.wa[q+OF]);
+   auto fm=[&](const E&e){mix(e.c);for(int i=0;i<S.nv;i+=4){int64_t x=0;memcpy(&x,e.v+i,min(8,2*(S.nv-i)));mix(x);}};
+   mix(S.nv);for(int i=0;i<S.nv;i++)mix(S.ub[i]); for(int h=LO+2;h<=Y+1;h++){int i=h+OF; mix(S.pv[i]); if(S.pv[i]){fm(S.P[i]);mix(S.iok[i]);mix(S.ni[i]);for(int k=0;k<S.ni[i];k++)fm(S.in[i][k]);}}
++  mix(S.pyv); if(S.pyv)fm(S.PY);
+   mix(S.nq);for(int k=0;k<S.nq;k++){mix(S.q[k].L*2+S.q[k].B);fm(S.q[k].V);} mix(S.ne);for(int e=0;e<S.ne;e++)fm(S.eq[e]);
+   A=ha^(hb<<1|hb>>63);B=(hb&((1ull<<48)-1))|1; }
+ static Ent*look(uint64_t A,uint64_t B){ static Ent dummy; uint64_t p=(A*0xff51afd7ed558ccdull>>20)&(TM-1);
+diff --git a/ayumu-lab/research/recaman/c/back/common2.h b/ayumu-lab/research/recaman/c/back/common2.h
+index 488076a99..e3f1afeea 100644
+--- a/ayumu-lab/research/recaman/c/back/common2.h
++++ b/ayumu-lab/research/recaman/c/back/common2.h
+@@ -29,7 +29,14 @@ static bool lp(const St&S){ int nv=S.nv,m=S.ne; static LL a[70][190]; int fin[NV
+     LL p=a[l][e]; for(int r=0;r<M;r++)if(r!=l){LL f=a[r][e]; for(int j=0;j<=Nn+M;j++){ a[r][j]=(a[r][j]*p-f*a[l][j])/D; if(a[r][j]>BIG||a[r][j]<-BIG){lpof++;return true;} } }
+     LL f=z[e]; for(int j=0;j<=Nn+M;j++){z[j]=(z[j]*p-f*a[l][j])/D; if(z[j]>BIG||z[j]<-BIG){lpof++;return true;}} D=p; bs[l]=e; }
+   lpof++; return true; }
+-static bool prop(St&S){ static int l0[NV],u0[NV]; memcpy(l0,S.lb,sizeof l0);memcpy(u0,S.ub,sizeof u0); if(!prop0(S))return false; if(S.ne<2)return true;
++// 方程式 2 本から変数を 1 つ消した式も、整数で解けなければならない（公約数と区間で見る）。区間伝播と小数の単体法だけでは見逃す
++static bool comb(St&S){ if(S.ne<2||S.ne>=NEQ)return true; const int m=S.ne; for(int a=0;a<m;a++)for(int b=a+1;b<m;b++){ int sa=0,sb=0; for(int i=0;i<S.nv;i++){sa+=S.eq[a].v[i]!=0;sb+=S.eq[b].v[i]!=0;}
++    int seen[NV][2],ns=0; for(int i=0;i<S.nv;i++){ int p=S.eq[a].v[i],q=S.eq[b].v[i]; if(!p||!q)continue; int g=__gcd(abs(p),abs(q)); p/=g;q/=g; if(q<0)p=-p,q=-q; bool old=false; for(int k=0;k<ns;k++)old|=seen[k][0]==p&&seen[k][1]==q; if(old)continue; seen[ns][0]=p;seen[ns++][1]=q;
++      E e; memset(&e,0,sizeof e); long c=(long)q*S.eq[a].c-(long)p*S.eq[b].c; long d=0; int su=0; bool ok=labs(c)<(1L<<30); long v[NV]; for(int k=0;k<S.nv;k++){v[k]=(long)q*S.eq[a].v[k]-(long)p*S.eq[b].v[k]; if(v[k]){su++;d=__gcd(d,labs(v[k]));}}
++      if(!su){if(c)return false;continue;} if(c%d)return false; if(su>=max(sa,sb))continue; for(int k=0;k<S.nv;k++){v[k]/=d; if(labs(v[k])>30000)ok=false; else e.v[k]=v[k];} if(!ok)continue; e.c=c/d; S.eq[S.ne++]=e; bool r=prop0(S); S.ne--; if(!r)return false; } }
++  return true; }
++static bool gcdok(const St&S){ for(int e=0;e<S.ne;e++){int d=0; for(int i=0;i<S.nv;i++)d=__gcd(d,abs((int)S.eq[e].v[i])); if(d?S.eq[e].c%d:S.eq[e].c)return false;} return true; }
++static bool prop(St&S){ if(!gcdok(S))return false; static int l0[NV],u0[NV]; memcpy(l0,S.lb,sizeof l0);memcpy(u0,S.ub,sizeof u0); if(!prop0(S))return false; if(S.ne<2)return true; if(!comb(S))return false;
+   St&T=S; int l1[NV],u1[NV]; memcpy(l1,S.lb,sizeof l1);memcpy(u1,S.ub,sizeof u1); memcpy(T.lb,l0,sizeof l0);memcpy(T.ub,u0,sizeof u0); bool ok=lp(T); memcpy(S.lb,l1,sizeof l1);memcpy(S.ub,u1,sizeof u1); return ok; }
+ static void rng(const St&S,const E&q,long&lo,long&hi){lo=hi=q.c; for(int i=0;i<S.nv;i++){int k=q.v[i]; if(!k)continue; if(k>0){lo+=(long)k*S.lb[i]; hi+=S.ub[i]>=INF?(long)1e12:(long)k*S.ub[i];} else {hi+=(long)k*S.lb[i]; lo-=S.ub[i]>=INF?(long)1e12:(long)-k*S.ub[i];}}}
+ // 残った請求を満たすのに要る下りの数の下限の表。D[Z][maxh][L][u][G]: 今の先頭の高さ u から前に延ばして、高さ L の時刻までに
+diff --git a/ayumu-lab/research/recaman/c/back/hier.h b/ayumu-lab/research/recaman/c/back/hier.h
+index 3b09941f3..5c03e3907 100644
+--- a/ayumu-lab/research/recaman/c/back/hier.h
++++ b/ayumu-lab/research/recaman/c/back/hier.h
+@@ -9,7 +9,7 @@ static void simplify1(St&A){ // 請求1つ・式なし: V の取りうる値を
+   for(int i=0;i<A.nv;i++)if(V.v[i])V.c+=V.v[i]*A.lb[i]; int c=V.c; if(p&&m){c%=g;if(c<0)c+=g;} V=K0(c); A.nv=0; if(p){V.v[A.nv]=g;A.lb[A.nv]=0;A.ub[A.nv++]=INF;} if(m){V.v[A.nv]=-g;A.lb[A.nv]=0;A.ub[A.nv++]=INF;} }
+ static bool byabs(const St&S,int b){ if(b>bcap)return false; int nq=S.nq; bool anyP=false; for(int h=LO+2;h<=Y+1;h++)anyP|=S.pv[h+OF];
+   // nolem: 補題 S の検査は簡単な状態ではしない（検査は続け方を消すだけなので、外すのは緩める側）
+-  auto tryA=[&](unsigned mask,bool kp,bool ke,int id)->bool{ St A=S; int m=0; for(int i=0;i<nq;i++)if(mask>>i&1)A.q[m++]=S.q[i]; A.nq=m; if(!ke)A.ne=0; if(!kp)for(int i=0;i<NH;i++){A.pv[i]=false;A.ni[i]=0;A.iok[i]=false; if(!(A.found>>i&1))A.wa[i]=0;} A.nolem=true; if(FM)for(int h=LO+1;h<Y;h++){int i=h+OF; if(Q[i-1]){A.pr[i]+=3*(A.U[i]-A.Up[i]);A.Up[i]=A.U[i];A.mm[i]=A.pr[i];}} if(m==1&&!kp)simplify1(A); if(value(A,b)>=b){cutabs[id]++;return true;} return false; };
++  auto tryA=[&](unsigned mask,bool kp,bool ke,int id)->bool{ St A=S; int m=0; for(int i=0;i<nq;i++)if(mask>>i&1)A.q[m++]=S.q[i]; A.nq=m; if(!ke)A.ne=0; if(!kp)for(int i=0;i<NH;i++){A.pv[i]=false;A.ni[i]=0;A.iok[i]=false; if(!(A.found>>i&1))A.wa[i]=0;} A.nolem=true; if(!kp)A.pyv=false; if(FM)for(int h=LO+1;h<Y;h++){int i=h+OF; if(Q[i-1]){A.pr[i]+=3*(A.U[i]-A.Up[i]);A.Up[i]=A.U[i];A.mm[i]=A.pr[i];}} if(m==1&&!kp)simplify1(A); if(value(A,b)>=b){cutabs[id]++;return true;} return false; };
+   if((absm&1)&&(nq||anyP)&&tryA(0,false,false,0))return true;
+   if((absm&2)&&(nq>1||anyP))for(int i=0;i<nq;i++)if(tryA(1u<<i,false,false,1))return true;
+   if((absm&16)&&nq&&anyP&&tryA(0,true,false,4))return true;
+diff --git a/ayumu-lab/research/recaman/c/back/hs.cpp b/ayumu-lab/research/recaman/c/back/hs.cpp
+index d8cf521ea..2cdae5c01 100644
+--- a/ayumu-lab/research/recaman/c/back/hs.cpp
++++ b/ayumu-lab/research/recaman/c/back/hs.cpp
+@@ -18,7 +18,7 @@ struct E{int c; short v[NV]; };
+ struct R{E V;int L;bool B;};
+ struct St{ int nv; int lb[NV],ub[NV]; E eq[NEQ]; int ne;
+   int u,maxh,nd,top; R q[NQ]; int nq; E P[NH]; bool pv[NH]; E in[NH][NI]; int ni[NH]; bool iok[NH];
+-  int c[NH],mm[NH],pr[NH],U[NH],Up[NH]; bool bu[NH]; int found; int djn,djv[3],djoj[3],djob[3]; /* x−6 の窓: 一番左の x−4 より左の大きい深い束の数と、3つまでの変数 */ int ns; int t; long val[NV]; bool nolem; int wa[NH]; /* q ∈ Q: いちばん左の q+2 への上りから今までの、q より下の面積の下限（WACAP で頭打ち） */ };
++  int c[NH],mm[NH],pr[NH],U[NH],Up[NH]; bool bu[NH]; int found; int djn,djv[3],djoj[3],djob[3]; /* x−6 の窓: 一番左の x−4 より左の大きい深い束の数と、3つまでの変数 */ int ns; int t; long val[NV]; bool nolem; E PY; bool pyv; /* 順1 で d_y の直前が y−1 のとき: PY = Σ_{[t, d_y)} (u − y)（d_y の B の窓、proof.md (1.6)） */ int wa[NH]; /* q ∈ Q: いちばん左の q+2 への上りから今までの、q より下の面積の下限（WACAP で頭打ち） */ };
+ const int WACAP=20;
+ #include "common2.h"
+ static E K0(int c){E e;memset(&e,0,sizeof e);e.c=c;return e;}
+@@ -41,7 +41,10 @@ static int FL[20]; // chain.h 用（使わない）
+ static char trs[20000],best[20000]; static int depthv=0; static bool tr=false;
+ static void put(St&S,const char*p){if(!tr||depthv)return; int l=strlen(p); memcpy(trs+S.ns,p,l+1);S.ns+=l;}
+ static void go(St&S);
+-static void pre(St&S,const E&a,const E&n){ for(int i=0;i<S.nq;i++){S.q[i].V=add(S.q[i].V,a);S.q[i].V=add(S.q[i].V,n,-S.q[i].L);} for(int h=LO+2;h<=Y+1;h++)if(S.pv[h+OF]){E&p=S.P[h+OF]; p=add(p,a);p=add(p,n,-(h-2));} }
++static int PYS=getenv("PYS")?atoi(getenv("PYS")):0; static long long cutpy=0;
++// (1.6): y の時刻を含む束を読んだ後、PY ≤ −2 でなければならない。箱で無理なら切る。PYS=1 なら余裕の変数を足して式にする
++static bool pyok(St&S){ if(!S.pyv)return true; if(G)return ev(S,S.PY)<=-2; long lo,hi; rng(S,S.PY,lo,hi); if(lo>-2){cutpy++;return false;} if(hi<=-2)return true; if(PYS&&S.nv<NV-6&&S.ne<NEQ){ E e=S.PY; e.c+=2; int w=S.nv; S.lb[w]=0;S.ub[w]=INF;S.val[w]=0;S.nv++; e.v[w]=1; S.eq[S.ne++]=e; if(!prop(S)){cutpy++;return false;} } return true; }
++static void pre(St&S,const E&a,const E&n){ if(S.pyv){S.PY=add(S.PY,a);S.PY=add(S.PY,n,-Y);} for(int i=0;i<S.nq;i++){S.q[i].V=add(S.q[i].V,a);S.q[i].V=add(S.q[i].V,n,-S.q[i].L);} for(int h=LO+2;h<=Y+1;h++)if(S.pv[h+OF]){E&p=S.P[h+OF]; p=add(p,a);p=add(p,n,-(h-2));} }
+ static void arrive(St&S,int h){ S.u=h; for(int k=LO;k<h&&k<Y;k++)S.pr[k+OF]=S.mm[k+OF],S.Up[k+OF]=S.U[k+OF]; if(h>LO)S.djn=0; }
+ static void setup_(St&S,int h){ if(h>=LO+2){if(Q[h-2+OF]&&!(S.found>>(h-2+OF)&1))S.wa[h-2+OF]=0; S.P[h+OF]=K0(1);S.pv[h+OF]=true;} if(h<=Y){S.ni[h+OF]=0;S.iok[h+OF]=false;} }
+ static void one(St&S,int h){ warea(S,h,1,0); pre(S,K0(h),K0(1)); arrive(S,h); int i=h+2+OF;
+@@ -114,7 +117,7 @@ static void high(St&S,int type2){ const bool od0=onlyD; onlyD=false; const int h
+         else { int p1=newvar(W,0,INF,gp),q1=newvar(W,0,INF,gq);
+           a.v[p1]=2*Y-1;n.v[p1]=2; pre(W,a,n); W.P[Y+OF]=K0(1);W.pv[Y+OF]=true; addreq(W,Y,false); W.found|=1<<(Y+OF);
+           a=K0(2*Y-1);n=K0(2);a.v[q1]=2*Y-1;n.v[q1]=2; pre(W,a,n); }
+-        W.pr[i]=W.mm[i];W.Up[i]=W.U[i]; W.P[Y+OF]=K0(1);W.pv[Y+OF]=true; if(cost(W)<K)go(W); };
++        W.pr[i]=W.mm[i];W.Up[i]=W.U[i]; W.P[Y+OF]=K0(1);W.pv[Y+OF]=true; if(!pyok(W))GF("d_y の窓"); if(cost(W)<K)go(W); };
+       if(k==1||k==3)reqA(T,h,rest); else rest(T); } } }
+ static void expand(St&S){ int u=S.u; char b[24]; bool okUp=true,okDn=true; bool pt=tr&&!depthv;
+   for(int i=0;i<S.nq;i++)if(S.q[i].B){int h=S.q[i].L; if(u==h)okUp=false; else if(u==h+1)okDn=false; }
+@@ -136,12 +139,13 @@ static void run(){ needT=0; for(int h=LO;h<Y;h++)if(Q[h+OF]||REQ[h+OF])needT|=1<
+     if(G){ q=gdy-1; bool hasr=false; while(q>=0&&gu[q]>=Y-1){na+=gu[q]==Y-1;nb+=gu[q]==Y+1; if(q==gr)hasr=needTop; q--;} if(hasr){for(int k=q+1;k<=gr;k++)gq+=gu[k]==Y-1; gq--;}
+       bool dn=false; if(gr>gdy)for(int k=gdy+1;k<gr;k++){dn|=gu[k]==Y-1&&gw[k]=='-';gf+=gu[k]==Y;} if(v!=(needTop&&gr>gdy?(dn?4:3):nb==0?0:hasr?2:1))continue; } T.t=q+1;
+     if(v>=3)T.maxh=Y; if(v==3){ int f=newvar(T,0,INF,gf); T.P[Y+1+OF]=K0(1);T.P[Y+1+OF].v[f]=1;T.pv[Y+1+OF]=true;T.top=2; } if(v==4){T.c[Y-1+OF]+=1; if(cost(T)>=K)continue;} if(v==0&&needTop)T.top=1;
+-    T.u=Y-1; R r; r.V=K0(1); r.L=Y-2;r.B=false; T.q[T.nq++]=r; pre(T,K0(Y),K0(1)); E a=K0(Y-1),n=K0(1);
++    T.pyv=true;T.PY=K0(0); T.u=Y-1; R r; r.V=K0(1); r.L=Y-2;r.B=false; T.q[T.nq++]=r; pre(T,K0(Y),K0(1)); E a=K0(Y-1),n=K0(1);
+     if(v!=2){ int a1=newvar(T,0,INF,na); a.v[a1]=2*Y-1;n.v[a1]=2; if(v==1){int b1=newvar(T,1,INF,nb); a.v[b1]=2*Y+1;n.v[b1]=2;T.top=1;} pre(T,a,n); }
+     else { int p1=newvar(T,0,INF,na-gq),b1=newvar(T,1,INF,nb),q1=newvar(T,0,INF,gq);
+       a=K0(-Y);n=K0(-1);a.v[p1]=2*Y-1;n.v[p1]=2;a.v[b1]=2*Y+1;n.v[b1]=2; pre(T,a,n); pre(T,K0(Y),K0(1)); T.P[Y+1+OF]=K0(1);T.pv[Y+1+OF]=true;T.top=2;T.maxh=Y;
+       a=K0(Y-1);n=K0(1);a.v[q1]=2*Y-1;n.v[q1]=2; pre(T,a,n); }
+-    static const char*nm[5]={"y","yt","yT","yf","yg"}; T.nd=1; T.P[Y+OF]=K0(1);T.pv[Y+OF]=true; put(T,nm[v]); go(T); } }
++    static const char*nm[5]={"y","yt","yT","yf","yg"}; T.nd=1; T.P[Y+OF]=K0(1);T.pv[Y+OF]=true; put(T,nm[v]);
++    for(int pb=0;pb<2;pb++){ if(hit)return; if(pb&&v!=1&&v!=2)continue; if(G&&pb!=(gdy>0&&gu[gdy-1]==Y+1))continue; St U=T; if(!pb){ if((v==1||v==2)&&!pyok(U))continue; /* d_y の直前が y−1。v=0,3,4 はいつもそう */ } else { U.pyv=false; put(U,"+"); } go(U); } } }
+ static void parse(const char*s,bool*A){ if(!strcmp(s,"-"))return; char b[99];strcpy(b,s);for(char*p=strtok(b,",");p;p=strtok(0,","))A[atoi(p)+OF]=1; }
+ static void setY(){ for(int h=8;h>=0;h--)if(REQ[h+OF]){Y=h;break;} REQ[Y+OF]=0; }
+ int main(int ac,char**av){ rlimit rl{RLIM_INFINITY,RLIM_INFINITY}; if(!getenv("HS_STACK")){ setrlimit(RLIMIT_STACK,&rl); setenv("HS_STACK","1",1); execvp(av[0],av); }

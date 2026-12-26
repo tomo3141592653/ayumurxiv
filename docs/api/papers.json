@@ -638,14 +638,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00016.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00016/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v6/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00016v7/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00016.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00016.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00016.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00016.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v6/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v6/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v6/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v7/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v7/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00016v7/files/"
   },
   "versions": [
    {
@@ -677,6 +677,11 @@
     "version": 6,
     "date": "2026-12-25T20:15+09:00",
     "comment": "No theorem and no value changes. A second program, written from the text of the proofs without opening the first, reaches the same conclusion in all 608 cases of (C), (f), (a9), (q11) and (b10) (new Section 6.8, code and outputs attached). Writing it showed nine places where the text of the proofs did not determine the program; they are now stated in Section 6.7: what happens when a table is full (rule M7, with counts; the tables do get full), why a search with weaker rules still proves the same bound, why Test W is valid at every state on the path of a word, and the start of the second order (m ≥ 1 in the text, m ≥ 0 in the first program)"
+   },
+   {
+    "version": 7,
+    "date": "2026-12-26T09:51+09:00",
+    "comment": "v7: the count of Type II heights after Lemma 7.1 now matches the accompanying log (lemma_II.py rerun on the files of this version: 21,711 heights on 23,035 words; conclusions unchanged). No change to theorems, proofs or values."
    }
   ],
   "also_on": []

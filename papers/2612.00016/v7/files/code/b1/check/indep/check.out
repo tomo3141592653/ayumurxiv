@@ -1,0 +1,77 @@
+  M x+2 が d_y より前                18
+  X x+1 未訪問                        24008
+  X x+1 未訪問で x-1 に B           102
+M                                        18
+M S                                      18
+M S sQ                                   18
+X S                                      27249
+X pre                                    27249
+min pair sums: 13:12 17:6
+FAILS=0
+== ord 0
+words=662500
+  M x+2 が d_y より前                3501
+  M x+2 が d_y より後                573
+  M x+2 前, d_y の直前 x             1290
+  X x+1 未訪問                        780634
+  X x+1 未訪問で x-1 に B           9381
+  対 Q≠∅                            44
+M                                        4074
+M S                                      4074
+M S sQ                                   4074
+X S                                      924921
+X pre                                    924598
+X q1                                     323
+min pair sums: 13:155 14:23 15:27 17:73 18:157 19:25
+FAILS=0
+== ord 1
+words=1840
+  M x+2 が d_y より前                3
+  M x+2 が d_y より後                1
+  M x+2 前, d_y の直前 x             1
+  X x+1 未訪問                        600
+  X x+1 未訪問で x-1 に B           79
+M                                        4
+M S                                      4
+M S sQ                                   4
+X S                                      2397
+X pre                                    2396
+X q1                                     1
+min pair sums: 80:1 81:1 252:1 284:1
+FAILS=0
+== ord 2
+words=52546
+  M x+2 が d_y より前                142
+  M x+2 が d_y より後                50619
+  M x+2 前, d_y の直前 x             68
+  M x-1∈Q                              750
+  X x+1 未訪問                        38365
+  X x+1 未訪問で x-1 に B           1796
+  対 Q≠∅                            1300
+M                                        50761
+M S                                      50761
+M S sQ                                   50011
+X S                                      71975
+X pre                                    71044
+X q1                                     931
+min pair sums: 18:1952 19:835 20:299 21:2774 22:4331 23:2471
+FAILS=0
+== ord 3
+words=193989
+  M x+2 が d_y より前                194458
+  M x+2 が d_y より後                120
+  M x+2 前, d_y の直前 x             54901
+  X x+1 未訪問                        223168
+  X x+1 未訪問で x-1 に B           3545
+  対 Q≠∅                            2738
+M                                        194578
+M S                                      194578
+M S sQ                                   194578
+X S                                      278515
+X pre                                    278477
+X q1                                     38
+min pair sums: 12:4 13:14631 14:17933 15:4672 16:1322 17:8717
+FAILS=0
+== mut
+H 基準の請求 V を 1 ずらす | ord0: fails=186965 (words 74200, seed 1)
+Terminated

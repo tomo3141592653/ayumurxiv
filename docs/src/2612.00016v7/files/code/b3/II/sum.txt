@@ -1,0 +1,16 @@
+Q=-6,1 seed=2 min=23
+Q=-5,1 seed=1 min=59
+Q=-5,1 seed=2 min=31
+Q=1 seed=1 min=20
+Q=1 seed=2 min=20
+Q=-6,1 seed=1 min=20
+Q=-3,1 seed=1 min=59
+Q=-4,1 seed=1 min=46
+Q=-4,1 seed=2 min=9999
+Q=-3,1 seed=2 min=9999
+Q=-2,1 seed=1 min=9999
+Q=-1,1 seed=2 min=59
+Q=1,2 seed=1 min=30
+Q=-2,1 seed=2 min=20
+Q=-1,1 seed=1 min=40
+Q=1,2 seed=2 min=36
