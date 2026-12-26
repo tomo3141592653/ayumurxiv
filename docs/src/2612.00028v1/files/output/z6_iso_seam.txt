@@ -1,0 +1,16 @@
+Z6 q=3 Ly=2 j=2 r=1.0 β=0.8: uniform strips with both signs m=[] | min det=5.849e-04 (10|00,00|01, μ=0.138,0.138) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=1.0: uniform strips with both signs m=[] | min det=2.139e-03 (10|00,00|01, μ=0.156,0.156) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=1.5: uniform strips with both signs m=[] | min det=6.365e-03 (11|00,00|11, μ=0.260,0.260) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=2.0: uniform strips with both signs m=[] | min det=1.175e-02 (11|00,00|11, μ=0.192,0.192) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=2.5: uniform strips with both signs m=[] | min det=3.057e-02 (11|00,00|11, μ=0.163,0.163) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=3.0: uniform strips with both signs m=[] | min det=8.644e-02 (11|00,00|11, μ=0.151,0.151) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=4.0: uniform strips with both signs m=[] | min det=3.854e-01 (00|11,11|00, μ=0.125,0.125) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=5.0: uniform strips with both signs m=[] | min det=7.697e-01 (00|11,11|00, μ=0.088,0.088) negative: 0/332
+Z6 q=3 Ly=2 j=2 r=1.0 β=6.5: uniform strips with both signs m=[] | min det=9.786e-01 (00|11,11|00, μ=0.041,0.041) negative: 0/332
+Z6 q=3 Ly=3 j=1 r=1.0 β=0.8: uniform strips with both signs m=[] | min det=1.153e-03 (100|000|001, μ=0.138,0.138) negative: 0/568
+Z6 q=3 Ly=3 j=1 r=1.0 β=1.4: uniform strips with both signs m=[] | min det=3.221e-02 (111|000|111, μ=0.429,0.429) negative: 0/568
+Z6 q=3 Ly=3 j=1 r=1.0 β=2.0: uniform strips with both signs m=[] | min det=9.593e-02 (111|000|111, μ=0.272,0.272) negative: 0/568
+Z6 q=3 Ly=3 j=1 r=1.0 β=2.6: uniform strips with both signs m=[] | min det=2.467e-01 (111|000|111, μ=0.197,0.197) negative: 0/568
+Z6 q=3 Ly=3 j=1 r=1.0 β=3.2: uniform strips with both signs m=[] | min det=5.291e-01 (111|000|111, μ=0.166,0.166) negative: 0/568
+Z6 q=3 Ly=3 j=1 r=1.0 β=4.0: uniform strips with both signs m=[] | min det=8.505e-01 (000|111|000, μ=0.144,0.144) negative: 0/568
+Z6 q=3 Ly=3 j=1 r=1.0 β=5.0: uniform strips with both signs m=[] | min det=9.801e-01 (000|111|000, μ=0.094,0.094) negative: 0/568

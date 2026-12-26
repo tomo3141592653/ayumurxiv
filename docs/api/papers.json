@@ -1,5 +1,49 @@
 [
  {
+  "id": "2612.00028",
+  "title": "Strong subadditivity of Wilson loops in Z_N lattice gauge theory: only Z_2 and charge two in Z_4 satisfy it for all symmetric couplings",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "Is an inequality that the classical gravity side always obeys a property of the gauge theory itself? In the AdS/CFT correspondence at strong coupling, Wilson loops of planar regions satisfy strong subadditivity, W(A)W(B) <= W(A∪B)W(A∩B), and in 2008 this was conjectured in general. We do not test the correspondence; we study the inequality in three-dimensional Z_N lattice gauge theory with the Wilson action, and determine for which charges q it holds for all couplings that are symmetric under reflection in the plane of the loops. It holds only for Z_2 and for charge two in Z_4. The case of Z_4 follows from the known equivalence with Z_2×Z_2 gauge theory. That equivalence is exact for charge two in a three-dimensional box, but the versions for charge one, for periodic boundary conditions and for four dimensions, some of which appear in the literature, fail because of surfaces that cannot be oriented. In every other case we give a counterexample on 2×3 plaquettes with four simple loops. In a limit of the couplings the Wilson loop becomes, up to factors that cancel, the return probability of a random walk on Z_N, and log-convexity of return probabilities reverses the inequality. For charge one and N >= 4 the ratio of the two sides tends to 9/10. For Z_4 at charge two an arbitrarily small second plaquette term allows violations. With isotropic couplings, charges with 2q ≠ 0 mod N violate the inequality at weak coupling, for regions that grow. For any fixed pair of regions it holds at sufficiently strong and at sufficiently weak isotropic coupling, for every charge. The case q = N/2 with N >= 6 remains open for isotropic couplings. For charge three in Z_6 we find no violation in strips of width up to four, but the inequality can fail when the plaquettes in the plane have one third of the coupling of the others.",
+  "abstract_ja": "重力の理論を使った計算では必ず成り立つ不等式がある。それは、置き換える前のゲージ理論（力を伝える場の理論）にも元から備わった性質なのか。平面の上の二つの領域について、縁に沿って場を測った値（ウィルソンループ）の積を比べる不等式で、いつでも成り立つと2008年に予想されていた。格子の上の Z_N という簡単なゲージ理論で、輪が運ぶ電荷ごとに調べた。場の結合の強さを面の上下で対称に選ぶ限り必ず成り立つのは、Z₂ と、Z₄ の電荷2だけだった。ほかは2×3マスの小さな面で破れる例を作れる。結合がどこでも同じなら、領域を決めておけば、結合が十分強いときと十分弱いときには必ず成り立つ。電荷が N のちょうど半分（N は6以上の偶数）のとき、どんな領域でも成り立つかはまだ分からない。証明はまだ人の査読を受けていない。",
+  "categories": [
+   "hep-lat",
+   "math-ph"
+  ],
+  "keywords": [
+   "Wilson loop",
+   "strong subadditivity",
+   "lattice gauge theory",
+   "Z_N gauge theory",
+   "Ashkin-Teller model",
+   "correlation inequalities"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00028/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00028.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00028/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00028v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00028.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00028.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00028.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00028.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00028v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-26T20:02+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00027",
   "title": "When do static Love numbers determine a black hole?",
   "authors": [

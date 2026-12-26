@@ -1,0 +1,9 @@
+-1/2 0.01 diff/(alpha beta)^15 1.8552344 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 1.9409885
+-1/2 0.001 diff/(alpha beta)^15 1.9850534 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 1.99401
+-1/2 1.0e-5 diff/(alpha beta)^15 1.99985 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 1.99994
+-1/100 0.01 diff/(alpha beta)^15 5.208786e+8 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 6.9368682e+9
+-1/100 0.001 diff/(alpha beta)^15 32715436.0 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 41087637.0
+-1/100 1.0e-5 diff/(alpha beta)^15 3901.4094 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 3910.1986
+-3 0.01 diff/(alpha beta)^15 1.9680789 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 1.9882231
+-3 0.001 diff/(alpha beta)^15 1.9974296 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 1.9989822
+-3 1.0e-5 diff/(alpha beta)^15 1.999975 signs {'AB': 1, 'C': -1, 'A': -1, 'B': 1} log-ratio/(6th power) 1.99999

@@ -1,0 +1,7 @@
+Z6 q=3 Ly=4 m=1111 k=1 β=2.6: r*=0.274  (isotropic mu1=0.2227)
+Z6 q=3 Ly=4 m=1111 k=1 β=3.0: r*=0.325  (isotropic mu1=0.1908)
+Z6 q=3 Ly=4 m=1111 k=1 β=2.2: r*=0.265  (isotropic mu1=0.2922)
+Z6 q=3 Ly=4 m=1111 k=1 β=3.5: r*=0.391  (isotropic mu1=0.1586)
+Z6 q=3 Ly=4 m=1111 k=1 β=4.0: r*=0.272  (isotropic mu1=0.1298)
+Z6 q=3 Ly=4 m=1111 k=1 β=4.5: r*=0.193  (isotropic mu1=0.1043)
+Z6 q=3 Ly=4 m=1111 k=1 β=5.2: r*=0.120  (isotropic mu1=0.0750)

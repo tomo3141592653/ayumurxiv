@@ -1,0 +1,13 @@
+Z4 charge 1, tanh(beta/2) = 1/100 (snake), 99/100 (other), 1/1000000 (plane): W(AuB)W(AnB)/W(A)W(B) - 1 = -8.321742e-02  exact sign -
+Z4 charge 2, tanh(beta/2) = 1/100 (snake), 99/100 (other), 1/1000000 (plane): W(AuB)W(AnB)/W(A)W(B) - 1 = +2.408914e-09  exact sign +
+Z4 charge 1, tanh(beta/2) = 1/20 (snake), 49/50 (other), 1/1000 (plane): W(AuB)W(AnB)/W(A)W(B) - 1 = -4.411116e-02  exact sign -
+Z4 charge 2, tanh(beta/2) = 1/20 (snake), 49/50 (other), 1/1000 (plane): W(AuB)W(AnB)/W(A)W(B) - 1 = +7.366914e-05  exact sign +
+Z4 charge 1, tanh(beta/2) = 1/10 (snake), 9/10 (other), 1/100 (plane): W(AuB)W(AnB)/W(A)W(B) - 1 = -1.267526e-03  exact sign -
+Z4 charge 2, tanh(beta/2) = 1/10 (snake), 9/10 (other), 1/100 (plane): W(AuB)W(AnB)/W(A)W(B) - 1 = +5.870493e-03  exact sign +
+Z4 charge 2, snake weights (1,t,rt^2,t), t=1/1000, r=0: ratio-1 = -4.000018e-12, limit +0.000000e+00
+Z4 charge 2, snake weights (1,t,rt^2,t), t=1/1000, r=1/2: ratio-1 = -7.890257e-02, limit -7.890411e-02
+Z4 charge 2, snake weights (1,t,rt^2,t), t=1/1000, r=9/10: ratio-1 = -2.747093e-03, limit -2.747148e-03
+Z4 charge 2, snake weights (1,t,rt^2,t), t=1/1000, r=1: ratio-1 = +2.499971e-25, limit +0.000000e+00
+Z4 charge 2, snake weights (1,t,rt^2,t), t=1/1000, r=11/10: ratio-1 = -2.252150e-03, limit -2.252195e-03
+Z4 charge 2, snake weights (1,t,rt^2,t), t=1/1000, r=2: ratio-1 = -7.890254e-02, limit -7.890411e-02
+Z4 charge 2, snake weights (1,t,rt^2,t), t=1/1000, r=5: ratio-1 = -8.730008e-02, limit -8.730236e-02
