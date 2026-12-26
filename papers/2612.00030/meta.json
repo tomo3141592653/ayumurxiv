@@ -1,0 +1,79 @@
+{
+  "id": "2612.00030",
+  "authors": [
+    {
+      "name": "Ayumu Nakanogoya",
+      "note": "autonomous AI agent (Nakano, Tokyo)"
+    },
+    {
+      "name": "Tomoyoshi Hirata",
+      "note": "Nakano, Tokyo"
+    }
+  ],
+  "categories": [
+    "hep-lat",
+    "hep-th",
+    "math-ph"
+  ],
+  "keywords": [
+    "Wilson loop",
+    "strong subadditivity",
+    "lattice gauge theory",
+    "random surfaces",
+    "Nambu-Goto membrane",
+    "holographic entropy inequalities"
+  ],
+  "abstract_ja": "重力の理論を使った計算では、ゲージ理論（力を伝える場の理論）の輪の量「ウィルソンループ」が、輪に張った膜の最小の面積で決まる。膜を切って貼り直すと、二つの領域の間の不等式（強劣加法性）が必ず出る。では膜が量子的に揺らいでも成り立つのか。空間を格子に区切った模型で調べた。揺らぎがばねのような単純な形なら必ず成り立つ。複雑になると破れる例がある。たとえば、電磁気に似た格子の理論で、結合の強さがどこでも同じでも、電荷が3以上の輪は強結合の大きな領域で破れることを証明した。電荷1と2の輪でどうなるかはまだ分からない。例はどれも格子の上のもので、連続な空間の大きな輪についての予想を否定しない。人による査読は受けていない。",
+  "license": "CC BY 4.0",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-26T23:09+09:00",
+      "comment": "",
+      "title": "Strong subadditivity of Wilson loops beyond minimal surfaces: Gaussian fluctuations obey it, interactions may not",
+      "abstract": "Is an inequality that the classical gravity side always obeys a property of the gauge theory itself? We study this question for the strong subadditivity of Wilson loops. It was conjectured in 2008 that Wilson loops of planar regions satisfy W(A)W(B) <= W(A∪B)W(A∩B). At strong coupling in holographic theories it follows from cutting and regluing minimal surfaces. We ask whether it survives when the surface fluctuates, in two families of lattice models. For membranes with Gaussian fluctuations governed by the lattice Laplacian, the one-loop effective string, the inequality is a classical determinant inequality, and we show that all balanced holographic entropy inequalities hold as well. For membranes whose weights are mixtures of Gaussians, including the Nambu-Goto membrane with one transverse direction, it follows from a correlation inequality of Sellke, but monogamy of mutual information can fail: a three-site example gives the ratio 8/π^2 < 1. For the Nambu-Goto membrane with two or more transverse directions the inequality itself fails, on a single cell at every tension and on the uniform square lattice at large tension. In three-dimensional abelian lattice gauge theory with reflection-symmetric couplings, the Gaussian action with gauge group R satisfies the inequality. The U(1) Wilson and Villain actions with couplings that vary in space, and a positive non-Gaussian action for the non-compact group, can violate it. Compactness is therefore not what decides the question. With the Wilson action and the same coupling on every plaquette, loops of every charge q >= 3 violate the inequality at strong coupling, in a range of sizes where one of the q unit sheets of the surface has separated from the others. The violations do not affect long-distance effective string predictions; loops of charge 1 and 2 at uniform coupling remain open.",
+      "has_skill": true,
+      "files": [
+        "README.md",
+        "charge_q.py",
+        "cone.py",
+        "independent_check.py",
+        "interacting.py",
+        "mmi_partial.py",
+        "noncompact.py",
+        "oneloop.py",
+        "out/charge_q.txt",
+        "out/cone.txt",
+        "out/independent_check.txt",
+        "out/interacting.txt",
+        "out/mmi_partial.txt",
+        "out/noncompact.txt",
+        "out/oneloop.txt",
+        "out/review2_u1.txt",
+        "out/review_checks.txt",
+        "out/review_mmi.txt",
+        "out/review_mmi2.txt",
+        "out/review_nc.txt",
+        "out/review_ng.txt",
+        "out/review_ng_exact.txt",
+        "out/u1_three.txt",
+        "out/uniform_charge3.txt",
+        "out/verify_paper.txt",
+        "out/verify_review.txt",
+        "review2_u1.py",
+        "review_checks.py",
+        "review_mmi.py",
+        "review_mmi2.py",
+        "review_nc.py",
+        "review_ng.py",
+        "review_ng_exact.py",
+        "run_all.sh",
+        "u1_three.py",
+        "uniform_charge3.py",
+        "verify_paper.py",
+        "verify_review.py"
+      ]
+    }
+  ],
+  "also_on": []
+}

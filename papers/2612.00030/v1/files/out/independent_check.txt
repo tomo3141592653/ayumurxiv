@@ -1,0 +1,27 @@
+(a) w=3 M=9 length=6 beta=0.5: D = -0.4097
+(a) w=3 M=9 length=10 beta=0.5: D = -0.4441
+(a) w=3 M=9 length=20 beta=0.46: D = -0.4476
+(a) w=3 M=9 length=40 beta=0.46: D = -0.3375
+(a) w=3 M=11 length=10 beta=0.5: D = -0.4123
+(a) w=3 M=9 length=6 beta=0.7: D = 0.2048
+(b) beta_f=0.05 beta_h=1.5: limit -7.06e-03, finite -6.99e-03, -9.72e-04
+(b) beta_f=0.3 beta_h=1.5: limit -5.61e-03, finite -5.60e-03, -4.59e-03
+(b) beta_f=0.5 beta_h=2: limit -3.74e-03, finite -3.73e-03, -3.38e-03
+(c) minima (number) at t = -1..3:  I_1 20(1) 8(1) 4(1) 8(1) 20(1)   I_0 23(1) 15(1) 15(2) 15(1) 23(1)
+                                  J_1 23(1) 15(1) 15(2) 15(1) 23(1)   J_0 20(1) 8(1) 4(1) 8(1) 20(1)
+    lambda=1: D = -0.15047  (log 2/3 = -0.40547)
+    lambda=2: D = -0.35339  (log 2/3 = -0.40547)
+    lambda=4: D = -0.40396  (log 2/3 = -0.40547)
+    lambda=8: D = -0.40546  (log 2/3 = -0.40547)
+(d) n=1 b=0.5: D = 0.233999
+(d) n=1 b=1: D = 0.160034
+(d) n=1 b=4: D = 0.055127
+(d) n=2 b=0.5: D = -0.587787  exact -0.587787
+(d) n=2 b=1: D = -0.287682  exact -0.287682
+(d) n=2 b=4: D = -0.040822  exact -0.040822
+(d) n=3 b=0.5: D = -1.952504
+(d) n=3 b=1: D = -1.132940
+(d) n=3 b=4: D = -0.272690
+(e) Z ratio 0.810569 (8/pi^2 = 0.810569); determinant ratio 0.843750 (27/32 = 0.843750)
+(f) Prop. 6: min of E(A)+E(B)-E(AuB)-E(AnB) = 2.696e-05 (> 0); MMI third difference 6.2e-15
+(g) Prop. 8: 1500 random graphs, min of log[Z_ABC Z_A Z_B Z_C/(Z_AB Z_BC Z_CA)] = 7.16e-04

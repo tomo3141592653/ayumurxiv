@@ -1,0 +1,12 @@
+(1) min of the log-supermodular difference -3.55e-15 ; pinning limit, max rel. error 1.1e-07
+(2) b=0.1 D=-4.243675e-02  -6b<x^2>^2=-6.854199e-02
+(2) b=0.01 D=-6.479320e-03  -6b<x^2>^2=-6.854199e-03
+(2) b=0.001 D=-6.814943e-04  -6b<x^2>^2=-6.854199e-04
+(3) beta_F=0.05 beta_h=1.5 limit -7.05582e-03 | outer 1e4, pierced 1e-5: -6.99251e-03 | outer 400, pierced 1e-3: -9.71675e-04
+(3) beta_F=0.3 beta_h=1.5 limit -5.61471e-03 | outer 1e4, pierced 1e-5: -5.60375e-03 | outer 400, pierced 1e-3: -4.58964e-03
+(3) beta_F=0.5 beta_h=2 limit -3.73722e-03 | outer 1e4, pierced 1e-5: -3.73385e-03 | outer 400, pierced 1e-3: -3.37894e-03
+(3) beta_F=2 beta_h=0.5 limit -3.73722e-03 | outer 1e4, pierced 1e-5: -3.73385e-03 | outer 400, pierced 1e-3: -3.37894e-03
+(4) max error 1.831026719408895e-15
+(5) min D -1.11e-16
+(6) lambda=1: -0.1494 (cut-off 7: -0.1494)  lambda=2: -0.3505  lambda=6, outer 1e-6, pierced 200: -0.4054  log(2/3)=-0.4055
+(7) det ratio 0.8437499999999998

@@ -1,0 +1,10 @@
+(1) w=3 M=9 length=6 beta=0.5 D=-0.4097
+(1) w=3 M=9 length=10 beta=0.5 D=-0.4441
+(1) w=3 M=9 length=20 beta=0.46 D=-0.4476
+(1) w=3 M=9 length=40 beta=0.46 D=-0.3375
+(1) w=3 M=9 length=6 beta=0.7 D=0.2048
+(1) w=3 M=11 length=10 beta=0.5 D=-0.4123
+(2) beta=0.4 ratio 1.0006404
+(2) beta=0.2 ratio 1.0000100
+(2) beta=0.1 ratio 1.0000002
+(3) min of E(A)+E(B)-E(AuB)-E(AnB) = -8.9e-16 (19200 pairs)
