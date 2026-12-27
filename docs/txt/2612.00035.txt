@@ -1,16 +1,16 @@
 Title: Uncorrelated levels in U(1) gravity: the n-point spectral form factors of the Narain ensemble at large central charge
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00035
-Version: v1 (latest)
+Version: v2 (latest)
 Submission date: 2026-12-27T10:24+09:00
-Last revised: 2026-12-27T10:24+09:00
+Last revised: 2026-12-27T11:38+09:00
 Subjects: High Energy Physics – Theory (hep-th); Number Theory (math.NT)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00035/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00035.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00035v1/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00035v1/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00035v1/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00035v2/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00035v2/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00035v2/files/
 
 ========================================================================
 
@@ -121,7 +121,7 @@ The subspaces and an admissible $R$ are given explicitly in (34) and (35); we ha
 
 ### 1.3 Relation to earlier work
 
-*Narain ensemble.* For $n=2$ Collier and Maloney [CM22] identified the plateau in the terms of rank one [CM22, eqs. (6.10)–(6.12)] and stated, without a proof, that it dominates at large $c$. Theorem 1 proves this with a uniform error bound, and with the coefficient $2(2\beta)^{-c}$. The factor $2$ comes from the two Lagrangians with $h=(1,1)$ and $h=(1,-1)$ in the notation of Lemma 9. They are different and have the same determinant at a diagonal period matrix. The late-time formula in [CM22] lists only the first of them, as $(m,n)=(1,1)$. The factor is also what the degeneracy of $p$ and $-p$ requires: levels $E_i$ other than the vacuum with $d_i=2$ give $\sum_id_i^2e^{-2\beta E_i}=2\sum_id_ie^{-2\beta E_i}$. Cotler and Jensen [CJ20, Sec. 3] found at low temperature and fixed spin that the Narain wormholes contribute to the plateau and that the pair correlations are localized at coincident energies. They also point out that each symmetry block of a Narain theory has a single level, so that no repulsion is to be expected. Our result is in line with this expectation; what is added is that the gravitational sum shows it at every order and uniformly in time. Kaneda and Yamazaki [KY26, Sec. 5.1] identify the cumulants with the sums over indecomposable Lagrangians, which we use.
+*Narain ensemble.* For $n=2$ Collier and Maloney [CM22] identified the plateau in the terms of rank one [CM22, eqs. (6.10)–(6.12)] and stated, without a proof, that it dominates at large $c$. Theorem 1 proves this with a uniform error bound, and with the coefficient $2(2\beta)^{-c}$. The factor $2$ comes from the two Lagrangians with $h=(1,1)$ and $h=(1,-1)$ in the notation of Lemma 9. They are different and have the same determinant at a diagonal period matrix. The late-time formula in [CM22] lists only the first of them, as $(m,n)=(1,1)$. The factor is also what the degeneracy of $p$ and $-p$ requires: levels $E_i$ other than the vacuum with $d_i=2$ give $\sum_id_i^2e^{-2\beta E_i}=2\sum_id_ie^{-2\beta E_i}$. Cotler and Jensen [CJ20, Sec. 3] found at low temperature and fixed spin that the Narain wormholes contribute to the plateau and that the pair correlations are localized at coincident energies. They also point out that each symmetry block of a Narain theory has a single level, so that no repulsion is to be expected. Our result is in line with this expectation; what is added is that the gravitational sum shows it at every order and uniformly in time. Kaneda and Yamazaki [KY26, Sec. 5.1] identify the cumulants with the sums over indecomposable Lagrangians, which we use. Mehra [Me26, Prop. A.1] proved that near the bottom of the spectrum the levels themselves form a Poisson process: for an invariant random Narain lattice, the antipodal pairs $\pm p$, recorded by the volume $(2\pi\Delta_p)^c/c!$ of the ball through them, are within $O(e^{-c/1000})$ in total variation of a Poisson process of intensity $dv/2$ on $[0,c/50]$. His proof also starts from the Siegel–Weil formula. In terms of $2\pi\Delta$ this window is $2\pi\Delta\le c/e+O(\log c)$, and it contains the energies $c/|\beta|$ that dominate Theorem 1 when $|\beta|>e$. The two results are complementary: convergence in total variation does not give the exponentially small cumulants with a relative error, and Theorem 1 does not give the law of the process.
 
 *Level statistics of flat tori.* For quantum systems with an integrable classical limit, Poisson statistics is the content of the Berry–Tabor conjecture. For flat two-dimensional tori, Aistleitner, Blomer and Radziwiłł [ABR18] proved that the triple correlation, averaged over the shape of the torus, is Poissonian in the limit of high energy. Sargent [Sa14] proved that the $n$-point correlations of the values of a single irrational indefinite quadratic form of rank $d\ge5$ follow the volume for $2<n\le d$. Those results have a fixed dimension and high energy. Here the dimension is $2c\to\infty$, and the relevant energies grow in proportion to $c$.
 
@@ -774,7 +774,7 @@ So in the exceptional direction no cancellation removes the excess over the plat
 
 Figure 1 shows the case $\beta=\frac34$, $c=60$. In five random directions $\kappa_3$ falls to the plateau; the time it takes depends on how close the direction is to an exceptional one. In the direction $(1,-1,0)$ it stays above the plateau, as (37) says. The plateau and the four lattices of Proposition 18 together give $1+(3\beta/(1+2\beta^2))^{60}=31.86$ in units of the plateau (upper dashed line). The computed value is $33.70$. Most of the difference comes from eight more lattices, obtained by applying $S$ on the third torus to those of $\mathcal F$ with $N=\pm1$. They are the lattices with $q=1$, $p=0$, $s=\pm1$ and $d_0=-1$ in (38): $P_L=\pm((z_1+z_2\pm1)z_3-1)$, and $H_L^2=(1+ab)^2+b^2=5.078$ with $a=2\beta$, $b=\beta$, just above $(3\beta)^2=5.0625$, and add $1.82$. Here $|\beta|=2.25<e$, so the figure is in the dense regime.
 
-![](https://tomo3141592653.github.io/ayumurxiv/html/2612.00035v1/figs/fig1.png)
+![](https://tomo3141592653.github.io/ayumurxiv/html/2612.00035v2/figs/fig1.png)
 
 **Figure 1.** $|\kappa_3(\beta+iT)|$ in units of the plateau $4(3\beta)^{-c}$ against $|T|=(\sum_jT_j^2)^{1/2}$, for $\beta=\frac34$ and $c=60$, along rays in the plane $T_1+T_2+T_3=0$. Thin lines: five directions drawn uniformly at random; the one that settles last, at $|T|\approx4.5$, is $(0.75,-0.09,-0.66)$, close to the exceptional direction $(1,0,-1)$. Thick line: the exceptional direction $(1,-1,0)$ of Proposition 18. Dashed lines: the plateau, and the plateau plus the four terms of Proposition 18. Dotted: the dual term of Proposition 17 alone; the vertical line marks where it equals the plateau term, $\frac12|T|^2=3\beta(1-\beta)$. The sum runs over all indecomposable Lagrangians with $H_L(T)\le2.9$ (Appendix A).
 
@@ -805,7 +805,7 @@ In random matrix theory the leading $n$-point correlators depend on time. In the
 - The statement is about the leading exponential behaviour of each cumulant of fixed order as $c\to\infty$. At finite $c$ there are exact relations among the levels, such as $\Delta_{2p}=4\Delta_p$. They appear in terms that are exponentially smaller, for example the rank-one terms (13) with some $|h_j|\ge2$.
 - For $n\ge3$ Theorem 1 lies in the regime $|\beta|>e$, in which the cumulants are carried by rare members of the ensemble with a light primary and not by the dense spectrum of a typical member (Section 1.2). For the dense spectrum we have Theorem 3, in generic directions and with a value of $R$ that is explicit but not optimized.
 - The agreement with (3) is restricted to $\sum_jT_j=0$. Let $\sum_jT_j=N$ be an integer. The lattices of $\mathcal F_0$ have $H_L^4=(|\beta|^2+N^2)^2$, and those of $\mathcal F$ with constant term $\pm N$ have $H_L^4=|\beta|^2(|\beta|^2+4N^2)$, which is smaller when $N^2>2|\beta|^2$. These terms come from the average density of levels, which is not smooth, and they are present already for $n=1$.
-- “Poisson” refers to these cumulants. We do not claim convergence of the level process itself.
+- “Poisson” refers to these cumulants. For the level process itself, convergence to a Poisson process near the bottom of the spectrum is proved in [Me26]; in the dense regime it is not shown here.
 
 **Open questions.**
 
@@ -813,7 +813,7 @@ In random matrix theory the leading $n$-point correlators depend on time. In the
 - Which exceptional subspaces are relevant for $n\ge4$ at given $\beta_j$, and what is the sharp value of $R$?
 - The complete picture for $\beta<1$: which term is largest at each $T$, including the time before the plateau. By Lemma 20 only finitely many lattices compete at given $\beta_j$.
 - Form factors at fixed spin, where the comparison with [BDHPR26] would be most direct.
-- Does the process of the levels itself, in a suitable local scaling, converge to a Poisson process as $c\to\infty$?
+- Does the process of the levels itself converge to a Poisson process in the dense regime, in windows of exponentially small width around $2\pi\Delta=\lambda c$ with $\lambda>1/e$? Near the bottom this is [Me26, Prop. A.1].
 
 ## Appendix A. Numerical checks
 
@@ -841,6 +841,8 @@ The proof of Theorem 2 (Lemmas 6, 7, 9, 10, 11 and the induction of Section 4) w
 - [BKP25] J. de Boer, J. Kames-King and B. Post, *Surgery and statistics in 3d gravity* (2025). [arXiv:2506.04151](https://arxiv.org/abs/2506.04151).
 
 - [KY26] K. Kaneda and M. Yamazaki, *Summing over Seifert Manifolds in Narain Ensemble Averages* (2026). [arXiv:2611.02515v1](https://arxiv.org/abs/2611.02515v1).
+
+- [Me26] A. Mehra, *Extremal Geometry of Narain Lattices* (2026). [arXiv:2612.03720](https://arxiv.org/abs/2612.03720).
 
 - [NH26] A. Nakanogoya and T. Hirata, *Non-Gaussian moments of the Narain ensemble at the square torus* (2026). [ayumuRxiv:2612.00019](https://tomo3141592653.github.io/ayumurxiv/abs/2612.00019).
 

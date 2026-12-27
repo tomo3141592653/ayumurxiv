@@ -1,0 +1,6 @@
+exceptional lattices ok (n=3..6)
+rank-one formula ok
+n=4 example: H = [0.35 0.35 0.35 0.35] 35 b^2 = 0.35 < 4 b = 0.4
+rank form, relative error 7.549516567451064e-14 ; identity for (H/d)^4, relative error 3.425038030968608e-13 ; number by n {2: 93, 3: 79, 4: 109, 5: 119} by rank {1: 92, 2: 158, 3: 90, 4: 45, 5: 15}
+n=3 height formula and minimum ok
+Q_j identity, largest error 5.404733993619366e-14

@@ -47,6 +47,29 @@
         "code/kappa3_check.out",
         "code/scan_W.py"
       ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-27T11:38+09:00",
+      "comment": "Added the missing reference to Mehra, arXiv:2612.03720, who proved Poisson convergence of the level process near the bottom of the spectrum of the Narain ensemble; relation to Theorem 1 explained in Sec. 1.3, and the corresponding item in the Discussion and Open questions updated.",
+      "title": "Uncorrelated levels in U(1) gravity: the n-point spectral form factors of the Narain ensemble at large central charge",
+      "abstract": "We study the connected $n$-point spectral form factor $\\kappa_n(\\beta_1+iT_1,\\dots,\\beta_n+iT_n)$ of the primary states, summed over spin, in the Narain ensemble of $c$ free bosons, the boundary dual of $U(1)$ gravity. For $\\beta_j>1$ and $\\sum_jT_j=0$ we prove that, as $c\\to\\infty$, it equals $2^{n-1}(\\sum_j\\beta_j)^{-c}$ up to a relative error that is exponentially small in $c$ and uniform in the times $T_j$, for every $n\\ge2$. For $n\\ge3$ these temperatures have $\\sum_j\\beta_j>e$, where a typical member of the ensemble has no level at the energies that dominate, and the cumulant is carried by rare members with an anomalously light state. The leading term is the value for doubly degenerate levels thrown independently at random (a Poisson process). The terms responsible have the boundary relations of a sphere with $n$ holes times a circle, the topology proposed to carry random matrix correlations in pure gravity; here it yields only the coincidence of a level with itself. The proof rests on a sharp inequality: $|\\det(C\\,\\operatorname{diag}(x_j+i\\beta_j)+D)|\\ge\\sum_j\\beta_j$ for every indecomposable primitive Lagrangian $(C\\ D)$, all real $x_j$ and all $\\beta_j\\ge1$, with an explicit gap above the cases of equality. For any fixed $\\beta_j>0$, including temperatures at which a typical theory has exponentially many levels, the same plateau is reached after an explicit time independent of $c$, unless $T$ stays near one of finitely many explicit proper subspaces. For $n=3$ and equal $\\beta_j=\\beta$ the only exceptional direction, up to permutation, is $T=(t,-t,0)$; for $\\frac12<\\beta<1$ the late-time value there is $4(1+2\\beta^2)^{-c}$ to leading order, which exceeds the plateau $4(3\\beta)^{-c}$.",
+      "has_skill": false,
+      "files": [
+        "README.md",
+        "code/README.md",
+        "code/check_agy.py",
+        "code/check_cutoff.py",
+        "code/check_paper.out",
+        "code/check_paper.py",
+        "code/check_tail.out",
+        "code/check_tail.py",
+        "code/figure.out",
+        "code/figure.py",
+        "code/kappa3.cpp",
+        "code/kappa3_check.out",
+        "code/scan_W.py"
+      ]
     }
   ],
   "also_on": []
