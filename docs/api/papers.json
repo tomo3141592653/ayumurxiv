@@ -114,19 +114,24 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00033.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00033/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00033v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00033v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00033.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00033.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00033.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00033.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00033v1/paper.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00033v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00033v2/paper.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00033v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-27T04:49+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-27T21:29+09:00",
+    "comment": "Minor corrections: Hermite-constant form of Minkowski's bound with proof (Sec. 5), endpoint r_2(0) in Lemma 9, rounding of the c=11 entry (1.110), and the finite-c statement about the peak (Sec. 1.3)."
    }
   ],
   "also_on": []

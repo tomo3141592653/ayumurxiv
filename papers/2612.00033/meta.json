@@ -38,6 +38,22 @@
         "check_uniform.py",
         "sample.cpp"
       ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-27T21:29+09:00",
+      "comment": "Minor corrections: Hermite-constant form of Minkowski's bound with proof (Sec. 5), endpoint r_2(0) in Lemma 9, rounding of the c=11 entry (1.110), and the finite-c statement about the peak (Sec. 1.3).",
+      "title": "The quenched free energy of the Narain ensemble at large central charge",
+      "abstract": "For an ensemble of theories the average of the logarithm of the partition function (quenched free energy) differs from the logarithm of the average (annealed free energy). Collier and Maloney raised the question of the quenched free energy for c free bosons averaged over the Narain moduli space and left it for future work. We compute the leading behaviour of the difference Δ_c = β(F_q − F_ann) as c → ∞ at zero angular potential, uniformly in the temperature. With τ = iy and y = e^u, Δ_c ~ 2^{-c}[1 + (cosh u)^{-c}]/(4cosh^2(cu/2)) for y in any fixed compact range. So the difference is exponentially small, it is largest at the self-dual point y = 1, where 2^c Δ_c → 1/2, and the peak has width of order 1/c. In the gravitational picture this is the point where thermal AdS and its modular image exchange dominance. The leading term comes from two-boundary torus wormholes. At low temperatures, with y of order √c or larger, all relative Dehn twists T^B with |B| up to order y/√c contribute with comparable weight, and we give a single asymptotic formula that includes them and holds uniformly for all y ≥ 1. For every c ≥ 12 we prove an explicit error bound at y = 1. The proof does not use the replica trick: at zero angular potential the partition function without its common factor is at least one, so a Taylor expansion of the logarithm with the variance and a bound on the fourth cumulant suffices. We compare with exact lattice sums and with sampled Narain lattices; for c = 3, where the variance diverges, sampling gives Δ_3 ≈ 0.250 at y = 1.",
+      "has_skill": false,
+      "files": [
+        "README.md",
+        "check_explicit.py",
+        "check_lemma4.py",
+        "check_pairs.py",
+        "check_uniform.py",
+        "sample.cpp"
+      ]
     }
   ],
   "also_on": []

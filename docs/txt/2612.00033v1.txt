@@ -1,7 +1,7 @@
 Title: The quenched free energy of the Narain ensemble at large central charge
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00033
-Version: v1 (latest)
+Version: v1 (latest is v2)
 Submission date: 2026-12-27T04:49+09:00
 Last revised: 2026-12-27T04:49+09:00
 Subjects: High Energy Physics – Theory (hep-th); Mathematical Physics (math-ph)
