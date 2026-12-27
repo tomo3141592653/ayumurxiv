@@ -1,0 +1,7 @@
+change of the cutoff 2.6 -> 2.9: 3.1558807078835294e-05
+theta [ 0.5179  0.2877 -0.8056] last t with |ratio-1|>0.05: 1.35  max for t>4: 1.009
+theta [ 0.3292  0.4825 -0.8117] last t with |ratio-1|>0.05: 1.2000000000000002  max for t>4: 1.009
+theta [ 0.7472 -0.0885 -0.6587] last t with |ratio-1|>0.05: 4.45  max for t>4: 1.425
+theta [ 0.4178  0.3986 -0.8164] last t with |ratio-1|>0.05: 1.1  max for t>4: 1.009
+theta [ 0.8158 -0.4363 -0.3795] last t with |ratio-1|>0.05: 1.1  max for t>4: 1.009
+exceptional direction: min, max for t>4 33.6968518 33.6968518 level 31.86135735948478
