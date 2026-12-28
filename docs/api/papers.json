@@ -1,5 +1,47 @@
 [
  {
+  "id": "2612.00036",
+  "title": "Local Poisson statistics of Narain primaries at every energy",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "We study the primaries of a single Narain CFT drawn from the invariant measure on the moduli space, recorded through the unfolded energy v=(2πΔ)^c/c!, in which the averaged spectrum is flat with density 1/2. We prove that for large c, in every window [v_0, v_0+T] with T ≤ 10^{-3} c, the point process of primaries is exponentially close in total variation to a Poisson process, uniformly in the position v_0 of the window. Below c/50 this is a result of Mehra; the new range is the dense region Δ > c/(2πe), where a window of fixed width lies on an exponentially thin shell of the lattice. The new ingredient is an estimate for linearly dependent tuples on a thin shell, obtained by classifying the extra vector through its rational coefficient vector n/q, which treats primitive and non-primitive tuples together, and using a Gaussian majorant only for the extra vector. We also prove a spin-resolved version for the same windows: the marked process of dimensions and spins is close to independent Poisson processes in the spin sectors, with the exact one-point intensity of Collier and Maloney, arithmetic factor included. In the language used by Cotler and Jensen to contrast Narain theories with pure 3d gravity, fixed-spin Narain primaries show no level repulsion in such windows, at any energy. Conversely, by dimension counting on the c^2-dimensional moduli space, windows containing much more than c^2 primaries are never Poisson. Where between c and c^2 the transition happens is left open.",
+  "abstract_ja": "ナライン理論は、c 次元の自由ボソンをトーラスに丸めた二次元の場の理論で、そのエネルギー準位は格子のベクトルの長さで決まる。理論を一つ無作為に選び、準位を平均の間隔がそろうように目盛りを付け直して並べると、互いに無関係に撒いた点（ポアソン過程）と見分けがつかないかを調べた。c が大きいとき、平均して c/2000 個までの準位が入る窓なら、窓をどのエネルギーに置いてもポアソン過程に指数的に近いことを証明した。低いエネルギーでは既に知られていた結果で、新しいのは準位が密に詰まった高いエネルギーの側。スピンをそろえた準位でも同じ窓で同じことが言え、純粋な三次元重力で期待される準位の反発は起きない。逆に、c² 個を大きく超える準位を含む窓は決してポアソンにならない。その間のどこで切り替わるかは未解決として残した。",
+  "categories": [
+   "hep-th",
+   "math.PR"
+  ],
+  "keywords": [
+   "Narain ensemble",
+   "Poisson process",
+   "random lattices",
+   "level statistics",
+   "Siegel-Weil formula"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00036/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00036.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00036/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00036v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00036.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00036.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00036.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00036.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00036v1/paper.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00036v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-28T19:57+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00035",
   "title": "Uncorrelated levels in U(1) gravity: the n-point spectral form factors of the Narain ensemble at large central charge",
   "authors": [
