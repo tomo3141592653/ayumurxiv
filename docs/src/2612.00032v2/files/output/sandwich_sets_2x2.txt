@@ -1,0 +1,16 @@
+box (2, 2, 1, 1) A [(0, 0)] no holes True | sets S: 256 without lift: 0 | S avoiding the cut: 32 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {}
+box (2, 2, 1, 1) A [(0, 1)] no holes True | sets S: 256 without lift: 0 | S avoiding the cut: 32 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {}
+box (2, 2, 1, 1) A [(0, 0), (0, 1)] no holes True | sets S: 256 without lift: 6 | S avoiding the cut: 64 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {18: 4, 20: 2}
+box (2, 2, 1, 1) A [(1, 0)] no holes True | sets S: 256 without lift: 0 | S avoiding the cut: 32 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {}
+box (2, 2, 1, 1) A [(0, 0), (1, 0)] no holes True | sets S: 256 without lift: 6 | S avoiding the cut: 64 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {18: 4, 20: 2}
+box (2, 2, 1, 1) A [(0, 1), (1, 0)] no holes True | sets S: 256 without lift: 14 | S avoiding the cut: 64 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {14: 4, 18: 8, 20: 2}
+box (2, 2, 1, 1) A [(0, 0), (0, 1), (1, 0)] no holes True | sets S: 256 without lift: 12 | S avoiding the cut: 128 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {14: 2, 16: 4, 20: 6}
+box (2, 2, 1, 1) A [(1, 1)] no holes True | sets S: 256 without lift: 0 | S avoiding the cut: 32 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {}
+box (2, 2, 1, 1) A [(0, 0), (1, 1)] no holes True | sets S: 256 without lift: 14 | S avoiding the cut: 64 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {14: 4, 18: 8, 20: 2}
+box (2, 2, 1, 1) A [(0, 1), (1, 1)] no holes True | sets S: 256 without lift: 6 | S avoiding the cut: 64 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {18: 4, 20: 2}
+box (2, 2, 1, 1) A [(0, 0), (0, 1), (1, 1)] no holes True | sets S: 256 without lift: 12 | S avoiding the cut: 128 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {14: 2, 16: 4, 20: 6}
+box (2, 2, 1, 1) A [(1, 0), (1, 1)] no holes True | sets S: 256 without lift: 6 | S avoiding the cut: 64 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {18: 4, 20: 2}
+box (2, 2, 1, 1) A [(0, 0), (1, 0), (1, 1)] no holes True | sets S: 256 without lift: 12 | S avoiding the cut: 128 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {14: 2, 16: 4, 20: 6}
+box (2, 2, 1, 1) A [(0, 1), (1, 0), (1, 1)] no holes True | sets S: 256 without lift: 12 | S avoiding the cut: 128 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {14: 2, 16: 4, 20: 6}
+box (2, 2, 1, 1) A [(0, 0), (0, 1), (1, 0), (1, 1)] no holes True | sets S: 256 without lift: 0 | S avoiding the cut: 256 with a cube of O in Q: 0 without lift: 0 | area minus |A| of the sets without lift: {}
+regions without holes: sets that avoid the cut and have no lift, in total: 0

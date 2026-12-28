@@ -1,0 +1,2 @@
+regions without holes: sets that avoid the cut and have no lift, in total: 0
+hole: box (3, 3, 2, 1) A = ring of 8 cells, no holes False cut 0 ; S = A + boundary of a tube of four cubes through the hole: area 22 lift False

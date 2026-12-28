@@ -1,7 +1,7 @@
 Title: The Z_4 and Z_2×Z_2 lattice gauge theories differ on every periodic lattice in three or more dimensions
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00032
-Version: v1 (latest)
+Version: v1 (latest is v2)
 Submission date: 2026-12-27T02:16+09:00
 Last revised: 2026-12-27T02:16+09:00
 Subjects: hep-lat (hep-lat); Mathematical Physics (math-ph)

@@ -1,0 +1,1 @@
+box (2, 2, 1, 1) pairs (A,Q) tested: 1280 failures: 0

@@ -1,0 +1,4 @@
+candidate level sets 14901
+closed sets by area (cuts in 4th dir >= 4): [(10, 20), (12, 380), (14, 416), (16, 5542), (18, 18528), (20, 58406), (22, 249712)]
+codex filter (both 4th cuts >=6, no other cut of length 1..5): [(16, 62), (18, 1072), (20, 4196), (22, 20984)]
+sets without a lift: 0

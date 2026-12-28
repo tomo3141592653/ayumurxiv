@@ -1,0 +1,25 @@
+== (Q2) two planes z=0 and x=0 + cubes (0,0,0),(-1,1,0): area L2(L1+L3)+4, lift?
+125 lattices, failures 0
+== C* boundary conditions: the plane z=0 alone has no lift; column boundary has none
+(2, 2, 2) plane: False column: False one cube: True
+(3, 3, 3) plane: False column: False one cube: True
+(4, 4, 4) plane: False column: False one cube: True
+(5, 5, 5) plane: False column: False one cube: True
+== C*, two-dimensional 2x2 lattice, direct sum over link variables
+beta 0.5 periodic Z4/Z2^2-1 = -2.22e-16  C*: Z4 1.00001295  Z2^2 1.00720938  (1+t^8 1.00001295, (1+t^4)^2 1.00720938)
+beta 1.0 periodic Z4/Z2^2-1 = -2.22e-16  C*: Z4 1.00207978  Z2^2 1.09328892  (1+t^8 1.00207978, (1+t^4)^2 1.09328892)
+beta 2.0 periodic Z4/Z2^2-1 = 2.22e-16  C*: Z4 1.11318499  Z2^2 1.78604452  (1+t^8 1.11318499, (1+t^4)^2 1.78604452)
+== equality for loops on the surface that are NOT in one face (box 2x2x2); outward orientation
+two cells around an edge Z4 0.2617658993774 Z2 0.2617658993774
+three cells at a corner Z4 0.2069389572708 Z2 0.2069389572708
+five cells, three faces Z4 0.0547398867104 Z2 0.0547398867104
+== string tension: W4_full(l) >= W4_half(l) = W2_half(l) >= W2_half(l_h) t^(h|l|)
+1 cells beta 1.0 W2 0.4978152 >= W4 0.4978152 >= half 0.4804768 = 0.4804768 >= 0.0226701
+1 cells beta 2.0 W2 0.9440494 >= W4 0.9440494 >= half 0.8874444 = 0.8874444 >= 0.3146984
+2 cells beta 1.0 W2 0.2499212 >= W4 0.2499210 >= half 0.2319980 = 0.2319980 >= 0.0024262
+2 cells beta 2.0 W2 0.8942790 >= W4 0.8942750 >= half 0.7931949 = 0.7931949 >= 0.1713361
+3 cells beta 1.0 W2 0.1256890 >= W4 0.1256872 >= half 0.1121427 = 0.1121427 >= 0.0002601
+3 cells beta 2.0 W2 0.8476946 >= W4 0.8476705 >= half 0.7101795 = 0.7101795 >= 0.0933445
+4 cells beta 1.0 W2 0.0639276 >= W4 0.0639276 >= half 0.0545817 = 0.0545817 >= 0.0001320
+4 cells beta 2.0 W2 0.8062591 >= W4 0.8062591 >= half 0.6407059 = 0.6407059 >= 0.0879790
+chain of inequalities holds in all cases: True

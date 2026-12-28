@@ -1,0 +1,9 @@
+L=(2, 2, 3) V=12 E=32 F=16 chi=-4 link-degrees=[2] vertex-links-circles=True lift=False
+L=(2, 3, 3) V=14 E=36 F=18 chi=-4 link-degrees=[2] vertex-links-circles=True lift=False
+L=(2, 2, 4) V=16 E=40 F=20 chi=-4 link-degrees=[2] vertex-links-circles=True lift=False
+L=(3, 2, 3) V=18 E=40 F=20 chi=-2 link-degrees=[2] vertex-links-circles=True lift=False
+L=(3, 3, 3) V=21 E=46 F=23 chi=-2 link-degrees=[2] vertex-links-circles=True lift=False
+L=(4, 3, 4) V=28 E=60 F=30 chi=-2 link-degrees=[2] vertex-links-circles=True lift=False
+L=(3, 2, 5) V=26 E=56 F=28 chi=-2 link-degrees=[2] vertex-links-circles=True lift=False
+plaquettes in box 73
+area 24 links 48 per-link counts [2] lift False

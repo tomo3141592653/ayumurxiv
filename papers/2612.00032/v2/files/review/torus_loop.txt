@@ -1,0 +1,20 @@
+one plaquette                      t=0.1 W4 0.101012898 W2 0.101012898  W4/W2-1 = -3.87e-09
+one plaquette                      t=0.3 W4 0.335435509 W2 0.335467491  W4/W2-1 = -9.53e-05
+one plaquette                      t=0.5 W4 0.744861385 W2 0.744880888  W4/W2-1 = -2.62e-05
+one plaquette                      t=0.7 W4 0.982850641 W2 0.982822550  W4/W2-1 = +2.86e-05
+one plaquette                      t=0.9 W4 0.999890170 W2 0.999890167  W4/W2-1 = +2.75e-09
+two adjacent                       t=0.1 W4 0.020014470 W2 0.020014472  W4/W2-1 = -7.73e-08
+two adjacent                       t=0.3 W4 0.192579460 W2 0.192634104  W4/W2-1 = -2.84e-04
+two adjacent                       t=0.5 W4 0.679322376 W2 0.679378933  W4/W2-1 = -8.32e-05
+two adjacent                       t=0.7 W4 0.979390671 W2 0.979353253  W4/W2-1 = +3.82e-05
+two adjacent                       t=0.9 W4 0.999873794 W2 0.999873791  W4/W2-1 = +3.66e-09
+two around a corner (not planar)   t=0.1 W4 0.010311481 W2 0.010311503  W4/W2-1 = -2.15e-06
+two around a corner (not planar)   t=0.3 W4 0.125222990 W2 0.125419251  W4/W2-1 = -1.56e-03
+two around a corner (not planar)   t=0.5 W4 0.607841120 W2 0.609485538  W4/W2-1 = -2.70e-03
+two around a corner (not planar)   t=0.7 W4 0.971320515 W2 0.971325585  W4/W2-1 = -5.22e-06
+two around a corner (not planar)   t=0.9 W4 0.999812073 W2 0.999812073  W4/W2-1 = +8.27e-10
+two diagonal                       t=0.1 W4 0.020006635 W2 0.020006637  W4/W2-1 = -1.38e-07
+two diagonal                       t=0.3 W4 0.188050114 W2 0.188162942  W4/W2-1 = -6.00e-04
+two diagonal                       t=0.5 W4 0.649842291 W2 0.651156995  W4/W2-1 = -2.02e-03
+two diagonal                       t=0.7 W4 0.972838350 W2 0.972849308  W4/W2-1 = -1.13e-05
+two diagonal                       t=0.9 W4 0.999813102 W2 0.999813102  W4/W2-1 = -6.31e-11
