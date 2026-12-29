@@ -1,0 +1,39 @@
+(a)=(b)  2x1, 1 layer(s), r=1/1: 4 polynomials of degree 80: identical
+(a)=(b)  2x1, 1 layer(s), r=1/2: 4 polynomials of degree 152: identical
+(a)=(b)  2x1, 1 layer(s), r=0: 4 polynomials of degree 72: identical
+(a)=(b)  3x1, 1 layer(s), r=1/1: 8 polynomials of degree 116: identical
+(a)=(b)  3x1, 1 layer(s), r=1/2: 8 polynomials of degree 220: identical
+(a)=(b)  3x1, 1 layer(s), r=0: 8 polynomials of degree 104: identical
+(a)=(b)  4x1, 1 layer(s), r=1/1: 16 polynomials of degree 152: identical
+(a)=(b)  4x1, 1 layer(s), r=1/2: 16 polynomials of degree 288: identical
+(a)=(b)  4x1, 1 layer(s), r=0: 16 polynomials of degree 136: identical
+(a)=(b)  5x1, 1 layer(s), r=1/1: 32 polynomials of degree 188: identical
+(a)=(b)  5x1, 1 layer(s), r=1/2: 32 polynomials of degree 356: identical
+(a)=(b)  5x1, 1 layer(s), r=0: 32 polynomials of degree 168: identical
+(a)=(b)  6x1, 1 layer(s), r=1/1: 64 polynomials of degree 224: identical
+(a)=(b)  6x1, 1 layer(s), r=1/2: 64 polynomials of degree 424: identical
+(a)=(b)  6x1, 1 layer(s), r=0: 64 polynomials of degree 200: identical
+(a)=(b)  2x2, 1 layer(s), r=1/1: 16 polynomials of degree 144: identical
+(a)=(b)  2x2, 1 layer(s), r=1/2: 16 polynomials of degree 272: identical
+(a)=(b)  2x2, 1 layer(s), r=0: 16 polynomials of degree 128: identical
+(a)=(b)  3x2, 1 layer(s), r=1/1: 64 polynomials of degree 208: identical
+(a)=(b)  3x2, 1 layer(s), r=1/2: 64 polynomials of degree 392: identical
+(a)=(b)  3x2, 1 layer(s), r=0: 64 polynomials of degree 184: identical
+(a)=(b)  2x1, 2 layer(s), r=1/1: 4 polynomials of degree 152: identical
+(a)=(b)  2x1, 2 layer(s), r=1/2: 4 polynomials of degree 296: identical
+(a)=(b)  2x1, 2 layer(s), r=0: 4 polynomials of degree 144: identical
+(a)=(b)  3x1, 2 layer(s), r=1/1: 8 polynomials of degree 220: identical
+(a)=(b)  3x1, 2 layer(s), r=1/2: 8 polynomials of degree 428: identical
+(a)=(b)  3x1, 2 layer(s), r=0: 8 polynomials of degree 208: identical
+(a)=(b)  4x1, 2 layer(s), r=1/1: 16 polynomials of degree 288: identical
+(a)=(b)  4x1, 2 layer(s), r=1/2: 16 polynomials of degree 560: identical
+(a)=(b)  4x1, 2 layer(s), r=0: 16 polynomials of degree 272: identical
+(a)=(b)  5x1, 2 layer(s), r=1/1: 32 polynomials of degree 356: identical
+(a)=(b)  5x1, 2 layer(s), r=1/2: 32 polynomials of degree 692: identical
+(a)=(b)  5x1, 2 layer(s), r=0: 32 polynomials of degree 336: identical
+6^(2n)(c)=(b)  2x1, 1 layer, r=1/1: identical
+6^(2n)(c)=(b)  3x1, 1 layer, r=1/1: identical
+6^(2n)(c)=(b)  2x2, 1 layer, r=1/1: identical
+6^(2n)(c)=(b)  4x1, 1 layer, r=1/1: identical
+ALL IDENTICAL
+    [876.04 s, 533144 kB]

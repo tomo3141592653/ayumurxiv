@@ -1,7 +1,7 @@
 Title: Strong subadditivity of the charge-three Wilson loop in isotropic Z_6 lattice gauge theory: computer-assisted proofs in small boxes, and exact failure when the plane is decoupled
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00034
-Version: v1 (latest)
+Version: v1 (latest is v2)
 Submission date: 2026-12-27T06:47+09:00
 Last revised: 2026-12-27T06:47+09:00
 Subjects: hep-lat (hep-lat); Mathematical Physics (math-ph)

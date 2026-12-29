@@ -1,0 +1,10 @@
+vertical   box 3x2, 3 layer(s) each side, plane coupling r=1/1: deg Z=576  Z(S)>0 for 64/64 regions  triples (i,j,S)=240  max deg P=1148
+    P = y^a (1-y)^b R:  a in [4, 7],  b in [12, 40]
+       240  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [238.67 s, 2349508 kB]
+vertical   box 6x1, 3 layer(s) each side, plane coupling r=1/1: deg Z=624  Z(S)>0 for 64/64 regions  triples (i,j,S)=240  max deg P=1244
+    P = y^a (1-y)^b R:  a in [4, 9],  b in [12, 44]
+       240  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [283.91 s, 2929660 kB]

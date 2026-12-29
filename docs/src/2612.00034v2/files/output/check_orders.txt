@@ -1,0 +1,13 @@
+2x1, 1 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 1 triples: True
+3x1, 1 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 6 triples: True
+4x1, 1 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 24 triples: True
+5x1, 1 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 80 triples: True
+6x1, 1 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 240 triples: True
+2x2, 1 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 24 triples: True
+3x2, 1 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 240 triples: True
+3x1, 2 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 6 triples: True
+4x1, 2 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 24 triples: True
+2x2, 2 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 24 triples: True
+4x1, 3 layer(s): formula (5) and R(0)>0, R(1)>0 hold for all 24 triples: True
+triples checked: 693
+    [32.35 s, 350080 kB]

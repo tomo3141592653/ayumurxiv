@@ -114,20 +114,25 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00034.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00034/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00034v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00034v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00034.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00034.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00034.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00034.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00034v1/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00034v1/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00034v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00034v2/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00034v2/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00034v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-27T06:47+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-29T10:46+09:00",
+    "comment": "Corrections from a Codex solve-review: the threshold in r is a supremum; wording in the proof of Lemma 2; the common end point in Section 4 is now proved by a factorisation (common irreducible factor of degree 44, common_factor.py)."
    }
   ],
   "also_on": []

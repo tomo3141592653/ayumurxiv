@@ -1,0 +1,5 @@
+horizontal box 6x2, 1 layer(s) each side, plane coupling r=1/1: deg Z=400  Z(S)>0 for 4096/4096 regions  triples (i,j,S)=67584  max deg P=796
+    P = y^a (1-y)^b R:  a in [4, 10],  b in [12, 82]
+     67584  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [16143.91 s, 405108 kB]

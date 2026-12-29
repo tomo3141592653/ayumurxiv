@@ -1,0 +1,40 @@
+horizontal box 4x1, 1 layer(s) each side, plane coupling r=1/32: deg Z=4368  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=8670
+    P = y^a (1-y)^b R:  a in [66, 162],  b in [12, 28]
+        24  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [27.18 s, 185468 kB]
+horizontal box 4x1, 1 layer(s) each side, plane coupling r=1/16: deg Z=2192  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=4350
+    P = y^a (1-y)^b R:  a in [34, 82],  b in [12, 28]
+        24  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [6.83 s, 88696 kB]
+horizontal box 4x1, 1 layer(s) each side, plane coupling r=1/8: deg Z=1104  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=2190
+    P = y^a (1-y)^b R:  a in [18, 42],  b in [12, 28]
+        24  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [2.22 s, 58692 kB]
+horizontal box 4x1, 1 layer(s) each side, plane coupling r=1/4: deg Z=560  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=1110
+    P = y^a (1-y)^b R:  a in [10, 22],  b in [12, 28]
+        24  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [0.87 s, 49432 kB]
+horizontal box 4x1, 1 layer(s) each side, plane coupling r=1/2: deg Z=288  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=570
+    P = y^a (1-y)^b R:  a in [6, 12],  b in [12, 28]
+        24  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [0.45 s, 47712 kB]
+horizontal box 3x2, 1 layer(s) each side, plane coupling r=1/8: deg Z=1496  Z(S)>0 for 64/64 regions  triples (i,j,S)=240  max deg P=2974
+    P = y^a (1-y)^b R:  a in [18, 42],  b in [12, 40]
+       240  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [140.66 s, 306144 kB]
+horizontal box 3x2, 1 layer(s) each side, plane coupling r=1/4: deg Z=760  Z(S)>0 for 64/64 regions  triples (i,j,S)=240  max deg P=1510
+    P = y^a (1-y)^b R:  a in [10, 22],  b in [12, 40]
+       240  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [56.04 s, 176928 kB]
+horizontal box 3x2, 1 layer(s) each side, plane coupling r=1/2: deg Z=392  Z(S)>0 for 64/64 regions  triples (i,j,S)=240  max deg P=778
+    P = y^a (1-y)^b R:  a in [6, 12],  b in [12, 40]
+       240  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [24.45 s, 113568 kB]

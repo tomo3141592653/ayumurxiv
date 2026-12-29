@@ -1,0 +1,188 @@
+vertical   box 2x1, 1 layer(s) each side, plane coupling r=0: deg Z=72  Z(S)>0 for 4/4 regions  triples (i,j,S)=1  max deg P=142
+    P = y^a (1-y)^b R:  a in [2, 2],  b in [24, 24]
+         1  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [0.58 s, 47108 kB]
+vertical   box 3x1, 1 layer(s) each side, plane coupling r=0: deg Z=104  Z(S)>0 for 8/8 regions  triples (i,j,S)=6  max deg P=206
+    P = y^a (1-y)^b R:  a in [2, 8],  b in [24, 48]
+         5  pos  coefficients
+         1  nonneg  factorisation; P=0 without change of sign at beta = 1.702583
+    RESULT: D>=0 for all beta>0 and all A,B (proved); D=0 at isolated beta for 1 triple(s):
+      i=0 j=2 S=010  factorisation; P=0 without change of sign at beta = 1.702583
+    [0.38 s, 48672 kB]
+vertical   box 4x1, 1 layer(s) each side, plane coupling r=0: deg Z=136  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=270
+    P = y^a (1-y)^b R:  a in [2, 10],  b in [24, 72]
+        17  pos  coefficients
+         2  neg  beta in (1.685932, 1.702583)
+         2  neg  beta in (1.702583, 1.833186)
+         2  neg  beta in (0.000000, 1.702583)
+         1  nonneg  factorisation; P=0 without change of sign at beta = 1.702583
+    RESULT: P<0 somewhere for 6 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=2 S=0100  beta in (1.685932, 1.702583)
+      i=0 j=2 S=0101  beta in (1.702583, 1.833186)
+      i=0 j=3 S=0010  beta in (0.000000, 1.702583)
+      i=0 j=3 S=0100  beta in (0.000000, 1.702583)
+      i=1 j=3 S=0010  beta in (1.685932, 1.702583)
+      i=1 j=3 S=1010  beta in (1.702583, 1.833186)
+      i=0 j=3 S=0110  factorisation; P=0 without change of sign at beta = 1.702583
+    [4.48 s, 53008 kB]
+vertical   box 5x1, 1 layer(s) each side, plane coupling r=0: deg Z=168  Z(S)>0 for 32/32 regions  triples (i,j,S)=80  max deg P=334
+    P = y^a (1-y)^b R:  a in [2, 12],  b in [24, 96]
+        50  pos  coefficients
+         8  neg  beta in (0.000000, 1.702583)
+         2  neg  beta in (1.685188, 1.702583)
+         2  neg  beta in (1.667745, 1.702583)
+         2  neg  beta in (1.702583, 1.827871)
+         2  neg  beta in (1.702583, 1.824437)
+         2  neg  beta in (0.000000, 1.685932)
+         2  neg  beta in (0.000000, 1.833186)
+         2  neg  beta in (1.685932, 1.702583)
+         2  neg  beta in (1.702583, 1.833186)
+         2  nonneg  factorisation; P=0 without change of sign at beta = 1.702583
+         2  neg  beta in (1.685932, 1.833186)
+         1  nonneg  factorisation; P=0 without change of sign at beta = 1.685932
+         1  nonneg  factorisation; P=0 without change of sign at beta = 1.833186
+    RESULT: P<0 somewhere for 26 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=2 S=01000  beta in (1.685188, 1.702583)
+      i=0 j=2 S=01001  beta in (1.667745, 1.702583)
+      i=0 j=2 S=01010  beta in (1.702583, 1.827871)
+      i=0 j=2 S=01011  beta in (1.702583, 1.824437)
+      i=0 j=3 S=00100  beta in (0.000000, 1.685932)
+      i=0 j=3 S=00101  beta in (0.000000, 1.833186)
+      i=0 j=3 S=01000  beta in (0.000000, 1.702583)
+      i=0 j=3 S=01001  beta in (0.000000, 1.702583)
+      i=0 j=3 S=01100  beta in (1.685932, 1.702583)
+      i=0 j=3 S=01101  beta in (1.702583, 1.833186)
+      i=0 j=4 S=00010  beta in (0.000000, 1.702583)
+      i=0 j=4 S=00110  beta in (0.000000, 1.702583)
+      i=0 j=4 S=01000  beta in (0.000000, 1.702583)
+      i=0 j=4 S=01100  beta in (0.000000, 1.702583)
+      i=1 j=3 S=00101  beta in (1.685932, 1.833186)
+      i=1 j=3 S=10100  beta in (1.685932, 1.833186)
+      i=1 j=4 S=00010  beta in (0.000000, 1.702583)
+      i=1 j=4 S=00100  beta in (0.000000, 1.685932)
+      i=1 j=4 S=00110  beta in (1.685932, 1.702583)
+      i=1 j=4 S=10010  beta in (0.000000, 1.702583)
+      i=1 j=4 S=10100  beta in (0.000000, 1.833186)
+      i=1 j=4 S=10110  beta in (1.702583, 1.833186)
+      i=2 j=4 S=00010  beta in (1.685188, 1.702583)
+      i=2 j=4 S=01010  beta in (1.702583, 1.827871)
+      i=2 j=4 S=10010  beta in (1.667745, 1.702583)
+      i=2 j=4 S=11010  beta in (1.702583, 1.824437)
+      i=0 j=4 S=01010  factorisation; P=0 without change of sign at beta = 1.702583
+      i=0 j=4 S=01110  factorisation; P=0 without change of sign at beta = 1.702583
+      i=1 j=3 S=00100  factorisation; P=0 without change of sign at beta = 1.685932
+      i=1 j=3 S=10101  factorisation; P=0 without change of sign at beta = 1.833186
+    [31.72 s, 81136 kB]
+vertical   box 2x2, 1 layer(s) each side, plane coupling r=0: deg Z=128  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=254
+    P = y^a (1-y)^b R:  a in [2, 4],  b in [24, 66]
+        24  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [0.80 s, 50492 kB]
+vertical   box 3x2, 1 layer(s) each side, plane coupling r=0: deg Z=184  Z(S)>0 for 64/64 regions  triples (i,j,S)=240  max deg P=366
+    P = y^a (1-y)^b R:  a in [2, 9],  b in [24, 96]
+       204  pos  coefficients
+         4  neg  beta in (1.689134, 1.788918)
+         4  pos  factorisation
+         4  neg  beta in (1.588449, 3.190857)
+         4  neg  beta in (0.000000, 0.811227)
+         4  neg  beta in (0.000000, 0.980984)
+         4  neg  beta in (0.000000, 1.740953)
+         4  neg  beta in (1.567808, 3.994058)
+         4  neg  beta in (1.200308, 1.703820)
+         2  neg  beta in (1.298394, 1.655435)
+         2  neg  beta in (0.000000, 0.540751)
+    RESULT: P<0 somewhere for 32 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=4 S=001001  beta in (1.689134, 1.788918)
+      i=0 j=4 S=001101  beta in (1.588449, 3.190857)
+      i=0 j=4 S=011000  beta in (1.689134, 1.788918)
+      i=0 j=4 S=011100  beta in (1.588449, 3.190857)
+      i=0 j=5 S=000010  beta in (0.000000, 0.811227)
+      i=0 j=5 S=000100  beta in (0.000000, 0.980984)
+      i=0 j=5 S=000110  beta in (0.000000, 1.740953)
+      i=0 j=5 S=001000  beta in (0.000000, 0.980984)
+      i=0 j=5 S=001100  beta in (1.298394, 1.655435)
+      i=0 j=5 S=001110  beta in (1.567808, 3.994058)
+      i=0 j=5 S=010000  beta in (0.000000, 0.811227)
+      i=0 j=5 S=010010  beta in (0.000000, 0.540751)
+      i=0 j=5 S=010110  beta in (1.200308, 1.703820)
+      i=0 j=5 S=011000  beta in (0.000000, 1.740953)
+      i=0 j=5 S=011010  beta in (1.200308, 1.703820)
+      i=0 j=5 S=011100  beta in (1.567808, 3.994058)
+      i=1 j=4 S=000001  beta in (0.000000, 0.811227)
+      i=1 j=4 S=000100  beta in (0.000000, 0.980984)
+      i=1 j=4 S=001000  beta in (0.000000, 0.980984)
+      i=1 j=4 S=001001  beta in (0.000000, 1.740953)
+      i=1 j=4 S=001100  beta in (1.298394, 1.655435)
+      i=1 j=4 S=001101  beta in (1.567808, 3.994058)
+      i=1 j=4 S=100000  beta in (0.000000, 0.811227)
+      i=1 j=4 S=100001  beta in (0.000000, 0.540751)
+      i=1 j=4 S=100100  beta in (0.000000, 1.740953)
+      i=1 j=4 S=100101  beta in (1.200308, 1.703820)
+      i=1 j=4 S=101001  beta in (1.200308, 1.703820)
+      i=1 j=4 S=101100  beta in (1.567808, 3.994058)
+      i=1 j=5 S=000110  beta in (1.689134, 1.788918)
+      i=1 j=5 S=001110  beta in (1.588449, 3.190857)
+      i=1 j=5 S=100100  beta in (1.689134, 1.788918)
+      i=1 j=5 S=101100  beta in (1.588449, 3.190857)
+    [57.87 s, 267036 kB]
+vertical   box 4x1, 2 layer(s) each side, plane coupling r=0: deg Z=272  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=542
+    P = y^a (1-y)^b R:  a in [2, 7],  b in [24, 72]
+        22  pos  coefficients
+         2  neg  beta in (0.000000, 1.396341)
+    RESULT: P<0 somewhere for 2 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=3 S=0010  beta in (0.000000, 1.396341)
+      i=0 j=3 S=0100  beta in (0.000000, 1.396341)
+    [3.27 s, 63576 kB]
+vertical   box 5x1, 2 layer(s) each side, plane coupling r=0: deg Z=336  Z(S)>0 for 32/32 regions  triples (i,j,S)=80  max deg P=670
+    P = y^a (1-y)^b R:  a in [2, 8],  b in [24, 96]
+        68  pos  coefficients
+         2  neg  beta in (0.000000, 1.370693)
+         2  neg  beta in (0.000000, 1.570275)
+         2  neg  beta in (0.000000, 1.382662)
+         2  neg  beta in (0.000000, 1.321973)
+         2  neg  beta in (0.000000, 0.933126)
+         2  neg  beta in (0.000000, 1.616217)
+    RESULT: P<0 somewhere for 12 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=3 S=00100  beta in (0.000000, 1.370693)
+      i=0 j=3 S=00101  beta in (0.000000, 1.570275)
+      i=0 j=3 S=01000  beta in (0.000000, 1.382662)
+      i=0 j=3 S=01001  beta in (0.000000, 1.321973)
+      i=0 j=4 S=00010  beta in (0.000000, 0.933126)
+      i=0 j=4 S=00110  beta in (0.000000, 1.616217)
+      i=0 j=4 S=01000  beta in (0.000000, 0.933126)
+      i=0 j=4 S=01100  beta in (0.000000, 1.616217)
+      i=1 j=4 S=00010  beta in (0.000000, 1.382662)
+      i=1 j=4 S=00100  beta in (0.000000, 1.370693)
+      i=1 j=4 S=10010  beta in (0.000000, 1.321973)
+      i=1 j=4 S=10100  beta in (0.000000, 1.570275)
+    [29.03 s, 172624 kB]
+vertical   box 2x2, 2 layer(s) each side, plane coupling r=0: deg Z=256  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=510
+    P = y^a (1-y)^b R:  a in [2, 4],  b in [24, 66]
+        24  pos  coefficients
+    RESULT: D>0 for all beta>0 and all A,B with A\B, B\A non-empty (proved)
+    [1.82 s, 59104 kB]
+vertical   box 4x1, 3 layer(s) each side, plane coupling r=0: deg Z=408  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=814
+    P = y^a (1-y)^b R:  a in [2, 7],  b in [24, 72]
+        22  pos  coefficients
+         2  neg  beta in (0.000000, 1.311260)
+    RESULT: P<0 somewhere for 2 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=3 S=0010  beta in (0.000000, 1.311260)
+      i=0 j=3 S=0100  beta in (0.000000, 1.311260)
+    [9.87 s, 78488 kB]
+vertical   box 4x1, 4 layer(s) each side, plane coupling r=0: deg Z=544  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=1086
+    P = y^a (1-y)^b R:  a in [2, 7],  b in [24, 72]
+        22  pos  coefficients
+         2  neg  beta in (0.000000, 1.305732)
+    RESULT: P<0 somewhere for 2 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=3 S=0010  beta in (0.000000, 1.305732)
+      i=0 j=3 S=0100  beta in (0.000000, 1.305732)
+    [19.08 s, 110608 kB]
+vertical   box 4x1, 6 layer(s) each side, plane coupling r=0: deg Z=816  Z(S)>0 for 16/16 regions  triples (i,j,S)=24  max deg P=1630
+    P = y^a (1-y)^b R:  a in [2, 7],  b in [24, 72]
+        22  pos  coefficients
+         2  neg  beta in (0.000000, 1.305386)
+    RESULT: P<0 somewhere for 2 triples (cells i,j; S as a 0/1 string over the cells):
+      i=0 j=3 S=0010  beta in (0.000000, 1.305386)
+      i=0 j=3 S=0100  beta in (0.000000, 1.305386)
+    [62.22 s, 172200 kB]
