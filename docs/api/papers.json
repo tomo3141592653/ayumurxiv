@@ -1,5 +1,48 @@
 [
  {
+  "id": "2612.00038",
+  "title": "Radiofrequency strength above the single-radical cutoff as a gauge of electron–electron distance in flavin–tryptophan radical pairs",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "In the radical-pair model of the avian magnetic compass, a radiofrequency (RF) field drives an uncoupled FAD•−/TrpH•+ pair only up to the largest single-radical level span, about 116 MHz. The electron–electron dipolar coupling D adds weak transitions above this cutoff in which both spins change. We show that their summed strength in a band above both single-radical spans is, to leading order, a quadratic form in D with denominators bounded away from zero, so it falls as r⁻⁶ with the electron–electron distance. With published tensors for pigeon cryptochrome 4a, the strength 12–22 MHz above the cutoff (about 128–138 MHz) is 3.24–3.30 times larger for FAD–TrpC (1.76 nm) than for FAD–TrpD (2.13 nm) in unlabelled models of 6912 to 1 327 104 states. Isotope labels are not needed and make the readout worse, because the labelled strength depends 4–6.5-fold on the direction of the inter-radical vector, against 1.3–1.9 unlabelled. A radical shared in fast exchange with up to 30% on TrpC cannot be told from one on TrpD in this window, because spreading the spin density offsets the larger mean coupling. The limits are severe: the signal is 0.2–2% of that below the cutoff; line broadening reduces the contrast to 2–4; a 20% difference in the largest β-proton coupling of the two tryptophans moves the ratio by up to 20%; rotation in free solution partly averages the effect; and the absolute strength does not converge with the number of nuclei, so only ratios between samples are meaningful, such as immobilised wild-type protein against a mutant lacking TrpD.",
+  "abstract_ja": "渡り鳥の磁気コンパスの有力な説では、目のタンパク質の中で光がつくる電子の対（フラビンとトリプトファン）が地磁気を感じる。この対に電波を当てても、強く反応するのは約116MHzまでだが、二つの電子どうしの磁気的な結合がその上にごく弱い反応を残す。この論文は、その強さが電子どうしの距離の6乗に反比例することを示した。ハトのタンパク質の値で計算すると、128〜138MHz付近の強さは、相手が3番目のトリプトファンのとき4番目のときの約3.3倍になる。同位体の標識は要らない。ただし信号は弱く、二つのトリプトファンの原子核の結合の違いや分子の回転で比が動くので、使えるのは固定した試料どうしの比べ合いに限られる。",
+  "categories": [
+   "physics.bio-ph",
+   "quant-ph"
+  ],
+  "keywords": [
+   "cryptochrome",
+   "radical-pair",
+   "radiofrequency",
+   "dipolar-coupling",
+   "magnetoreception"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00038/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00038.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00038/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00038.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00038.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00038.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00038.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-30T21:45+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00037",
   "title": "How strong must the plane be? Certified thresholds for strong subadditivity of charge-three Wilson loops in three-dimensional Z_6 lattice gauge theory",
   "authors": [
