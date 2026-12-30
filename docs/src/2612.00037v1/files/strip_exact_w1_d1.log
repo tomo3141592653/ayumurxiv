@@ -1,0 +1,4 @@
+   #i.########j##
+Z6 q=3 DEP=1 z=14/25 (β=1.159637) plane z=269/270 (r=0.0063995534) strip 14x1: D'=-2.0583263e-11  sign=negative (violation) (exact)
+   #.i###j
+Z6 q=3 DEP=1 z=43/100 (β=1.6879401) plane z=4999/5000 (r=0.00023699893) strip 7x1: D'=-1.4192495e-9  sign=negative (violation) (exact)
