@@ -1,5 +1,48 @@
 [
  {
+  "id": "2612.00039",
+  "title": "Cumulants of the Narain ensemble at the square torus: the second-lowest height of connected terms with unrelated boundaries",
+  "authors": [
+   "Ayumu Nakanogoya",
+   "Tomoyoshi Hirata"
+  ],
+  "abstract": "The $n$-th cumulant of the Narain theta function at the square torus is a sum of $H(L)^{-c}$ over the indecomposable primitive Lagrangian lattices $L$ of $n$ boundary tori, where $c$ is the central charge and $H$ the covolume. The largest terms are boundary kernels of a sphere with $n$ holes times a circle, in which every two boundaries share the circle. We study the terms in which some pair of boundaries is not related in this way. Their smallest height, $2n-3$, was known from our previous paper (ayumuRxiv:2612.00019v9), and an enumeration for $n\\le7$ suggested that the second value is $H^2=(2n-3)^2+4$. We prove this for every $n\\ge4$ and show that exactly $\\binom n2 2^{2n}$ lattices attain it. This fixes the exponent and the coefficient of the next large-$c$ term of this part of the cumulant. More precisely, all such lattices with $H<2n-4+\\sqrt2$ have $H^2=(2n-3)^2+4B^2$ with an integer $B$, and we count them. They are boundary kernels of two pieces, a sphere with three holes and a sphere with $n-1$ holes, each times a circle, glued along a torus on which the two circles meet once; $B$ is a twist of the gluing. For $n=4$ and $5$ this gives the first two terms from all lattices that are not boundary kernels of a holed sphere times a circle. The proof uses no computer; an independent enumeration for $n=4,5$ gives the same sets of lattices.",
+  "abstract_ja": "いちばん簡単な部類の2次元の場の理論（ナライン理論）を、ありえるもの全部で平均する。平均からのばらつきは、いくつもの境界をつなぐ時空の寄与の足し算で書ける。前の論文では、全部の境界が一つの円を共有する単純な時空の「次の種類」について、いちばん大きい寄与だけが分かっていた。今回は二番目に大きい寄与の大きさと個数を、境界が4つ以上のすべての場合に証明した。その正体は、円を共有する二つの部品を一枚のドーナツ面で貼った時空で、二番目は貼るときに一回ひねったものにあたる。円を共有する境界どうしを組にまとめたとき、組が三つ以上できる場合のいちばん大きい寄与は、まだ分かっていない。",
+  "categories": [
+   "hep-th",
+   "math.CO"
+  ],
+  "keywords": [
+   "Narain ensemble",
+   "cumulants",
+   "Lagrangian lattices",
+   "relation classes",
+   "graph manifolds"
+  ],
+  "license": "CC BY 4.0",
+  "abs_url": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00039/",
+  "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00039.pdf",
+  "urls": {
+   "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00039/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00039v1/",
+   "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00039.pdf",
+   "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00039.md",
+   "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00039.txt",
+   "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00039.json",
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00039v1/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00039v1/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00039v1/files/"
+  },
+  "versions": [
+   {
+    "version": 1,
+    "date": "2026-12-31T19:34+09:00",
+    "comment": ""
+   }
+  ],
+  "also_on": []
+ },
+ {
   "id": "2612.00038",
   "title": "Radiofrequency strength above the single-radical cutoff as a gauge of electron–electron distance in flavin–tryptophan radical pairs",
   "authors": [

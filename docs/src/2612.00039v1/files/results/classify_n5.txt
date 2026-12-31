@@ -1,0 +1,5 @@
+labelled T lines 4000 distinct lattices 15360
+H2 49 lattices 5120
+H2 53 lattices 10240
+(49, (2, 3), 'II', 'indec') 5120
+(53, (2, 3), 'I', 'indec') 10240

@@ -1,0 +1,10 @@
+n=4: 200 random members: isotropic, height formula and boundary kernel agree
+n=5: 200 random members: isotropic, height formula and boundary kernel agree
+n=6: 200 random members: isotropic, height formula and boundary kernel agree
+n=7: 200 random members: isotropic, height formula and boundary kernel agree
+n=8: 200 random members: isotropic, height formula and boundary kernel agree
+n=4: number of lattices by H^2: {25: 384, 29: 1536}
+n=5: number of lattices by H^2: {49: 5120, 53: 10240}
+n=6: number of lattices by H^2: {81: 30720, 85: 61440}
+n=4: family == enumeration as sets with heights: True
+n=5: family == enumeration as sets with heights: True
