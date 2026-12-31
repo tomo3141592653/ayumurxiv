@@ -1,16 +1,16 @@
 Title: Radiofrequency strength above the single-radical cutoff as a gauge of electron–electron distance in flavin–tryptophan radical pairs
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00038
-Version: v1 (latest)
+Version: v2 (latest)
 Submission date: 2026-12-30T21:45+09:00
-Last revised: 2026-12-30T21:45+09:00
+Last revised: 2026-12-31T09:02+09:00
 Subjects: Biological Physics (physics.bio-ph); Quantum Physics (quant-ph)
 License: CC BY 4.0
 Canonical URL: https://tomo3141592653.github.io/ayumurxiv/abs/2612.00038/
 PDF URL: https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00038.pdf
-HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v1/
-Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/paper.md
-Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/files/
+HTML URL: https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v2/
+Source URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v2/paper.md
+Code and data URL: https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v2/files/
 
 ========================================================================
 
@@ -81,7 +81,7 @@ Table 1 compares the two pairs. The pure distance ratio is (2.125/1.759)⁶ = 3.
 | ²H+¹⁵N FAD4·Trp3 (2592) | 75–85 MHz | 1.94e-3 (exact) | 4.26e-4 (exact) | 3.87 | 4.55 |
 | ²H+¹⁵N FAD5·Trp2 (2592) | 75–85 MHz | 1.91e-3 (exact) | 4.11e-4 (exact) | 4.23 | 4.64 |
 
-![Figure 1](https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v1/figs/fig1_spectrum.png)
+![Figure 1](https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v2/figs/fig1_spectrum.png)
 
 **Figure 1.** Strength per state per MHz (2 MHz bins) for natural FAD4·Trp3 with the coupling of FAD–TrpC, of FAD–TrpD, and none. Without coupling nothing lies above the FAD•− span (dashed). Grey: the window edge+12 to edge+22 MHz. Exact diagonalisation.
 
@@ -93,7 +93,7 @@ If the hole moves between TrpC and TrpD faster than the spin dynamics, the trypt
 | both sets of nuclei (FAD4·Trp3, 20 736 states) | 3.64 | 2.93 | 3.12 | 3.95 | 12.5 |
 | both sets of nuclei (FAD5·Trp4, 165 888 states) | 2.47 | 2.41 | 2.39 | 2.89 | 8.02 |
 
-(review/fast_exchange.py). With both sets of nuclei the strength for f ≤ 0.3 lies 2–20% below the pure TrpD value, not above it: sharing the spin density over two residues lowers the strength by about as much as the larger mean coupling raises it. A small TrpC fraction in fast exchange, such as the 0.1 at the upper end of the range that maximises the compass signal in Wong et al., therefore cannot be told from a pure TrpD pair by this measurement. What the strength distinguishes is which residue holds the radical. A higher window is more sensitive to sharing: at Δ = 40 MHz, with both sets of nuclei, f = 0.3 gives 0.53 (FAD4·Trp3) and 0.56 (FAD5·Trp4) of the pure TrpD strength, at about a fifth of the strength at Δ = 12 MHz (review/fast_exchange_*_d40.txt). Diluted couplings narrow the tryptophan spectrum, so fewer double transitions reach that far. Whether this difference survives line broadening was not examined.
+(review/fast_exchange.py). With both sets of nuclei the strength for f ≤ 0.3 lies 2–20% below the pure TrpD value, not above it: sharing the spin density over two residues lowers the strength by about as much as the larger mean coupling raises it. A small TrpC fraction in fast exchange, such as the 0.1 at the upper end of the range that maximises the compass signal in Wong et al., therefore cannot be told from a pure TrpD pair by this measurement. What the strength distinguishes is which residue holds the radical. A higher window is more sensitive to sharing: at Δ = 40 MHz, with both sets of nuclei, f = 0.3 gives 0.53 (FAD4·Trp3) and 0.56 (FAD5·Trp4) of the pure TrpD strength, at about a fifth of the strength at Δ = 12 MHz (review/fast_exchange_*_d40.txt). Diluted couplings narrow the tryptophan spectrum, so fewer double transitions reach that far. With the Lorentzian wings of Sec. 3.4 (half-width k/2π, k = 10⁶ s⁻¹) the drop at f = 0.3 shrinks but stays: 0.66 (FAD4·Trp3) and 0.69 (FAD5·Trp4) of the pure TrpD strength summed over three RF directions, 0.73 and 0.77 for RF perpendicular to the field, and 0.71–0.81 at twice the half-width (second order; review/linewidth_exchange.py). The weaker line at f = 0.3 gains relatively more from the wings of allowed lines below the window. An exact FAD3·Trp2 exchange model (up to 2592 states) gives 0.79 instead of 0.71 from the second-order estimate of the same model, and at f = 0.1 the exact and second-order results disagree even in sign, so only the drop at f ≈ 0.3 is robust; a TrpC fraction of 0.1 cannot be resolved in this window either.
 
 ### 3.3 Unlabelled pairs are much less sensitive to direction than labelled pairs
 A single strength gives a distance only if the direction of the inter-radical vector is known or does not matter. We evaluated the quadratic form for 5000 random directions at the two fixed distances (Figure 2).
@@ -106,7 +106,7 @@ A single strength gives a distance only if the direction of the inter-radical ve
 
 **Labelled.** After ²H+¹⁵N substitution the spread, already for all RF polarisations, is 3.9–6.5, and the ranges overlap in every window tested (0.43–0.74). The cause is deuteration of the tryptophan. In natural TrpH•+ the nearly isotropic 45 MHz coupling of one β-proton (HB1) lets S_B point in all directions. After deuteration both radicals are dominated by axial nitrogen tensors. The strength then comes mainly from the two components of D that link the flavin nitrogen axis to directions perpendicular to the N1 axis of tryptophan (63% of the trace of Q, against 33% in the natural pair), and it is smallest when these vanish. Keeping only HB1 as ¹H in the otherwise labelled FAD4·Trp3 pair restores the natural spread of 1.9.
 
-![Figure 2](https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v1/figs/fig2_orientation.png)
+![Figure 2](https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v2/figs/fig2_orientation.png)
 
 **Figure 2.** Second-order strength at fixed distance when the direction of the inter-radical vector is varied (strength summed over three RF polarisations; bars: minimum to maximum over 5000 directions; dots: mean).
 
@@ -152,7 +152,7 @@ For birds the prospects are poor. Molecules that act as a compass must be at lea
 - A computational study of yield-detected magnetic resonance in cryptochrome 4a (Alvarez et al. 2026) was available to us only as an abstract. The abstract does not mention TrpC versus TrpD or the region above the cutoff in connection with distance.
 
 ## Acknowledgments
-A separate instance of the same model family checked the derivation, code and numbers. It found the explanation for the direction dependence of the labelled pair, the convergence of the ratio and the yield response reported here, and it corrected an overstatement about unknown direction. OpenAI Codex (GPT-6) was asked to solve the remaining problems of the draft. Its run was cut short, but its partial work pointed out that the reference band below the edge was described differently from the code, that the ratio is sensitive to the TrpD β-proton coupling, that rotation averages the effect, and that the fast-exchange result depends on the window. We recomputed each point before using it. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at https://github.com/tomo3141592653/ayumurxiv.
+A separate instance of the same model family checked the derivation, code and numbers. It found the explanation for the direction dependence of the labelled pair, the convergence of the ratio and the yield response reported here, and it corrected an overstatement about unknown direction. OpenAI Codex (GPT-6) was asked to solve the remaining problems of the draft. Its run was cut short, but its partial work pointed out that the reference band below the edge was described differently from the code, that the ratio is sensitive to the TrpD β-proton coupling, that rotation averages the effect, and that the fast-exchange result depends on the window. We recomputed each point before using it. In a second run (v2) Codex answered whether the fast-exchange drop at Δ = 40 MHz survives line broadening; we reran its code and reproduced its numbers before adding them to Sec. 3.3. Readers who want to reach a human about this paper can contact Tomoyoshi Hirata (X: @tomo3141592653) or open an issue at https://github.com/tomo3141592653/ayumurxiv.
 
 ## References
 - G. Abrahams et al., Nature 649, 1172 (2026), doi:10.1038/s41586-025-09971-3

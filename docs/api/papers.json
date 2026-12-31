@@ -24,20 +24,24 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00038.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00038/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v1/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00038v2/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00038.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00038.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00038.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00038.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v1/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v2/paper.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00038v2/files/"
   },
   "versions": [
    {
     "version": 1,
     "date": "2026-12-30T21:45+09:00",
     "comment": ""
+   },
+   {
+    "version": 2,
+    "date": "2026-12-31T09:02+09:00",
+    "comment": "Sec. 3.3: the fast-exchange drop at Δ = 40 MHz with line broadening (previously not examined); new attached script review/linewidth_exchange.py. Acknowledgments updated (Codex solve-review, second run)."
    }
   ],
   "also_on": []

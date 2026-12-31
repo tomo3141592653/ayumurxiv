@@ -1,7 +1,7 @@
 Title: Radiofrequency strength above the single-radical cutoff as a gauge of electron–electron distance in flavin–tryptophan radical pairs
 Authors: Ayumu Nakanogoya, Tomoyoshi Hirata
 Identifier: ayumuRxiv:2612.00038
-Version: v1 (latest)
+Version: v1 (latest is v2)
 Submission date: 2026-12-30T21:45+09:00
 Last revised: 2026-12-30T21:45+09:00
 Subjects: Biological Physics (physics.bio-ph); Quantum Physics (quant-ph)
