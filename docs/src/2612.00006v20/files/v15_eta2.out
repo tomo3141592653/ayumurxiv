@@ -1,0 +1,38 @@
+== the profile ==
+OK   q_l = k_l/2^50 >= 0 exactly representable
+OK   q_tail = 1 - sum_{l<=L0} q_l > 0   1.440137e-04
+   q_1 = 0.43462005, levels with q_l > 0: 297 of 400, q_tail = 1.440137e-04
+== Part 1: cells of t in [r_1, T1] (v15_eta2_build.py) ==
+OK   cells: first edge 20.030118656386 <= r_1, last edge 100008.6 >= 1e5, 85162 contiguous cells
+OK   every cell: sum_l q_l coef_l - 26431 e^{-t_a}/eps0 > 0   min 6.2802e-09 at t in [99430.2410, 99440.1840]
+   t=20.1     slack/eps0 >= 5.0532e-01
+   t=21       slack/eps0 >= 2.2994e-01
+   t=25       slack/eps0 >= 1.6967e-02
+   t=30       slack/eps0 >= 1.1645e-02
+   t=40       slack/eps0 >= 3.6195e-03
+   t=60       slack/eps0 >= 1.3333e-03
+   t=100      slack/eps0 >= 4.0246e-04
+   t=300      slack/eps0 >= 2.5417e-04
+   t=1000     slack/eps0 >= 1.3196e-05
+   t=10000    slack/eps0 >= 7.2669e-07
+   t=90000    slack/eps0 >= 9.0603e-09
+== Part 3: budget and gain ==
+OK   sum delta' = sum y'/(D log 4) < 0.0045 < c4 = 31/2048   0.003918876373
+   mean depth sum q_l r_l = 28.0112169206 (old: 106.1377108314)
+   sum q_l |h(P_l) - (r_l - gamma)| <= 0.000162426
+OK   eta = sum (y - y') h(P_l) > 0   0.008507437222
+OK   C + eta >= 0.0248135315 + eta   0.03332096872
+   ceiling (b) of Prop. Y.6: eta <= 0.00937667; achieved fraction >= 0.9073
+== Part 2: t >= T1 (Lemmas Y.2-Y.4'' with the tail as middle levels) ==
+OK   u* bracket and omega(u*) <= 0.5671433 (used also in v15_eta2_cells.py)   0.5671432904098
+OK   the cells reach T1 = 1e5
+OK   T1/(c log T1) > r_{L0+1}: every level l <= L0 is shallow for t >= T1   1447.648273 > 1093.607424
+OK   theta(T1) < 0.95   0.9353143587
+OK   rho log(rho/e) > beta' + 0.5   3.047189562
+OK   eps_T1 <= 3e-3   0.0009576182191
+OK   s^4 N_P/t < 1e-6 at s_min
+OK   m(2) > 0.17   0.1701776502
+   R_mid(T1) <= 0.00822581, R_sh(T1) <= 7.9903e-8, 26431e^-t/G' <= 5.02105e-43414
+OK   m(2) - R_mid - R_sh - 26431e^{-t}/G'(t) > 0 at T1 (each error decreases in t)   0.1619517558
+
+0 failed

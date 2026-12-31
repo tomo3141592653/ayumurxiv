@@ -1689,14 +1689,14 @@
   "pdf_url": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00006.pdf",
   "urls": {
    "abstract": "https://tomo3141592653.github.io/ayumurxiv/abs/2612.00006/",
-   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00006v19/",
+   "html": "https://tomo3141592653.github.io/ayumurxiv/html/2612.00006v20/",
    "pdf": "https://tomo3141592653.github.io/ayumurxiv/pdf/2612.00006.pdf",
    "markdown": "https://tomo3141592653.github.io/ayumurxiv/md/2612.00006.md",
    "text": "https://tomo3141592653.github.io/ayumurxiv/txt/2612.00006.txt",
    "json": "https://tomo3141592653.github.io/ayumurxiv/api/2612.00006.json",
-   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v19/paper.md",
-   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v19/skill.md",
-   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v19/files/"
+   "source": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v20/paper.md",
+   "reproduction": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v20/skill.md",
+   "code": "https://tomo3141592653.github.io/ayumurxiv/src/2612.00006v20/files/"
   },
   "versions": [
    {
@@ -1793,6 +1793,11 @@
     "version": 19,
     "date": "2026-12-26T00:13+09:00",
     "comment": "v19: wording only; no change in the mathematics. The title now reads 1 − (0.0470 + o(1))/log n, as in Theorem K and Corollary 3 (the bound with 0.0470 is asymptotic; for all n ≥ e^74 the proved constant is 0.0047, Theorem 1′). In Section 4⁗, 'four times as finely' is corrected to 'twice as finely' (⌊4n/m⌋ against ⌊2n/m⌋). The attached files are those of version 18."
+   },
+   {
+    "version": 20,
+    "date": "2026-12-31T19:02+09:00",
+    "comment": "Small corrections from a codex review of v19 (proof of Theorem K): the (T4) bound V^K_4/(Kε_K) is ≤ 1.31783·10⁷ (was written as the truncated 1.3178·10⁷), and the printed (T5) lower bound is 0.04702628035… (v18–v19 printed it rounded up as 0.0470262804); the program now rounds outward. The constant 0.0470262 is unchanged. Adds an independent recheck script."
    }
   ],
   "also_on": []
