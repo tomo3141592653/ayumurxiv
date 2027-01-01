@@ -1,0 +1,24 @@
+grew to n=1144 in 1.44e+03 moves
+init n=1144 bins=201
+WL stage 1 lnf=0.5 t=5e+06 n=1114
+WL stage 2 lnf=0.25 t=1e+07 n=1062
+WL stage 3 lnf=0.125 t=1.4e+07 n=1070
+WL stage 4 lnf=0.0625 t=1.7e+07 n=1320
+WL stage 5 lnf=0.0312 t=2.1e+07 n=984
+WL stage 6 lnf=0.0156 t=2.3e+07 n=986
+WL stage 7 lnf=0.00781 t=2.8e+07 n=958
+WL stage 8 lnf=0.00391 t=3.1e+07 n=1322
+WL stage 9 lnf=0.00195 t=3.6e+07 n=1192
+WL stage 10 lnf=0.000977 t=4e+07 n=1314
+WL stage 11 lnf=0.000488 t=4.4e+07 n=984
+WL stage 12 lnf=0.000244 t=5.5e+07 n=1226
+WL stage 13 lnf=0.000122 t=6.3e+07 n=964
+WL stage 14 lnf=6.1e-05 t=7.7e+07 n=1228
+WL stage 15 lnf=3.05e-05 t=8.9e+07 n=1258
+WL stage 16 lnf=1.53e-05 t=1.19e+08 n=992
+WL stage 17 lnf=7.63e-06 t=1.48e+08 n=1256
+WL stage 18 lnf=3.81e-06 t=2.42e+08 n=1232
+WL stage 19 lnf=1.91e-06 t=2.86e+08 n=1042
+WL stage 20 lnf=9.54e-07 t=3.44e+08 n=1194
+WL done t=3.44e+08
+903.79 s 2408 KB

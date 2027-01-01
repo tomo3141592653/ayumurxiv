@@ -1,0 +1,2 @@
+init n=54 bins=201
+wrote runs/sh8_8_1.short.xyz at n=56
