@@ -1,0 +1,23 @@
+init n=170 bins=201
+WL stage 1 lnf=0.5 t=1.7e+07 n=78
+WL stage 2 lnf=0.25 t=7.9e+07 n=370
+WL stage 3 lnf=0.125 t=9.4e+07 n=284
+WL stage 4 lnf=0.0625 t=1.05e+08 n=260
+WL stage 5 lnf=0.0312 t=1.3e+08 n=412
+WL stage 6 lnf=0.0156 t=2.23e+08 n=380
+WL stage 7 lnf=0.00781 t=2.57e+08 n=364
+WL stage 8 lnf=0.00391 t=2.61e+08 n=200
+WL stage 9 lnf=0.00195 t=2.88e+08 n=200
+WL stage 10 lnf=0.000977 t=2.97e+08 n=410
+WL stage 11 lnf=0.000488 t=3.04e+08 n=72
+WL stage 12 lnf=0.000244 t=3.21e+08 n=70
+WL stage 13 lnf=0.000122 t=3.59e+08 n=160
+WL stage 14 lnf=6.1e-05 t=3.71e+08 n=250
+WL stage 15 lnf=3.05e-05 t=4.11e+08 n=390
+WL stage 16 lnf=1.53e-05 t=5e+08 n=148
+WL stage 17 lnf=7.63e-06 t=5.88e+08 n=150
+WL stage 18 lnf=3.81e-06 t=7.29e+08 n=282
+WL stage 19 lnf=1.91e-06 t=7.98e+08 n=434
+WL stage 20 lnf=9.54e-07 t=9.2e+08 n=168
+WL done t=9.2e+08
+899.72 s 2284 KB
